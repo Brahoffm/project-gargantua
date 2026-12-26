@@ -1,5 +1,7 @@
 # Settings for the next pack
 
+**Branch `testing`:** the same pack with our memory mod Steady Star (`steady-mod/`) in it, to try it out and tweak it. `creative-items` builds the pack without it until it is decided.
+
 Put together by Event Horizon for the coming pack in which [Stellar Ores](../stellarores-mod) is the shared source of metals and gems. **Not for the current server.**
 
 - `kubejs/data/*/neoforge/biome_modifier`: other mods' copies of the same ores no longer generate.
