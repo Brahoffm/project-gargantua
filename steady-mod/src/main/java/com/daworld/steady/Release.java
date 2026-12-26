@@ -15,18 +15,23 @@ import java.util.*;
  * Lets go of closed worlds that other mods still hold on to. Where to look is listed in steadystar/holders.txt, found with tools/HeldWorlds.java.
  * A plain line empties the whole field, as it was before the first world; "in" empties only what belongs to the closed world inside it.
  * "drop" empties the field whatever is in it, "clear" empties the list or table in it (or the tables in the list) and keeps that; both only in the menu.
+ * "out" takes out of a list what knows something that is over. "a.B.C>d" is the field d inside of what a.B.C holds.
+ * [server] and [client] say whose thread the places below belong to.
  * Only what belongs to a closed world is emptied; anything of a running one, and every other setting of a mod, stays as it is.
  */
 final class Release {
     private static final int DEEP = 9;
-    private static List<String> places; private static final Set<String> told = new HashSet<>();
+    private static volatile List<String> places; private static final Set<String> told = java.util.concurrent.ConcurrentHashMap.newKeySet();
 
-    /** true for a world, server, creature, block or chunk whose world is over */
+    /** true for a world, server, player, creature, block or chunk whose world is over */
     static boolean over(Object o) {
         return switch (o) {
             case Level l -> Leaks.closed(l);
             case MinecraftServer s -> s.isStopped();
+            case net.minecraft.world.entity.player.Player p -> Leaks.closed(p.level()) || Leaks.gone(p);      // the body someone had before dying or changing worlds
             case Entity e -> Leaks.closed(e.level());
+            case net.minecraft.world.entity.player.Inventory i -> over(i.player);
+            case net.minecraft.world.inventory.Slot s -> over(s.container);
             case BlockEntity b -> b.getLevel() != null && Leaks.closed(b.getLevel());
             case LevelChunk c -> Leaks.closed(c.getLevel());
             case Thread t -> t.getState() == Thread.State.TERMINATED;
@@ -35,32 +40,39 @@ final class Release {
         };
     }
     /** goes through the list; gives back how many places had something */
-    static int run() {
-        int n = 0;
-        for (String line : places()) { boolean inside = line.startsWith("in "), clear = line.startsWith("clear "), drop = line.startsWith("drop "); String p = line.substring(line.indexOf(' ') + 1); try {
-            int dot = p.lastIndexOf('.'); Class<?> c; try { c = Class.forName(p.substring(0, dot), false, Release.class.getClassLoader()); } catch (ClassNotFoundException | LinkageError gone) { continue; }
+    static int run() { return run(null); }
+    /** while the game goes on: only the places of one side, on that side's own thread, and only what is over. null in the menu: everything */
+    static int run(Boolean client) {
+        int n = 0; boolean mine = false;
+        for (String line : places()) { if (line.startsWith("[")) { mine = client == null || client == line.equals("[client]"); continue; } if (!mine || client != null && (line.startsWith("clear ") || line.startsWith("drop "))) continue; boolean inside = line.startsWith("in "), clear = line.startsWith("clear "), drop = line.startsWith("drop "), out = line.startsWith("out "); String p = line.substring(line.indexOf(' ') + 1); try {
+            String[] way = p.split(">"); p = way[0]; int dot = p.lastIndexOf('.'); Class<?> c; try { c = Class.forName(p.substring(0, dot), false, Release.class.getClassLoader()); } catch (ClassNotFoundException | LinkageError gone) { continue; }
             Field f = field(c, p.substring(dot + 1)); if (f == null || !Modifier.isStatic(f.getModifiers())) { tell(p + " is not there any more"); continue; }
-            f.setAccessible(true); Object v = f.get(null); int[] freed = {0}; if (v == null) continue;
-            if (drop) { f.set(null, empty(f)); n++; continue; }
-            if (clear) { if (v instanceof Map<?, ?> m) m.clear(); else if (v instanceof Collection<?> l) { boolean slots = !l.isEmpty(); for (Object e : l) slots &= e == null || e instanceof Map; if (!slots) l.clear(); else for (Object e : l) if (e instanceof Map<?, ?> m && !m.isEmpty()) m.clear();      /* a fixed number of slots with a table each: the slots stay */ } n++; continue; }
-            if (over(v) | clean(v, 0, Collections.newSetFromMap(new IdentityHashMap<>()), freed) || freed[0] > 0 && !inside) { if (inside || Modifier.isFinal(f.getModifiers())) tell(p + " can't be emptied"); else { f.set(null, null); freed[0]++; } }
+            f.setAccessible(true); Object at = null, v = f.get(null); int[] freed = {0};
+            for (int i = 1; i < way.length && v != null; i++) { at = v; f = null; for (Class<?> k = v.getClass(); k != null && f == null; k = k.getSuperclass()) f = field(k, way[i]); if (f == null) throw new NoSuchFieldException(way[i]); f.setAccessible(true); v = f.get(at); }
+            if (v == null) continue; if (out) { if (((Collection<?>) v).removeIf(e -> leads(e, 0))) n++; continue; }
+            if (drop) { f.set(at, empty(f)); n++; continue; }
+            if (clear) { if (v instanceof com.google.common.cache.Cache<?, ?> k) k.invalidateAll(); else if (v instanceof Map<?, ?> m) m.clear(); else if (v instanceof Collection<?> l) { boolean slots = !l.isEmpty(); for (Object e : l) slots &= e == null || e instanceof Map; if (!slots) l.clear(); else for (Object e : l) if (e instanceof Map<?, ?> m && !m.isEmpty()) m.clear();      /* a fixed number of slots with a table each: the slots stay */ } n++; continue; }
+            if (over(v) | clean(v, 0, Collections.newSetFromMap(new IdentityHashMap<>()), freed) || freed[0] > 0 && !inside) { if (inside || Modifier.isFinal(f.getModifiers())) tell(p + " can't be emptied"); else { f.set(at, null); freed[0]++; } }
             if (freed[0] > 0) { n++; SteadyStar.LOG.debug("Steady Star: let go of a closed world in {}", p); }
         } catch (Throwable t) { tell(p + " is left alone, because of " + t); } }
-        return n + listeners();
+        return client == null ? n + listeners() : n;
     }
     /** things that still listen to the game's events after their world is over */
     private static int listeners() {
         int n = 0;
         try {
-            Object lists = get(net.neoforged.neoforge.common.NeoForge.EVENT_BUS, "listenerLists"); Set<Object> seen = Collections.newSetFromMap(new IdentityHashMap<>());
+            Object lists = get(net.neoforged.neoforge.common.NeoForge.EVENT_BUS, "listenerLists"); Set<Object> seen = Collections.newSetFromMap(new IdentityHashMap<>()), gone = Collections.newSetFromMap(new IdentityHashMap<>());
             for (Object list : List.copyOf(((Map<?, ?>) get(lists, "backingMap")).values())) {
                 if (!(get(list, "listeners") instanceof java.util.concurrent.atomic.AtomicReference<?> r) || !(r.get() instanceof Object[] all)) continue;
-                for (Object l : all) { Field f = l == null ? null : field(l.getClass(), "instance"); if (f == null) continue; f.setAccessible(true); Object who = f.get(l); int[] freed = {0}; if (who == null || who instanceof Class) continue; clean(who, DEEP - 6, seen, freed); if (freed[0] > 0) n++; }
+                for (Object l : all) { Field f = l == null ? null : field(l.getClass(), "instance"); if (f == null) continue; f.setAccessible(true); Object who = f.get(l); int[] freed = {0}; if (who == null || who instanceof Class) continue; if (over(who)) { gone.add(who); continue; } clean(who, DEEP - 6, seen, freed); if (freed[0] > 0) n++; }
             }
+            for (Object who : gone) { net.neoforged.neoforge.common.NeoForge.EVENT_BUS.unregister(who); n++; }      // machines and creatures that listened themselves
+            // the bus keeps the old list until the event comes by again, which for some is only in the next world: so ask for it now
+            if (!gone.isEmpty()) for (Object list : List.copyOf(((Map<?, ?>) get(lists, "backingMap")).values())) { Method m = list.getClass().getDeclaredMethod("getListeners"); m.setAccessible(true); m.invoke(list); }
         } catch (Throwable t) { tell("listeners are left alone, because of " + t); }
         return n;
     }
-    private static Object get(Object o, String n) throws ReflectiveOperationException { for (Class<?> c = o.getClass(); c != null; c = c.getSuperclass()) { Field f = field(c, n); if (f != null) { f.setAccessible(true); return f.get(o); } } throw new NoSuchFieldException(n); }
+    static Object get(Object o, String n) throws ReflectiveOperationException { for (Class<?> c = o.getClass(); c != null; c = c.getSuperclass()) { Field f = field(c, n); if (f != null) { f.setAccessible(true); return f.get(o); } } throw new NoSuchFieldException(n); }
 
     /** the pictures of multiblocks in Immersive Engineering's manual are made once and keep the world of that moment. They get the one that is there now, or none in the menu */
     static void manual(Level now) {
@@ -74,6 +86,26 @@ final class Release {
     static void models() {
         try { Class.forName("earth.terrarium.athena.impl.loading.AthenaResourceLoader", false, Release.class.getClassLoader()).getMethod("setGetter", java.util.function.Function.class).invoke(null, (Object) null); }
         catch (ClassNotFoundException none) { } catch (Throwable t) { tell("Athena is left alone, because of " + t); }
+    }
+    /** does it know something that is over? Looks only, changes nothing */
+    private static boolean leads(Object o, int deep) {
+        if (o == null || deep > 3) return false; if (over(o)) return true;
+        for (Class<?> c = o.getClass(); c != null && ours(c); c = c.getSuperclass()) for (Field f : c.getDeclaredFields()) if (!Modifier.isStatic(f.getModifiers()) && !f.getType().isPrimitive()) try { f.setAccessible(true); if (leads(f.get(o), deep + 1)) return true; } catch (IllegalAccessException | InaccessibleObjectException x) { }
+        return false;
+    }
+    private static boolean gentle;
+    /** for things that go on being used, such as what draws the creatures: only what is over itself is taken out, never what leads to it. Gives back how much */
+    static synchronized int gently(Collection<?> things) {
+        int[] freed = {0}; Set<Object> seen = Collections.newSetFromMap(new IdentityHashMap<>()); gentle = true;
+        try { for (Object o : things) try { clean(o, DEEP - 3, seen, freed); } catch (Throwable t) { tell(o.getClass().getName() + " is left alone, because of " + t); } } finally { gentle = false; }
+        return freed[0];
+    }
+    private static final Map<Class<?>, List<Field>> KNOWS = new HashMap<>();
+    /** the same for very many things: looks only at fields made for a creature or a world */
+    static int quickly(Iterable<?> things) {
+        int n = 0;
+        for (Object o : things) { if (o == null || !ours(o.getClass())) continue; for (Field f : KNOWS.computeIfAbsent(o.getClass(), k -> { List<Field> l = new ArrayList<>(); for (Class<?> c = k; c != null && ours(c); c = c.getSuperclass()) for (Field g : c.getDeclaredFields()) if (!Modifier.isStatic(g.getModifiers()) && !Modifier.isFinal(g.getModifiers()) && (Entity.class.isAssignableFrom(g.getType()) || Level.class.isAssignableFrom(g.getType()))) { g.setAccessible(true); l.add(g); } return l; })) try { if (over(f.get(o))) { f.set(o, null); n++; } } catch (IllegalAccessException x) { } }
+        return n;
     }
     private static void tell(String s) { if (told.add(s)) SteadyStar.LOG.warn("Steady Star: {}", s); }
 
@@ -92,7 +124,7 @@ final class Release {
         for (; c != null && ours(c); c = c.getSuperclass()) for (Field f : c.getDeclaredFields()) {
             if (Modifier.isStatic(f.getModifiers()) || f.getType().isPrimitive()) continue; Object v;
             try { f.setAccessible(true); v = f.get(o); } catch (InaccessibleObjectException x) { continue; }
-            if (v == null || !(over(v) || clean(v, deep + 1, seen, freed))) continue;
+            if (v == null || !(over(v) || clean(v, deep + 1, seen, freed) && !gentle)) continue;
             // what is fixed for good inside a record or a lambda can't be changed: then the whole of it has to go
             try { f.set(o, empty(f)); freed[0]++; } catch (IllegalAccessException x) { stuck = true; }
         }

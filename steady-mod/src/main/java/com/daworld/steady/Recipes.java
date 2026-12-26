@@ -20,6 +20,8 @@ public final class Recipes implements IModPlugin {
     @Override public void onRuntimeAvailable(IJeiRuntime rt) { now = new WeakReference<>(rt); Menu.later = Recipes::empty; }
     @Override public void onRuntimeUnavailable() { if (now != null) old.add(now); now = null; }
 
+    /** for the tour */
+    static void show(net.minecraft.world.item.ItemStack s) { IJeiRuntime rt = now == null ? null : now.get(); if (rt != null && !s.isEmpty()) rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(mezz.jei.api.recipe.RecipeIngredientRole.OUTPUT, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); }
     /** on a tick, so JEI is through with stopping */
     private static void empty() {
         if (old.isEmpty() || Boolean.getBoolean("steadystar.keep")) return;

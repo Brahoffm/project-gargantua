@@ -29,7 +29,19 @@ All the Leaks can't come along, so Steady Star (`steady-mod/`) does that work wi
 
 - Where to let go is a list, `steady-mod/src/main/resources/steadystar/holders.txt`. JEI's old recipe lists, about 1.4 GB in all after three worlds, are emptied for every mod at once
 - When mods change, take a snapshot of the memory with the tour and read it with `tools/HeldWorlds.java`: it names what still holds on
-- Not tried: a server, going from server to server, `/reload`, and long play. It does not make the game load faster
+- Not tried: a server of its own, going from server to server, `/reload`, and hours of play. It does not make the game load faster
+
+**Tougher play test, 2026-12-26** (`tools/steady_run.py` with `-Dsteadystar.play=true`): up to three machines of every mod, books and bags, over 250 windows, recipe pages, 69 kinds of creatures, every dimension that is not an orbit, and three deaths, all in one session of about ten minutes.
+
+| 8 GB for the game | Emptied only in the menu | Emptied while playing too |
+| --- | --- | --- |
+| First session | finished | finished, 7.5 GB at most measured |
+| Second session | out of memory while travelling | finished, 7.7 GB at most measured |
+
+- Old worlds and bodies are now also let go three seconds after changing dimension or dying, on the server's side as well
+- What draws creatures and items is looked through for every mod at once (`Drawn.java`)
+- While playing, one old world and up to three old bodies can still be held for a while. They did not add up in the second session, and in the menu nothing is held any more (6.1 GB after a session)
+- 8 GB is tight for this pack: 10 GB or more is likely better, not measured
 
 To do it again: a copy of the pack without those mods, `next-pack/` laid over it, only our own `dw_*` scripts; then `gradlew runServer -PdwPack=<folder>` in `stellarores-mod` (leave out Stellar Ores itself and the mods that only draw), and the tours of Starwrought in the game.
 

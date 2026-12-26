@@ -24,8 +24,8 @@ opt = pack + '/options.txt'
 if not os.path.exists(opt): open(opt, 'w').write('version:3955\nonboardAccessibility:false\nskipMultiplayerWarning:true\npauseOnLostFocus:false\ntutorialStep:none\nsoundCategory_master:0.0\nrenderDistance:8\n')
 t = time.time(); out = open(pack + '/run.log', 'w', encoding='utf-8', errors='replace')
 p = subprocess.Popen(args, cwd=pack, stdout=out, stderr=subprocess.STDOUT); print('process', p.pid, flush=True)
-try: code = p.wait(timeout=1500)
-except subprocess.TimeoutExpired: p.kill(); code = 'stopped after 25 minutes'
+try: code = p.wait(timeout=1500 if not any("steadystar.play" in a for a in extra) else 3300)
+except subprocess.TimeoutExpired: p.kill(); code = 'stopped, it took too long'
 print('ended', code, 'after', round(time.time() - t), 's')
 for l in open(pack + '/run.log', encoding='utf-8', errors='replace'):
     if 'STEADY' in l or 'Steady Star' in l: print(l.rstrip()[:900])

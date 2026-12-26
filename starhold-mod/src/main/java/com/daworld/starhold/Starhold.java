@@ -23,7 +23,7 @@ public final class Starhold {
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static net.minecraft.network.chat.MutableComponent tr(String k, Object... a) { return net.minecraft.network.chat.Component.translatable(MODID + "." + k, a); }
     public Starhold(IEventBus bus) {
-        Reg.init(bus); bus.addListener(Starhold::caps);
+        Reg.init(bus); bus.addListener(Starhold::caps); net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(com.daworld.starhold.silo.SiloBE::closed);
         bus.addListener((RegisterPayloadHandlersEvent e) -> e.registrar("1").playToClient(Glide.TYPE, Glide.CODEC, (m, c) -> c.enqueueWork(() -> Glide.show.accept(m))));
     }
     private static void caps(RegisterCapabilitiesEvent e) {
