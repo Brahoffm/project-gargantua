@@ -13,6 +13,7 @@ earth.terrarium.adastra.AdAstra.registryAccessSupplier
 com.copycatsplus.copycats.utility.LogicalSidedProvider.server
 in net.puffish.skillsmod.SkillsMod.instance
 in observable.Observable.PROFILER$delegate
+org.cyclops.evilcraft.enchantment.entityeffect.EnchantmentEntityEffectHealFromDamage.lastDamageEvent
 clear com.connectivity.networkstats.NetworkStatGatherer.minuteData
 clear com.connectivity.networkstats.NetworkStatGatherer.connectionPacketData
 
@@ -27,6 +28,7 @@ cn.leolezury.eternalstarlight.common.client.posteffect.PostEffectRenderer.curren
 in mekanism.common.Mekanism.playerState
 software.bernie.geckolib.loading.math.MolangQueries.ACTOR
 snownee.jade.impl.ObjectDataCenter.accessor
+snownee.jade.impl.ObjectDataCenter.lastObject
 drop net.geforcemods.securitycraft.entity.camera.CameraViewAreaExtension.sectionRenderDispatcher
 in com.ldtteam.structurize.event.WorldRenderContext.INSTANCE
 in com.minecolonies.core.client.render.worldevent.WorldEventContext.INSTANCE

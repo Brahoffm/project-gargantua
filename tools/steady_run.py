@@ -18,7 +18,7 @@ if gone: print('not there:', gone[:5])
 var = {'version_name': name, 'library_directory': lib, 'classpath_separator': ';'}
 sub = lambda s: re.sub(r'\$\{(\w+)\}', lambda m: var[m[1]], s)
 cp = ';'.join(list(have.values()) + [f'{inst}/versions/{name}/{name}.jar'])
-args = [java, '-Xmx8G', '-Xms2G', *[a for a in extra if a.startswith('-')], '-Dsteadystar.tour=true', *['-Dsteadystar.dump=' + a[5:] for a in extra if a.startswith('dump=')], *[sub(a) for a in top['arguments']['jvm'] if isinstance(a, str)], '-cp', cp, top['mainClass'],
+args = [java, *([] if any(a.startswith('-Xmx') for a in extra) else ['-Xmx8G']), '-Xms2G', *[a for a in extra if a.startswith('-')], '-Dsteadystar.tour=true', *['-Dsteadystar.dump=' + a[5:] for a in extra if a.startswith('dump=')], *[sub(a) for a in top['arguments']['jvm'] if isinstance(a, str)], '-cp', cp, top['mainClass'],
         *[a for a in top['arguments']['game'] if isinstance(a, str)], '--username', 'Tester', '--version', name, '--gameDir', pack, '--assetsDir', inst + '/assets', '--assetIndex', base['assetIndex']['id'], '--uuid', '0' * 32, '--accessToken', '0', '--userType', 'legacy', '--versionType', 'release', '--width', '1280', '--height', '720']
 opt = pack + '/options.txt'
 if not os.path.exists(opt): open(opt, 'w').write('version:3955\nonboardAccessibility:false\nskipMultiplayerWarning:true\npauseOnLostFocus:false\ntutorialStep:none\nsoundCategory_master:0.0\nrenderDistance:8\n')

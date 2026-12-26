@@ -32,6 +32,8 @@ final class Release {
             case Entity e -> Leaks.closed(e.level());
             case net.minecraft.world.entity.player.Inventory i -> over(i.player);
             case net.minecraft.world.inventory.Slot s -> over(s.container);
+            case net.minecraft.world.inventory.AbstractContainerMenu m -> { for (var s : m.slots) if (over(s)) yield true; yield false; }
+            case net.neoforged.neoforge.event.entity.EntityEvent e -> over(e.getEntity());
             case BlockEntity b -> b.getLevel() != null && Leaks.closed(b.getLevel());
             case LevelChunk c -> Leaks.closed(c.getLevel());
             case Thread t -> t.getState() == Thread.State.TERMINATED;
@@ -72,6 +74,39 @@ final class Release {
         } catch (Throwable t) { tell("listeners are left alone, because of " + t); }
         return n;
     }
+    /** a world that goes on, on its own thread: the game's spare list of its creatures, which is emptied before it is used again anyway */
+    static int alive(Level l) {
+        int n = 0;
+        try {
+            Object ticks = get(l, l.isClientSide ? "tickingEntities" : "entityTickList");
+            if (get(ticks, "iterated") == null && get(ticks, "passive") instanceof Map<?, ?> m && !m.isEmpty()) { for (Object e : m.values()) if (over(e)) { n++; break; } m.clear(); }
+        } catch (Throwable t) { tell("a world that goes on is left alone, because of " + t); }
+        return n;
+    }
+    private static List<Field> of(Object o, Class<?> kind) { List<Field> out = new ArrayList<>(); for (Class<?> c = o.getClass(); c != null && ours(c); c = c.getSuperclass()) for (Field f : fields(c)) if (!Modifier.isStatic(f.getModifiers()) && kind.isAssignableFrom(f.getType())) { f.setAccessible(true); out.add(f); } return out; }
+    private record Opened(java.lang.ref.WeakReference<BlockEntity> machine, java.lang.ref.WeakReference<net.minecraft.world.inventory.AbstractContainerMenu> window) {}
+    private static final List<Opened> OPENED = new ArrayList<>();
+    /** someone closed a window: some machines remember it (the scroll forge) or its slots (Steve's Carts' cargo manager) for good, and with it whoever had it open */
+    static void closing(net.minecraft.world.inventory.AbstractContainerMenu m) {
+        try { for (Field f : of(m, BlockEntity.class)) if (f.get(m) instanceof BlockEntity b && knows(b, m, false)) OPENED.add(new Opened(new java.lang.ref.WeakReference<>(b), new java.lang.ref.WeakReference<>(m))); }
+        catch (Throwable t) { tell("the window " + m.getClass().getName() + " is left alone, because of " + t); }
+    }
+    /** does the machine still know this window? With `forget` it won't any more */
+    private static boolean knows(BlockEntity b, net.minecraft.world.inventory.AbstractContainerMenu m, boolean forget) throws IllegalAccessException {
+        boolean yes = false;
+        for (Field g : of(b, net.minecraft.world.inventory.AbstractContainerMenu.class)) if (g.get(b) == m && !Modifier.isFinal(g.getModifiers())) { yes = true; if (forget) g.set(b, null); }
+        for (Field g : of(b, List.class)) if (g.get(b) instanceof List<?> l && l.stream().anyMatch(e -> e instanceof net.minecraft.world.inventory.Slot && m.slots.contains(e))) { yes = true; if (forget) l.removeIf(e -> e instanceof net.minecraft.world.inventory.Slot && m.slots.contains(e)); }
+        return yes;
+    }
+    /** once that player is gone, and nobody else has the same kind of window open. Before the first window there is nothing in there either */
+    static int windows(MinecraftServer s) {
+        int n = 0;
+        for (Iterator<Opened> i = OPENED.iterator(); i.hasNext(); ) { Opened o = i.next(); BlockEntity b = o.machine.get(); var m = o.window.get(); if (b == null || m == null) { i.remove(); continue; }
+            if (!over(m) || s.getPlayerList().getPlayers().stream().anyMatch(p -> p.containerMenu.getClass() == m.getClass())) continue; i.remove();
+            try { if (knows(b, m, true)) n++; } catch (Throwable t) { tell(b.getClass().getName() + " is left alone, because of " + t); }
+        }
+        return n;
+    }
     static Object get(Object o, String n) throws ReflectiveOperationException { for (Class<?> c = o.getClass(); c != null; c = c.getSuperclass()) { Field f = field(c, n); if (f != null) { f.setAccessible(true); return f.get(o); } } throw new NoSuchFieldException(n); }
 
     /** the pictures of multiblocks in Immersive Engineering's manual are made once and keep the world of that moment. They get the one that is there now, or none in the menu */
@@ -90,7 +125,7 @@ final class Release {
     /** does it know something that is over? Looks only, changes nothing */
     private static boolean leads(Object o, int deep) {
         if (o == null || deep > 3) return false; if (over(o)) return true;
-        for (Class<?> c = o.getClass(); c != null && ours(c); c = c.getSuperclass()) for (Field f : c.getDeclaredFields()) if (!Modifier.isStatic(f.getModifiers()) && !f.getType().isPrimitive()) try { f.setAccessible(true); if (leads(f.get(o), deep + 1)) return true; } catch (IllegalAccessException | InaccessibleObjectException x) { }
+        for (Class<?> c = o.getClass(); c != null && ours(c); c = c.getSuperclass()) for (Field f : fields(c)) if (!Modifier.isStatic(f.getModifiers()) && !f.getType().isPrimitive()) try { f.setAccessible(true); if (leads(f.get(o), deep + 1)) return true; } catch (IllegalAccessException | InaccessibleObjectException x) { }
         return false;
     }
     private static boolean gentle;
@@ -104,7 +139,7 @@ final class Release {
     /** the same for very many things: looks only at fields made for a creature or a world */
     static int quickly(Iterable<?> things) {
         int n = 0;
-        for (Object o : things) { if (o == null || !ours(o.getClass())) continue; for (Field f : KNOWS.computeIfAbsent(o.getClass(), k -> { List<Field> l = new ArrayList<>(); for (Class<?> c = k; c != null && ours(c); c = c.getSuperclass()) for (Field g : c.getDeclaredFields()) if (!Modifier.isStatic(g.getModifiers()) && !Modifier.isFinal(g.getModifiers()) && (Entity.class.isAssignableFrom(g.getType()) || Level.class.isAssignableFrom(g.getType()))) { g.setAccessible(true); l.add(g); } return l; })) try { if (over(f.get(o))) { f.set(o, null); n++; } } catch (IllegalAccessException x) { } }
+        for (Object o : things) { if (o == null || !ours(o.getClass())) continue; for (Field f : KNOWS.computeIfAbsent(o.getClass(), k -> { List<Field> l = new ArrayList<>(); for (Class<?> c = k; c != null && ours(c); c = c.getSuperclass()) for (Field g : fields(c)) if (!Modifier.isStatic(g.getModifiers()) && !Modifier.isFinal(g.getModifiers()) && (Entity.class.isAssignableFrom(g.getType()) || Level.class.isAssignableFrom(g.getType()))) { g.setAccessible(true); l.add(g); } return l; })) try { if (over(f.get(o))) { f.set(o, null); n++; } } catch (IllegalAccessException x) { } }
         return n;
     }
     private static void tell(String s) { if (told.add(s)) SteadyStar.LOG.warn("Steady Star: {}", s); }
@@ -121,7 +156,7 @@ final class Release {
         }
         Class<?> c = o.getClass(); if (o instanceof Object[] a) { for (int i = 0; i < a.length; i++) if (over(a[i]) || clean(a[i], deep + 1, seen, freed)) { a[i] = null; freed[0]++; } return false; }
         if (!ours(c)) return false;
-        for (; c != null && ours(c); c = c.getSuperclass()) for (Field f : c.getDeclaredFields()) {
+        for (; c != null && ours(c); c = c.getSuperclass()) for (Field f : fields(c)) {
             if (Modifier.isStatic(f.getModifiers()) || f.getType().isPrimitive()) continue; Object v;
             try { f.setAccessible(true); v = f.get(o); } catch (InaccessibleObjectException x) { continue; }
             if (v == null || !(over(v) || clean(v, deep + 1, seen, freed) && !gentle)) continue;
@@ -138,7 +173,10 @@ final class Release {
     /** things of mods only: the game's own objects lead everywhere */
     private static boolean ours(Class<?> c) { String n = c.getName(); return !(c.isArray() || c.isEnum() || n.startsWith("java.") || n.startsWith("javax.") || n.startsWith("jdk.") || n.startsWith("sun.") || n.startsWith("net.minecraft.") || n.startsWith("com.mojang.") || n.startsWith("net.neoforged.") || n.startsWith("org.slf4j.") || n.startsWith("org.apache.")) || n.startsWith("net.minecraft.world.item.Item$TooltipContext"); }
 
-    private static Field field(Class<?> c, String n) { for (Field f : c.getDeclaredFields()) if (f.getName().equals(n)) return f; return null; }
+    private static final Map<Class<?>, Field[]> FIELDS = Collections.synchronizedMap(new WeakHashMap<>());
+    /** on a server some classes of mods can't be looked at, because they speak of the screen: those are left alone */
+    private static Field[] fields(Class<?> c) { Field[] f = FIELDS.get(c); if (f == null) { try { f = c.getDeclaredFields(); } catch (RuntimeException | LinkageError onlyInTheGame) { f = new Field[0]; } FIELDS.put(c, f); } return f; }
+    private static Field field(Class<?> c, String n) { for (Field f : fields(c)) if (f.getName().equals(n)) return f; return null; }
     private static List<String> places() {
         if (places != null) return places;
         try (var r = new BufferedReader(new InputStreamReader(Objects.requireNonNull(Release.class.getResourceAsStream("/steadystar/holders.txt")), StandardCharsets.UTF_8))) { places = r.lines().map(s -> s.replaceAll("#.*", "").strip()).filter(s -> !s.isEmpty()).toList(); }

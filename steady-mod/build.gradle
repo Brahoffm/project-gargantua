@@ -69,6 +69,13 @@ neoForge {
 
         server {
             server()
+            // dev only: -PdwPack=folder runs a whole pack from there as a server, plays on it (ServerPlay) and stops; -PdwKeep without letting go; -PdwDump=file
+            if (project.hasProperty('dwPack')) { gameDirectory = file(project.dwPack); systemProperty 'steadystar.server', 'true'; jvmArguments.addAll project.hasProperty('dwReal') ? '-Xmx4500M' : '-Xmx8G', '-XX:+UseG1GC'
+                if (project.hasProperty('dwReal')) systemProperty 'steadystar.real', project.dwReal
+                systemProperty 'owo.debug', 'false'      // or it asks real games for a handshake they don't have
+                if (project.hasProperty('dwKeep')) systemProperty 'steadystar.keep', 'true'
+                if (project.hasProperty('dwDump')) systemProperty 'steadystar.dump', project.dwDump
+                if (project.hasProperty('dwRounds')) systemProperty 'steadystar.rounds', project.dwRounds }
             programArgument '--nogui'
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }

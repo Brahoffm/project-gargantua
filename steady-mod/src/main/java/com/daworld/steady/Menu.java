@@ -16,7 +16,7 @@ final class Menu {
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> {
             if (later != null) later.run(); Minecraft mc = Minecraft.getInstance();
             // three seconds after a journey to another world or a death
-            if (mc.level != null && mc.player != null && soon >= 0 && soon-- == 0) { long t = System.nanoTime(); int n = Release.run(true) + Drawn.forget(mc); if (n > 0) SteadyStar.LOG.info("Steady Star: let go of the last world or body in {} places, in {} ms", n, (System.nanoTime() - t) / 1_000_000); }
+            if (mc.level != null && mc.player != null && soon >= 0 && soon-- == 0) { long t = System.nanoTime(); int n = Release.run(true) + Drawn.forget(mc) + Release.alive(mc.level); if (n > 0) SteadyStar.LOG.info("Steady Star: let go of the last world or body in {} places, in {} ms", n, (System.nanoTime() - t) / 1_000_000); }
             if (wait < 0 || mc.level != null || mc.player != null || mc.getSingleplayerServer() != null || mc.getOverlay() != null) return;      // not under the loading screen: models are still being read then
             if (++wait != 5 && wait != 40) return; if (wait == 40) wait = -1;
             long t = System.nanoTime(); Release.models(); Release.manual(null); int n = Release.run() + Drawn.forget(mc); if (n > 0) SteadyStar.LOG.info("Steady Star: let go of closed worlds in {} places, in {} ms", n, (System.nanoTime() - t) / 1_000_000);

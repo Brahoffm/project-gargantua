@@ -29,7 +29,7 @@ All the Leaks can't come along, so Steady Star (`steady-mod/`) does that work wi
 
 - Where to let go is a list, `steady-mod/src/main/resources/steadystar/holders.txt`. JEI's old recipe lists, about 1.4 GB in all after three worlds, are emptied for every mod at once
 - When mods change, take a snapshot of the memory with the tour and read it with `tools/HeldWorlds.java`: it names what still holds on
-- Not tried: a server of its own, going from server to server, `/reload`, and hours of play. It does not make the game load faster
+- Not tried: going from one server to another, `/reload` with a real game connected, and hours of play. It does not make the game load faster
 
 **Tougher play test, 2026-12-26** (`tools/steady_run.py` with `-Dsteadystar.play=true`): up to three machines of every mod, books and bags, over 250 windows, recipe pages, 69 kinds of creatures, every dimension that is not an orbit, and three deaths, all in one session of about ten minutes.
 
@@ -42,6 +42,19 @@ All the Leaks can't come along, so Steady Star (`steady-mod/`) does that work wi
 - What draws creatures and items is looked through for every mod at once (`Drawn.java`)
 - While playing, one old world and up to three old bodies can still be held for a while. They did not add up in the second session, and in the menu nothing is held any more (6.1 GB after a session)
 - 8 GB is tight for this pack: 10 GB or more is likely better, not measured
+
+**On a server, 2026-12-26.** The pack starts on a normal NeoForge 21.1.268 server on the laptop, without the 18 mods that are only for the screen. Three made-up players (`ServerPlay.java`) open 342 machines, fight, travel, die twice and leave; then three `/reload`. Old players still held once all had left:
+
+| | Without | With Steady Star |
+| --- | --- | --- |
+| Round 1 | 6 | 0 |
+| Round 2 | 12 | 0 |
+
+- On a server this is tidying up: the memory in use is about the same (3.0 GB after two rounds), an old player is about 1 MB. The large savings are in the game itself
+- A real game joined that server three times, was shown around, died and left. In its menu nothing is held (5.5 GB). On the server up to five of its old bodies stay a while: Connectivity keeps the largest messages of the last minutes for its statistics, and they age out of there (read in its code, not waited for)
+- Three `/reload` in a row leave nothing behind, but each stops the server for 10 to 70 seconds
+- `gradlew runServer -PdwPack=<folder>` in `steady-mod` runs it (`-PdwRounds`, `-PdwKeep` without the cleanup, `-PdwDump`). A real game can't join that one, as mods add test blocks there: use an installed server with `-Dsteadystar.server=true -Dsteadystar.real=3`, and the tour with `-Dsteadystar.join=<host:port>`
+- A sheep of Dyenamics without a colour has no drops, and the server goes down when it dies. Only seen with sheep made by our tests
 
 To do it again: a copy of the pack without those mods, `next-pack/` laid over it, only our own `dw_*` scripts; then `gradlew runServer -PdwPack=<folder>` in `stellarores-mod` (leave out Stellar Ores itself and the mods that only draw), and the tours of Starwrought in the game.
 

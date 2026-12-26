@@ -17,7 +17,9 @@ import java.lang.management.ManagementFactory;
 final class Tour {
     private static final boolean PLAY = Boolean.getBoolean("steadystar.play");
     private static int wait, in, rounds, title; private static long since; private static boolean busy;
-    static void init() { NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> tick(Minecraft.getInstance())); }
+    private static final String JOIN = System.getProperty("steadystar.join"); private static boolean bye;      // host:port of a server to go to, instead of a world of its own (ServerPlay with -Dsteadystar.real)
+    static void init() { if (JOIN != null) NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.ClientChatReceivedEvent.System e) -> { if (e.getMessage().getString().equals("STEADY bye")) bye = true; });
+        NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> tick(Minecraft.getInstance())); }
     private static void log(String s, Object... a) { SteadyStar.LOG.info("STEADY " + s, a); }
     private static double up() { return Math.round(ManagementFactory.getRuntimeMXBean().getUptime() / 100.0) / 10.0; }
     static long used() { for (int i = 0; i < 4; i++) { System.gc(); try { Thread.sleep(300); } catch (InterruptedException ignored) { } } var r = Runtime.getRuntime(); return (r.totalMemory() - r.freeMemory()) >> 20; }
@@ -25,10 +27,12 @@ final class Tour {
     private static void tick(Minecraft mc) {
         if (mc.player == null) {
             if (mc.screen instanceof net.minecraft.client.gui.screens.DatapackLoadFailureScreen) { log("FAILED to load the world"); end(mc); return; }
+            if (JOIN != null && busy && mc.screen != null && (mc.screen.getClass().getSimpleName().contains("Disconnected") || System.nanoTime() - since > 180_000_000_000L)) { var d = mc.screen; StringBuilder why = new StringBuilder(); d.children().forEach(c -> { if (c instanceof net.minecraft.client.gui.components.AbstractWidget w) why.append(w.getMessage().getString()).append(" | "); }); log("FAILED sent away: {} {}", d.getTitle().getString(), why); end(mc); return; }
             in = 0; if (busy || mc.getOverlay() != null || mc.screen == null || ++wait < 80) return;
             if (title == rounds) { title++; log("title screen, round {}, at {} s, {} MB used, still held: {}", rounds, up(), used(), Leaks.short_()); }
             if (rounds == Integer.getInteger("steadystar.rounds", PLAY ? 2 : 3)) { end(mc); return; }
             busy = true; since = System.nanoTime(); mc.options.pauseOnLostFocus = false; mc.options.onboardAccessibility = false;
+            if (JOIN != null) { bye = false; net.minecraft.client.gui.screens.ConnectScreen.startConnecting(new TitleScreen(), mc, net.minecraft.client.multiplayer.resolver.ServerAddress.parseString(JOIN), new net.minecraft.client.multiplayer.ServerData("test", JOIN, net.minecraft.client.multiplayer.ServerData.Type.OTHER), false, null); return; }
             if (rounds == 0) mc.createWorldOpenFlows().createFreshLevel("showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT), new WorldOptions(1, false, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
             else mc.createWorldOpenFlows().openWorld("showcase", () -> log("FAILED to open the world again"));
             return;
@@ -42,8 +46,9 @@ final class Tour {
             log("village houses of ours: {}", s.registryAccess().registryOrThrow(Registries.TEMPLATE_POOL).entrySet().stream().filter(e -> e.getKey().location().getPath().matches("village/\\w+/houses")).map(e -> e.getKey().location().getPath() + " " + e.getValue().getShuffledTemplates(net.minecraft.util.RandomSource.create(1)).stream().map(Object::toString).filter(t -> t.contains("dwquests")).distinct().count()).toList());
         }
         if (mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) mc.setScreen(null);
+        if (JOIN != null) { if (mc.player.isDeadOrDying()) mc.player.respawn(); if (!bye) return; log("shown around, still held: {}", Leaks.short_()); }
         if (PLAY) { if (in == 120) Play.begin(mc); if (in <= 120 || Play.tick(mc)) return; }
-        if (PLAY || in == 400) { log("leaving, at {} s, {} MB used", up(), used()); rounds++; wait = 0; busy = false; mc.level.disconnect(); mc.disconnect(new TitleScreen()); }
+        if (JOIN != null || PLAY || in == 400) { log("leaving, at {} s, {} MB used", up(), used()); rounds++; wait = 0; busy = false; mc.level.disconnect(); mc.disconnect(new TitleScreen()); }
     }
     private static void end(Minecraft mc) {
         String f = System.getProperty("steadystar.dump");
