@@ -391,6 +391,7 @@
   "ironstar:faultbreaker_port",
   "ironstar:faultbreaker_terminal",
   "ironstar:faultbreaker_socket",
-  "ironstar:faultbreaker_controller"
+  "ironstar:faultbreaker_controller",
+  "ironstar:oxygen_station"
  ]
 }

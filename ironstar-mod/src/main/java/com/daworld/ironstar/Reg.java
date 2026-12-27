@@ -225,10 +225,10 @@ public final class Reg {
         net.neoforged.neoforge.fluids.FluidInteractionRegistry.addInteraction(TARFIRE.type().get(), new net.neoforged.neoforge.fluids.FluidInteractionRegistry.InteractionInformation(net.neoforged.neoforge.common.NeoForgeMod.WATER_TYPE.value(), f -> f.isSource() ? CINDER_CRUST.get().defaultBlockState() : net.minecraft.world.level.block.Blocks.BASALT.defaultBlockState()));
     }
     static void register(IEventBus bus) {
-        Reg3.load(); Reg4.load(); Reg5.load(); Reg6.load(); Reg7.load();
+        Reg3.load(); Reg4.load(); Reg5.load(); Reg6.load(); Reg7.load(); Reg8.load();
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, FLUID_TYPES, FLUIDS, BES, MENUS, TYPES, SERIALIZERS, FEATURES, ARMOR, TABS, DATA)) r.register(bus);
         bus.addListener((DataPackRegistryEvent.NewRegistry e) -> e.dataPackRegistry(Deposits.KEY, Deposits.Type.CODEC));
-        bus.addListener((net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent e) -> e.register(com.daworld.ironstar.machine.Catalyst.TYPE)); bus.addListener(Reg3::caps); bus.addListener(Reg4::caps); bus.addListener(Reg5::caps); bus.addListener(Reg6::caps); bus.addListener(Reg7::caps); Reg5.guard();
+        bus.addListener((net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent e) -> e.register(com.daworld.ironstar.machine.Catalyst.TYPE)); bus.addListener(Reg3::caps); bus.addListener(Reg4::caps); bus.addListener(Reg5::caps); bus.addListener(Reg6::caps); bus.addListener(Reg7::caps); bus.addListener(Reg8::caps); Reg5.guard();
         bus.addListener((RegisterCapabilitiesEvent e) -> {
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, CRUCIBLE_BE.get(), HeatBE::piped); e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, KILN_BE.get(), HeatBE::piped);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, CRUCIBLE_BE.get(), (b, side) -> b.pipes);

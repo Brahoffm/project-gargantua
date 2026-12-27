@@ -53,6 +53,9 @@ public final class BeltBlocks {
         public AirBE(BlockPos p, BlockState s) { super(Reg6.AIR_BE.get(), p, s); }
         private AirMaker kind() { return (AirMaker) getBlockState().getBlock(); }
         @Override public boolean covers(double x, double y, double z) { return on && worldPosition.distToCenterSqr(x, y, z) <= kind().reach * kind().reach; }
+        /** a Return Pad gives a little for free, so nobody is stuck there; an Air Maker keeps enough for its own air */
+        @Override public int spare() { return kind().uses == 0 ? 10_000 : Math.max(0, Math.min(20_000, cell.getEnergyStored() - 20_000)); }
+        @Override public void spend(int n) { if (kind().uses > 0) cell.use(n); }
         public void serverTick() { on = kind().uses == 0 || cell.use(kind().uses) && !level.hasNeighborSignal(worldPosition); if (getBlockState().getValue(HeatBlock.LIT) != on) level.setBlock(worldPosition, getBlockState().setValue(HeatBlock.LIT, on), 3); }
         @Override public void onLoad() { super.onLoad(); Belt.air(level, this); }
         @Override public void setRemoved() { super.setRemoved(); Belt.noAir(level, this); }

@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_core",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 6
+  },
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:cold_core",
+   "count": 1
+  },
+  {
+   "item": "ironstar:gloam_battery",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_ember_core",
+  "count": 1
+ }
+}

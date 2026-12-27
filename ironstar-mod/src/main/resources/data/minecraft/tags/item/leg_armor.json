@@ -1,7 +1,10 @@
 {
  "values": [
-  "ironstar:sealed_trousers",
-  "ironstar:ember_trousers",
-  "ironstar:dive_trousers"
+  "ironstar:goliath_legs",
+  "ironstar:goliath_ember_legs",
+  "ironstar:goliath_dive_legs",
+  "ironstar:goliath_belt_legs",
+  "ironstar:goliath_fault_legs",
+  "ironstar:goliath_omni_legs"
  ]
 }

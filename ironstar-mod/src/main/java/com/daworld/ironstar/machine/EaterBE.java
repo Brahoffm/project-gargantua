@@ -122,6 +122,8 @@ public class EaterBE extends GiantBE implements Belt.Air {
     @Override public Component about(int k, int n) { return about(Deck.values()[k], n); }
     /** the Air Room: everyone near it breathes, and has their weight back if they like */
     @Override public boolean covers(double x, double y, double z) { if (room(Deck.AIR) == 0) return false; BlockPos[] c = print.corners(facing()); BlockPos a = worldPosition.offset(c[0]), b = worldPosition.offset(c[1]); return x > Math.min(a.getX(), b.getX()) - 3 && x < Math.max(a.getX(), b.getX()) + 4 && z > Math.min(a.getZ(), b.getZ()) - 3 && z < Math.max(a.getZ(), b.getZ()) + 4 && y > worldPosition.getY() - 12 && y < worldPosition.getY() + 40; }
+    @Override public int spare() { return Math.max(0, Math.min(100_000, cell.getEnergyStored() - POWER / 10)); }
+    @Override public void spend(int n) { cell.use(n); }
     @Override public boolean weighs() { return weight && room(Deck.AIR) >= 2; }
     @Override protected void crew() { int n = room(Deck.AIR); if (n >= 3) for (Player p : aboard(12, 40)) { calmly(p, MobEffects.DIG_SPEED); if (n >= 4) calmly(p, MobEffects.DAMAGE_RESISTANCE); if (n >= 5) calmly(p, MobEffects.REGENERATION); if (n >= 6) calmly(p, MobEffects.MOVEMENT_SPEED); } }
     @Override public void onLoad() { super.onLoad(); Belt.air(level, this); }

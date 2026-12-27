@@ -82,8 +82,8 @@ explore_space b424c0bd78ef
 explore_the_end 40bfd90c1800
 explore_worlds 96355571b6ac
 first_light 79b08341cc32
-ironstar 77c2ca10f161
-road_to_the_stars 0f8a536ce971
+ironstar c0fd433614a0
+road_to_the_stars abaafad6e796
 stararmory 60eb02a58434
 starhold c83a8612b45d
 start_compactmachines 553b10609a14

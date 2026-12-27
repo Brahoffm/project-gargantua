@@ -13,12 +13,16 @@
 	quest.12E8CB83D02E2B73.title: "Keep It Cool"
 	quest.134D1BB846811302.quest_desc: ["Split natural gas in a Gas Separator."]
 	quest.134D1BB846811302.title: "Lighter Than Air"
+	quest.13C9DFAF23AFC020.quest_desc: ["Put a black hole into the Goliath Suit. It never needs power again."]
+	quest.13C9DFAF23AFC020.title: "Heart of Darkness"
 	quest.142620D14F4F8315.quest_desc: ["Make an Upgrade Blank."]
 	quest.142620D14F4F8315.title: "Room to Improve"
 	quest.1473FC8011E3FAD5.quest_desc: ["Fill a bucket with Duskwater."]
 	quest.1473FC8011E3FAD5.title: "Liquid Cold"
 	quest.14C81849CB069684.quest_desc: ["Make a Cold Core."]
 	quest.14C81849CB069684.title: "Cold Heart"
+	quest.1630C55D10D7DBC9.quest_desc: ["Make the whole Goliath Suit again with Cindersteel. It swims in lava."]
+	quest.1630C55D10D7DBC9.title: "Warm Bath"
 	quest.16E0599FFACE6773.quest_desc: ["Make a Field Kiln and put Bog Bricks round it."]
 	quest.16E0599FFACE6773.title: "Bigger Fire"
 	quest.1841DD5F7E935C4B.quest_desc: ["Make Faultsteel."]
@@ -31,8 +35,6 @@
 	quest.18E89D010F9C3587.title: "Full Set"
 	quest.19D15E16A8D691DB.quest_desc: ["Make a Perforator."]
 	quest.19D15E16A8D691DB.title: "Holes in Holes"
-	quest.19E03B7AC69EBA03.quest_desc: ["Make all four pieces of the Sealed Suit."]
-	quest.19E03B7AC69EBA03.title: "Airtight"
 	quest.19E1F699274A90C9.quest_desc: ["Make Cindersteel."]
 	quest.19E1F699274A90C9.title: "Won't Melt"
 	quest.1A12165FE19D1423.quest_desc: ["Make a Leviathan Drill Head."]
@@ -55,6 +57,8 @@
 	quest.1C51A1711F1202C9.title: "Solid Ground"
 	quest.1CAE9176B10C76B2.quest_desc: ["Make a Fault Processor."]
 	quest.1CAE9176B10C76B2.title: "Sixth and Last"
+	quest.1CB9175143F96559.quest_desc: ["Make the whole Goliath Suit again with Beltium. It flies."]
+	quest.1CB9175143F96559.title: "Lift-Off"
 	quest.1CC183A48A0611C8.quest_desc: ["Free the First Ember with a catalyst in the Faultbreaker."]
 	quest.1CC183A48A0611C8.title: "First Ember"
 	quest.1D1AA0533A9152EB.quest_desc: ["Raise a Field Still and fill a bucket with Rig Fuel."]
@@ -77,6 +81,8 @@
 	quest.30B9CB302AE1A55A.title: "The Works"
 	quest.30C9AB15A13953F6.quest_desc: ["Etch a board in acid and make a Pressure Circuit."]
 	quest.30C9AB15A13953F6.title: "Fine Print"
+	quest.312AB618C41CF339.quest_desc: ["Make an Oxygen Station. With power, it fills the tank of every Goliath Suit within 4 blocks."]
+	quest.312AB618C41CF339.title: "Deep Breath"
 	quest.319872A1314E7C59.quest_desc: ["Make Night Goggles."]
 	quest.319872A1314E7C59.title: "Seeing Violet"
 	quest.31E01EE3396A39AB.quest_desc: ["Make a Fault Rod."]
@@ -103,6 +109,8 @@
 	quest.37FCF7D8881E74FB.title: "It Beats"
 	quest.3885EF5751FCC003.quest_desc: ["Put Seep Diamond on a drill head."]
 	quest.3885EF5751FCC003.title: "Hard as It Gets"
+	quest.3939DFB7C2818801.quest_desc: ["Make all four pieces of the Goliath Suit, our mech suit. Charge its core at a battery."]
+	quest.3939DFB7C2818801.title: "Heavy Metal"
 	quest.3A353A01FFE5AC03.quest_desc: ["Bucket up Seep from a pool in a cave or a swamp."]
 	quest.3A353A01FFE5AC03.title: "Something Green Down There"
 	quest.3AB81C9784828170.quest_desc: ["Make a Valve Board, the first circuit."]
@@ -119,6 +127,8 @@
 	quest.3EF90AD167F982B3.title: "Leviathan"
 	quest.3FA2AB0B6DDB2462.quest_desc: ["Make an Air Maker."]
 	quest.3FA2AB0B6DDB2462.title: "Take a Breath"
+	quest.3FCBFCDEE92CEFA2.quest_desc: ["Make the whole Goliath Suit again with Faultsteel. Its drill digs 7 by 7, and it finds ores."]
+	quest.3FCBFCDEE92CEFA2.title: "Heavy Digging"
 	quest.50C141842312F21E.quest_desc: ["Make a Dusk Rod. Side by side they give more."]
 	quest.50C141842312F21E.title: "Better Together"
 	quest.50F551CE44CC0AF7.quest_desc: ["Craft a Parts Bench."]
@@ -127,6 +137,8 @@
 	quest.513E153DFE391A0C.title: "Holds Under Load"
 	quest.52778B0A01E5E36E.quest_desc: ["Raise the first stage of the Worldeater."]
 	quest.52778B0A01E5E36E.title: "Hold On"
+	quest.529B5A23E11140F7.quest_desc: ["Make the whole Goliath Suit again with Tidesteel. It swims fast and sees far in the deep."]
+	quest.529B5A23E11140F7.title: "Deep Diver"
 	quest.52B4AF052A6CE0D6.quest_desc: ["Have every kind of Faultbreaker supply at once."]
 	quest.52B4AF052A6CE0D6.title: "Well Stocked"
 	quest.52E146781B2449D9.quest_desc: ["Get a used supply back after an hour of work. It can be made fresh again."]
@@ -171,8 +183,6 @@
 	quest.5CF7AD744781D3C8.title: "Reactor Grade"
 	quest.5D408405049B8525.quest_desc: ["Find Singing Quartz in the deep caves."]
 	quest.5D408405049B8525.title: "Did You Hear That?"
-	quest.5D44833125E2EB5D.quest_desc: ["Make all four pieces of the Dive Suit."]
-	quest.5D44833125E2EB5D.title: "At Home Down There"
 	quest.5D920E33A3F71398.quest_desc: ["Fill a bucket with Fault Fuel."]
 	quest.5D920E33A3F71398.title: "Top Shelf"
 	quest.5EBC05359703E296.quest_desc: ["Pick a Star Shard."]
@@ -187,8 +197,6 @@
 	quest.711C37ED8E557AEC.title: "Keep It Running"
 	quest.7157E0B5FDA17149.quest_desc: ["Find Tarstone. Shallow oil lies under it."]
 	quest.7157E0B5FDA17149.title: "Black Rock"
-	quest.7222BAD6F383D75F.quest_desc: ["Make all four pieces of the Ember Suit."]
-	quest.7222BAD6F383D75F.title: "Warm Bath"
 	quest.7295355D4F5B7D3C.quest_desc: ["Crush Bogsalt into dust."]
 	quest.7295355D4F5B7D3C.title: "Season to Taste"
 	quest.73139C795AA66EFD.quest_desc: ["Make a Field Controller. Put it down and open it."]

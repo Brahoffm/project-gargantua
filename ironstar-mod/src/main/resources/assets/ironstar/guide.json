@@ -827,10 +827,8 @@
       "ironstar:pressium_canister",
       "ironstar:cold_locker",
       "ironstar:radiation_meter",
-      "ironstar:sealed_hood",
-      "ironstar:sealed_jacket",
-      "ironstar:sealed_trousers",
-      "ironstar:sealed_boots"
+      "ironstar:sealed_cloth",
+      "ironstar:goliath_core"
      ]
     }
    ],
@@ -838,10 +836,6 @@
     "ironstar:bench/pressium_canister",
     "ironstar:bench/sealed_cloth",
     "ironstar:bench/radiation_meter",
-    "ironstar:bench/sealed_hood",
-    "ironstar:bench/sealed_jacket",
-    "ironstar:bench/sealed_trousers",
-    "ironstar:bench/sealed_boots",
     "ironstar:bench/cold_locker"
    ]
   },
@@ -980,13 +974,11 @@
    "pages": [
     {
      "text": "ironstar.guide.gear4.1",
-     "pic": "suits",
      "items": [
       "ironstar:shadesteel_pickaxe",
       "ironstar:shadesteel_axe",
       "ironstar:shadesteel_sword",
       "ironstar:night_goggles",
-      "ironstar:ember_hood",
       "ironstar:melt_lance"
      ]
     },
@@ -1000,8 +992,68 @@
     "ironstar:bench/shadesteel_axe",
     "ironstar:bench/shadesteel_sword",
     "ironstar:bench/night_goggles",
-    "ironstar:bench/ember_jacket",
     "ironstar:bench/melt_lance"
+   ]
+  },
+  {
+   "id": "ironstar:goliath",
+   "name": "ironstar.guide.goliath",
+   "tab": 4,
+   "icon": "ironstar:goliath_core",
+   "pages": [
+    {
+     "text": "ironstar.guide.goliath.1",
+     "pic": "suits",
+     "items": [
+      "ironstar:goliath_helm",
+      "ironstar:goliath_core",
+      "ironstar:goliath_legs",
+      "ironstar:goliath_boots"
+     ]
+    },
+    {
+     "text": "ironstar.guide.goliath.2",
+     "items": [
+      "ironstar:goliath_helm",
+      "ironstar:goliath_core",
+      "ironstar:goliath_legs",
+      "ironstar:goliath_boots"
+     ]
+    },
+    {
+     "text": "ironstar.guide.goliath.3"
+    },
+    {
+     "text": "ironstar.guide.goliath.4",
+     "items": [
+      "ironstar:oxygen_station"
+     ]
+    },
+    {
+     "text": "ironstar.guide.goliath.5"
+    },
+    {
+     "text": "ironstar.guide.goliath.6",
+     "items": [
+      "ironstar:goliath_ember_core",
+      "ironstar:goliath_dive_core",
+      "ironstar:goliath_belt_core",
+      "ironstar:goliath_fault_core",
+      "ironstar:goliath_omni_core"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/oxygen_station",
+    "ironstar:bench/goliath_helm",
+    "ironstar:bench/goliath_core",
+    "ironstar:bench/goliath_legs",
+    "ironstar:bench/goliath_boots",
+    "ironstar:bench/goliath_ember_core",
+    "ironstar:bench/goliath_dive_core",
+    "ironstar:bench/goliath_belt_core",
+    "ironstar:bench/goliath_fault_core",
+    "ironstar:forging/goliath_omni_core"
    ]
   },
   {
@@ -1171,10 +1223,7 @@
       "ironstar:tidesteel_ingot",
       "ironstar:abyssal_processor",
       "ironstar:abyssal_heart",
-      "ironstar:dive_hood",
-      "ironstar:dive_jacket",
-      "ironstar:dive_trousers",
-      "ironstar:dive_boots"
+      "ironstar:goliath_dive_core"
      ]
     },
     {
@@ -1185,10 +1234,10 @@
     "ironstar:powered_crusher/abyssite_dust",
     "ironstar:melt_forge/tidesteel_ingot",
     "ironstar:circuit_press/abyssal_processor",
-    "ironstar:bench/dive_hood",
-    "ironstar:bench/dive_jacket",
-    "ironstar:bench/dive_trousers",
-    "ironstar:bench/dive_boots"
+    "ironstar:bench/goliath_dive_helm",
+    "ironstar:bench/goliath_dive_core",
+    "ironstar:bench/goliath_dive_legs",
+    "ironstar:bench/goliath_dive_boots"
    ]
   },
   {
@@ -1205,7 +1254,7 @@
       "ironstar:raw_beltium",
       "ironstar:star_shard",
       "ironstar:air_maker",
-      "ironstar:sealed_hood"
+      "ironstar:goliath_helm"
      ]
     },
     {

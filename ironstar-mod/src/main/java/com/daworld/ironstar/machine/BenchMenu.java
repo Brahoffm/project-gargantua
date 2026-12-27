@@ -48,10 +48,10 @@ public class BenchMenu extends AbstractContainerMenu {
         Inventory inv = p.getInventory(); int made = 0;
         for (int limit = Math.max(1, Math.min(64, times)); made < limit; made++) {
             int hammer = hammer(inv); if (r.hammer() && hammer < 0) break;
-            int[] n = counts(inv); if (!pay(inv, r, n)) break;
-            for (int k = 0; k < n.length; k++) { ItemStack s = inv.getItem(k); int used = s.getCount() - n[k]; if (used <= 0) continue; ItemStack left = s.getCraftingRemainingItem(); s.shrink(used); if (!left.isEmpty()) ItemHandlerHelper.giveItemToPlayer(p, left.copyWithCount(used)); }
+            int[] n = counts(inv); if (!pay(inv, r, n)) break; ItemStack out = r.result().copy();
+            for (int k = 0; k < n.length; k++) { ItemStack s = inv.getItem(k); int used = s.getCount() - n[k]; if (used <= 0) continue; com.daworld.ironstar.item.Goliath.inherit(s, out); ItemStack left = s.getCraftingRemainingItem(); s.shrink(used); if (!left.isEmpty()) ItemHandlerHelper.giveItemToPlayer(p, left.copyWithCount(used)); }
             if (r.hammer()) inv.getItem(hammer).hurtAndBreak(1, p, EquipmentSlot.MAINHAND);
-            ItemStack out = r.result().copy(); out.onCraftedBy(p.level(), p, out.getCount()); if (!inv.add(out)) p.drop(out, false);
+            out.onCraftedBy(p.level(), p, out.getCount()); if (!inv.add(out)) p.drop(out, false);
             p.awardStat(Stats.ITEM_CRAFTED.get(r.result().getItem()), r.result().getCount());
         }
         if (made > 0) { p.level().playSound(null, at, net.minecraft.sounds.SoundEvents.SMITHING_TABLE_USE, net.minecraft.sounds.SoundSource.BLOCKS, .5f, 1.1f); broadcastChanges(); p.triggerRecipeCrafted(h, java.util.List.of(r.result())); }

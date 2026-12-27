@@ -878,19 +878,16 @@
 		{
 			dependencies: ["3537CF70A663DD43"]
 			hide_dependency_lines: true
-			icon: { id: "ironstar:sealed_hood" }
-			id: "19E03B7AC69EBA03"
+			icon: { id: "ironstar:night_goggles" }
+			id: "319872A1314E7C59"
 			rewards: [
-				{ id: "57A2E14E03A31AB3", type: "xp", xp: 250 }
+				{ id: "5025E6F872D99DAE", type: "xp", xp: 250 }
 			]
 			tasks: [
-				{ id: "3068C3F730281C50", item: { count: 1, id: "ironstar:sealed_hood" }, type: "item" }
-				{ id: "5A1972723D858810", item: { count: 1, id: "ironstar:sealed_jacket" }, type: "item" }
-				{ id: "335E0362B448B2F7", item: { count: 1, id: "ironstar:sealed_trousers" }, type: "item" }
-				{ id: "731208769BA1794F", item: { count: 1, id: "ironstar:sealed_boots" }, type: "item" }
+				{ id: "3B8C2C1C60F2BC58", item: { count: 1, id: "ironstar:night_goggles" }, type: "item" }
 			]
 			x: 27.5d
-			y: 13.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -904,7 +901,7 @@
 				{ id: "365794B947B9C8E7", item: { count: 1, id: "ironstar:radiation_meter" }, type: "item" }
 			]
 			x: 27.5d
-			y: 16.5d
+			y: 18.0d
 		}
 		{
 			dependencies: ["54D1CBDC2523D029"]
@@ -973,6 +970,27 @@
 		}
 		{
 			dependencies: ["5CF7AD744781D3C8"]
+			icon: { id: "ironstar:goliath_core" }
+			id: "3939DFB7C2818801"
+			rewards: [
+				{ count: 2, id: "5EDF43B7368F0D87", item: { count: 1, id: "ironstar:dense_cell" }, type: "item" }
+				{ id: "1E858FFAB6331DF6", type: "xp", xp: 500 }
+				{ id: "55F60AE3EDC859DF", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5825423C6F20CA24", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "59B1A499873E2F62", item: { count: 1, id: "ironstar:goliath_helm" }, type: "item" }
+				{ id: "58151D3643080241", item: { count: 1, id: "ironstar:goliath_core" }, type: "item" }
+				{ id: "3DE22D7074C95C9C", item: { count: 1, id: "ironstar:goliath_legs" }, type: "item" }
+				{ id: "5B20AA87E1D6F28B", item: { count: 1, id: "ironstar:goliath_boots" }, type: "item" }
+			]
+			x: 29.25d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5CF7AD744781D3C8"]
 			icon: { id: "ironstar:shadesteel_ingot" }
 			id: "55C940D1664C9C88"
 			rewards: [
@@ -984,36 +1002,7 @@
 				{ id: "7349DEA3660A6D0C", item: { count: 1, id: "ironstar:shadesteel_ingot" }, type: "item" }
 			]
 			x: 29.25d
-			y: 10.5d
-		}
-		{
-			dependencies: ["19E03B7AC69EBA03"]
-			icon: { id: "ironstar:ember_hood" }
-			id: "7222BAD6F383D75F"
-			rewards: [
-				{ id: "7367F7744E274EE8", type: "xp", xp: 250 }
-			]
-			tasks: [
-				{ id: "38E12D441E8667C3", item: { count: 1, id: "ironstar:ember_hood" }, type: "item" }
-				{ id: "717CCF1BEE0999C7", item: { count: 1, id: "ironstar:ember_jacket" }, type: "item" }
-				{ id: "500F84470AE9DA2D", item: { count: 1, id: "ironstar:ember_trousers" }, type: "item" }
-				{ id: "51348A1587511340", item: { count: 1, id: "ironstar:ember_boots" }, type: "item" }
-			]
-			x: 29.25d
 			y: 13.5d
-		}
-		{
-			dependencies: ["19E03B7AC69EBA03"]
-			icon: { id: "ironstar:night_goggles" }
-			id: "319872A1314E7C59"
-			rewards: [
-				{ id: "5025E6F872D99DAE", type: "xp", xp: 250 }
-			]
-			tasks: [
-				{ id: "3B8C2C1C60F2BC58", item: { count: 1, id: "ironstar:night_goggles" }, type: "item" }
-			]
-			x: 29.25d
-			y: 15.0d
 		}
 		{
 			dependencies: ["79C2B6C84F22265D"]
@@ -1047,6 +1036,39 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["3939DFB7C2818801"]
+			icon: { id: "ironstar:goliath_ember_core" }
+			id: "1630C55D10D7DBC9"
+			rewards: [
+				{ count: 1, id: "793D62D279EBCDE6", item: { count: 1, id: "ironstar:gloam_battery" }, type: "item" }
+				{ id: "3E3AF56826423EBF", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "1A5B5BCF586A188F", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "78F72A5AF2534EF3", item: { count: 1, id: "ironstar:goliath_ember_helm" }, type: "item" }
+				{ id: "3F8D8DBC59E745EC", item: { count: 1, id: "ironstar:goliath_ember_core" }, type: "item" }
+				{ id: "32C4F6E7EC1043F8", item: { count: 1, id: "ironstar:goliath_ember_legs" }, type: "item" }
+				{ id: "3CA6ABFCAA5875D5", item: { count: 1, id: "ironstar:goliath_ember_boots" }, type: "item" }
+			]
+			x: 31.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3939DFB7C2818801"]
+			icon: { id: "ironstar:oxygen_station" }
+			id: "312AB618C41CF339"
+			rewards: [
+				{ count: 4, id: "5081C45CF6C5C36D", item: { count: 1, id: "ironstar:nightsteel_ingot" }, type: "item" }
+				{ id: "36BAA3641B1D02CB", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "395673E9AD82E35C", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ id: "5EE2EEE8091F2486", item: { count: 1, id: "ironstar:oxygen_station" }, type: "item" }
+			]
+			x: 31.0d
+			y: 12.0d
+		}
+		{
 			dependencies: ["55C940D1664C9C88"]
 			icon: { id: "ironstar:dusk_lens" }
 			id: "1C397DD42A528310"
@@ -1062,7 +1084,7 @@
 				{ advancement: "ironstar:gate_open", criterion: "", id: "384C9E23CE9FBCA0", type: "advancement" }
 			]
 			x: 31.0d
-			y: 10.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["55C940D1664C9C88"]
@@ -1079,7 +1101,7 @@
 				{ id: "1B3DBF18F84BDB12", item: { count: 1, id: "ironstar:shadesteel_sword" }, type: "item" }
 			]
 			x: 31.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["73C0C4A1B032109B"]
@@ -1179,7 +1201,7 @@
 				{ id: "5B9D880BB4E9D0D6", item: { count: 1, id: "ironstar:platform_frame" }, type: "item" }
 			]
 			x: 25.75d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["7B852AC3BFCFF527"]
@@ -1192,7 +1214,7 @@
 				{ id: "1077E52F77394840", item: { count: 1, id: "ironstar:leviathan_controller" }, type: "item" }
 			]
 			x: 27.5d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["7B852AC3BFCFF527"]
@@ -1206,7 +1228,7 @@
 				{ id: "7013CB2729202098", item: { count: 1, id: "ironstar:depth_sounder" }, type: "item" }
 			]
 			x: 27.5d
-			y: 28.5d
+			y: 30.0d
 		}
 		{
 			dependencies: ["7A233986EFE90AA1"]
@@ -1222,7 +1244,7 @@
 				{ advancement: "ironstar:jacket", criterion: "", id: "74AAC41B1FEC49B8", type: "advancement" }
 			]
 			x: 29.25d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["3258BC1332B00719"]
@@ -1235,7 +1257,7 @@
 				{ id: "79C68DBB702C01A0", item: { count: 1, id: "ironstar:leviathan_drill_head" }, type: "item" }
 			]
 			x: 31.0d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["3258BC1332B00719"]
@@ -1255,7 +1277,7 @@
 				{ id: "73D4143C7F342E67", item: { count: 1, id: "ironstar:sounding_tape" }, type: "item" }
 			]
 			x: 31.0d
-			y: 27.0d
+			y: 28.5d
 		}
 		{
 			dependencies: ["1A12165FE19D1423"]
@@ -1268,7 +1290,7 @@
 				{ id: "7207561C921EC784", item: { count: 1, id: "ironstar:abyssite" }, type: "item" }
 			]
 			x: 32.75d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["711C37ED8E557AEC"]
@@ -1281,7 +1303,7 @@
 				{ id: "3EA709DA13D87B5B", item: { count: 1, id: "ironstar:used_sea_filter" }, type: "item" }
 			]
 			x: 32.75d
-			y: 27.0d
+			y: 28.5d
 		}
 		{
 			dependencies: ["5B57681874F8F54C"]
@@ -1299,7 +1321,7 @@
 				{ advancement: "ironstar:leviathan", criterion: "", id: "18C222ECBCEAFF0E", type: "advancement" }
 			]
 			x: 34.5d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["5B57681874F8F54C"]
@@ -1312,7 +1334,7 @@
 				{ id: "19C35CA6BEEF18AF", item: { count: 1, id: "ironstar:tidesteel_ingot" }, type: "item" }
 			]
 			x: 34.5d
-			y: 24.0d
+			y: 25.5d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -1328,7 +1350,7 @@
 				{ advancement: "ironstar:all_rooms", criterion: "", id: "76A1481B784B33A7", type: "advancement" }
 			]
 			x: 36.25d
-			y: 19.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -1346,7 +1368,7 @@
 				{ id: "7E867F528611B498", item: { count: 1, id: "ironstar:abyssal_heart" }, type: "item" }
 			]
 			x: 36.25d
-			y: 21.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -1359,7 +1381,7 @@
 				{ id: "12FCB2966ADD510F", item: { count: 1, id: "ironstar:drowned_moon" }, type: "item" }
 			]
 			x: 36.25d
-			y: 22.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["3D9FFB12E5818CA4"]
@@ -1372,23 +1394,23 @@
 				{ id: "326E86308AA7B68F", item: { count: 1, id: "ironstar:abyssal_processor" }, type: "item" }
 			]
 			x: 36.25d
-			y: 24.0d
+			y: 25.5d
 		}
 		{
 			dependencies: ["3D9FFB12E5818CA4"]
-			icon: { id: "ironstar:dive_hood" }
-			id: "5D44833125E2EB5D"
+			icon: { id: "ironstar:goliath_dive_core" }
+			id: "529B5A23E11140F7"
 			rewards: [
-				{ id: "5A4E1E46F59DBECB", type: "xp", xp: 500 }
+				{ id: "15DCAB4B8A029594", type: "xp", xp: 500 }
 			]
 			tasks: [
-				{ id: "364B1CC2292F6502", item: { count: 1, id: "ironstar:dive_hood" }, type: "item" }
-				{ id: "1CC2073D41AC6AC1", item: { count: 1, id: "ironstar:dive_jacket" }, type: "item" }
-				{ id: "5385BF5D62BEA988", item: { count: 1, id: "ironstar:dive_trousers" }, type: "item" }
-				{ id: "56910A72C15DB73D", item: { count: 1, id: "ironstar:dive_boots" }, type: "item" }
+				{ id: "517CAF273EB6CB5C", item: { count: 1, id: "ironstar:goliath_dive_helm" }, type: "item" }
+				{ id: "391C2745D902BEF0", item: { count: 1, id: "ironstar:goliath_dive_core" }, type: "item" }
+				{ id: "1F0B9851CF0A1782", item: { count: 1, id: "ironstar:goliath_dive_legs" }, type: "item" }
+				{ id: "346A1D1D631179CB", item: { count: 1, id: "ironstar:goliath_dive_boots" }, type: "item" }
 			]
 			x: 36.25d
-			y: 25.5d
+			y: 27.0d
 		}
 		{
 			dependencies: ["1C397DD42A528310"]
@@ -1435,6 +1457,23 @@
 			]
 			x: 51.5d
 			y: 10.5d
+		}
+		{
+			dependencies: ["35CEB8997C2BD317"]
+			hide_dependency_lines: true
+			icon: { id: "ironstar:goliath_belt_core" }
+			id: "1CB9175143F96559"
+			rewards: [
+				{ id: "589DD1BB37E86C3D", type: "xp", xp: 1000 }
+			]
+			tasks: [
+				{ id: "141AE840FB01DCEA", item: { count: 1, id: "ironstar:goliath_belt_helm" }, type: "item" }
+				{ id: "5C3280D1310EFF57", item: { count: 1, id: "ironstar:goliath_belt_core" }, type: "item" }
+				{ id: "3127C74CD25BD314", item: { count: 1, id: "ironstar:goliath_belt_legs" }, type: "item" }
+				{ id: "784EC3D4A06AC95B", item: { count: 1, id: "ironstar:goliath_belt_boots" }, type: "item" }
+			]
+			x: 51.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["58EC38BE0F4548B3"]
@@ -1653,7 +1692,7 @@
 				{ id: "1788801F7EAAD8E3", item: { count: 1, id: "ironstar:faultbreaker_controller" }, type: "item" }
 			]
 			x: 49.75d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["5B4FF028DEE9756A"]
@@ -1669,7 +1708,7 @@
 				{ advancement: "ironstar:pad", criterion: "", id: "3E361D5AB4FE4B2C", type: "advancement" }
 			]
 			x: 51.5d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -1682,7 +1721,7 @@
 				{ id: "1150645A4F9A61BB", item: { count: 1, id: "ironstar:perforator" }, type: "item" }
 			]
 			x: 53.25d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -1702,7 +1741,7 @@
 				{ id: "3DE5CC25E60CA64F", item: { count: 1, id: "ironstar:light_prism" }, type: "item" }
 			]
 			x: 53.25d
-			y: 21.0d
+			y: 24.0d
 		}
 		{
 			dependencies: ["19D15E16A8D691DB"]
@@ -1718,7 +1757,7 @@
 				{ advancement: "ironstar:surge", criterion: "", id: "55DB44E925DE879D", type: "advancement" }
 			]
 			x: 55.0d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1B984B3CB88E29CC"]
@@ -1736,7 +1775,7 @@
 				{ advancement: "ironstar:faultbreaker", criterion: "", id: "76A00389D0741DB1", type: "advancement" }
 			]
 			x: 56.75d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -1749,10 +1788,11 @@
 				{ id: "5FEA215C3E542119", item: { count: 1, id: "ironstar:faultlight_bucket" }, type: "item" }
 			]
 			x: 58.5d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
+			hide_dependency_lines: true
 			icon: { id: "ironstar:first_ember" }
 			id: "1CC183A48A0611C8"
 			rewards: [
@@ -1762,7 +1802,7 @@
 				{ id: "104D76AFD478B304", item: { count: 1, id: "ironstar:first_ember" }, type: "item" }
 			]
 			x: 58.5d
-			y: 18.0d
+			y: 21.0d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -1779,7 +1819,7 @@
 				{ advancement: "ironstar:all_sheds", criterion: "", id: "108D8E567D7D967E", type: "advancement" }
 			]
 			x: 58.5d
-			y: 19.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1792,7 +1832,7 @@
 				{ id: "53B05299EF15AE8E", item: { count: 1, id: "ironstar:faultsteel_ingot" }, type: "item" }
 			]
 			x: 60.25d
-			y: 13.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1805,7 +1845,7 @@
 				{ id: "13730BEA6F46411D", item: { count: 1, id: "ironstar:fault_fuel_bucket" }, type: "item" }
 			]
 			x: 60.25d
-			y: 15.0d
+			y: 18.0d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1818,7 +1858,7 @@
 				{ id: "748F103456D22EB6", item: { count: 1, id: "ironstar:fault_rod" }, type: "item" }
 			]
 			x: 60.25d
-			y: 16.5d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1CC183A48A0611C8"]
@@ -1836,7 +1876,23 @@
 				{ id: "5AD636D880CE5868", item: { count: 1, id: "ironstar:genesis_upgrade" }, type: "item" }
 			]
 			x: 60.25d
-			y: 18.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["1841DD5F7E935C4B"]
+			icon: { id: "ironstar:goliath_fault_core" }
+			id: "3FCBFCDEE92CEFA2"
+			rewards: [
+				{ id: "72CA3CF886F0A90A", type: "xp", xp: 2000 }
+			]
+			tasks: [
+				{ id: "15D27A1E2B867834", item: { count: 1, id: "ironstar:goliath_fault_helm" }, type: "item" }
+				{ id: "77E39B5B2A55F393", item: { count: 1, id: "ironstar:goliath_fault_core" }, type: "item" }
+				{ id: "128050FE5D0940DB", item: { count: 1, id: "ironstar:goliath_fault_legs" }, type: "item" }
+				{ id: "1AB5D966133A29B7", item: { count: 1, id: "ironstar:goliath_fault_boots" }, type: "item" }
+			]
+			x: 62.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1841DD5F7E935C4B"]
@@ -1849,7 +1905,28 @@
 				{ id: "3CB499907866505F", item: { count: 1, id: "ironstar:fault_processor" }, type: "item" }
 			]
 			x: 62.0d
-			y: 13.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3FCBFCDEE92CEFA2"]
+			icon: { id: "ironstar:goliath_omni_core" }
+			id: "13C9DFAF23AFC020"
+			rewards: [
+				{ count: 4, id: "15F0A0519D49730B", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "12E6D57F8097335F", type: "xp", xp: 4000 }
+				{ id: "372D5D45E5FFC2FF", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "33C2B1E7CFD36898", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "5B1E7E25E6851495", item: { count: 1, id: "ironstar:goliath_omni_helm" }, type: "item" }
+				{ id: "793CFB779CE373CC", item: { count: 1, id: "ironstar:goliath_omni_core" }, type: "item" }
+				{ id: "36B58D52065C4CD2", item: { count: 1, id: "ironstar:goliath_omni_legs" }, type: "item" }
+				{ id: "3CF6997F3BE75C0C", item: { count: 1, id: "ironstar:goliath_omni_boots" }, type: "item" }
+			]
+			x: 63.75d
+			y: 15.0d
 		}
 	]
 }

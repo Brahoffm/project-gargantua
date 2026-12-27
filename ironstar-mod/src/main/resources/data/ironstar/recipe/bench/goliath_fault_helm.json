@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_belt_helm",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 5
+  },
+  {
+   "item": "ironstar:fault_shard",
+   "count": 3
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_fault_helm",
+  "count": 1
+ }
+}

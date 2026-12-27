@@ -32,7 +32,7 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 import java.util.*;
 
-/** The Shattered Belt: what it is like to be there, and the way in and out. No air without a sealed suit, little weight, and whoever falls off is caught. */
+/** The Shattered Belt: what it is like to be there, and the way in and out. No air without a Goliath Suit, little weight, and whoever falls off is caught. */
 public final class Belt {
     public static final ResourceKey<Level> KEY = ResourceKey.create(Registries.DIMENSION, IronStar.rl("shattered_belt"));
     public static boolean here(Level l) { return l.dimension() == KEY; }
@@ -43,12 +43,19 @@ public final class Belt {
         boolean covers(double x, double y, double z);
         /** it also gives back everyone's weight */
         default boolean weighs() { return false; }
+        /** power it can give to a suit in a second, and the bill for it */
+        default int spare() { return 0; }
+        default void spend(int n) { }
     }
     private static final Map<Level, Set<Air>> AIR = new WeakHashMap<>();
     public static void air(Level l, Air a) { if (l != null && !l.isClientSide) AIR.computeIfAbsent(l, k -> Collections.newSetFromMap(new IdentityHashMap<>())).add(a); }
     public static void noAir(Level l, Air a) { Set<Air> s = l == null || l.isClientSide ? null : AIR.get(l); if (s != null) s.remove(a); }
-    public static boolean suited(Player p) { return Suits.sealed(p) || Suits.diving(p); }
-    public static boolean breathes(Player p) { if (suited(p)) return true; for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) return true; return false; }
+    public static boolean suited(Player p) { return Suits.airtight(p); }
+    /** air from something near, whatever is worn */
+    public static boolean aired(Player p) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) return true; return false; }
+    public static boolean breathes(Player p) { return suited(p) || aired(p); }
+    /** once a second: whatever gives this player air also charges a Goliath Suit. "to" says how much of an offer it took */
+    public static void feed(Player p, java.util.function.IntUnaryOperator to) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) a.spend(to.applyAsInt(a.spare())); }
     public static boolean weighs(Player p) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.weighs() && a.covers(p.getX(), p.getY(), p.getZ())) return true; return false; }
     private static void breathe(LivingBreatheEvent e) {
         if (!(e.getEntity() instanceof Player p) || !here(p.level()) || p.getAbilities().invulnerable || p.isSpectator() || !e.canBreathe()) return;
@@ -63,7 +70,7 @@ public final class Belt {
     private static void tick(PlayerTickEvent.Post e) {
         Player q = e.getEntity(); if (!(q instanceof ServerPlayer p)) return; boolean here = here(p.level()); if (here || p.tickCount % 20 == 0) lighten(p, here && !weighs(p)); if (!here || p.isSpectator()) return;
         if (p.getY() < p.level().getMinBuildHeight() - 6) caught(p);
-        if (p.tickCount % 40 == 0 && !p.getAbilities().invulnerable && !breathes(p)) p.displayClientMessage(Component.translatable("ironstar.belt.no_air").withColor(0xFF7460), true);
+        if (p.tickCount % 40 == 0 && !p.getAbilities().invulnerable && !breathes(p) && !com.daworld.ironstar.item.Goliath.on(p)) p.displayClientMessage(Component.translatable("ironstar.belt.no_air").withColor(0xFF7460), true);
     }
 
     // ---- there and back

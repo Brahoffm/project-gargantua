@@ -1,5 +1,5 @@
 // All gear out of turned blocks, as armour models in the game are. Units: Minecraft pixels, feet y=0, front +z
-const SF={metal:0,void:1,cloth:2,page:4},PT={plain:0,scale:1,vent:2,crack:3,inlay:4,chevron:5,gem:6,rune:7};
+const SF={metal:0,void:1,cloth:2,hull:3,page:4,glass:6},PT={strip:8,line:9,plain:0,scale:1,vent:2,crack:3,inlay:4,chevron:5,gem:6,rune:7};
 const pm=(base,trim,sf,pt,o={})=>({...mat(base,trim,{tw:o.tw??1,te:o.te??0}),kind:100+10*SF[sf]+PT[pt]});
 const theme=(base,dark,lite,trim,glow,cloth,p1,rim)=>{const o=glow==RAIN,s=o?'void':'metal',e=o?1:0,ct=o?RAIN:glow;return{o,glow:o?'#c9b8ff':glow,gc:o?RAIN:hex(glow),rim,
  m:pm(base,trim,s,'plain',{te:e}),d:pm(dark,trim,s,'plain',{te:e*.6}),p:pm(base,trim,s,p1,{te:e}),i:pm(base,trim,s,'inlay',{te:e}),v:pm(dark,trim,s,o?'chevron':p1=='scale'?'chevron':p1,{te:e}),l:pm(o?'#2a2640':lite,o?RAIN:'#ffffff','metal','plain',{te:e,tw:o?1:-.1}),

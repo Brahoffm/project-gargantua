@@ -85,6 +85,7 @@ exec(open('stage4.py', encoding='utf-8').read())
 exec(open('stage5.py', encoding='utf-8').read())
 exec(open('stage6.py', encoding='utf-8').read())
 exec(open('stage7.py', encoding='utf-8').read())
+exec(open('stage8.py', encoding='utf-8').read())
 for m in METALS: metal_blocks(m)
 
 # ---------------------------------------------------------------- stone and wood

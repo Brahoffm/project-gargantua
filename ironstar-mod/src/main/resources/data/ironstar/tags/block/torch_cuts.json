@@ -232,6 +232,7 @@
   "ironstar:pressure_ring",
   "ironstar:frack_pump",
   "ironstar:relief_valve",
-  "ironstar:faultglow_lamp"
+  "ironstar:faultglow_lamp",
+  "ironstar:oxygen_station"
  ]
 }

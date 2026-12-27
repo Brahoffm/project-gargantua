@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_ember_legs",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/tidesteel",
+   "count": 7
+  },
+  {
+   "item": "ironstar:abyssite",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_dive_legs",
+  "count": 1
+ }
+}

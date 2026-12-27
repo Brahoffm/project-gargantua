@@ -35,7 +35,7 @@ public final class IronStar {
         NeoForge.EVENT_BUS.addListener(Scans::left);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> { com.daworld.ironstar.world.Fleet.clear(); com.daworld.ironstar.world.Belt.clear(); });
         com.daworld.ironstar.world.Belt.init();
-        NeoForge.EVENT_BUS.addListener(Wearables::tick); com.daworld.ironstar.item.Suits.init(); NeoForge.EVENT_BUS.addListener(com.daworld.ironstar.machine.BeaconBE::spawn);
+        NeoForge.EVENT_BUS.addListener(Wearables::tick); com.daworld.ironstar.item.Suits.init(); com.daworld.ironstar.item.Goliath.init(); NeoForge.EVENT_BUS.addListener(com.daworld.ironstar.machine.BeaconBE::spawn);
         if (FMLEnvironment.dist == Dist.CLIENT) com.daworld.ironstar.client.ClientSetup.init(bus);
     }
 }

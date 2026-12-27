@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_dive_helm",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/beltium",
+   "count": 5
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 3
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_belt_helm",
+  "count": 1
+ }
+}

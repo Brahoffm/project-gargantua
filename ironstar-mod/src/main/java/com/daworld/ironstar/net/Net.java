@@ -82,14 +82,28 @@ public final class Net {
         @Override public Type<Press> type() { return TYPE; }
     }
 
+    /** the Goliath Suit: a switch, or -1 for a scan */
+    public record Suit(int what) implements CustomPacketPayload {
+        public static final Type<Suit> TYPE = Net.type("suit"); static final StreamCodec<RegistryFriendlyByteBuf, Suit> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, Suit::what, Suit::new);
+        @Override public Type<Suit> type() { return TYPE; }
+    }
+    /** what the suit's scanner found; "kind" is the block's number */
+    public record Ore(BlockPos at, int kind) { static final StreamCodec<RegistryFriendlyByteBuf, Ore> CODEC = StreamCodec.composite(BlockPos.STREAM_CODEC, Ore::at, ByteBufCodecs.VAR_INT, Ore::kind, Ore::new); }
+    public record Ores(List<Ore> all) implements CustomPacketPayload {
+        public static final Type<Ores> TYPE = Net.type("ores"); static final StreamCodec<RegistryFriendlyByteBuf, Ores> CODEC = StreamCodec.composite(Ore.CODEC.apply(ByteBufCodecs.list()), Ores::all, Ores::new);
+        @Override public Type<Ores> type() { return TYPE; }
+    }
+
     public static void register(RegisterPayloadHandlersEvent e) {
-        var r = e.registrar("2");
+        var r = e.registrar("3");
         r.playToServer(Scan.TYPE, Scan.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p) Scans.start(p, m.target); });
         r.playToServer(Craft.TYPE, Craft.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof BenchMenu b) b.craft(p, m.recipe, m.times); });
         r.playToServer(Build.TYPE, Build.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof com.daworld.ironstar.machine.RigMenu b && b.rig.getBlockPos().equals(m.at) && b.stillValid(p)) b.rig.build(p, m.rig); });
         r.playToServer(Raise.TYPE, Raise.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof com.daworld.ironstar.machine.PlanMenu b && b.at.equals(m.at) && b.stillValid(p)) com.daworld.ironstar.machine.WorksBE.build(p, m.at, com.daworld.ironstar.machine.Works.of(m.works)); });
         r.playToServer(Survey.TYPE, Survey.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.level().isLoaded(m.at) && p.level().getBlockEntity(m.at) instanceof com.daworld.ironstar.machine.StationBE b && b.near(p)) b.survey(p, m.target); });
         r.playToServer(Press.TYPE, Press.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof com.daworld.ironstar.machine.RoomMenu b && b.stillValid(p)) b.press(p, m.at, m.mode); });
+        r.playToServer(Suit.TYPE, Suit.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p) { if (m.what < 0) com.daworld.ironstar.item.Goliath.scan(p); else com.daworld.ironstar.item.Goliath.flip(p, m.what); } });
+        r.playToClient(Ores.TYPE, Ores.CODEC, (m, c) -> com.daworld.ironstar.client.SuitView.found(m.all));
         r.playToClient(Rows.TYPE, Rows.CODEC, (m, c) -> com.daworld.ironstar.client.RoomScreen.rows(m.all));
         r.playToClient(Began.TYPE, Began.CODEC, (m, c) -> com.daworld.ironstar.client.ScannerScreen.began(m));
         r.playToClient(Heard.TYPE, Heard.CODEC, (m, c) -> com.daworld.ironstar.client.ScannerScreen.heard(m));
