@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:rift_stalker_spawn_egg"
+  },
+  "title": {
+   "translate": "advancement.ironstar.stalker"
+  },
+  "description": {
+   "translate": "advancement.ironstar.stalker.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:belt"
+}

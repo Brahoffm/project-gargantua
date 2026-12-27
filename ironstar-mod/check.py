@@ -16,6 +16,7 @@ def ls(p): return {os.path.relpath(f, p).replace('\\', '/')[:-5] for f in glob.g
 def same(a, b, what):
     for x in sorted(a - b): bad.append(f'{what}: {x} missing')
     for x in sorted(b - a): bad.append(f'{what}: {x} is extra')
+EGGS = {m + '_spawn_egg' for m in ('drift_whale', 'breather', 'lumen_moth', 'rift_stalker', 'leech_mite')}; items |= EGGS
 same(blocks, ls(A + 'blockstates/'), 'blockstate'); same(items, ls(A + 'models/item/'), 'item model'); same(blocks - liquids - NOLOOT5 - {'hat_glow', 'rig_shell'} - {w + '_shell' for w in WK}, ls(D + 'ironstar/loot_table/blocks/'), 'loot')
 lang = json.load(open(A + 'lang/en_us.json', encoding='utf-8'))
 for b in blocks:
@@ -87,9 +88,9 @@ for f in glob.glob(D + '**/tags/**/*.json', recursive=True):
     for v in json.load(open(f))['values']:
         if isinstance(v, dict): continue
         if v[0] == '#': (kind, v[1:]) in tags or bad.append(f'{p}: {v}')
-        elif v.startswith('ironstar:') and v[9:] not in {'item': items, 'block': blocks, 'fluid': liquids | {'flowing_' + l for l in liquids}}[kind]: bad.append(f'{p}: {v}')
+        elif v.startswith('ironstar:') and v[9:] not in {'item': items, 'block': blocks, 'fluid': liquids | {'flowing_' + l for l in liquids}, 'entity_type': {e[:-10] for e in EGGS}}[kind]: bad.append(f'{p}: {v}')
 found = {'ironstar:' + x for x in 'tarstone boglight bogsalt_cluster bogsalt seep_bucket seep_spring tar_bucket amber_varnish_bucket bite_bucket brine_bucket cinder_crust crude_oil_bucket deep_amber drilling_mud_bucket hushstone natural_gas_bucket pressium_ore singing_quartz tarfire_bucket coremelt_bucket pitchstone duskium_ore spent_rod duskwater_bucket abyssite abyssal_heart used_sea_filter used_oil_cartridge used_power_fuse used_mud_cartridge used_grinding_wheel used_ration_crate used_sounding_tape used_leviathan_drill_head beltrock belt_dust hot_crust beltium_ore star_shard_cluster raw_beltium star_shard coreglass used_bucket_teeth used_air_canister used_coolant_pack used_sorting_screen used_crusher_jaw used_weld_rods used_signal_crystal used_core_filter sunmelt_bucket used_perforator used_water_sieve used_sand_binder used_burner_tip used_quake_roll used_valve_spring used_waking_salt used_light_prism shale_oil_bucket lithium_brine_bucket nebula_gas_bucket faultlight_bucket fault_fuel_bucket drowned_moon planet_seed first_ember'.split()} | {f'ironstar:{l}_bucket' for l in liquids if l in open('stage3.py').read()}
-for i in sorted(items): f'ironstar:{i}' in makes | found or bad.append('no way to get ' + i)
+for i in sorted(items - EGGS): f'ironstar:{i}' in makes | found or bad.append('no way to get ' + i)
 # ---- two recipes for the same things in one machine
 seen = {}
 for f in glob.glob('src/main/resources/data/ironstar/recipe/**/*.json', recursive=True):

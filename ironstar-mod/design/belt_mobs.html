@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><title>Creatures of the Belt</title><body style="margin:0;background:#120e1f"><canvas id=c width=1500 height=820></canvas>
+<script src=/lib/gl.js></script><script src=belt_mobs.js></script>
+<script>
+// ?n=whale: two sides, and a third picture beside a player
+const x=document.getElementById('c').getContext('2d'),off=document.createElement('canvas'),V=new Pix(off),n=new URLSearchParams(location.search).get('n')||'whale',B=MOBS[n];
+const bg=x.createLinearGradient(0,0,0,700);bg.addColorStop(0,'#120e1f');bg.addColorStop(1,'#2a2140');x.fillStyle=bg;x.fillRect(0,0,1500,820);x.fillStyle='#cfc8ea';for(let i=0;i<150;i++){const s=rnd(i,3,9)>.8?4:2;x.globalAlpha=.25+.5*rnd(i,4,9);x.fillRect(rnd(i,1,9)*1500|0,rnd(i,2,9)*700|0,s,s)}x.globalAlpha=1;
+const put=(m,w,h,o,X)=>{V.draw(m,w,h,o);x.drawImage(off,X,0)};
+if(n=='whale'){const m=mob(n);person(m,0,35,44);put(m,900,700,{...B,yaw:B.yaws[0],mid:[0,28,-12],span:150},0);put(m,600,700,{...B,yaw:-.35,mid:[0,28,0],span:170},900)}
+else{B.yaws.forEach((y,i)=>{const m=mob(n);put(m,560,700,{...B,yaw:y},i*560)});const m=mob(n);person(m,B.far[0]);if(B.ground)slab(m,-1,3,-1,1);put(m,380,700,{yaw:-.3,pitch:.15,mid:[B.far[0]/2,n=='mite'||n=='moth'?14:26,0],span:B.far[3]*1.15},1120)}
+const[a,k,b,c]=B.say;x.fillStyle='#0f0c19';x.fillRect(0,700,1500,120);x.fillStyle=k=='hostile'?'#ff6a7a':'#7dffb0';x.font='bold 40px Segoe UI';x.fillText(a,40,755);const w=x.measureText(a).width;x.font='bold 22px Segoe UI';x.fillText(k,60+w,755);x.fillStyle='#d5d2e2';x.font='24px Segoe UI';x.fillText(b,40,795);x.textAlign='right';x.fillText(c,1460,755);x.fillStyle='#8f8aa6';x.font='20px Segoe UI';x.fillText(n=='whale'?'with a player on its back':'next to a player',1460,788);
+</script>

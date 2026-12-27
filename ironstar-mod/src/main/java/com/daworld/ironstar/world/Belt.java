@@ -46,6 +46,8 @@ public final class Belt {
         /** power it can give to a suit in a second, and the bill for it */
         default int spare() { return 0; }
         default void spend(int n) { }
+        /** nothing hostile appears this close to it */
+        default boolean calms(BlockPos p) { return false; }
     }
     private static final Map<Level, Set<Air>> AIR = new WeakHashMap<>();
     public static void air(Level l, Air a) { if (l != null && !l.isClientSide) AIR.computeIfAbsent(l, k -> Collections.newSetFromMap(new IdentityHashMap<>())).add(a); }
@@ -56,6 +58,7 @@ public final class Belt {
     public static boolean breathes(Player p) { return suited(p) || aired(p); }
     /** once a second: whatever gives this player air also charges a Goliath Suit. "to" says how much of an offer it took */
     public static void feed(Player p, java.util.function.IntUnaryOperator to) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) a.spend(to.applyAsInt(a.spare())); }
+    public static boolean calm(Level l, BlockPos p) { for (Air a : AIR.getOrDefault(l, Set.of())) if (a.calms(p)) return true; return false; }
     public static boolean weighs(Player p) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.weighs() && a.covers(p.getX(), p.getY(), p.getZ())) return true; return false; }
     private static void breathe(LivingBreatheEvent e) {
         if (!(e.getEntity() instanceof Player p) || !here(p.level()) || p.getAbilities().invulnerable || p.isSpectator() || !e.canBreathe()) return;

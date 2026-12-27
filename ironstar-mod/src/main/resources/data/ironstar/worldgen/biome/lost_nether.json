@@ -22,7 +22,42 @@
   []
  ],
  "spawn_costs": {},
- "spawners": {},
+ "spawners": {
+  "ambient": [
+   {
+    "type": "ironstar:drift_whale",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "ironstar:breather",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "ironstar:lumen_moth",
+    "weight": 14,
+    "minCount": 3,
+    "maxCount": 5
+   }
+  ],
+  "monster": [
+   {
+    "type": "ironstar:rift_stalker",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "ironstar:leech_mite",
+    "weight": 8,
+    "minCount": 3,
+    "maxCount": 4
+   }
+  ]
+ },
  "effects": {
   "fog_color": 3804692,
   "sky_color": 1443336,

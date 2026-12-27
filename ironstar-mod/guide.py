@@ -7,7 +7,7 @@ PICS = {  # name: (screenshot, middle x, middle y, width), all as a share of the
  'pool': ('01_cave_pool', .47, .52, .75), 'scan': ('08_scanner_seep', .5, .5, .98), 'kiln': ('19_kiln', .44, .3, .55), 'rigs': ('42_overview', .5, .6, .7), 'drill': ('43_drill', .5, .62, .62), 'pump': ('45_pump_a', .5, .66, .62),
  'machines': ('53_machines', .5, .52, .8), 'works': ('73_row_one', .5, .52, .75), 'liquids': ('85_liquids', .55, .55, .85), 'reactor': ('105_grand_reactor', .56, .6, .75), 'gate': ('108_gate_open', .52, .62, .8), 'suits': ('500_all', .505, .51, .7),
  'lev1': ('206_stage1', .56, .42, .6), 'lev2': ('206_stage2', .56, .42, .6), 'lev3': ('206_stage3', .56, .3, .72), 'lev4': ('206_stage4', .55, .3, .72), 'lev': ('206h_all_rooms', .5, .42, .95), 'levnight': ('225_night', .5, .45, .9), 'walk': ('212_walkway', .5, .55, .95), 'dive': ('526_water_outside', .5, .645, .8),
- 'lost': ('lost_lost_meadow', .5, .6, .95), 'belt': ('300_land', .5, .5, .95), 'eat': ('321_with_planet', .5, .5, 1), 'eat1': ('310_stage1', .55, .5, .5), 'eat2': ('310_stage2', .55, .45, .5), 'eat3': ('310_stage3', .6, .45, .5), 'eat4': ('310_stage4', .58, .42, .55),
+ 'lost': ('lost_lost_meadow', .5, .6, .95), 'belt': ('300_land', .5, .5, .95), 'whale': ('900_whale', .52, .48, .5), 'breather': ('901_breather', .49, .43, .6), 'moth': ('902b_moth', .45, .42, .75), 'stalker': ('903_stalker', .51, .51, .62), 'mite': ('904_mite', .47, .48, .55), 'eat': ('321_with_planet', .5, .5, 1), 'eat1': ('310_stage1', .55, .5, .5), 'eat2': ('310_stage2', .55, .45, .5), 'eat3': ('310_stage3', .6, .45, .5), 'eat4': ('310_stage4', .58, .42, .55),
  'fau1': ('405_stage1', .56, .42, .8), 'fau2': ('405_stage2', .56, .42, .8), 'fau3': ('405_stage3', .56, .42, .8), 'fau4': ('405_stage4', .56, .42, .8), 'fau': ('409_all_rooms', .56, .4, .9), 'surge': ('415_surge', .56, .32, .75), 'valve': ('424_valve', .5, .6, .8)}
 W, H = 448, 184
 def cut():
@@ -15,7 +15,7 @@ def cut():
     os.makedirs('guide_pics', exist_ok=True)
     for n, (s, x, y, w) in PICS.items():
         im = Image.open(f'run/screenshots/sb_{s}.png').convert('RGB'); a, b = im.size; cw = a * w; ch = cw * H / W; l = min(max(0, a * x - cw / 2), a - cw); t = min(max(0, b * y - ch / 2), b - ch)
-        im.crop((int(l), int(t), int(l + cw), int(t + ch))).resize((W, H), Image.LANCZOS).quantize(112, method=2 if n == 'suits' else None, dither=Image.FLOYDSTEINBERG).save(f'guide_pics/{n}.png', optimize=True)
+        im.crop((int(l), int(t), int(l + cw), int(t + ch))).resize((W, H), Image.LANCZOS).quantize(112, method=2 if n in ('suits', 'stalker', 'moth') else None, dither=Image.FLOYDSTEINBERG).save(f'guide_pics/{n}.png', optimize=True)
 
 def T(t, pic=None, model=None, items=''): return dict(t=t, pic=pic, model=model, items=items.split())
 def PARTS(plan): return dict(plan=plan)
@@ -152,7 +152,14 @@ ch(5, 'abyssite', 'Abyssite', 'abyssite',
 # ================================================================ 6
 ch(6, 'belt', 'The Shattered Belt', 'star_shard',
  T('A broken world: slabs of rock adrift under a cracked planet.', pic='belt', items='beltrock raw_beltium star_shard air_maker goliath_helm'),
- '*No air.* Wear a whole *Goliath Suit* and watch its oxygen, or stay near a powered *Air Maker* (10 blocks). Take an *Oxygen Station* along.\n\n*Little weight.* You jump far and land softly.\n\n*No monsters.* If you fall off, the pad pulls you back, with half your health.\n\n*Raw Beltium* is the ore of the dark rock of the Belt itself. *Star Shards* grow on top of the plates. You can mine both by hand, and you need both for the Worldeater.\n\n*Drift Boots* halve your weight anywhere, and no fall hurts.', make='air_maker star_dust beltium_ingot skysteel_ingot drift_boots')
+ '*No air.* Wear a whole *Goliath Suit* and watch its oxygen, or stay near a powered *Air Maker* (10 blocks). Take an *Oxygen Station* along.\n\n*Little weight.* You jump far and land softly.\n\n*You are not alone.* Turn the page. If you fall off, the pad pulls you back, with half your health.\n\n*Raw Beltium* is the ore of the dark rock of the Belt itself. *Star Shards* grow on top of the plates. You can mine both by hand, and you need both for the Worldeater.\n\n*Drift Boots* halve your weight anywhere, and no fall hurts.', make='air_maker star_dust beltium_ingot skysteel_ingot drift_boots')
+ch(6, 'mobs', 'Creatures of the Belt', 'breather_spawn_egg',
+ T('*Drift Whale:* shy and huge. Feed it *Shard Dust* three times and it is tame. Then use an empty hand to ride it. It holds three, and goes where the first one looks.', pic='whale', items='star_dust'),
+ T('*Breather:* a bell full of air. It comes when you run short. Stand under it and you can breathe, and your suit fills up: twenty seconds of oxygen each second, five minutes in all. Then it needs five minutes to fill itself.', pic='breather'),
+ T('*Lumen Moths* circle where *Star Shards* grow. Follow them.', pic='moth'),
+ T('*Rift Stalker:* fast, and hits hard. It *freezes while your headlamp points at it*, and frozen it takes half the damage. Two at once are trouble. It drops Star Shards.', pic='stalker'),
+ T('*Leech Mites* come in packs. Each bite takes *40,000 FE* out of your suit. Kill the mite that did it and you get the power back.', pic='mite'),
+ 'Nothing hostile appears in light, within 48 blocks of a Return Pad, near a running Air Maker or near the Worldeater. A *Dusk Beacon* works here too.')
 ch(6, 'lost', 'The lost islands', 'seam_finder',
  'The Belt is what is left of many worlds. *Pieces of them drift here*, each with the ore of its own world, and far more of it than at home. A rift runs around each kind.\n\nThis is the place to dig. The thickest islands go down more than sixty blocks.',
  T('A green island, seen from its edge.', pic='lost'),

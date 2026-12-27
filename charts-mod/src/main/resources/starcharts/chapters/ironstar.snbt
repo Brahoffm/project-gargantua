@@ -1461,6 +1461,22 @@
 		{
 			dependencies: ["35CEB8997C2BD317"]
 			hide_dependency_lines: true
+			icon: { id: "ironstar:breather_spawn_egg" }
+			id: "5798E327AC8057AE"
+			rewards: [
+				{ count: 16, id: "18AF3FE9899CF797", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ id: "708CDF0479CB518E", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "5C38926BEC9948DF", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ advancement: "ironstar:breather", criterion: "", id: "32699B87A6E57CCD", type: "advancement" }
+			]
+			x: 51.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["35CEB8997C2BD317"]
+			hide_dependency_lines: true
 			icon: { id: "ironstar:goliath_belt_core" }
 			id: "1CB9175143F96559"
 			rewards: [
@@ -1473,7 +1489,23 @@
 				{ id: "784EC3D4A06AC95B", item: { count: 1, id: "ironstar:goliath_belt_boots" }, type: "item" }
 			]
 			x: 51.5d
-			y: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["35CEB8997C2BD317"]
+			hide_dependency_lines: true
+			icon: { id: "ironstar:rift_stalker_spawn_egg" }
+			id: "55C7DD013C347656"
+			rewards: [
+				{ count: 4, id: "7909DDC8A3CB4263", item: { count: 1, id: "ironstar:star_shard" }, type: "item" }
+				{ id: "32ED591D58250343", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "55B6714316AC5BBE", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ advancement: "ironstar:stalker", criterion: "", id: "5A8DD2E24BA81312", type: "advancement" }
+			]
+			x: 51.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["58EC38BE0F4548B3"]
@@ -1500,6 +1532,24 @@
 			]
 			x: 53.25d
 			y: 10.5d
+		}
+		{
+			dependencies: ["5EBC05359703E296"]
+			icon: { id: "ironstar:star_dust" }
+			id: "7CEB839A434523E1"
+			rewards: [
+				{ count: 8, id: "35DCD5DFE25D7425", item: { count: 1, id: "ironstar:star_dust" }, type: "item" }
+				{ id: "5818951960F65F3E", type: "xp", xp: 2000 }
+				{ id: "31D28FFD850BA71E", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "73D5000F66B04E3B", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ advancement: "ironstar:whale", criterion: "", id: "1794B626B9640E7E", type: "advancement" }
+			]
+			x: 53.25d
+			y: 12.0d
 		}
 		{
 			dependencies: ["77B77A6326356580"]
@@ -1692,7 +1742,7 @@
 				{ id: "1788801F7EAAD8E3", item: { count: 1, id: "ironstar:faultbreaker_controller" }, type: "item" }
 			]
 			x: 49.75d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["5B4FF028DEE9756A"]
@@ -1708,7 +1758,7 @@
 				{ advancement: "ironstar:pad", criterion: "", id: "3E361D5AB4FE4B2C", type: "advancement" }
 			]
 			x: 51.5d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -1721,7 +1771,7 @@
 				{ id: "1150645A4F9A61BB", item: { count: 1, id: "ironstar:perforator" }, type: "item" }
 			]
 			x: 53.25d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -1741,7 +1791,7 @@
 				{ id: "3DE5CC25E60CA64F", item: { count: 1, id: "ironstar:light_prism" }, type: "item" }
 			]
 			x: 53.25d
-			y: 24.0d
+			y: 28.5d
 		}
 		{
 			dependencies: ["19D15E16A8D691DB"]
@@ -1757,7 +1807,7 @@
 				{ advancement: "ironstar:surge", criterion: "", id: "55DB44E925DE879D", type: "advancement" }
 			]
 			x: 55.0d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1B984B3CB88E29CC"]
@@ -1775,7 +1825,7 @@
 				{ advancement: "ironstar:faultbreaker", criterion: "", id: "76A00389D0741DB1", type: "advancement" }
 			]
 			x: 56.75d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -1788,7 +1838,7 @@
 				{ id: "5FEA215C3E542119", item: { count: 1, id: "ironstar:faultlight_bucket" }, type: "item" }
 			]
 			x: 58.5d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -1802,7 +1852,7 @@
 				{ id: "104D76AFD478B304", item: { count: 1, id: "ironstar:first_ember" }, type: "item" }
 			]
 			x: 58.5d
-			y: 21.0d
+			y: 25.5d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -1819,7 +1869,7 @@
 				{ advancement: "ironstar:all_sheds", criterion: "", id: "108D8E567D7D967E", type: "advancement" }
 			]
 			x: 58.5d
-			y: 22.5d
+			y: 27.0d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1832,7 +1882,7 @@
 				{ id: "53B05299EF15AE8E", item: { count: 1, id: "ironstar:faultsteel_ingot" }, type: "item" }
 			]
 			x: 60.25d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1845,7 +1895,7 @@
 				{ id: "13730BEA6F46411D", item: { count: 1, id: "ironstar:fault_fuel_bucket" }, type: "item" }
 			]
 			x: 60.25d
-			y: 18.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -1858,7 +1908,7 @@
 				{ id: "748F103456D22EB6", item: { count: 1, id: "ironstar:fault_rod" }, type: "item" }
 			]
 			x: 60.25d
-			y: 19.5d
+			y: 24.0d
 		}
 		{
 			dependencies: ["1CC183A48A0611C8"]
@@ -1876,7 +1926,7 @@
 				{ id: "5AD636D880CE5868", item: { count: 1, id: "ironstar:genesis_upgrade" }, type: "item" }
 			]
 			x: 60.25d
-			y: 21.0d
+			y: 25.5d
 		}
 		{
 			dependencies: ["1841DD5F7E935C4B"]
@@ -1892,7 +1942,7 @@
 				{ id: "1AB5D966133A29B7", item: { count: 1, id: "ironstar:goliath_fault_boots" }, type: "item" }
 			]
 			x: 62.0d
-			y: 15.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["1841DD5F7E935C4B"]
@@ -1905,7 +1955,7 @@
 				{ id: "3CB499907866505F", item: { count: 1, id: "ironstar:fault_processor" }, type: "item" }
 			]
 			x: 62.0d
-			y: 16.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["3FCBFCDEE92CEFA2"]
@@ -1926,7 +1976,7 @@
 				{ id: "3CF6997F3BE75C0C", item: { count: 1, id: "ironstar:goliath_omni_boots" }, type: "item" }
 			]
 			x: 63.75d
-			y: 15.0d
+			y: 19.5d
 		}
 	]
 }

@@ -56,6 +56,7 @@ public final class BeltBlocks {
         /** a Return Pad gives a little for free, so nobody is stuck there; an Air Maker keeps enough for its own air */
         @Override public int spare() { return kind().uses == 0 ? 10_000 : Math.max(0, Math.min(20_000, cell.getEnergyStored() - 20_000)); }
         @Override public void spend(int n) { if (kind().uses > 0) cell.use(n); }
+        @Override public boolean calms(BlockPos p) { int r = kind().uses == 0 ? 48 : on ? kind().reach + 8 : 0; return worldPosition.distSqr(p) < r * r; }
         public void serverTick() { on = kind().uses == 0 || cell.use(kind().uses) && !level.hasNeighborSignal(worldPosition); if (getBlockState().getValue(HeatBlock.LIT) != on) level.setBlock(worldPosition, getBlockState().setValue(HeatBlock.LIT, on), 3); }
         @Override public void onLoad() { super.onLoad(); Belt.air(level, this); }
         @Override public void setRemoved() { super.setRemoved(); Belt.noAir(level, this); }

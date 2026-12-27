@@ -155,10 +155,14 @@
 	quest.54D1CBDC2523D029.title: "No Resistance"
 	quest.54EA9B850ECBD354.quest_desc: ["Make a Battery Bank."]
 	quest.54EA9B850ECBD354.title: "For a Rainy Day"
+	quest.55C7DD013C347656.quest_desc: ["Kill a Rift Stalker."]
+	quest.55C7DD013C347656.title: "Eyes Front"
 	quest.55C940D1664C9C88.quest_desc: ["Make Shadesteel."]
 	quest.55C940D1664C9C88.title: "Shade Upon Shade"
 	quest.56289C5C623896DF.quest_desc: ["Make a Radiation Meter."]
 	quest.56289C5C623896DF.title: "Click, Click"
+	quest.5798E327AC8057AE.quest_desc: ["Let a Breather fill the oxygen of your suit."]
+	quest.5798E327AC8057AE.title: "Borrowed Breath"
 	quest.587E052DB15D3719.quest_desc: ["Make an Ore Washer."]
 	quest.587E052DB15D3719.title: "Rinse and Repeat"
 	quest.58D959C1DDCB169B.quest_desc: ["Make a Powered Crusher."]
@@ -247,6 +251,8 @@
 	quest.7BD8637FCE4FE64D.title: "Room for a Machine"
 	quest.7C87BAF589301B08.quest_desc: ["Carry Sunmelt in a Melt Bucket."]
 	quest.7C87BAF589301B08.title: "Hotter Still"
+	quest.7CEB839A434523E1.quest_desc: ["Feed a Drift Whale Shard Dust three times and ride it."]
+	quest.7CEB839A434523E1.title: "Slow Boat"
 	quest.7D219B0F519EF659.quest_desc: ["Put a Starter Rod together."]
 	quest.7D219B0F519EF659.title: "Easy Does It"
 	quest.7D22A90DE47ED270.quest_desc: ["Let Coremelt meet Duskwater."]

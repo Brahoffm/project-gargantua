@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:breather_spawn_egg"
+  },
+  "title": {
+   "translate": "advancement.ironstar.breather"
+  },
+  "description": {
+   "translate": "advancement.ironstar.breather.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:belt"
+}

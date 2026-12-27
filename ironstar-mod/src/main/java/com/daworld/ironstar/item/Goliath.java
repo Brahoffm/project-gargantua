@@ -90,6 +90,8 @@ public final class Goliath extends ArmorItem {
         return !in.isAir() && p.canDrownInFluidType(in) && !MobEffectUtil.hasWaterBreathing(p) && !p.level().getBlockState(BlockPos.containing(p.getEyePosition())).is(net.minecraft.world.level.block.Blocks.BUBBLE_COLUMN);
     }
     private static void breathed(ItemStack core, int n) { if (n <= 0) core.remove(Reg8.BREATHED.get()); else if (n != used(core)) core.set(Reg8.BREATHED.get(), n); }
+    /** a Leech Mite sucks up to n FE out of the suit; says how much it got */
+    public static int sapped(Player p, int n) { ItemStack c = core(p); if (whole(p) == null || p.hasInfiniteMaterials() || endless(c)) return 0; int h = charge(c), got = Math.min(h, n); if (got > 0) c.set(Reg.CHARGE.get(), h - got); return got; }
     /** a machine fills the tank with up to n ticks; says how many went in */
     public static int breatheIn(ItemStack core, int n) { int in = Math.max(0, Math.min(n, used(core))); if (in > 0) breathed(core, used(core) - in); return in; }
     /** a second of breathing; says whether the wearer was just told about it */
