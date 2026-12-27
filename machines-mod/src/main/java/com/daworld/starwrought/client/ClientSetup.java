@@ -23,6 +23,7 @@ public final class ClientSetup {
             e.registerBlockEntityRenderer(Reg.FUSER_BE.get(), c -> new MachineRenderer<>(MachineRenderer::fuser));
             e.registerBlockEntityRenderer(Reg.SALVAGE_BE.get(), c -> new MachineRenderer<>(MachineRenderer::salvage));
             e.registerBlockEntityRenderer(Reg.FOUNDRY_BE.get(), c -> new MachineRenderer<>(MachineRenderer::foundry));
+            e.registerBlockEntityRenderer(Reg.ORRERY_BE.get(), c -> new MachineRenderer<>(MachineRenderer::orrery));
             e.registerBlockEntityRenderer(Reg.COLLECTOR_BE.get(), c -> new MachineRenderer<>(MachineRenderer::collector));
             e.registerBlockEntityRenderer(Reg.PRESS_BE.get(), c -> new MachineRenderer<>(MachineRenderer::press));
             e.registerBlockEntityRenderer(Reg.LANTERN_BE.get(), c -> new MachineRenderer<>(MachineRenderer::lantern));

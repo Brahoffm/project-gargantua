@@ -118,6 +118,12 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
         void ball(ResourceLocation tex, float x, float y, float z, float s, int cubes, float turn, boolean glow) {
             for (int i = 0; i < cubes; i++) { int k = i; at(x, y, z, () -> { p.mulPose(Axis.YP.rotationDegrees(turn + k * 31)); p.mulPose(Axis.XP.rotationDegrees(turn * .7f + k * 47)); p.mulPose(Axis.ZP.rotationDegrees(k * 29)); box(tex, s, s, s, glow); }); }
         }
+        /** something really round, stepped like all things here, turning upright. Bright ones keep their shading, but no shadow falls on them */
+        void globe(ResourceLocation tex, float x, float y, float z, float s, float turn, boolean bright) {
+            int was = light; if (bright) light = LightTexture.FULL_BRIGHT;
+            at(x, y, z, () -> { p.mulPose(Axis.ZP.rotationDegrees(12)); p.mulPose(Axis.YP.rotationDegrees(turn)); float a = s, b = s * .82f, c = s * .55f; box(tex, a, c, c, false); box(tex, c, a, c, false); box(tex, c, c, a, false); box(tex, b, b, c, false); box(tex, b, c, b, false); box(tex, c, b, b, false); box(tex, s * .7f, s * .7f, s * .7f, false); });
+            light = was;
+        }
         void block(BlockState s, float x, float y, float z, float size, int l) {
             at(x, y, z, () -> { float k = size / 16; p.scale(k, k, k); p.translate(-.5f, 0, -.5f); Minecraft.getInstance().getBlockRenderer().renderSingleBlock(s, p, b, l, OverlayTexture.NO_OVERLAY); });
         }
@@ -157,7 +163,7 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
     // ---- each machine
     static void art(MachineBE m, Pen n, float t) {
         switch (m) { case SieveBE s -> sieve(s, n, t, true); case KilnBE k -> kiln(k, n, t, true); case DrillBE d -> drill(d, n, t, true); case DomeBE d -> dome(d, n, t, true);
-            case CellBE c -> cell(c, n, t, true); case FuserBE f -> fuser(f, n, t, true); case SalvageBE s -> salvage(s, n, t, true); case FoundryBE f -> foundry(f, n, t, true); case CollectorBE c -> collector(c, n, t, true);
+            case CellBE c -> cell(c, n, t, true); case FuserBE f -> fuser(f, n, t, true); case SalvageBE s -> salvage(s, n, t, true); case FoundryBE f -> foundry(f, n, t, true); case OrreryBE o -> orrery(o, n, t, true); case CollectorBE c -> collector(c, n, t, true);
             case PressBE r -> press(r, n, t, true); case LanternBE l -> lantern(l, n, t, true); case RiftBE r -> rift(r, n, t, true); case ForgeBE f -> forge(f, n, t, true); case ReactorBE r -> reactor(r, n, t, true); default -> { } }
     }
     static void sieve(SieveBE m, Pen n, float t, boolean on) {
@@ -237,6 +243,60 @@ public final class MachineRenderer<T extends MachineBE> implements BlockEntityRe
         n.ball(STAR, 8, 50, cz, 19 * beat, 3, on ? t : t * .2f, true);
         n.ring(TRIMS[2], GLOWS[2], false, 8, 50, cz, 24, 36, 3, 3, 4.4f, on ? t * 1.2f : t * .2f); n.runes(8, 68, cz, 25, 9, 7, on ? -t : -t * .2f, on ? .95f : .4f);
     }
+    /** the planets from the inside out: their colours, how far out, how big, and how fast they go round */
+    static final int[] PLANET = {0xFF7A3C, 0x3CD6B4, 0xF0C050, 0x86C8FF, 0xB45CFF};
+    private static final ResourceLocation[] PLANETS = {fx("planet0"), fx("planet1"), fx("planet2"), fx("planet3"), fx("planet4")};
+    private static final float[] FAR = {14, 20.5f, 27, 34, 41}, SIZE = {4.6f, 5.6f, 7, 6, 7.4f}, PACE = {3.1f, 2.2f, 1.6f, 1.15f, .85f};
+    /**
+     * Its middle is three blocks behind its front. Brass arms carry the planets round a star. Ore spirals in and falls into the star, which flares,
+     * and one dust rides out along the arm of every planet that shines.
+     */
+    static void orrery(OrreryBE m, Pen n, float t, boolean on) {
+        n.tier = 2; float cz = -40, cy = 60, c = t % OrreryBE.TIME / OrreryBE.TIME, hit = .46f; boolean scene = m.getBlockPos().equals(BlockPos.ZERO); int lit = scene ? 5 : m.planets(1);
+        float flare = on && c > hit ? (float) Math.exp(-(c - hit) * 14) : 0;
+        n.sigil(8, 16.4f, cz, 40, on ? t * .7f : 0, on ? .95f : .4f); n.sigil(8, 48.6f, cz, 11, on ? -t * 2 : 0, on ? 1 : .5f);
+        // the great hoop it stands in, and a thin ring that leans and turns
+        n.ring(TRIMS[2], GLOWS[2], true, 8, cy, cz, 50, 56, 2.4f, 6.2f, 3.4f, 0); n.ring(CASES[2], null, true, 8, cy, cz, 47.6f, 56, 1.2f, 5.8f, 2, 0);
+        n.at(8, cy, cz, () -> { n.p.mulPose(Axis.YP.rotationDegrees(on ? t * .5f : 30)); n.p.mulPose(Axis.ZP.rotationDegrees(9)); n.ring(TRIMS[2], GLOWS[2], false, 0, 0, 0, 46, 52, 1.1f, 1.1f, 5.7f, on ? -t * .9f : 0); });
+        for (int i = 0; i < 2; i++) { int k = i; n.at(8, cy + (k == 0 ? 50 : -44), cz, () -> n.box(CASES[2], 7, k == 0 ? 5 : 3, 7, false)); }
+        n.crystal(8, cy + 57, cz, 2, on ? t : t * .3f);
+        // the hub, the arms and the planets
+        n.at(8, 50.5f, cz, () -> { n.p.mulPose(Axis.YP.rotationDegrees(on ? t * 2 : 0)); n.box(CASES[2], 6, 6, 6, false); n.at(0, 0, 0, () -> { n.p.mulPose(Axis.YP.rotationDegrees(45)); n.box(TRIMS[2], 5.4f, 5, 5.4f, false); }); });
+        for (int i = 0; i < 5; i++) {
+            int k = i; boolean up = i < lit; float a = angle(i, t, on && up), r = FAR[i], s = SIZE[i] * (up ? 1 + flare * .25f : .85f), low = 48.9f + (4 - i) * .95f;
+            n.at(8, 0, cz, () -> { n.p.mulPose(Axis.YP.rotationDegrees(a));
+                n.at(r / 2, low, 0, () -> n.box(TRIMS[2], r, .8f, 1.1f, false)); if (up && on) n.at(r / 2, low + .5f, 0, () -> n.beam(r, .35f, 0xFF000000 | PLANET[k]));
+                n.at(r, (low + cy) / 2, 0, () -> n.box(TRIMS[2], .9f, cy - low, .9f, false)); n.at(-3.6f, low, 0, () -> n.box(CASES[2], 3, 1.6f, 2.2f, false)); });
+            float x = 8 + r * Mth.cos(a * Mth.DEG_TO_RAD), z = cz - r * Mth.sin(a * Mth.DEG_TO_RAD);
+            n.globe(up ? PLANETS[i] : STEEL, x, cy, z, s, t * (up ? 2.4f : 0) + i * 40, up);
+            if (!up) continue;
+            if (on) n.shine(WHITE, x, cy, z, s * 1.12f, 3, -t, (int) (26 + flare * 120) << 24 | PLANET[i]);
+            if (i == 2) n.at(x, cy, z, () -> { n.p.mulPose(Axis.ZP.rotationDegrees(22)); n.sheet(DISC, false, 0, 0, 0, s * 1.3f, t * 2, .95f); });
+            if (i == 1 || i == 3) { float q = t * (i == 1 ? 7 : -5) * Mth.DEG_TO_RAD; n.globe(STEEL, x + s * .9f * Mth.cos(q), cy + 1.4f * Mth.sin(q), z + s * .9f * Mth.sin(q), 1.5f, t, false); }
+        }
+        // the star
+        float big = (on ? 12.5f + Mth.sin(t * .2f) * .5f : lit > 0 ? 8.5f : 7) + flare * 5;
+        if (lit == 0) { n.globe(STEEL, 8, cy, cz, big, 0, false); return; }   // burnt out
+        n.ball(STAR, 8, cy, cz, big, 4, on ? t * 1.5f : t * .2f, true); n.shine(WHITE, 8, cy, cz, big * 1.3f, 3, -t, (int) (on ? 50 + flare * 130 : 20) << 24 | 0xFFC860);
+        if (!on) return;
+        // ore on its way in
+        var in = new java.util.ArrayList<net.minecraft.world.item.ItemStack>(); if (scene) in.addAll(RAW); else for (int k = 0; k < OrreryBE.ORES && in.size() < 3; k++) if (!m.items.getStackInSlot(k).isEmpty()) in.add(m.items.getStackInSlot(k).copyWithCount(1));
+        for (int i = 0; i < 3 && !in.isEmpty(); i++) {
+            float u = (c - i * .05f) / (hit - .1f); if (u <= 0 || u >= 1) continue;
+            float k = ease(u), a = (i * 120 + k * 400) * Mth.DEG_TO_RAD, q = 47 * (1 - k * k), y = Mth.lerp(ease(u * 1.6f), 20, cy + 9) - 9 * sq(u); item(n, in.get(i % in.size()), 8 + q * Mth.cos(a), y, cz + q * Mth.sin(a), 11 * Math.min(1, u * 6) * (u > .85f ? (1 - u) / .15f : 1), t * 8);
+        }
+        if (flare > .02f) { float f = (c - hit) * OrreryBE.TIME; n.shock(8, cy, cz, 8 + f * 3.6f, t * 3, 0xFFD070, 1 - f / 13); }
+        // and the dust on its way out
+        var made = scene ? new net.minecraft.world.item.ItemStack(com.daworld.starwrought.Reg.STARDUST.get()) : in.isEmpty() ? net.minecraft.world.item.ItemStack.EMPTY : Ores.of(in.get(0)).map(o -> new net.minecraft.world.item.ItemStack(o.dust())).orElse(net.minecraft.world.item.ItemStack.EMPTY);
+        float o = (c - hit) / (1 - hit); if (o <= 0) return;
+        for (int i = 0; i < lit; i++) {
+            float at = Mth.clamp(o * 1.25f - i * .05f, 0, 1); if (at <= 0 || at >= 1) continue;
+            float a = angle(i, t, true) * Mth.DEG_TO_RAD, q = Mth.lerp(ease(at), 4, 46), y = at < .55f ? cy + 6 * Mth.sin(at / .55f * Mth.PI) + 3 : Mth.lerp(ease((at - .55f) / .45f), cy + 3, 20), size = 9 * Math.min(1, at * 6) * (at > .9f ? (1 - at) * 10 : 1);
+            float x = 8 + q * Mth.cos(a), z = cz - q * Mth.sin(a); item(n, made, x, y, z, size, t * 6 + i * 50); n.shine(WHITE, x, y, z, size * .5f, 2, t * 7, 70 << 24 | PLANET[i]);
+        }
+    }
+    private static float angle(int i, float t, boolean on) { return i * 72 + 20 + (on ? t * PACE[i] : 0); }
+    private static final java.util.List<net.minecraft.world.item.ItemStack> RAW = java.util.stream.Stream.of(net.minecraft.world.item.Items.RAW_IRON, net.minecraft.world.item.Items.RAW_COPPER, net.minecraft.world.item.Items.RAW_GOLD).map(net.minecraft.world.item.ItemStack::new).toList();
     // ---- late
     static void collector(CollectorBE m, Pen n, float t, boolean on) {
         n.tier = 3; n.sigil(8, 6.3f, 8, 7, on ? -t * 2 : 0, on ? .95f : .35f);

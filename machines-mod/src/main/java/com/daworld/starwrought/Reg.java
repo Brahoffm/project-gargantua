@@ -88,7 +88,7 @@ public final class Reg {
 
     private static DeferredBlock<MachineBlock> single(String id, java.util.function.BiFunction<BlockPos, BlockState, ? extends MachineBE> f, int tier) { return block(id, () -> new MachineBlock(metal().noOcclusion().lightLevel(Reg::lit), f, Shapes.block(), tier)); }
     private static DeferredBlock<MachineBlock> multi(String id, java.util.function.BiFunction<BlockPos, BlockState, ? extends MachineBE> f, int tier) { return block(id, () -> new MachineBlock(metal().lightLevel(Reg::lit), f, Shapes.block(), tier)); }
-    public static final DeferredBlock<MachineBlock> CELL = single("star_cell", CellBE::new, 2), FUSER = single("alloy_fuser", FuserBE::new, 2), SALVAGE = multi("salvage_beacon", SalvageBE::new, 2), FOUNDRY = multi("star_foundry", FoundryBE::new, 2);
+    public static final DeferredBlock<MachineBlock> CELL = single("star_cell", CellBE::new, 2), FUSER = single("alloy_fuser", FuserBE::new, 2), SALVAGE = multi("salvage_beacon", SalvageBE::new, 2), FOUNDRY = multi("star_foundry", FoundryBE::new, 2), ORRERY = multi("star_orrery", OrreryBE::new, 2);
     public static final DeferredBlock<MachineBlock> COLLECTOR = single("void_collector", CollectorBE::new, 3), PRESS = multi("singularity_press", PressBE::new, 3), LANTERN = single("soul_lantern", LanternBE::new, 3), RIFT = multi("rift_extractor", RiftBE::new, 3), FORGE = multi("star_forge", ForgeBE::new, 3), REACTOR = multi("hollow_reactor", ReactorBE::new, 3);
     // ---- our own compressed blocks: tier 1 is 8 of the block bound with a Stardust, each tier after it 9 of the one before. A new material is one more word here and in tools/machines_art.py
     public static final int TIERS = 4;
@@ -161,6 +161,7 @@ public final class Reg {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FuserBE>> FUSER_BE = be("alloy_fuser", FuserBE::new, FUSER);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SalvageBE>> SALVAGE_BE = be("salvage_beacon", SalvageBE::new, SALVAGE);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FoundryBE>> FOUNDRY_BE = be("star_foundry", FoundryBE::new, FOUNDRY);
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<OrreryBE>> ORRERY_BE = be("star_orrery", OrreryBE::new, ORRERY);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CollectorBE>> COLLECTOR_BE = be("void_collector", CollectorBE::new, COLLECTOR);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PressBE>> PRESS_BE = be("singularity_press", PressBE::new, PRESS);
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<LanternBE>> LANTERN_BE = be("soul_lantern", LanternBE::new, LANTERN);
@@ -210,8 +211,8 @@ public final class Reg {
     static void register(IEventBus bus) {
         BLOCKS.register(bus); ITEMS.register(bus); BES.register(bus); MENUS.register(bus); TYPES.register(bus); SERIALIZERS.register(bus); DATA.register(bus); ARMOR.register(bus); TABS.register(bus);
         bus.addListener((RegisterCapabilitiesEvent e) -> {
-            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, CELL_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, LANTERN_BE, RIFT_BE, FORGE_BE, REACTOR_BE)) machine(e, t.get());
-            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, COLLECTOR_BE, PRESS_BE, RIFT_BE, FORGE_BE)) e.registerBlockEntity(WonderBE.TIMELESS, t.get(), (m, v) -> m::hurry);
+            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, CELL_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, ORRERY_BE, COLLECTOR_BE, PRESS_BE, LANTERN_BE, RIFT_BE, FORGE_BE, REACTOR_BE)) machine(e, t.get());
+            for (var t : java.util.List.of(SIEVE_BE, KILN_BE, DRILL_BE, DOME_BE, FUSER_BE, SALVAGE_BE, FOUNDRY_BE, ORRERY_BE, COLLECTOR_BE, PRESS_BE, RIFT_BE, FORGE_BE)) e.registerBlockEntity(WonderBE.TIMELESS, t.get(), (m, v) -> m::hurry);
             e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.CELL ? w.power : null);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.DRUM ? w.liquid : null);
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, WONDER_BE.get(), (w, side) -> w.kind() == WonderBlock.Kind.CRATE ? w.items : null);

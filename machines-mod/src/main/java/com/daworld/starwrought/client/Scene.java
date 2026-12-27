@@ -30,7 +30,7 @@ public final class Scene {
     public static void draw(GuiGraphics g, MachineBlock b, int x, int y, int w, int h, float yaw, float pitch, int layers, ItemStack... contents) {
         MachineBE m = model(b); Minecraft mc = Minecraft.getInstance();
         for (int k = 0; k < m.ins; k++) { ItemStack s = k < contents.length ? contents[k] : ItemStack.EMPTY; if (!ItemStack.matches(s, m.items.getStackInSlot(k))) m.items.setStackInSlot(k, s.copy()); }
-        int n = m instanceof MultiBE u ? u.span() : 1, deep = m instanceof MultiBE u ? u.layout()[0].length : 1, tall = height(b); float top = tall + (tall == 5 && n == 3 ? 1.6f : n > 1 ? .9f : .45f), wide = n * 1.42f, tilt = (float) Math.toRadians(pitch);
+        int n = m instanceof MultiBE u ? u.span() : 1, deep = m instanceof MultiBE u ? u.layout()[0].length : 1, tall = height(b); float top = m instanceof OrreryBE ? 7.2f : tall + (tall == 5 && n == 3 ? 1.6f : n > 1 ? .9f : .45f), wide = n * (m instanceof OrreryBE ? 1.2f : 1.42f), tilt = (float) Math.toRadians(pitch);
         float s = Math.min(w / wide, h / (float) (top * Math.cos(tilt) + wide * Math.sin(tilt)));
         g.flush();
         PoseStack p = g.pose(); p.pushPose();

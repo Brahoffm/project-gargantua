@@ -68,13 +68,15 @@ public abstract class MultiBE extends MachineBE {
 
     // ---- its relic
     private long worked;
+    /** null for a machine that makes none */
     protected abstract MachineRelic relic();
+    public boolean makesRelic() { return relic() != null; }
     public ItemStack relicItem() { return new ItemStack(Reg.MACHINE_RELICS.get(relic()).get()); }
     public long relicWork() { return Math.max(1, Math.round(relic().work * com.daworld.starwrought.Config.relicTime())); }
-    @Override protected void done(int ticks) { worked += ticks; relicDue(); }
+    @Override protected void done(int ticks) { if (makesRelic()) { worked += ticks; relicDue(); } }
     /** a finished relic waits until there is room for it */
-    private void relicDue() { if (worked < relicWork()) return; ItemStack s = relicItem(); if (fits(s)) { put(s, 0, outs); worked -= relicWork(); level.playSound(null, worldPosition, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1, .7f); setChanged(); } }
-    @Override protected int more(int i) { return i == 0 ? (int) Math.min(1000, worked * 1000 / relicWork()) : 0; }
+    private void relicDue() { if (!makesRelic() || worked < relicWork()) return; ItemStack s = relicItem(); if (fits(s)) { put(s, 0, outs); worked -= relicWork(); level.playSound(null, worldPosition, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1, .7f); setChanged(); } }
+    @Override protected int more(int i) { return i == 0 && makesRelic() ? (int) Math.min(1000, worked * 1000 / relicWork()) : 0; }
     @Override protected void saveAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.saveAdditional(t, r); t.putLong("worked", worked); }
     @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.loadAdditional(t, r); worked = t.getLong("worked"); }
 

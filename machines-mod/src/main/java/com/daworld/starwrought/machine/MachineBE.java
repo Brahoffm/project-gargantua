@@ -38,7 +38,7 @@ import java.util.Optional;
 public abstract class MachineBE extends BlockEntity implements MenuProvider {
     public static final int DATA = 8 + PressBE.MORE;
     /** why a machine is or isn't working; shown in its window */
-    public enum Status { WORKING, SLOW, IDLE, FULL, NO_POWER, NOT_BUILT, MIXED }
+    public enum Status { WORKING, SLOW, IDLE, FULL, NO_POWER, NOT_BUILT, MIXED, NO_STAR }
 
     /** energy that machines can also set and spend themselves; cables can only fill it, or on a generator only empty it */
     public final class Energy extends EnergyStorage {

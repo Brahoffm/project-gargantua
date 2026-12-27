@@ -280,6 +280,23 @@
 			y: 3.5d
 		}
 		{
+			dependencies: ["7498E52DEC3F7C49" "7617FFF022E524C4"]
+			id: "13560F237DE1E351"
+			rewards: [
+				{ count: 32, id: "56621920C4B7F502", item: { count: 1, id: "starwrought:stardust" }, type: "item" }
+				{ id: "70D58F40246F44E8", type: "xp", xp: 250 }
+				{ id: "78C590E2E6DCE984", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "12AB810A106AB6B7", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "399C3409CD73FE9D", item: { count: 1, id: "starwrought:star_orrery" }, type: "item" }
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
 			dependencies: ["7617FFF022E524C4" "3EE6C7A268AB7EA4"]
 			hide_dependency_lines: true
 			id: "36EA22A80502820B"

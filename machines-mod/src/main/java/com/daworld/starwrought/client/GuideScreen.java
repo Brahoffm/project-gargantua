@@ -55,7 +55,8 @@ public final class GuideScreen extends Screen {
                     new Chapter("alloy_fuser", Reg.FUSER, Reg.FUSER.get(), 1, some(Items.GOLD_INGOT, Items.DIAMOND, Reg.ALLOY), "alloy_fuser", "fusing/stellar_alloy"),
                     new Chapter("star_cell", Reg.CELL, Reg.CELL.get(), 1, none(), "star_cell", "star_glass"),
                     new Chapter("salvage_beacon", Reg.SALVAGE, Reg.SALVAGE.get(), 1, none(), "salvage_beacon", "sky_crystal"),
-                    new Chapter("star_foundry", Reg.FOUNDRY, Reg.FOUNDRY.get(), 1, none(), "star_foundry", "stellar_pillar"));
+                    new Chapter("star_foundry", Reg.FOUNDRY, Reg.FOUNDRY.get(), 1, none(), "star_foundry", "stellar_pillar"),
+                    new Chapter("star_orrery", Reg.ORRERY, Reg.ORRERY.get(), 1, none(), "star_orrery"));
             stage(3,
                     new Chapter("beyond", Reg.VOID_ALLOY, null, 1, none(), "fusing/void_alloy", "void_casing"),
                     new Chapter("void_collector", Reg.COLLECTOR, Reg.COLLECTOR.get(), 1, none(), "void_collector", "void_crystal"),

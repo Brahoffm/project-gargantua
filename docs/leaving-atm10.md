@@ -107,6 +107,7 @@ Other mods in the pack also have tin, lead, nickel, silver, osmium, uranium, zin
 
 - [ ] Choose which mod's version of each metal everything turns into (Almost Unified)
 - [x] Ruby, peridot and cinnabar ore: Stellar Ores has them. Chromium in Modern Industrialization has a recipe from ruby
+- [x] Three or five dust from one ore: Mekanism has it for its own metals only, and theirs added nickel, zinc, platinum and iridium. Our Star Orrery (`machines-mod/`) does it for 22 metals of the pack: each that has raw ore and a dust of use (tried in the whole pack, 2026-12-26)
 - [x] Osmium plates, needed for three Mekanism modules: Stellar Ores has them
 - [x] Lumium, signalum and enderium: Stellar Ores has them
 

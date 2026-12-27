@@ -4,6 +4,7 @@
 	quest.10E9A4BF5C5C2EEC.quest_desc: ["Gathers dropped items within 16 blocks, and sorts them into chests."]
 	quest.115E3D451F508697.quest_desc: ["The Rift Extractor makes one after about ten extractions of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
 	quest.120AC59824BEC95A.quest_desc: ["Catches the souls of all that dies within 16 blocks. Put one in your mob farm."]
+	quest.13560F237DE1E351.quest_desc: ["Ore falls into its star, and one dust comes out for every planet that shines. It needs Stardust, which lights three. Add Void Matter as well to light all five."]
 	quest.146267187A71BEB1.quest_desc: ["Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower."]
 	quest.146BED1E944F4997.quest_desc: ["The &bAlloy Fuser&r melts up to three things together. It opens up everything that follows."]
 	quest.146BED1E944F4997.title: "&bMid game"
@@ -53,7 +54,7 @@
 	quest.7001BF3E1E4B8F04.quest_desc: ["Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is."]
 	quest.70B5473915F29F94.quest_desc: ["The Hollow Reactor makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
 	quest.71CB12814DB44974.quest_desc: ["The Star Forge makes one after about 50 minutes of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
-	quest.7498E52DEC3F7C49.quest_desc: ["Turn Copper Casings into Stellar Casings, for the next two big machines."]
+	quest.7498E52DEC3F7C49.quest_desc: ["Turn Copper Casings into Stellar Casings, for the next big machines."]
 	quest.7498E52DEC3F7C49.title: "Stellar blocks"
 	quest.7617FFF022E524C4.quest_desc: ["A tiny star that never goes out. The strongest machines are built around one."]
 	quest.77F0B3358E03D66E.quest_desc: ["Smelts four things at once, and makes some of its own power by day."]

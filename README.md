@@ -270,7 +270,7 @@ Our own storage and transport mod, for the liquids, gases and singularities of I
 Our own machines mod, part tech and part magic. You need it to join; the player pack (v2.11 or later) installs it.
 
 - **Starting out:** the Star Sieve shakes ores and Stardust out of cobblestone, gravel or sand. Then come the Solar Kiln, the Meteor Drill (different finds in the Overworld, the Nether and the End) and the Biodome.
-- **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon.
+- **Mid game:** the Alloy Fuser, Star Cell, Star Foundry and Salvage Beacon. The next version adds the Star Orrery, which spins one ore into three dust with Stardust, or five with Void Matter as well.
 - **Very late game:** the Void Collector, Singularity Press, Soul Lantern, Rift Extractor, Hollow Reactor and Star Forge, singularities up to the Cosmic Black Hole, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 - **Built with IronStar parts:** from the Meteor Drill on, the bigger machines need drill heads, circuits, pistons and cells from IronStar Industries. In return, the controllers of its three giants need Starwrought alloys.
 
@@ -283,6 +283,10 @@ The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 Mid game and later:
 
 ![The later machines](images/starwrought.png)
+
+The Star Orrery, coming in the next version:
+
+![The Star Orrery without Stardust, with Stardust, with Void Matter as well, and at night](images/star_orrery.png)
 
 #### Singularities
 

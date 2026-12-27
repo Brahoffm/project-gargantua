@@ -95,6 +95,6 @@ start_tips 60eb1a048f07
 start_tombstone c40c1cabeac5
 start_welcome 48da587b56ed
 startouched ec807ff8182e
-starwrought 03e0492d1427
+starwrought 8ba776856832
 stellarores 1790b52221e9
 without_end 70d71c98726d

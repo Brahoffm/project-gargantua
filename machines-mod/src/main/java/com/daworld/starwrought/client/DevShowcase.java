@@ -44,6 +44,7 @@ final class DevShowcase {
             if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear();
             if (mc.screen instanceof PauseScreen) mc.setScreen(null);
+            if ("orrery".equals(System.getProperty("starwrought.showcaseMode"))) { orrery(mc, ++time); return; }
             if ("gear".equals(System.getProperty("starwrought.showcaseMode"))) { if ("done".equals(System.getProperty("stararmory.tour"))) DevWonders.tick(mc); return; }          // Star Armory's own tour comes first
             if ("wonders".equals(System.getProperty("starwrought.showcaseMode")) || "places".equals(System.getProperty("starwrought.showcaseMode")) || "rest".equals(System.getProperty("starwrought.showcaseMode")) || "crafts".equals(System.getProperty("starwrought.showcaseMode")) || "book".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
         });
@@ -105,6 +106,38 @@ final class DevShowcase {
     private static void claim(ServerPlayer p) {
         try { Object team = call(questFile(), "getOrCreateTeamData", p); int n = 0; for (Object q : quests()) if ((boolean) call(team, "isCompleted", q)) for (Object r : (java.util.Collection<?>) call(q, "getRewards")) if (!(boolean) call(team, "isRewardClaimed", p.getUUID(), r)) { call(team, "claimReward", p, r, false); n++; } Starwrought.LOG.info("QUESTS claimed {} rewards", n); }
         catch (Exception e) { Starwrought.LOG.error("QUESTS claim {}", e.toString(), e); }
+    }
+
+    /** -PdwShowcase=orrery: the Star Orrery by itself, from all sides, its window, guide and recipe pages */
+    static void orrery(Minecraft mc, int t) {
+        BlockPos at = new BlockPos(0, 0, 9);
+        switch (t) {
+            case 5 -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.options.fov().set(60); mc.resizeDisplay(); }
+            case 30 -> { mc.options.hideGui = true; server(p -> {
+                o = p.blockPosition(); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer());
+                for (BlockPos q : BlockPos.betweenClosed(o.offset(-24, -1, -14), o.offset(24, -1, 30))) l.setBlock(q, Blocks.DEEPSLATE_TILES.defaultBlockState(), 2);
+                MultiBE m = (MultiBE) place(p, o.offset(at), Reg.ORRERY.get()); m.build(p); m.energy.set(m.energy.getMaxEnergyStored()); if (!m.look()) Starwrought.LOG.warn("showcase: not whole {}", m.missing());
+            }); view(-6.6, 3.6, 2.4, -34, 10); }
+            case 90 -> { shot("80_orrery_off"); server(p -> { MachineBE m = at(p, at); put(m, Items.RAW_IRON, Items.RAW_GOLD, Items.RAW_COPPER); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 64)); }); }
+            case 160, 170, 180, 190, 200, 210, 220, 230, 240, 250 -> shot("81_orrery_3_" + t);
+            case 285 -> { server(p -> at(p, at).items.setStackInSlot(OrreryBE.VOID, new ItemStack(Reg.MATTER_ITEM.get(), 16))); }
+            case 310, 320, 330, 340, 350, 360, 370, 380, 390, 400 -> shot("83_orrery_5_" + t);
+            case 402 -> view(.5, .2, .4, 0, -8);
+            case 440 -> { shot("84_orrery_front"); view(.5, 13, 3, 0, 48); }
+            case 480 -> { shot("85_orrery_above"); view(4.6, 3.2, 8.4, 47, 2); }
+            case 520 -> { shot("86_orrery_close"); server(p -> { p.serverLevel().setDayTime(18000); put(at(p, at), Items.RAW_IRON, Items.RAW_GOLD, Items.RAW_COPPER); }); view(-6.6, 3.6, 2.4, -34, 10); }
+            case 560, 568, 576, 584, 592, 600, 608, 616, 624, 632, 640, 648, 656 -> shot("87_orrery_night_" + t);
+            case 660 -> { mc.options.hideGui = false; server(p -> { p.serverLevel().setDayTime(5000); p.getInventory().clearContent(); p.getInventory().add(new ItemStack(Reg.ORRERY.get())); p.getInventory().add(new ItemStack(Reg.FOUNDRY.get())); p.getInventory().add(new ItemStack(Items.RAW_IRON, 32)); p.getInventory().add(new ItemStack(Reg.STARDUST.get(), 20)); }); view(.5, .5, 5, 0, 10); }
+            case 680 -> open(o.offset(at));
+            case 710 -> { shot("88_orrery_window"); server(p -> { MachineBE m = at(p, at); m.items.setStackInSlot(OrreryBE.VOID, ItemStack.EMPTY); }); }
+            case 750 -> { shot("89_orrery_window_3"); server(p -> at(p, at).items.setStackInSlot(OrreryBE.STAR, ItemStack.EMPTY)); }
+            case 770 -> { shot("90_orrery_sides"); MachineScreen.showSides(false); mc.player.closeContainer(); GuideScreen.open("star_orrery", 0); }
+            case 790 -> { shot("91_guide_orrery"); GuideScreen.open("star_orrery", 1); }
+            case 810 -> { shot("92_guide_orrery_parts"); GuideScreen.open("star_orrery", 2); }
+            case 830 -> { shot("93_guide_orrery_craft"); jei(Reg.ORRERY, false); }
+            case 860 -> { shot("94_jei_orrery"); mc.stop(); }
+            default -> { }
+        }
     }
 
     /** -PdwShowcase=late: the mid and late machines, their windows, the guide and the recipe pages */

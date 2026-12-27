@@ -29,9 +29,11 @@ STARWROUGHT = {
  'circuit': (2, 6.5, ['fuser'], [('rune_circuit', 4)], 100, [('minecraft:redstone_block', 2)], None, 'Redstone, quartz and Star Alloy, fused.'),
  'core': (2, 3.5, ['fuser'], ['star_core'], 100, [('minecraft:blaze_powder', 8)], None, 'A tiny star that never goes out. The strongest machines are built around one.'),
  'cell': (4, 6.5, ['stellar', 'circuit'], ['star_cell'], 100, [('star_glass', 4)], None, 'Stores 5 million FE. Put cells side by side and they act as one.'),
- 'scasing': (4, 5, ['stellar', 'circuit'], [('stellar_casing', 8)], 100, [('stellar_frame', 2)], 'Stellar blocks', 'Turn Copper Casings into Stellar Casings, for the next two big machines.'),
+ 'scasing': (4, 5, ['stellar', 'circuit'], [('stellar_casing', 8)], 100, [('stellar_frame', 2)], 'Stellar blocks', 'Turn Copper Casings into Stellar Casings, for the next big machines.'),
  'salvage': (6, 5, ['scasing'], ['salvage_beacon'], 250, [('minecraft:ender_pearl', 8)], None, 'Gathers dropped items within 16 blocks, and sorts them into chests.', 'big'),
  'foundry': (6, 3.5, ['scasing', 'core'], ['star_foundry'], 250, [('speed_rune', 2)], None, 'Smelts and fuses in bulk.', 'big'),
+
+ 'orrery': (6, 2, ['scasing', 'core'], ['star_orrery'], 250, [('stardust', 32)], None, 'Ore falls into its star, and one dust comes out for every planet that shines. It needs Stardust, which lights three. Add Void Matter as well to light all five.', 'big'),
 
  'collector': (0, 10, ['core', 'circuit'], ['void_collector'], 250, [('void_matter', 4), ('void_crystal', 1)], '&dVery late game', 'The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes.', 'gear'),
  'valloy': (2, 10, ['collector'], [('void_alloy', 4)], 250, [('void_matter', 8)], None, 'Void Matter, Stellar Alloy and netherite, fused.'),

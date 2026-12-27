@@ -38,6 +38,15 @@ def swirl(q, a):                                                             # t
 def disc(q, a):                                                              # what falls into the black hole: white hot inside, purple outside
     if q > 1 or q < .3: return (0, 0, 0, 0)
     k = (q - .3) / .7; w = .72 + .28 * math.sin(a * 2 + q * 24 + math.sin(a * 5) * .6); h = (255, 244, 205), (255, 160, 60), (178, 84, 255); c = [h[0][i] + (h[1][i] - h[0][i]) * k * 2.5 if k < .4 else h[1][i] + (h[2][i] - h[1][i]) * (k - .4) / .6 for i in range(3)]; return (*[v * (.7 + .3 * w) for v in c], 255 * w * min(1, (1 - k) * 2.2))
+# the Star Orrery's planets, from the inside out: embers, sea and land, gold bands, ice, and the void
+def planet(i, f):
+    r_ = np.random.default_rng(40 + i); n_ = r_.random((8, 8)); a = np.zeros((16, 16, 5)); a[..., 3:] = 255, 1
+    def noise(x, y): x, y = x / 2, y / 2; x0, y0 = int(x), int(y); u, v = x - x0, y - y0; g = lambda p, q: n_[q % 8, p % 8]; return (g(x0, y0) * (1 - u) + g(x0 + 1, y0) * u) * (1 - v) + (g(x0, y0 + 1) * (1 - u) + g(x0 + 1, y0 + 1) * u) * v
+    for y in range(16):
+        for x in range(16): a[y, x, :3] = np.array(f(noise(x, y), x, y), float) * (1.08 - .02 * y) + r_.integers(-7, 8)
+    a[..., :3] = np.clip(a[..., :3], 0, 255); block_tex(f'planet{i}', a); save(A + f'textures/fx/planet{i}.png', a[..., :4])
+planet(0, lambda k, x, y: (255, 214, 96) if .44 < k < .56 else (226, 84, 40) if k > .5 else (122, 34, 30)); planet(1, lambda k, x, y: (104, 206, 96) if k > .6 else (236, 226, 160) if k > .54 else (36, 164, 186) if k > .3 else (24, 112, 170))
+planet(2, lambda k, x, y: ((250, 214, 120), (222, 162, 66), (246, 232, 176), (190, 122, 52))[int(y / 2 + k * 1.6) % 4]); planet(3, lambda k, x, y: (250, 254, 255) if k > .58 else (164, 214, 255) if k > .36 else (92, 146, 232)); planet(4, lambda k, x, y: (240, 196, 255) if .47 < k < .53 else (150, 70, 232) if k > .5 else (62, 24, 118))
 picture('portal', 64, swirl); picture('soul', 16, lambda q, a: (*((255, 226, 226) if q < .35 else (255, 112, 124) if q < .75 else (190, 40, 66)), 255)); picture('disc', 96, disc)
 a = np.zeros((64, 64, 4)); a[...] = (24, 17, 40, 255); a[::7] = a[:, ::7] = (124, 84, 214, 255); a[:1] = a[-1:] = (236, 192, 82, 255); a[:, :1] = a[:, -1:] = (236, 192, 82, 255); save(A + 'textures/fx/grid.png', a)
 # for the press: plain white, something hot and cracked, and a ring of light; both are white and get their colour in the game
@@ -242,7 +251,7 @@ for p, t in (('stellar', 2), ('void', 3)):
     for n, *x in ((f'{p}_frame', 'frame'), (f'{p}_casing', 'case', 'plate'), (f'{p}_lamp', 'lamp', 'plate'), (f'{p}_vent', 'vent', 'case')): cube(n, *[tn(i, t) for i in x]); state(n)
     Model(tn('coil', t)).box(4, 0, 4, 8, 16, 8, tn('coil', t), tn('trim', t)).done(f'{p}_pillar'); state(f'{p}_pillar')
 cube('star_glass', 'glass2', rt='minecraft:translucent'); state('star_glass')
-for n, t in (('salvage_beacon', 2), ('star_foundry', 2), ('rift_extractor', 3), ('star_forge', 3), ('hollow_reactor', 3), ('singularity_press', 3)): cube(n, tn('case', t), tn('plate', t), tn('ctrl', t)); state(n, True)
+for n, t in (('salvage_beacon', 2), ('star_foundry', 2), ('star_orrery', 2), ('rift_extractor', 3), ('star_forge', 3), ('hollow_reactor', 3), ('singularity_press', 3)): cube(n, tn('case', t), tn('plate', t), tn('ctrl', t)); state(n, True)
 cube('dome_glass', 'glass', rt='minecraft:translucent'); state('dome_glass')
 for n in ('meteor_drill', 'biodome'): cube(n, 'case', 'plate', 'ctrl'); state(n, True)
 Model('coil').box(4, 0, 4, 8, 16, 8, 'coil', 'trim').done('copper_pillar'); state('copper_pillar')
@@ -291,6 +300,7 @@ G2 = ' ..... '
 def cage(c, mid): e = c + '     ' + c; return [e, G2, G2, mid, G2, G2, e]
 SALVAGE = [['FNF', 'LCL', 'FLF'], ['X  ', ' P ', '  X'], ['   ', ' P ', '   '], ['   ', ' P ', '   '], ['   ', ' L ', '   ']]
 FOUNDRY = [['FCNCF', 'CVCVC', 'CCVCC', 'CVCVC', 'FCCCF'], ['FCGCF', 'C...C', 'G...G', 'C...C', 'FCGCF'], ['F   F', ' ... ', ' ... ', ' ... ', 'F   F'], ['V   V', '     ', '     ', '     ', 'V   V'], ['     ', '     ', '     ', '     ', 'V    ']]
+ORRERY = [['  FNF  ', ' CVCVC ', 'FVCLCVF', 'CCLFLCC', 'FVCLCVF', ' CVCVC ', '  FCF  '], *[['       ', f' {c}   {c} ', '       ', '   P   ', '       ', f' {c}   {c} ', '       '] for c in 'PX'], ['       '] * 7]
 RIFT = [['CLNLC', 'FCCCF', 'FCCCF'], ['X   X', 'P...P', '     '], ['     ', 'P...P', '     '], ['     ', 'L...L', '     '], ['     '] * 3, ['     '] * 3]
 FORGE = [['FCNCF', 'CLCLC', 'LCLCL', 'CLCLC', 'FCLCF'], ['P   P', ' KKK ', ' KKK ', ' KKK ', 'P   P'], ['P   P', '     ', '     ', '     ', 'P   P'], ['X   X', '     ', '     ', '     ', 'X   X'], ['     '] * 5]
 REACTOR = [['FCCNCCF', 'CKKKKKC', 'LKVKVKL', 'CKKKKKC', 'LKVKVKL', 'CKKKKKC', 'FCLCLCF'], cage('K', ' ..P.. '), cage('K', G2), cage('W', G2), cage('K', G2), cage('K', G2), ['FCLCLCF', 'C     C', 'L     L', 'C     C', 'L     L', 'C     C', 'FCLCLCF']]
@@ -300,6 +310,9 @@ PRESS = [['FCLNLCF', 'CKKKKKC', 'LKVWVKL', 'CKWKWKC', 'LKVWVKL', 'CKKKKKC', 'FCL
 ring = [(16 / 8 * math.cos(a) - .22, 3.3 + 2 * math.sin(a) - .22, 1.1, .44, .44, .8, 'trim3' if i % 4 == 0 else 'case3') for i in range(16) for a in [i / 16 * math.tau]]
 mini('salvage_beacon', SALVAGE, 16 / 5, .92, 'minecraft:cutout', 2, [(-.55, 2.1, .95, 1.1, .3, 1.1, 'trim2')] + [(1.35 * math.cos(a) - .15, 2.9, 1.5 + 1.35 * math.sin(a) - .15, .3, .22, .3, 'glow2' if i % 4 == 0 else 'trim2') for i in range(16) for a in [i / 16 * math.tau]] + [(-.2, 5.1, 1.3, .4, .5, .4, 'glow2')])
 mini('star_foundry', FOUNDRY, 16 / 5, .68, 'minecraft:translucent', 2, [(-1.5, 1, 1, 3, .95, 3, 'molten'), (-.6, 2.4, 1.9, 1.2, 1.2, 1.2, 'star_')])
+hoop = [(3.05 * math.cos(a) - .2, 3.75 + 3.05 * math.sin(a) - .2, 3.35, .4, .4, .3, 'glow2' if i % 5 == 0 else 'trim2') for i in range(40) for a in [i / 40 * math.tau] if 3.75 + 3.05 * math.sin(a) > 1]
+def world(i, r, s, deg): x, z = r * math.cos(math.radians(deg)), 3.5 + r * math.sin(math.radians(deg)); return [(x - s / 2, 3.75 - s / 2, z - s / 2, s, s, s, f'planet{i}'), (x - .04, 3.05, z - .04, .08, .7, .08, 'trim2')]
+mini('star_orrery', ORRERY, 16 / 7, .62, 'minecraft:cutout', 2, hoop + [(-.45, 3.3, 3.05, .9, .9, .9, 'star_'), *world(0, .95, .32, 200), *world(1, 1.35, .4, 60), *world(2, 1.75, .5, 320), *world(3, 2.15, .44, 130), *world(4, 2.5, .52, 20)])
 mini('rift_extractor', RIFT, 16 / 6, .82, 'minecraft:cutout', 3, ring + [(-1.4, 1.9, 1.45, 2.8, 2.8, .1, 'portal_'), (-1.75, 2.5, 1.46, 3.5, 1.6, .08, 'portal_'), (-.8, 1.55, 1.46, 1.6, 3.5, .08, 'portal_')])
 mini('star_forge', FORGE, 16 / 5, .68, 'minecraft:cutout', 3, [(-1.5, 2, 1, 3, .16, 3, 'grid_'), (-.45, 3, 2.05, .9, .9, .9, 'star_')])
 mini('hollow_reactor', REACTOR, 16 / 7, .66, 'minecraft:cutout', 3, [(-1, 2.5, 2.5, 2, 2, 2, 'void_'), (-1.9, 3.42, 1.6, 3.8, .16, 3.8, 'glow3')])
@@ -334,7 +347,7 @@ for mat in UNDER:
 for k, v in dict(stardust='Stardust', star_alloy='Star Alloy Ingot', speed_rune='Speed Rune', thrift_rune='Thrift Rune', fortune_rune='Fortune Rune', machine_guide='Starwrought Guide').items(): L[f'item.{ID}.{k}'] = v
 for p, w in (('stellar', 'Stellar'), ('void', 'Void')):
     for k, v in dict(frame='Rune Frame', casing='Casing', lamp='Lamp Casing', vent='Vent', pillar='Coil Pillar', hatch='Rune Hatch').items(): L[f'block.{ID}.{p}_{k}'] = f'{w} {v}'
-for k, v in dict(star_glass='Star Glass', sky_crystal='Sky Crystal', void_crystal='Void Crystal', star_cell='Star Cell', alloy_fuser='Alloy Fuser', salvage_beacon='Salvage Beacon', star_foundry='Star Foundry',
+for k, v in dict(star_glass='Star Glass', sky_crystal='Sky Crystal', void_crystal='Void Crystal', star_cell='Star Cell', alloy_fuser='Alloy Fuser', salvage_beacon='Salvage Beacon', star_foundry='Star Foundry', star_orrery='Star Orrery',
                  void_collector='Void Collector', singularity_press='Singularity Press', soul_lantern='Soul Lantern', rift_extractor='Rift Extractor', star_forge='Star Forge', hollow_reactor='Hollow Reactor').items(): L[f'block.{ID}.{k}'] = v
 for k, v in dict(stellar_alloy='Stellar Alloy Ingot', rune_circuit='Rune Circuit', star_core='Star Core', void_matter='Void Matter', void_alloy='Void Alloy Ingot', unmade_heart='Heart of the Unmade', devourer_fang='Fang of the Devourer', echo_mirror='Broken Mirror of the Echo', rift_essence='Rift Essence',
                  cosmic_singularity='Cosmic Singularity', starfall_blade='Starfall Blade', worldbreaker='Worldbreaker', cosmic_helmet='Cosmic Helmet', cosmic_chestplate='Cosmic Chestplate', cosmic_leggings='Cosmic Leggings', cosmic_boots='Cosmic Boots').items(): L[f'item.{ID}.{k}'] = v
@@ -369,13 +382,14 @@ L.update({f'item.{ID}.starfall_blade.tip1': 'Right-click: stars fall on every mo
     f'{ID}.cosmic_set': 'All four: healing, no hunger, and no fire, poison or wither', f'{ID}.stored': 'Holds %s FE', f'{ID}.holds': 'Holds %s for %s', f'{ID}.relic': 'You take the %s from what is left of it.',
     f'{ID}.cells': 'Joined cells: %s', f'{ID}.makes': '%s FE a tick', f'{ID}.clear': 'Shift-click: throw away what is inside', f'{ID}.status.cell_working': 'Holding power', f'{ID}.status.cell_idle': 'Empty', f'{ID}.status.reactor_full': 'Full of power', f'{ID}.status.reactor_idle': 'Waiting for matter', f'{ID}.status.forge_idle': 'Waiting for a pattern',
     f'block.{ID}.star_cell.input': 'Charges a tool or battery put in here', f'block.{ID}.alloy_fuser.input': 'What to melt together. One slot for each kind.', f'block.{ID}.salvage_beacon.input': 'Filter: only items like the ones here are collected. Empty collects everything.',
+    f'block.{ID}.star_orrery.input': 'Ore, raw ore three at a time, or blocks of raw ore', f'block.{ID}.star_orrery.star': 'Stardust lights the star and three planets. Nothing works without it. One lasts for 16 ores.', f'block.{ID}.star_orrery.void': 'Void Matter lights the last two planets, together with Stardust. One lasts for 64 ores.', f'{ID}.status.no_star': 'Needs Stardust', f'{ID}.dusts': '1 ore = %s dust', f'{ID}.jei.lasts': 'One lasts for %s ores', f'tag.item.{ID}.never_spun': 'Not for the Star Orrery',
     f'block.{ID}.star_foundry.input': 'Anything a furnace or an Alloy Fuser takes', f'block.{ID}.singularity_press.input': 'Anything that stacks. Point at an item to see what it counts for.', f'block.{ID}.rift_extractor.input': 'Relics of the Rift bosses, or a Nether Star',
     f'block.{ID}.star_forge.input': 'The pattern. Pipes only add to places that already hold something.', f'block.{ID}.hollow_reactor.input': 'Matter to burn. It gets stronger the longer it runs without a break.',
     **{f'{ID}.port.{p}.cell': t for p, t in (('any', 'Power in and out'), ('input', 'Power in'), ('output', 'Pushes power out'), ('power', 'Power in'), ('off', 'Nothing passes'))},
     **{f'{ID}.port.{p}.reactor': t for p, t in (('any', 'Takes matter. Cables can take power out.'), ('input', 'Takes matter'), ('output', 'Pushes power and relics out'), ('power', 'Pushes power out'), ('off', 'Nothing passes'))},
     f'{ID}.jei.collecting': 'Void Collector', f'{ID}.jei.extracting': 'Rift Extractor', f'{ID}.jei.fusing': 'Fusing', f'{ID}.jei.pressing': 'Singularity Press', f'{ID}.jei.fueling': 'Hollow Reactor', f'{ID}.jei.forging': 'Star Forge',
     f'{ID}.jei.needs': 'Needs %s', f'{ID}.jei.worth': 'Counts for %s', f'{ID}.jei.power': '%s FE a tick', f'{ID}.jei.total': '%s FE in all', f'{ID}.guide.more': 'Scroll for more'})
-L.update({f'item.{ID}.speed_rune.tip': 'Machines take 35% less time but use 60% more power', f'item.{ID}.thrift_rune.tip': 'Machines use 30% less power', f'item.{ID}.fortune_rune.tip': '25% chance to double each result. Not for the Solar Kiln.',
+L.update({f'item.{ID}.speed_rune.tip': 'Machines take 35% less time but use 60% more power', f'item.{ID}.thrift_rune.tip': 'Machines use 30% less power', f'item.{ID}.fortune_rune.tip': '25% chance to double each result. Not for machines that smelt, melt or spin ore.',
     f'block.{ID}.star_sieve.input': 'Cobblestone, gravel, sand and the like', f'block.{ID}.solar_kiln.input': 'Anything a furnace smelts. Each slot has its own result slot.', f'block.{ID}.meteor_drill.input': 'Focus: an ore here comes up 4 times as often. It is not used up.',
     f'block.{ID}.biodome.input': 'Seeds or saplings. They stay planted.', f'{ID}.runes': 'Rune slot: Speed, Thrift or Fortune', f'{ID}.runes_kiln': 'Rune slot: Speed or Thrift',
     f'{ID}.energy': 'Power: %s / %s FE', f'{ID}.cost': 'Uses %s FE a tick while working', f'{ID}.sun': 'Makes %s FE a tick by day, under open sky', f'{ID}.built': '%s is complete!', f'{ID}.missing': 'Still needed: %s', f'{ID}.blocked': '%s blocks are in the way (glowing cubes show places that must stay empty)',
@@ -398,12 +412,13 @@ G = {'start': ('Getting started', ['Every machine here runs on Stardust.\n\n1. C
 G['multiblocks'][1][1] = G['multiblocks'][1][1].replace('Any casing can be a Copper Casing, Lamp Casing, Vent or Rune Hatch. Mix them as you like.', 'Any casing can be a Casing, Lamp Casing, Vent or Rune Hatch. Mix them as you like, as long as they are of the same set: copper early, stellar in the middle, void late.')
 G['compressed'][1][0] += '\n\nThe Singularity Press takes them, too.'
 G.update({
- 'stellar': ('The next step', ['With Star Alloy and a few machines running, you are ready for this. The Alloy Fuser opens up everything that follows.\n\n1. Craft an Alloy Fuser from Star Alloy.\n\n2. Fuse Stellar Alloy, Rune Circuits and Star Cores.\n\n3. Turn Copper Casings into Stellar Casings, and build the Salvage Beacon and the Star Foundry.']),
+ 'stellar': ('The next step', ['With Star Alloy and a few machines running, you are ready for this. The Alloy Fuser opens up everything that follows.\n\n1. Craft an Alloy Fuser from Star Alloy.\n\n2. Fuse Stellar Alloy, Rune Circuits and Star Cores.\n\n3. Turn Copper Casings into Stellar Casings, and build the Salvage Beacon, the Star Foundry and the Star Orrery.']),
  'beyond': ('Into the void', ['The last stretch, and the longest.\n\n1. A Void Collector gathers Void Matter. Fuse it into Void Alloy, for the last set of blocks.\n\n2. Press singularities of all five kinds, and beat the bosses of the Hollow Rift for their relics.\n\n3. Build the Star Forge, and make a Black Hole.\n\n4. Forge the cosmic gear.\n\n5. And last of all, the Cosmic Black Hole.']),
  'alloy_fuser': ('Alloy Fuser', ['Melts up to three things together. Each kind gets one slot, so a pipe full of one metal cannot block the others. It also makes bronze, brass, steel and other alloys. Takes Speed and Thrift Runes.']),
  'star_cell': ('Star Cell', ['Stores 5 million FE. Cells that touch act as one, up to 64. A side on Output pushes power out. Put a tool or battery in its slot to charge it. A cell keeps its power when you pick it up.']),
  'salvage_beacon': ('Salvage Beacon', ['Gathers dropped items within 16 blocks. Put items in the left slots to collect only those. With chests on several Output hatches it sorts: a kind goes to the chest that already has some.']),
  'star_foundry': ('Star Foundry', ['Does the work of a furnace and an Alloy Fuser in bulk. Every 5 seconds it makes up to 8 alloys and smelts up to 16 items from each of its nine slots. An item may fill three slots at most.']),
+ 'star_orrery': ('Star Orrery', ['Spins ore into dust, one for each planet that shines. It needs Stardust, which lights three. Add Void Matter as well to light all five.\n\nRaw ore goes in by threes and gives twice as much. Takes any metal, and Speed and Thrift Runes.']),
  'void_collector': ('Void Collector', ['Pulls Void Matter out of nothing: one every 30 seconds, and twice as fast in the End. All it needs is power. Speed and Fortune Runes help a lot here.']),
  'singularity_press': ('Singularity Press', ['Presses 128,000 points of anything into one singularity. The kind with 51% of the points decides which. Without one, nothing is lost: feed it more. Hatches take items, liquids and power. It presses 100 points a tick; Speed Runes help.']),
  'soul_lantern': ('Soul Lantern', ['Catches the souls of all that dies within 16 blocks, whoever kills it. Mobs from spawners have fewer. It needs no power, and pushes souls into a chest or a press\'s hatch beside it.']),
@@ -451,6 +466,7 @@ for p, was, al, mid in (('stellar', 'copper', A2, 'rune_circuit'), ('void', 'ste
 shaped('stellar_pillar', ['P', 'A', 'P'], dict(P='copper_pillar', A=A2), 2); shaped('void_pillar', ['P', 'A', 'P'], dict(P='stellar_pillar', A=V3), 2)
 shaped('star_cell', ['ARA', 'GEG', 'ARA'], dict(A=A2, R='rune_circuit', G='star_glass', E='#c:storage_blocks/redstone'))
 shaped('salvage_beacon', ['AXA', 'HCH', 'ARA'], dict(A=A2, X='sky_crystal', H='hopper', C='stellar_casing', R='rune_circuit')); shaped('star_foundry', ['AKA', 'BCB', 'ARA'], dict(A=A2, K='star_core', B='blast_furnace', C='stellar_casing', R='rune_circuit'))
+shaped('star_orrery', ['AXA', 'GKG', 'CRC'], dict(A=A2, X='sky_crystal', G='clock', K='star_core', C='stellar_casing', R='rune_circuit'))
 shaped('void_collector', ['AXA', 'OKO', 'ERE'], dict(A=A2, X='sky_crystal', O='crying_obsidian', K='star_core', E='ender_eye', R='rune_circuit')); shaped('singularity_press', ['PXP', 'ACA', 'AKA'], dict(P='piston', X='void_crystal', A=V3, C='void_casing', K='star_core'))
 shaped('rift_extractor', ['AXA', 'ECE', 'AKA'], dict(A=V3, X='void_crystal', E='ender_eye', C='void_casing', K='star_core')); shaped('star_forge', ['AXA', 'TCT', 'AKA'], dict(A=V3, X='void_crystal', T='crafting_table', C='void_casing', K='star_core'))
 shaped('soul_lantern', ['AXA', 'GSG', 'ARA'], dict(A=V3, X='void_crystal', G='star_glass', S='minecraft:soul_lantern', R='rune_circuit'))
@@ -458,7 +474,7 @@ shaped('hollow_reactor', ['IEG', 'KCK', 'RED'], dict(I='matter_singularity', G='
 # with IronStar Industries in the pack the bigger machines are built from its parts; the file with _alone is what they take without it. The old guide can only be made without it: its Event Horizon Guide has it all
 def only(n, on, o): return {'neoforge:conditions': [{'type': 'neoforge:mod_loaded', 'modid': 'ironstar'} if on else {'type': 'neoforge:not', 'value': {'type': 'neoforge:mod_loaded', 'modid': 'ironstar'}}], **o}
 def linked(n, **key): p = D + f'recipe/{n}.json'; o = json.load(open(p, encoding='utf-8')); js(D + f'recipe/{n}_alone.json', only(n, False, o)); js(p, only(n, True, {**o, 'key': {**o['key'], **{k: ing(v) for k, v in key.items()}}}))
-linked('meteor_drill', P='ironstar:ferrotite_drill_head'); linked('stellar_casing', O='#c:plates/rigsteel'); linked('star_cell', E='ironstar:crystal_cell'); linked('salvage_beacon', H='ironstar:filter'); linked('star_foundry', B='ironstar:heating_coil')
+linked('meteor_drill', P='ironstar:ferrotite_drill_head'); linked('stellar_casing', O='#c:plates/rigsteel'); linked('star_cell', E='ironstar:crystal_cell'); linked('salvage_beacon', H='ironstar:filter'); linked('star_foundry', B='ironstar:heating_coil'); linked('star_orrery', G='ironstar:rigsteel_gear')
 linked('void_collector', R='ironstar:pressure_circuit'); linked('singularity_press', P='ironstar:hydraulic_piston'); linked('star_forge', T='ironstar:parts_bench')
 p = D + 'recipe/machine_guide.json'; js(p, only('machine_guide', False, json.load(open(p, encoding='utf-8'))))
 
@@ -494,7 +510,7 @@ for n, l in ((1, 'slime magma_cube silverfish endermite vex bat cod salmon tropi
     for i in l.split(): SOULS[f'minecraft:{i}'] = n
 js(D + 'data_maps/item/worth.json', {'values': WORTH}); js(D + 'data_maps/fluid/worth.json', {'values': FLUIDS}); js(D + 'data_maps/entity_type/souls.json', {'values': SOULS})
 js(D + 'tags/item/never_pressed.json', {'values': [f'{ID}:{i}' for i in ('black_hole_singularity', 'black_hole_singularity_1', 'cosmic_black_hole', 'cosmic_singularity', 'unmade_heart', 'devourer_fang', 'echo_mirror', 'rift_essence', 'machine_guide', *RELICS, *WONDERS)]})
-js(D + 'tags/item/black_holes.json', {'values': [f'{ID}:black_hole_singularity', f'{ID}:cosmic_singularity']})
+js(D + 'tags/item/never_spun.json', {'values': [{'id': 'silentgear:starmetal_dust', 'required': False}]}); js(D + 'tags/item/black_holes.json', {'values': [f'{ID}:black_hole_singularity', f'{ID}:cosmic_singularity']})
 
 # fuel for the Hollow Reactor: ticks each one burns, and FE a tick at full strength
 for n, i, t, p in (('void_matter', 'void_matter', 400, 100_000), ('stardust_block', 'stardust_block', 100, 20_000), ('cobblestone_2', 'compressed_cobblestone_2', 100, 15_000), ('cobblestone_3', 'compressed_cobblestone_3', 300, 50_000), ('cobblestone_4', 'compressed_cobblestone_4', 900, 160_000),

@@ -25,6 +25,10 @@ public class MachineMenu extends AbstractContainerMenu {
         machine = m; data = m.getLevel().isClientSide ? new SimpleContainerData(MachineBE.DATA) : m.data;
         boolean big = m instanceof ForgeBE; w = big ? 358 : 226; h = big ? 196 : m instanceof PressBE ? 254 : 198; invX = big ? 186 : 33; invY = big ? 112 : m instanceof PressBE ? 170 : 114;
         if (big) { for (int k = 0; k < 81; k++) addSlot(new SlotItemHandler(m.items, k, 11 + k % 9 * 18, 27 + k / 9 * 18)); addSlot(new SlotItemHandler(m.items, 81, 291, MID_Y - 7)); addSlot(new SlotItemHandler(m.items, 82, 291, MID_Y + 13)); }
+        else if (m instanceof OrreryBE) {                                             // ore above, and below it what lights the planets
+            for (int k = 0; k < OrreryBE.ORES; k++) addSlot(new SlotItemHandler(m.items, k, 22 + k % 3 * 18, 26 + k / 3 * 18));
+            addSlot(new SlotItemHandler(m.items, OrreryBE.STAR, 30, 70)); addSlot(new SlotItemHandler(m.items, OrreryBE.VOID, 50, 70)); grid(m.ins, m.outs, 4, 157);
+        }
         else { grid(0, m.ins, m.ins > 4 ? 3 : m.ins > 1 && m.ins != 3 ? 2 : 1, 48); grid(m.ins, m.outs, m.outs > 9 ? 4 : m.outs > 4 ? 3 : m.outs > 2 ? 2 : 1, 157); }
         for (int k = 0; k < m.runeSlots(); k++) addSlot(new SlotItemHandler(m.items, m.ins + m.outs + k, big ? 331 : 202, 28 + k * 19));
         for (int r = 0; r < 3; r++) for (int c = 0; c < 9; c++) addSlot(new Slot(inv, 9 + r * 9 + c, invX + c * 18, invY + r * 18));

@@ -101,6 +101,7 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
             if (rune && !s.hasItem()) { RenderSystem.enableBlend(); g.setColor(1, 1, 1, .3f); g.blit(MachineRenderer.RUNE[i - own + menu.machine.runeSlots()], x + s.x + 3, y + s.y + 3, 10, 10, 0, 0, 16, 16, 16, 16); g.setColor(1, 1, 1, 1); }
         }
         if (press) mix(g, x, y);
+        if (menu.machine instanceof OrreryBE) lights(g, x, y);
         // power
         if (menu.machine.energy.getMaxEnergyStored() > 0) frame(g, x + bx, y + BY, BW, BH, 0xFF0A0C1C, edge);
         int full = (int) ((long) (BH - 2) * menu.energy() / menu.most());
@@ -112,6 +113,19 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
         circle(g, menu.machine.tier(), x + cx, y + CY, r, turn, .28f);
         int h = Math.round(2 * r * menu.progress());
         if (h > 0) { g.enableScissor(x + cx - r, y + CY + r - h, x + cx + r, y + CY + r); circle(g, menu.machine.tier(), x + cx, y + CY, r, turn, 1); g.disableScissor(); }
+        if (menu.machine instanceof OrreryBE) planets(g, x + cx, y + CY, on ? turn : 20);
+    }
+    // ---- the orrery: its planets, and what lights them
+    private void planets(GuiGraphics g, int x, int y, float turn) {
+        for (int i = 0; i < 5; i++) {
+            double a = Math.toRadians(turn * (1.6 - i * .22) + i * 72); int px = x + (int) Math.round(Math.cos(a) * 17), py = y + (int) Math.round(Math.sin(a) * 17), c = MachineRenderer.PLANET[i]; boolean lit = i < menu.extra();
+            g.fill(px - 3, py - 2, px + 3, py + 2, lit ? 0xFF000000 | c : 0xFF2A2D44); g.fill(px - 2, py - 3, px + 2, py + 3, lit ? 0xFF000000 | c : 0xFF2A2D44); if (lit) g.fill(px - 1, py - 2, px + 1, py - 1, 0xB0FFFFFF);
+        }
+        String s = menu.extra() + "x"; g.drawString(font, s, x - font.width(s) / 2, y - 4, 0xFFFFFFFF);
+    }
+    private void lights(GuiGraphics g, int x, int y) {
+        for (int i = 0; i < 2; i++) { Slot s = menu.slots.get(OrreryBE.STAR + i); if (s.hasItem()) continue;
+            g.renderFakeItem(new ItemStack((net.minecraft.world.level.ItemLike) (i == 0 ? com.daworld.starwrought.Reg.STARDUST : com.daworld.starwrought.Reg.MATTER_ITEM)), x + s.x, y + s.y); g.fill(net.minecraft.client.renderer.RenderType.guiGhostRecipeOverlay(), x + s.x, y + s.y, x + s.x + 16, y + s.y + 16, 0xB00A0C1C); }
     }
     // ---- the press: what is in it, and its buttons
     static final int TX = 181, ROW = 149; static final int[] STEP = {9, 96}, FEED = {109, 90}, CLEAR = {203, 14};
@@ -151,6 +165,7 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
             case PressBE p -> Component.literal(big(menu.points()) + " / " + big(Kind.points(menu.step())));
             case LanternBE b -> Component.translatable("starwrought.caught", String.format("%,d", menu.extra()));
             case ReactorBE b -> Component.translatable("starwrought.makes", String.format("%,d", menu.extra()));
+            case OrreryBE b -> Component.translatable("starwrought.dusts", menu.extra());
             default -> null;
         };
         if (more != null) g.drawString(font, more, imageWidth - 9 - font.width(more), 95, lit);
@@ -173,14 +188,14 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
             tip.add(Component.translatable("starwrought.energy", String.format("%,d", menu.energy()), String.format("%,d", menu.most())));
             if (menu.machine.runeSlots() > 0) tip.add(Component.translatable("starwrought.cost", String.format("%,d", menu.cost())).withColor(DIM));
             if (menu.machine instanceof KilnBE) tip.add(Component.translatable("starwrought.sun", KilnBE.SUN).withColor(lit));
-        } else if (Math.hypot(x - cx, y - CY) < 22) { tip.add(Component.literal(Math.round(menu.progress() * 100) + "%")); if (menu.machine instanceof MultiBE m) tip.add(Component.translatable("starwrought.relic_next", m.relicItem().getHoverName(), String.format("%.1f%%", menu.relic() * 100)).withColor(DIM)); }
+        } else if (Math.hypot(x - cx, y - CY) < 22) { tip.add(Component.literal(Math.round(menu.progress() * 100) + "%")); if (menu.machine instanceof MultiBE m && m.makesRelic()) tip.add(Component.translatable("starwrought.relic_next", m.relicItem().getHoverName(), String.format("%.1f%%", menu.relic() * 100)).withColor(DIM)); }
         else if (press && button(x, y) >= 0) { String s = switch (button(x, y)) { case MachineMenu.CLEAR -> "starwrought.clear"; case MachineMenu.FEED -> "starwrought.feed.tip"; default -> "starwrought.step.tip"; }; tip.add(Component.translatable(s)); if (button(x, y) == MachineMenu.STEP_UP) tip.add(Component.translatable("starwrought.step.needs", String.format("%,d", Kind.points(menu.step()))).withColor(DIM)); }
         else if (press && x >= TX && x < TX + BW && y >= BY && y < BY + BH) { if (menu.tank() == 0) tip.add(Component.translatable("starwrought.tank.empty")); else { tip.add(menu.liquid().getFluidType().getDescription()); tip.add(Component.translatable("starwrought.tank", String.format("%,d", menu.tank() / 1000), String.format("%,d", PressBE.TANK / 1000)).withColor(DIM)); } }
         else if (press && y >= 111 && y < 146 && x >= 9 && x < 217) { tip.add(Component.translatable("starwrought.mix")); tip.add(Component.translatable("starwrought.mix.points", String.format("%,d", menu.points())).withColor(DIM)); if (menu.waits() > 0) tip.add(Component.translatable("starwrought.mix.waits", time(menu.waits())).withColor(lit)); }
         else if (hoveredSlot != null && !hoveredSlot.hasItem() && menu.getCarried().isEmpty()) {
             int i = hoveredSlot.index, own = menu.machine.items.getSlots();
             if (i >= own - menu.machine.runeSlots() && i < own) tip.add(Component.translatable(menu.machine.takesFortune() ? "starwrought.runes" : "starwrought.runes_kiln"));
-            else if (i < menu.machine.ins) tip.add(Component.translatable(menu.machine.getBlockState().getBlock().getDescriptionId() + ".input"));
+            else if (i < menu.machine.ins) tip.add(Component.translatable(menu.machine.getBlockState().getBlock().getDescriptionId() + (menu.machine instanceof OrreryBE && i >= OrreryBE.ORES ? i == OrreryBE.STAR ? ".star" : ".void" : ".input")));
         }
         if (!tip.isEmpty()) g.renderComponentTooltip(font, tip, mx, my);
     }

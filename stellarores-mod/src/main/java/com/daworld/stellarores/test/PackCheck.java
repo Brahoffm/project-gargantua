@@ -20,6 +20,10 @@ public final class PackCheck {
     private static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();
     public static void init() { if (Boolean.getBoolean("stellarores.packcheck")) NeoForge.EVENT_BUS.addListener((ServerStartedEvent e) -> { try { run(e.getServer()); } catch (Exception x) { LOG.error("PACK failed", x); } LOG.info("PACK DONE"); e.getServer().halt(false); }); }
     private static void run(MinecraftServer s) throws Exception {
+        if (ModList.get().isLoaded("starwrought")) try { // what the Star Orrery takes, and the dust it makes of it
+            Map<String, Set<String>> spun = new TreeMap<>(); for (Object p : (Collection<?>) Class.forName("com.daworld.starwrought.machine.Ores").getMethod("pages").invoke(null)) { var o = p.getClass().getMethod("ore").invoke(p); spun.computeIfAbsent(BuiltInRegistries.ITEM.getKey((net.minecraft.world.item.Item) o.getClass().getMethod("dust").invoke(o)).toString(), q -> new TreeSet<>()).add(o.getClass().getMethod("form").invoke(o).toString()); }
+            LOG.info("PACK the Star Orrery makes {} dusts: {}", spun.size(), spun); LOG.info("PACK its recipe: {}", s.getRecipeManager().getRecipes().stream().map(r -> r.id().toString()).filter(q -> q.startsWith("starwrought:star_orrery")).toList());
+        } catch (ReflectiveOperationException x) { LOG.error("PACK no Star Orrery", x); }
         dump(s); if (java.nio.file.Files.exists(java.nio.file.Path.of("only-dump"))) return;
         Set<String> ours = new HashSet<>(); for (Mat m : Mat.values()) ours.add(m.id()); Pattern tag = Pattern.compile("c:([a-z_]+)/(?:raw_)?([a-z]+)"), dead = Pattern.compile("\"(alltheores|allthemodium|allthetweaks|allthecompressed|potionsmaster):[a-z0-9_/]+\"");
         var res = s.getResourceManager().listResources("recipe", r -> r.getPath().endsWith(".json")); Map<String, List<String>> empty = new TreeMap<>(), gone = new TreeMap<>(); int live = 0;

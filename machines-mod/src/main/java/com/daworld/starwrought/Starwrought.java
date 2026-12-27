@@ -27,6 +27,7 @@ public final class Starwrought {
         net.minecraft.world.item.crafting.ShapedRecipePattern.setCraftingSize(9, 9);        // lets recipe files hold the Star Forge's big patterns
         com.daworld.starwrought.gear.Relics.init(); com.daworld.starwrought.creative.Crown.init(); com.daworld.starwrought.creative.Unmaker.init();
         modBus.addListener(com.daworld.starwrought.creative.HorizonKey::register);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) -> com.daworld.starwrought.machine.Ores.forget());
         if (FMLEnvironment.dist.isClient()) com.daworld.starwrought.client.ClientSetup.init(modBus);
     }
 }
