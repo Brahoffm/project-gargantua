@@ -31,16 +31,15 @@ final class Gear3D {
     static Mesh mesh(Line l, String name) { return SETS.computeIfAbsent(l, Gear3D::load).getOrDefault(name, NONE); }
     /** a part of a model, kept once it was cut out */
     static Mesh cut(Line l, String name, String key, Predicate<Quad> w) { return CUT.computeIfAbsent(l.id + name + key, k -> mesh(l, name).only(w)); }
-    private static short s16(DataInputStream in) throws IOException { return Short.reverseBytes(in.readShort()); }
     private static Map<String, Mesh> load(Line l) {
         Map<String, Mesh> out = new HashMap<>();
-        try (var in = new DataInputStream(new BufferedInputStream(Minecraft.getInstance().getResourceManager().open(StarArmory.rl("gear/" + l.id + ".bin"))))) {
-            float w = s16(in), h = s16(in);
-            for (int n = in.readByte(); n > 0; n--) {
-                String name = new String(in.readNBytes(in.readByte()), java.nio.charset.StandardCharsets.US_ASCII); Mesh m = new Mesh(); boolean worn = name.equals("armor") || name.equals("robe");
-                for (int c = s16(in); c > 0; c--) {
-                    Quad q = new Quad(); for (int k = 0; k < 12; k++) q.p[k] = s16(in) / 256f; q.nx = in.readByte() / 127f; q.ny = in.readByte() / 127f; q.nz = in.readByte() / 127f;
-                    q.u0 = s16(in) / w; q.v0 = s16(in) / h; q.u1 = s16(in) / w; q.v1 = s16(in) / h; q.bone = in.readByte(); q.slot = in.readByte(); q.flags = in.readByte(); q.both = q.bone == HALO || name.equals("hole"); m.quads.add(q); m.grow(q);
+        try (var in = Minecraft.getInstance().getResourceManager().openAsReader(StarArmory.rl("gear/" + l.id + ".json"))) {
+            var all = com.google.gson.JsonParser.parseReader(in).getAsJsonObject(); var size = all.getAsJsonArray("texture"); float w = size.get(0).getAsInt(), h = size.get(1).getAsInt();
+            for (var part : all.getAsJsonObject("parts").entrySet()) {
+                String name = part.getKey(); Mesh m = new Mesh(); boolean worn = name.equals("armor") || name.equals("robe");
+                for (var row : part.getValue().getAsJsonArray()) {
+                    var a = row.getAsJsonArray(); Quad q = new Quad(); for (int k = 0; k < 12; k++) q.p[k] = a.get(k).getAsInt() / 256f; q.nx = a.get(12).getAsInt() / 127f; q.ny = a.get(13).getAsInt() / 127f; q.nz = a.get(14).getAsInt() / 127f;
+                    q.u0 = a.get(15).getAsInt() / w; q.v0 = a.get(16).getAsInt() / h; q.u1 = a.get(17).getAsInt() / w; q.v1 = a.get(18).getAsInt() / h; q.bone = a.get(19).getAsByte(); q.slot = a.get(20).getAsByte(); q.flags = a.get(21).getAsByte(); q.both = q.bone == HALO || name.equals("hole"); m.quads.add(q); m.grow(q);
                     for (int k = 0; k < 4; k++) q.hue[k] = (float) (Math.atan2(q.p[k * 3 + 1] - (worn ? 20 : 0), q.p[k * 3]) / (Math.PI * 2)) + .19f;
                 }
                 out.put(name, m);

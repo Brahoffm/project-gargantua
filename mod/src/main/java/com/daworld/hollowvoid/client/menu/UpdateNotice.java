@@ -40,7 +40,7 @@ public final class UpdateNotice {
             var link = Component.literal("[Download]").withStyle(Style.EMPTY.withColor(ChatFormatting.AQUA).withUnderlined(true)
                     .withClickEvent(new ClickEvent(ClickEvent.Action.OPEN_URL, PackUpdates.downloadUrl()))
                     .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, Component.literal("Open the player pack releases"))));
-            e.getPlayer().displayClientMessage(Component.literal("[Event Horizon] ").withStyle(ChatFormatting.GOLD)
+            e.getPlayer().displayClientMessage(Component.literal("[Project Gargantua] ").withStyle(ChatFormatting.GOLD)
                     .append(Component.literal("Your player pack is out of date (v" + PackUpdates.installed() + ", newest v" + PackUpdates.latest() + "). ").withStyle(ChatFormatting.YELLOW))
                     .append(link), false);
         });

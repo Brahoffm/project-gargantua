@@ -15,7 +15,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
  * /hollow mantle               show or hide the Void Mantle
  * /hollow admin mantle         give yourself the Void Mantle, or take it back
  * /hollow admin respawn        put him back during a visit
- * /hollow admin visit          start a visit now, whatever the day (testing)
+ * /hollow admin visit          start a visit now, whatever the day
  * /hollow admin leave          end the visit now; he warps out
  */
 public final class MerchantCommands {
@@ -43,6 +43,10 @@ public final class MerchantCommands {
                         .then(Commands.literal("leave").executes(c -> { MerchantVisits.endVisit(c.getSource().getServer()); return 1; }))));
     }
 
+    static String where(net.minecraft.server.MinecraftServer s, int day) {
+        if (com.daworld.hollowvoid.menu.Hub.on(s)) return "He is in the " + MerchantData.HUBS[MerchantData.hubIndex(day)] + " hub today";
+        var m = MerchantVisits.merchant(s); return m == null ? "He is near spawn today" : "He is near spawn today, at " + m.blockPosition().toShortString();
+    }
     static int info(CommandSourceStack src) {
         ServerPlayer p = src.getPlayer();
         if (p == null) return 1;
@@ -51,7 +55,7 @@ public final class MerchantCommands {
         if (MerchantVisits.here(s)) {
             int vd = MerchantVisits.visitDay(s);
             var r = MerchantData.requestFor(vd);
-            msg += "He is in the " + MerchantData.HUBS[MerchantData.hubIndex(vd)] + " hub today, seeking " + r.req().count() + " " + r.req().name() + ". Right-click him to trade.";
+            msg += where(s, vd) + ", seeking " + r.req().count() + " " + r.req().name() + ". Right-click him to trade.";
         } else msg += "He is not here today. He returns tomorrow.";
         p.sendSystemMessage(Component.literal(msg).withStyle(ChatFormatting.LIGHT_PURPLE));
         if (KubeData.player(p).getInt("dw_hollow_points") > 0)

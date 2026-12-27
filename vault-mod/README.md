@@ -1,6 +1,6 @@
 # The Vault
 
-**An original mod of the Event Horizon pack.** All rights reserved.
+**An original mod of the Project Gargantua pack.** All rights reserved.
 
 Nyx for personal banking and Orion for faction vaults.
 

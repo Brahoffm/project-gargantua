@@ -209,11 +209,6 @@ public class PlatformBE extends GiantBE {
     @Override public Plan plan() { return PLAN; }
     @Override public int fill() { return (int) (100L * tanks[stage < 3 ? BRINE : OIL].getFluidAmount() / tanks[0].getCapacity()); }
 
-    /** for tests and the tour: as if this many ticks had been spent sinking the string */
-    public void sunk() { bored = SINK; }
-    /** as if this many buckets lay under it, all in its own chunk */
-    public void deposit(int n) { ChunkPos c = new ChunkPos(worldPosition); field = new ArrayList<>(List.of(new Patch(c, n + Drawn.of((ServerLevel) level).taken(Deposits.OFFSHORE, c)))); wetAgain(); }
-    public void wetAgain() { wet = true; }
     @Override protected void more(CompoundTag t, HolderLookup.Provider r) { t.putInt("bored", bored); ListTag l = new ListTag(); for (FluidTank k : tanks) l.add(k.writeToNBT(r, new CompoundTag())); t.put("tanks", l); }
     @Override protected void saveMore(CompoundTag t, HolderLookup.Provider r) { t.putInt("pearl", pearl); t.putFloat("drawn", drawn); t.putBoolean("wet", wet); t.putBoolean("intake", intake); }
     @Override protected void loadMore(CompoundTag t, HolderLookup.Provider r, boolean all) { bored = t.getInt("bored"); ListTag l = t.getList("tanks", Tag.TAG_COMPOUND); for (int k = 0; k < Math.min(4, l.size()); k++) tanks[k].readFromNBT(r, l.getCompound(k)); if (all) { pearl = t.getInt("pearl"); drawn = t.getFloat("drawn"); wet = t.getBoolean("wet"); intake = t.getBoolean("intake"); } }

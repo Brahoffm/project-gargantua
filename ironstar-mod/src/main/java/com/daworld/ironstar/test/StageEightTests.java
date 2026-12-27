@@ -35,9 +35,9 @@ import static com.daworld.ironstar.test.StageTwoTests.*;
 @GameTestHolder(IronStar.MODID)
 @PrefixGameTestTemplate(false)
 public final class StageEightTests {
-    private static void dress(ServerPlayer p, Tier t, int power) { for (int k = 0; k < 4; k++) p.setItemSlot(Reg8.TYPES[k].getSlot(), new ItemStack(Reg8.piece(t, k))); if (power > 0) Goliath.fill(Goliath.core(p), power); }
+    static void dress(ServerPlayer p, Tier t, int power) { for (int k = 0; k < 4; k++) p.setItemSlot(Reg8.TYPES[k].getSlot(), new ItemStack(Reg8.piece(t, k))); if (power > 0) Goliath.fill(Goliath.core(p), power); }
     /** a second of the suit's own ticking */
-    private static void run(ServerPlayer p, int ticks) { for (int k = 0; k < ticks; k++) { p.tickCount++; EventHooks.firePlayerTickPost(p); } }
+    static void run(ServerPlayer p, int ticks) { for (int k = 0; k < ticks; k++) { p.tickCount++; EventHooks.firePlayerTickPost(p); } }
     private static double flight(ServerPlayer p) { return p.getAttributeValue(NeoForgeMod.CREATIVE_FLIGHT); }
 
     @GameTest(template = "arena") public static void suitTiers(GameTestHelper h) {

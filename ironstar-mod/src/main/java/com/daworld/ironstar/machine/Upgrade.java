@@ -8,13 +8,13 @@ import java.util.Locale;
 
 /** What fits the four upgrade slots of a works, and the two of a rig. The same one can go in more than once. */
 public enum Upgrade {
-    SPEED, THRIFT, YIELD, REACH, HEAT, SILENT, OVERCLOCK, GENESIS;
+    SPEED, THRIFT, YIELD, REACH, HEAT, SILENT, OVERCLOCK, GENESIS, DEEP;
     public String id() { return name().toLowerCase(Locale.ROOT) + "_upgrade"; }
     public static final class Card extends Item { public final Upgrade kind; public Card(Properties p, Upgrade k) { super(p); kind = k; } }
     public static ItemStackHandler slots(int n, Runnable changed) {
         return new ItemStackHandler(n) {
             @Override protected void onContentsChanged(int s) { changed.run(); }
-            @Override public boolean isItemValid(int s, ItemStack st) { return st.getItem() instanceof Card c && (n > 2 || c.kind != OVERCLOCK); }
+            @Override public boolean isItemValid(int s, ItemStack st) { return st.getItem() instanceof Card c && (n > 2 || c.kind != OVERCLOCK) && c.kind != DEEP; }
             @Override public int getSlotLimit(int s) { return 1; }
         };
     }

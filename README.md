@@ -260,13 +260,14 @@ Not released yet: it stays on the `stellar-ores` and `creative-items` branches, 
 
 ### Stellar Mobs
 
-What lives in the Shattered Belt, made for our next pack. **It isn't on the server, and you don't need it to join.** It needs IronStar Industries.
+What lives in the Shattered Belt and the Deep Fault, made for our next pack. **It isn't on the server, and you don't need it to join.** It needs IronStar Industries.
 
 - **Drift Whale:** shy and huge. Feed it Shard Dust three times, then ride it. It seats three and goes where the first one looks.
 - **Breather:** a bell full of air. It comes when you run short, and fills the oxygen of your Goliath Suit.
 - **Lumen Moths** circle where Star Shards grow.
 - **Rift Stalker:** hunts you, but freezes while your headlamp points at it.
 - **Leech Mites** bite power out of your suit. Kill the thief and you get it back.
+- **In the Deep Fault** nothing is friendly: Delvers hear your drill and dig to you, Dripfangs drop from the ceiling, Rubble Brutes can only be hurt well from behind, and the Undermaw sleeps under the Lake of Light.
 
 ![Stellar Mobs: a Drift Whale, a Breather, a Rift Stalker and three Leech Mites](images/stellar_mobs.png)
 

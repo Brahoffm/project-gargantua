@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:faultrock"
+  }
+ },
+ "result": {
+  "id": "ironstar:faultrock_wall",
+  "count": 6
+ }
+}

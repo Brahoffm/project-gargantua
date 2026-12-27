@@ -32,10 +32,12 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 import java.util.*;
 
-/** The Shattered Belt: what it is like to be there, and the way in and out. No air without a Goliath Suit, little weight, and whoever falls off is caught. */
+/** The Sundered Belt: what it is like to be there, and the way in and out. No air without a Goliath Suit, little weight, and whoever falls off is caught. */
 public final class Belt {
     public static final ResourceKey<Level> KEY = ResourceKey.create(Registries.DIMENSION, IronStar.rl("shattered_belt"));
     public static boolean here(Level l) { return l.dimension() == KEY; }
+    /** here, and in the Deep Fault */
+    public static boolean airless(Level l) { return here(l) || Deep.here(l); }
 
     // ---- air and weight
     /** something that makes air: a machine, a pad, a room on board */
@@ -61,7 +63,7 @@ public final class Belt {
     public static boolean calm(Level l, BlockPos p) { for (Air a : AIR.getOrDefault(l, Set.of())) if (a.calms(p)) return true; return false; }
     public static boolean weighs(Player p) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.weighs() && a.covers(p.getX(), p.getY(), p.getZ())) return true; return false; }
     private static void breathe(LivingBreatheEvent e) {
-        if (!(e.getEntity() instanceof Player p) || !here(p.level()) || p.getAbilities().invulnerable || p.isSpectator() || !e.canBreathe()) return;
+        if (!(e.getEntity() instanceof Player p) || !airless(p.level()) || p.getAbilities().invulnerable || p.isSpectator() || !e.canBreathe()) return;
         if (p.level().isClientSide) { e.setRefillAirAmount(0); return; }                                                         // the server tells the player's own game how much air is left
         if (!breathes(p)) { e.setCanBreathe(false); e.setConsumeAirAmount(1); }
     }
@@ -83,19 +85,23 @@ public final class Belt {
         static Pads of(ServerLevel l) { return l.getDataStorage().computeIfAbsent(new Factory<>(Pads::new, (t, r) -> { Pads p = new Pads(); for (String k : t.getAllKeys()) p.all.put(k, BlockPos.of(t.getLong(k))); return p; }), IronStar.MODID + "_pads"); }
         @Override public CompoundTag save(CompoundTag t, HolderLookup.Provider r) { all.forEach((k, p) -> t.putLong(k, p.asLong())); return t; }
     }
-    private static CompoundTag kept(Player p) { CompoundTag all = p.getPersistentData(); if (!all.contains(Player.PERSISTED_NBT_TAG)) all.put(Player.PERSISTED_NBT_TAG, new CompoundTag()); return all.getCompound(Player.PERSISTED_NBT_TAG); }
+    static CompoundTag kept(Player p) { CompoundTag all = p.getPersistentData(); if (!all.contains(Player.PERSISTED_NBT_TAG)) all.put(Player.PERSISTED_NBT_TAG, new CompoundTag()); return all.getCompound(Player.PERSISTED_NBT_TAG); }
     /** through an open gate. False when there is nowhere to go */
     public static boolean go(ServerPlayer p, GateBE gate) {
         if (here(p.level())) { home(p); return true; } ServerLevel l = p.server.getLevel(KEY); if (l == null) return false;
         BlockPos pad = pad(l, gate.getLevel().dimension().location() + "|" + gate.getBlockPos().asLong(), gate.getBlockPos()); CompoundTag k = kept(p); k.putString("ironstar_dim", p.level().dimension().location().toString()); k.putLong("ironstar_gate", gate.getBlockPos().asLong()); k.putLong("ironstar_pad", pad.asLong());
         move(p, l, Vec3.atBottomCenterOf(pad.above()).add(0, .1, 2), 180); if (!breathes(p) || !suited(p)) p.displayClientMessage(Component.translatable("ironstar.belt.hello").withColor(0xF2A33A), false); GateBE.award(p, "belt"); return true;
     }
-    private static void move(ServerPlayer p, ServerLevel l, Vec3 to, float yaw) { p.stopRiding(); p.resetFallDistance(); p.changeDimension(new DimensionTransition(l, to, Vec3.ZERO, yaw, 0, DimensionTransition.DO_NOTHING)); l.playSound(null, BlockPos.containing(to), SoundEvents.PLAYER_TELEPORT, SoundSource.PLAYERS, 1, .7f); }
+    static void move(ServerPlayer p, ServerLevel l, Vec3 to, float yaw) { p.stopRiding(); p.resetFallDistance(); p.changeDimension(new DimensionTransition(l, to, Vec3.ZERO, yaw, 0, DimensionTransition.DO_NOTHING)); l.playSound(null, BlockPos.containing(to), SoundEvents.PLAYER_TELEPORT, SoundSource.PLAYERS, 1, .7f); }
     /** back to the gate this player came through, or to their bed when it is gone */
     public static void home(ServerPlayer p) {
         CompoundTag k = kept(p); ResourceLocation d = ResourceLocation.tryParse(k.getString("ironstar_dim")); ServerLevel l = d == null || !k.contains("ironstar_gate") ? null : p.server.getLevel(ResourceKey.create(Registries.DIMENSION, d));
         if (l != null) { BlockPos g = BlockPos.of(k.getLong("ironstar_gate")); l.getChunk(g); if (l.getBlockEntity(g) instanceof GateBE b && b.open()) { move(p, l, b.before(), b.facing().toYRot()); return; } }
-        DimensionTransition t = p.findRespawnPositionAndUseSpawnBlock(true, DimensionTransition.DO_NOTHING); if (here(t.newLevel())) { ServerLevel o = p.server.overworld(); BlockPos s = o.getSharedSpawnPos(); move(p, o, Vec3.atBottomCenterOf(o.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING, s)), 0); } else move(p, t.newLevel(), t.pos(), t.yRot());
+        bed(p);
+    }
+    /** to their bed, or to where the world begins */
+    static void bed(ServerPlayer p) {
+        DimensionTransition t = p.findRespawnPositionAndUseSpawnBlock(true, DimensionTransition.DO_NOTHING); if (airless(t.newLevel())) { ServerLevel o = p.server.overworld(); BlockPos s = o.getSharedSpawnPos(); move(p, o, Vec3.atBottomCenterOf(o.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING, s)), 0); } else move(p, t.newLevel(), t.pos(), t.yRot());
     }
     /** whoever falls off the belt lands on the pad they came by, sore but alive */
     private static void caught(ServerPlayer p) {

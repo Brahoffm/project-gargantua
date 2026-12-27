@@ -63,7 +63,7 @@
 	quest.3D8A0407B6FCA5B1.quest_desc: ["Fill the Launch Gate and step through."]
 	quest.3D8A0407B6FCA5B1.title: "The Way Is Open"
 	quest.3E8CBF5155A6E933.quest_desc: ["Void Matter, Stellar Alloy and netherite."]
-	quest.3F3C6F7CB5ED7400.quest_desc: ["Something fell from the sky here, long ago. This chapter leads from the first strange metal to the &6Star Forge&r. Our own machines lie in the middle. Around them wait twelve old crafts, and Chapter 3 asks something of each. The &6Event Horizon Guide&r explains every machine on the way."]
+	quest.3F3C6F7CB5ED7400.quest_desc: ["Something fell from the sky here, long ago. This chapter leads from the first strange metal to the &6Star Forge&r. Our own machines lie in the middle. Around them wait twelve old crafts, and Chapter 3 asks something of each. The &6Gargantua Guide&r explains every machine on the way."]
 	quest.3F3C6F7CB5ED7400.title: "&5Look up"
 	quest.3FCC4E4B307C2063.quest_desc: ["One controller, fourteen machines."]
 	quest.3FCC4E4B307C2063.title: "The Works"
@@ -119,7 +119,7 @@
 	quest.77CA93898B17B325.quest_desc: ["Teach a model to be a monster, and get the loot without the fight."]
 	quest.7829308EC15A0E62.quest_desc: ["The last set of blocks."]
 	quest.79F36683DFF073FF.quest_desc: ["Steam, and then steel."]
-	quest.7A553ADA4AAE1E3C.quest_desc: ["Use it in the End or the Shattered Belt. It points to a ship nobody here has built."]
+	quest.7A553ADA4AAE1E3C.quest_desc: ["Use it in the End or the Sundered Belt. It points to a ship nobody here has built."]
 	quest.7ABCEA75FFD93277.quest_desc: ["Smelts and fuses in bulk."]
 	quest.7B34A844CDD6ECFA.quest_desc: ["32 buckets of one liquid or gas, and it stays inside when you break the drum."]
 	quest.7BE80C0309230BD5.quest_desc: ["Beat whichever boss waits in the Rift this week. The guide knows how each one fights."]

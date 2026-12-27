@@ -1928,5 +1928,99 @@
 			x: 63.75d
 			y: 15.0d
 		}
+		{
+			dependencies: ["1B984B3CB88E29CC"]
+			hide_dependency_lines: true
+			icon: { id: "ironstar:perforator" }
+			id: "7D759FF6C9E83556"
+			rewards: [
+				{ id: "51CD41312AB247AE", type: "xp", xp: 6000 }
+				{ id: "1DEE7CEF761C2AB1", table_id: 4146438410572293441L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ advancement: "ironstar:too_deep", criterion: "", id: "57A1EFD68AE466C8", type: "advancement" }
+			]
+			x: 49.75d
+			y: 27.0d
+		}
+		{
+			dependencies: ["7D759FF6C9E83556"]
+			icon: { id: "ironstar:descent_capsule" }
+			id: "172ED9E7226240C5"
+			rewards: [
+				{ count: 32, id: "1F4A7E245AB95497", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ id: "5CB546124649CA01", type: "xp", xp: 3000 }
+				{ exclude_from_claim_all: true, id: "146D209047CD4C09", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "5D9FB7BDD51C8E41", item: { count: 1, id: "ironstar:descent_capsule" }, type: "item" }
+			]
+			x: 51.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["172ED9E7226240C5"]
+			icon: { id: "ironstar:faultrock" }
+			id: "19DFECD3FAB13491"
+			rewards: [
+				{ id: "70C03E91F0758481", type: "xp", xp: 6000 }
+				{ id: "3271C7CD2C444562", table_id: 4146438410572293441L, type: "random" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ advancement: "ironstar:deep_fault", criterion: "", id: "7649024AB73792BE", type: "advancement" }
+			]
+			x: 53.25d
+			y: 27.0d
+		}
+		{
+			dependencies: ["19DFECD3FAB13491"]
+			icon: { id: "ironstar:raw_umbrite" }
+			id: "721716DB8FC56968"
+			rewards: [
+				{ count: 4, id: "31325A3AFDBE2751", item: { count: 1, id: "ironstar:raw_umbrite" }, type: "item" }
+				{ id: "162A0CB750A39E1A", type: "xp", xp: 3000 }
+				{ exclude_from_claim_all: true, id: "5DCFCBF4F10DDDF2", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "793C71C2BB7C7255", item: { count: 1, id: "ironstar:raw_umbrite" }, type: "item" }
+			]
+			x: 55.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["721716DB8FC56968"]
+			icon: { id: "ironstar:faultlight_bucket" }
+			id: "1BA3E3CF3684092D"
+			rewards: [
+				{ count: 1, id: "72E7D72C070E7AD7", item: { count: 1, id: "minecraft:totem_of_undying" }, type: "item" }
+				{ id: "1CACA4DB49963782", type: "xp", xp: 6000 }
+				{ id: "1DEE0DF966369F8C", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1E80EE800CE8D859", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ advancement: "ironstar:lake_of_light", criterion: "", id: "7752FF547184B07F", type: "advancement" }
+			]
+			x: 56.75d
+			y: 27.0d
+		}
+		{
+			dependencies: ["1BA3E3CF3684092D"]
+			icon: { id: "ironstar:deep_upgrade" }
+			id: "5169B438327C11BC"
+			rewards: [
+				{ id: "5E07C4F8463CC2E9", type: "xp", xp: 3000 }
+			]
+			tasks: [
+				{ id: "556C9BF0DBF1FDD1", item: { count: 1, id: "ironstar:deep_upgrade" }, type: "item" }
+			]
+			x: 58.5d
+			y: 27.0d
+		}
 	]
 }

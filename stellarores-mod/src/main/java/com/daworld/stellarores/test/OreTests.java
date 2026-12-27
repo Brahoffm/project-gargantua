@@ -95,7 +95,7 @@ public final class OreTests {
             char c = w.getKey().charAt(0) == 'o' ? 's' : w.getKey().charAt(0); for (Mat m : Mat.values()) if (m.rocks.indexOf(c) >= 0) { n[0]++; check(h, has.contains(StellarOres.rl(w.getKey() + "/" + m.id())), m + " is missing in the " + w.getKey()); }
             if (c == 's') check(h, has.contains(StellarOres.rl("fallen_star")), "no fallen stars");
         }
-        if (net.neoforged.fml.ModList.get().isLoaded("ironstar")) { Set<ResourceLocation> has = new HashSet<>(); biomes.getOrThrow(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("ironstar:shattered_belt"))).getGenerationSettings().features().forEach(s -> s.forEach(f -> f.unwrapKey().ifPresent(k -> has.add(k.location())))); for (Mat m : Mat.values()) if (m.rocks.indexOf('b') >= 0) check(h, has.contains(StellarOres.rl("belt/" + m.id())), m + " is missing in the Shattered Belt"); }
+        if (net.neoforged.fml.ModList.get().isLoaded("ironstar")) { Set<ResourceLocation> has = new HashSet<>(); biomes.getOrThrow(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("ironstar:shattered_belt"))).getGenerationSettings().features().forEach(s -> s.forEach(f -> f.unwrapKey().ifPresent(k -> has.add(k.location())))); for (Mat m : Mat.values()) if (m.rocks.indexOf('b') >= 0) check(h, has.contains(StellarOres.rl("belt/" + m.id())), m + " is missing in the Sundered Belt"); }
         h.succeed();
     }
 }

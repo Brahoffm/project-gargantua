@@ -350,7 +350,7 @@ public class MerchantScreen extends Screen {
             centred(g, font.plainSubstrByWidth(name, 104), cx, y0 + 134, WHITE);
             centred(g, st.getString("tier"), cx, y0 + 144, GRAY);
             int rw = st.getInt("reward");
-            centred(g, rw + " Sigil" + (rw > 1 ? "s" : "") + " + 1 skill point", cx, y0 + 154, GOLD);
+            centred(g, rw + " Sigil" + (rw > 1 ? "s" : "") + (st.getBoolean("skills") ? " + 1 skill point" : " + a Hollow Mark"), cx, y0 + 154, GOLD);
         }
         // the Offer button: hold it until it fills
         int bx0 = cx - 40, by0 = y0 + 172, bx1 = cx + 40, by1 = y0 + 190;
@@ -504,7 +504,7 @@ public class MerchantScreen extends Screen {
             for (int i = 0; i < l.size(); i++) tip.add(Component.literal(l.getString(i)).withStyle(i == l.size() - 1 ? ChatFormatting.DARK_PURPLE : ChatFormatting.GRAY));
         } else if (in(mx, my, 164, 2, 180, 18)) {
             tip.add(Component.literal("His visits").withStyle(ChatFormatting.AQUA));
-            tip.add(Component.literal("Today he waits in the " + st.getString("hub") + " hub.").withStyle(ChatFormatting.GRAY));
+            tip.add(Component.literal(st.getString("hub").isEmpty() ? "Today he waits near spawn." : "Today he waits in the " + st.getString("hub") + " hub.").withStyle(ChatFormatting.GRAY));
             tip.add(Component.literal("He leaves at midnight.").withStyle(ChatFormatting.GRAY));
             tip.add(Component.literal("He returns " + st.getString("next") + ", somewhere new.").withStyle(ChatFormatting.GRAY));
         } else if (in(mx, my, BHX - 20, BHY - 20, BHX + 20, BHY + 20) && !st.getBoolean("done")) {

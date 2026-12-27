@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "stellarmobs:undermaw_core"
+  },
+  "title": {
+   "translate": "advancement.stellarmobs.undermaw"
+  },
+  "description": {
+   "translate": "advancement.stellarmobs.undermaw.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:lake_of_light"
+}

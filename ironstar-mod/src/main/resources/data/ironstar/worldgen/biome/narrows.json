@@ -1,0 +1,43 @@
+{
+ "carvers": {},
+ "downfall": 0,
+ "temperature": 0.5,
+ "has_precipitation": false,
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ironstar:fault_veins",
+   "ironstar:umbrite_narrows"
+  ],
+  [],
+  [],
+  [],
+  []
+ ],
+ "spawn_costs": {},
+ "spawners": {},
+ "effects": {
+  "fog_color": 396044,
+  "sky_color": 0,
+  "water_color": 2914906,
+  "water_fog_color": 396044,
+  "particle": {
+   "options": {
+    "type": "minecraft:ash"
+   },
+   "probability": 0.002
+  },
+  "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 3000,
+   "block_search_extent": 8,
+   "offset": 2
+  }
+ }
+}

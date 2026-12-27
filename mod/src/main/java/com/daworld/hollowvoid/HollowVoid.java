@@ -9,7 +9,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 /**
- * Hollow Void, an original mod of the Event Horizon pack. All rights reserved.
+ * Hollow Void, an original mod of the Project Gargantua pack. All rights reserved.
  * <p>
  * Hollow Void. Its ID is dwquests, the namespace the KubeJS scripts already use, so existing items carry over.
  * <p>
@@ -17,7 +17,7 @@ import org.slf4j.Logger;
  */
 @Mod(HollowVoid.MODID)
 public final class HollowVoid {
-    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "dwquests";
     public static final Logger LOG = LogUtils.getLogger();
 
@@ -32,10 +32,15 @@ public final class HollowVoid {
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.merchant.MerchantCommands.class);
         modBus.addListener(com.daworld.hollowvoid.merchant.MerchantNet::register);
         modBus.addListener(com.daworld.hollowvoid.menu.MenuNet::register);
+        // the arena is built of blocks of two other mods; without them, of Minecraft's own (tools/plain_arena.py)
+        modBus.addListener((net.neoforged.neoforge.event.AddPackFindersEvent e) -> {
+            var mods = net.neoforged.fml.ModList.get(); if (e.getPackType() != net.minecraft.server.packs.PackType.SERVER_DATA || mods.isLoaded("eternal_starlight") && mods.isLoaded("cataclysm")) return;
+            e.addPackFinders(id("packs/plain_arena"), net.minecraft.server.packs.PackType.SERVER_DATA, net.minecraft.network.chat.Component.literal("The Hollow's arena"), net.minecraft.server.packs.repository.PackSource.BUILT_IN, true, net.minecraft.server.packs.repository.Pack.Position.TOP);
+        });
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.menu.DwMenu.class);
+        NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.menu.Hub.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.util.Scheduler.class);
         NeoForge.EVENT_BUS.register(com.daworld.hollowvoid.rift.HollowRift.class);
-        if (FMLEnvironment.dist.isClient()) { com.daworld.hollowvoid.client.ClientSetup.init(modBus); com.daworld.hollowvoid.client.DevShowcase.init(); }
-        com.daworld.hollowvoid.util.DevWorldGen.init();
+        if (FMLEnvironment.dist.isClient()) { com.daworld.hollowvoid.client.ClientSetup.init(modBus); }
     }
 }

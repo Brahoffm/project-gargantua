@@ -87,7 +87,7 @@ public final class GuideScreen extends Screen {
     public static BiConsumer<ItemStack, Boolean> jei;
     static final int W = 324, H = 208, NAV = 96, PER = 2, ROWS = 9;
     private static int chapter, page, top;                              // the book opens where it was closed
-    private float yaw = -30, pitch = 25; private boolean turned; private int layers, x0, y0;
+    private float yaw = -30, pitch = 25; private boolean turned; int layers, x0, y0;
     private record Spot(int x, int y, ItemStack stack) { }
     private final List<Spot> spots = new ArrayList<>();
 
@@ -227,5 +227,4 @@ public final class GuideScreen extends Screen {
         if (minecraft.options.keyInventory.matches(k, scan)) { onClose(); return true; }
         return super.keyPressed(k, scan, mod);
     }
-    void layer(int l) { layers = l; }
 }

@@ -10,7 +10,7 @@ import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
 /**
- * Starhold, an original mod of the Event Horizon pack. All rights reserved.
+ * Starhold, an original mod of the Project Gargantua pack. All rights reserved.
  * <p>
  * Storage and transport for the big machines: drums, silos, docks, pipes and conveyors.
  * <p>
@@ -18,7 +18,7 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
  */
 @Mod(Starhold.MODID)
 public final class Starhold {
-    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starhold";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static net.minecraft.network.chat.MutableComponent tr(String k, Object... a) { return net.minecraft.network.chat.Component.translatable(MODID + "." + k, a); }

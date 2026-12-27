@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "ironstar:block/faultrock",
+  "side": "ironstar:block/faultrock",
+  "top": "ironstar:block/faultrock"
+ }
+}

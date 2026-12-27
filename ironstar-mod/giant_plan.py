@@ -209,7 +209,7 @@ def write(path='src/main/resources/leviathan.json'):
     pal = sorted({*CELL.values(), *(v[1] for v in UNDER.values()), *(f[3] for f in FOOT), *(j[3] for j in JIB)}); ix = {b: n for n, b in enumerate(pal)}; assert len(pal) < 256
     st = []
     for s in range(1, 12):
-        mine = {**{k: CELL[k] for k, v in STAGE.items() if v == s}, **{k: b for k, (n, b) in UNDER.items() if n == s}}; q = sorted(mine, key=lambda k: (k[1], math.hypot(k[0], k[2]), k)); assert all((x, y, z) != (CX, 0, CZ) for x, y, z in q); st.append(base64.b64encode(bytes(v & 255 for x, y, z in q if (x, z) != (CX, CZ) or y != 0 for v in (x - CX, y, z - CZ, ix[mine[x, y, z]]))).decode())
+        mine = {**{k: CELL[k] for k, v in STAGE.items() if v == s}, **{k: b for k, (n, b) in UNDER.items() if n == s}}; q = sorted(mine, key=lambda k: (k[1], math.hypot(k[0], k[2]), k)); assert all((x, y, z) != (CX, 0, CZ) for x, y, z in q); st.append([[x - CX, y, z - CZ, ix[mine[x, y, z]]] for x, y, z in q if (x, z) != (CX, CZ) or y != 0])
     json.dump({'palette': pal, 'stages': st, 'foot': [[s, x - CX, z - CZ, ix[b], n] for s, x, z, b, n in FOOT], 'jib': [[x, y, z, ix[b]] for x, y, z, b in JIB], 'corners': [[-17, 0, -1], [26, 0, 40]], 'legs': [[-12, 0, 4], [12, 0, 4], [-12, 0, 28], [12, 0, 28]], 'crane': [11 - CX, 25, -10 - CZ], 'hook': HOOK, 'flame': [FLAME[0] - CX, FLAME[1], FLAME[2] - CZ], 'string': [0 - CX, 17, -1 - CZ], 'parts': [{k if ':' in k else 'ironstar:' + k: v for k, v in p.items()} for p in PARTS]}, open(path, 'w', newline='\n'), separators=(',', ':'))
     return pal, [sum(v == s for v in STAGE.values()) for s in range(1, 12)], len(JIB), sorted({(STAGE.get(k), v) for k, v in UNDER.items()})
 if __name__ == '__main__':

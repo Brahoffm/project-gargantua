@@ -39,7 +39,7 @@ import java.util.*;
  * One: the pad, with a little brine. Two: the tower, which sinks the well. Three: the pumps. Four: the rings, for twice as much and for Faultlight.
  */
 public class FaultBE extends GiantBE {
-    public static final int OIL = 0, GAS = 1, BRINE = 2, LIGHT = 3, WATER = 4, POWER = 20_000_000, STAGES = 4, STORE = 9, SINK = 1200, SURGE = 600, SHUT = 1200;
+    public static final int OIL = 0, GAS = 1, BRINE = 2, LIGHT = 3, WATER = 4, POWER = 20_000_000, STAGES = 4, STORE = 9, SINK = 1200, SURGE = 600, SHUT = 1200, ENOUGH = 3, QUAKE = 260;
     public static final float CRACKS = 50, TRIPS = 90;
     public static final TagKey<Biome> FITS = TagKey.create(Registries.BIOME, IronStar.rl("faultbreaker_fits"));
     /** ground it levels for itself, and what it can use as sand */
@@ -56,7 +56,7 @@ public class FaultBE extends GiantBE {
         @Override public List<ItemStack> parts() { return List.of(); }
         @Override public int[] size() { return new int[]{41, 43, 38}; }
     };
-    private int bored, throttle = 70, surge, valve, makes, revive; private float pressure, crack, rock, toward, drawn, thirst, grit, owedBurn; private final float[] owed = new float[4]; private boolean wet = true, steer = true;
+    private int bored, throttle = 70, surge, valve, makes, revive, surges, quake; private boolean deep; private float pressure, crack, rock, toward, drawn, thirst, grit, owedBurn; private final float[] owed = new float[4]; private boolean wet = true, steer = true;
     public final FluidTank[] tanks = {tank(f -> f.is(Reg7.SHALE.still().get()) || f.is(Reg6.SUNMELT.still().get())), tank(f -> f.is(Reg.GAS.still().get()) || f.is(Reg7.NEBULA.still().get())), tank(f -> f.is(Reg7.LITHIUM.still().get()) || f.is(Reg4.DUSKWATER.still().get())), tank(f -> f.is(Reg7.FAULTLIGHT.still().get())), tank(f -> f.is(net.minecraft.tags.FluidTags.WATER) || f.is(Reg4.DUSKWATER.still().get()))};
     public final ItemStackHandler sand = new ItemStackHandler(2) { @Override public boolean isItemValid(int k, ItemStack i) { return i.is(GRIT); } @Override protected void onContentsChanged(int k) { setChanged(); } }, husks = new ItemStackHandler(1) { @Override public boolean isItemValid(int k, ItemStack i) { return i.is(Reg3.HUSK.get()); } @Override protected void onContentsChanged(int k) { setChanged(); } };
     /** for the picture only */
@@ -93,7 +93,8 @@ public class FaultBE extends GiantBE {
         if (!l.getBiome(at).is(FITS)) return no("biome"); if (at.getY() + 46 > l.getMaxBuildHeight()) return no("high"); Blueprint b = Blueprint.faultbreaker();
         for (FaultBE o : Fleet.kind(l, FaultBE.class)) if (o.begun() && !o.worldPosition.equals(at) && o.worldPosition.distSqr(at) < 96 * 96) return no("near");
         for (BlockPos g : b.legs(f)) { BlockPos q = at.offset(g); if (!l.isLoaded(q)) return no("far"); if (depth(l, q) > 7) return no("ground"); }
-        BlockPos[] c = b.corners(f); if (p != null) for (BlockPos q : BlockPos.betweenClosed(at.offset(c[0]), at.offset(c[1]))) if ((q.getX() & 7) == 0 && (q.getZ() & 7) == 0 && !l.mayInteract(p, q)) return Component.translatable("ironstar.rig.protected"); return null;
+        BlockPos[] c = b.corners(f); for (BlockPos q : BlockPos.betweenClosed(at.offset(c[0]).below(3), at.offset(c[1]).above())) if (l.getBlockState(q).is(com.daworld.ironstar.Reg9.HATCH.get())) return no("hatch");          // never over the way down
+        if (p != null) for (BlockPos q : BlockPos.betweenClosed(at.offset(c[0]), at.offset(c[1]))) if ((q.getX() & 7) == 0 && (q.getZ() & 7) == 0 && !l.mayInteract(p, q)) return Component.translatable("ironstar.rig.protected"); return null;
     }
     private static Iterable<BlockPos> site(BlockPos at, Direction f) { BlockPos[] c = Blueprint.faultbreaker().corners(f); return BlockPos.betweenClosed(at.offset(c[0]), at.offset(c[1]).above(11)); }
     /** how much stands on the site that it can't level by itself: trees, ore, and whatever somebody built */
@@ -118,9 +119,29 @@ public class FaultBE extends GiantBE {
     }
     /** the Surge Room lets a rock that is half cracked go early: a shorter surge */
     public boolean release() { if (room(Shed.SURGE) == 0 || crack < .5f || surge > 0 || valve > 0) return false; burst(crack); return true; }
-    private void burst(float size) { crack = 0; surge = Math.round(SURGE * size * (1 + .1f * room(Shed.SURGE))); moved = true; ServerLevel l = (ServerLevel) level; double[] w = turned(print.mark("well")), c = turned(print.mark("crown")); l.playSound(null, w[0], w[1], w[2], SoundEvents.WARDEN_SONIC_BOOM, SoundSource.BLOCKS, 2, .7f); l.sendParticles(ParticleTypes.SCRAPE, w[0], w[1] + 12, w[2], 160, 2, 12, 2, .1); l.sendParticles(ParticleTypes.GLOW, c[0], c[1] + 5, c[2], 60, 1, 2, 1, .3); for (ServerPlayer p : l.getPlayers(p -> p.distanceToSqr(worldPosition.getCenter()) < 96 * 96)) award(p, "surge"); }
+    public void burst(float size) { crack = 0; surge = Math.round(SURGE * size * (1 + .1f * room(Shed.SURGE)) * (Upgrade.DEEP.in(ups) > 0 ? 2 : 1)); surges = Math.min(ENOUGH, surges + 1); moved = true; ServerLevel l = (ServerLevel) level; double[] w = turned(print.mark("well")), c = turned(print.mark("crown")); l.playSound(null, w[0], w[1], w[2], SoundEvents.WARDEN_SONIC_BOOM, SoundSource.BLOCKS, 2, .7f); l.sendParticles(ParticleTypes.SCRAPE, w[0], w[1] + 12, w[2], 160, 2, 12, 2, .1); l.sendParticles(ParticleTypes.GLOW, c[0], c[1] + 5, c[2], 60, 1, 2, 1, .3); for (ServerPlayer p : l.getPlayers(p -> p.distanceToSqr(worldPosition.getCenter()) < 96 * 96)) award(p, "surge"); }
     public static Component about(Shed d, int n) { String k = "ironstar.room.does.f_" + d.getSerializedName(); return n == 0 ? Component.translatable("ironstar.room.empty") : switch (d) { case WATER, SAND, QUAKE -> Component.translatable(k, 12 * n); case BOILER -> Component.translatable(k, String.format("%,d", 3000 * n)); case SURGE -> Component.translatable(k, 10 * n); case HUSK -> Component.translatable(k, n * 3); case LIGHT -> Component.translatable(k, 20 * n); }; }
     @Override public Component about(int k, int n) { return about(Shed.values()[k], n); }
+
+    // ---- too deep
+    /** Three surges have cracked the rock enough to break through it, if somebody wants that. Never by itself, and only once */
+    public boolean mayDig() { return stage() >= 3 && surges >= ENOUGH && !deep && quake == 0 && !building() && !folding() && !belt() && !com.daworld.ironstar.world.Deep.here(level); }
+    public boolean deep() { return deep; }
+    public int quaking() { return quake; }
+    public boolean dig(ServerPlayer p) { if (!mayDig()) return false; quake = QUAKE; moved = true; setChanged(); around("start", 0xFF7460); return true; }
+    private net.minecraft.world.phys.Vec3 well() { double[] w = turned(print.mark("well")); return new net.minecraft.world.phys.Vec3(w[0], worldPosition.getY() + 1, w[2]); }
+    private void around(String k, int color) { for (ServerPlayer p : ((ServerLevel) level).getPlayers(p -> p.distanceToSqr(worldPosition.getCenter()) < 96 * 96)) { p.displayClientMessage(Component.translatable("ironstar.deep." + k).withColor(color), false); if (k.equals("open")) award(p, "too_deep"); } }
+    /** alarm, quake, breach. The machine works on all the while; none of it does anything to its blocks */
+    private void shake() {
+        ServerLevel l = (ServerLevel) level; var w = well(); quake--; if (quake % 20 == 0 && quake > 60) l.playSound(null, w.x, w.y + 8, w.z, SoundEvents.BELL_BLOCK, SoundSource.BLOCKS, 4, .5f); if (quake % 40 == 10) l.playSound(null, w.x, w.y, w.z, SoundEvents.WARDEN_EMERGE, SoundSource.BLOCKS, 3, .5f);
+        if (quake % 4 == 0) { l.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, w.x, w.y, w.z, 6, 4, .3, 4, .02); l.sendParticles(ParticleTypes.GLOW, w.x, w.y + 1, w.z, 14, 3, 1, 3, .1); }
+        if (quake == 60) { l.playSound(null, w.x, w.y, w.z, SoundEvents.WARDEN_SONIC_BOOM, SoundSource.BLOCKS, 4, .4f); l.playSound(null, w.x, w.y, w.z, SoundEvents.GENERIC_EXPLODE, SoundSource.BLOCKS, 4, .5f); l.sendParticles(ParticleTypes.EXPLOSION, w.x, w.y + 1, w.z, 12, 3, 1, 3, 0); com.daworld.ironstar.world.Deep.breach(l, w); }
+        if (quake == 0) { deep = true; around("open", 0x6EFFA8); } moved = true; setChanged();
+    }
+    /** the machine is gone from its well, and the way down stays behind */
+    private void leave() { if (!deep) return; deep = false; surges = 0; var w = well(); com.daworld.ironstar.world.Deep.hatch((ServerLevel) level, BlockPos.containing(w.x, w.y + 1, w.z)); around("hatch.left", 0x6EFFA8); setChanged(); }
+    @Override public void serverTick() { super.serverTick(); if (quake > 0) { shake(); if (folding() && quake > 0) quake = Math.min(quake, 61); } if (deep && !begun()) leave(); }
+    @Override public void gone() { if (quake > 0) { quake = 0; deep = true; } super.gone(); leave(); }
 
     // ---- what lies below
     private record Patch(ChunkPos at, int was) { }
@@ -172,8 +193,6 @@ public class FaultBE extends GiantBE {
     public float pressure() { return pressure; }
     public float crack() { return crack; }
     public int surging() { return surge; }
-    public int venting() { return valve; }
-    public boolean steers() { return steer; }
 
     private Map<Port, List<BlockPos>> ports;
     public Map<Port, List<BlockPos>> ports() { if (ports == null) { ports = new EnumMap<>(Port.class); if (stage > 0) for (Blueprint.Spot s : spots(0)) if (s.state().is(Reg7.PORT.get())) ports.computeIfAbsent(s.state().getValue(FaultBlocks.PortBlock.KIND), k -> new ArrayList<>()).add(worldPosition.offset(s.at())); } return ports; }
@@ -207,7 +226,7 @@ public class FaultBE extends GiantBE {
     public static IItemHandler goods(Level l, BlockPos p, BlockState s) { FaultBE b = at(l, p); return b == null || s.getValue(FaultBlocks.PortBlock.KIND) != Port.CARGO ? null : b.goods; }
     /** status, stage, power, switches, how far the building or the well is, power made, what lies below, pressure, pumps, cracks, surge, valve, and how much of each supply is left */
     public final ContainerData data = new ContainerData() {
-        @Override public int get(int i) { return switch (i) { case 0 -> status.ordinal(); case 1 -> stage + (building ? 8 : 0) + (folding || taking ? 16 : 0); case 2 -> cell.getEnergyStored() & 0x7FFF; case 3 -> cell.getEnergyStored() >> 15; case 4 -> mode + (export ? 4 : 0) + (steer ? 8 : 0); case 5 -> job >= 0 ? built() : bored * 1000 / SINK; case 6 -> makes; case 7 -> shown & 0x7FFF; case 8 -> shown >> 15; case 9 -> Math.round(pressure * 10); case 10 -> throttle; case 11 -> Math.round(crack * 1000); case 12 -> surge; case 13 -> valve; default -> left[i - 14] * 1000 / HOUR; }; }
+        @Override public int get(int i) { return switch (i) { case 0 -> status.ordinal(); case 1 -> stage + (building ? 8 : 0) + (folding || taking ? 16 : 0) + (mayDig() ? 32 : 0) + (quake > 0 ? 64 : 0); case 2 -> cell.getEnergyStored() & 0x7FFF; case 3 -> cell.getEnergyStored() >> 15; case 4 -> mode + (export ? 4 : 0) + (steer ? 8 : 0); case 5 -> job >= 0 ? built() : bored * 1000 / SINK; case 6 -> makes; case 7 -> shown & 0x7FFF; case 8 -> shown >> 15; case 9 -> Math.round(pressure * 10); case 10 -> throttle; case 11 -> Math.round(crack * 1000); case 12 -> surge; case 13 -> valve; default -> left[i - 14] * 1000 / HOUR; }; }
         @Override public void set(int i, int v) { }
         @Override public int getCount() { return 14 + left.length; }
     };
@@ -217,11 +236,7 @@ public class FaultBE extends GiantBE {
     @Override public Plan plan() { return PLAN; }
     @Override public int fill() { int k = stage < 2 ? BRINE : stage < 4 ? OIL : LIGHT; return (int) (100L * tanks[k].getFluidAmount() / tanks[k].getCapacity()); }
 
-    /** for tests and the tour: the well is sunk; this much lies under it; the pressure and the cracks are where one wants them */
-    public void sunk() { bored = SINK; }
-    public void deposit(int n) { ChunkPos c = new ChunkPos(worldPosition); field = new ArrayList<>(List.of(new Patch(c, n + Drawn.of((ServerLevel) level).taken(kind((ServerLevel) level, worldPosition), c)))); wet = true; }
-    public void press(float p, float c) { pressure = p; crack = c; rock = toward = 0; }
-    @Override protected void more(CompoundTag t, HolderLookup.Provider r) { t.putInt("bored", bored); t.putInt("throttle", throttle); t.putFloat("pressure", pressure); t.putFloat("crack", crack); t.putInt("surge", surge); t.putInt("valve", valve); t.putBoolean("steer", steer); ListTag l = new ListTag(); for (FluidTank k : tanks) l.add(k.writeToNBT(r, new CompoundTag())); t.put("tanks", l); }
+    @Override protected void more(CompoundTag t, HolderLookup.Provider r) { t.putInt("bored", bored); t.putInt("throttle", throttle); t.putFloat("pressure", pressure); t.putFloat("crack", crack); t.putInt("surge", surge); t.putInt("valve", valve); t.putBoolean("steer", steer); t.putInt("surges", surges); t.putInt("quake", quake); t.putBoolean("breached", deep); ListTag l = new ListTag(); for (FluidTank k : tanks) l.add(k.writeToNBT(r, new CompoundTag())); t.put("tanks", l); }
     @Override protected void saveMore(CompoundTag t, HolderLookup.Provider r) { t.put("sand", sand.serializeNBT(r)); t.put("husks", husks.serializeNBT(r)); t.putFloat("drawn", drawn); t.putFloat("rock", rock); t.putBoolean("wet", wet); }
-    @Override protected void loadMore(CompoundTag t, HolderLookup.Provider r, boolean all) { bored = t.getInt("bored"); throttle = t.contains("throttle") ? t.getInt("throttle") : 70; pressure = t.getFloat("pressure"); crack = t.getFloat("crack"); surge = t.getInt("surge"); valve = t.getInt("valve"); steer = !t.contains("steer") || t.getBoolean("steer"); ListTag l = t.getList("tanks", Tag.TAG_COMPOUND); for (int k = 0; k < Math.min(5, l.size()); k++) tanks[k].readFromNBT(r, l.getCompound(k)); if (!all) return; sand.deserializeNBT(r, t.getCompound("sand")); husks.deserializeNBT(r, t.getCompound("husks")); drawn = t.getFloat("drawn"); rock = toward = t.getFloat("rock"); wet = t.getBoolean("wet"); }
+    @Override protected void loadMore(CompoundTag t, HolderLookup.Provider r, boolean all) { bored = t.getInt("bored"); throttle = t.contains("throttle") ? t.getInt("throttle") : 70; pressure = t.getFloat("pressure"); crack = t.getFloat("crack"); surge = t.getInt("surge"); valve = t.getInt("valve"); surges = t.getInt("surges"); quake = t.getInt("quake"); deep = t.getBoolean("breached"); steer = !t.contains("steer") || t.getBoolean("steer"); ListTag l = t.getList("tanks", Tag.TAG_COMPOUND); for (int k = 0; k < Math.min(5, l.size()); k++) tanks[k].readFromNBT(r, l.getCompound(k)); if (!all) return; sand.deserializeNBT(r, t.getCompound("sand")); husks.deserializeNBT(r, t.getCompound("husks")); drawn = t.getFloat("drawn"); rock = toward = t.getFloat("rock"); wet = t.getBoolean("wet"); }
 }

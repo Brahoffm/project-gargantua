@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:smelting",
+ "category": "blocks",
+ "ingredient": {
+  "item": "ironstar:faultrock"
+ },
+ "result": {
+  "id": "ironstar:cracked_faultrock"
+ },
+ "experience": 0.1,
+ "cookingtime": 200
+}

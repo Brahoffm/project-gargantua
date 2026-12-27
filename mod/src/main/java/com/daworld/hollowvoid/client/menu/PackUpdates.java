@@ -30,6 +30,9 @@ public final class PackUpdates {
     static final String API = "https://api.github.com/repos/" + REPO + "/releases?per_page=12";
     static final String LATEST_PAGE = "https://github.com/" + REPO + "/releases/latest";
 
+    /** the guide the Esc menu links to when the server names none */
+    static String guide() { return "https://github.com/" + REPO + "#readme"; }
+
     public record Release(String tag, String name, String date, String url, List<String> lines) {}
 
     static volatile List<Release> releases = List.of();
@@ -47,7 +50,7 @@ public final class PackUpdates {
             Path cache = dir().resolve("updates_cache.json");
             if (Files.exists(cache)) releases = parse(Files.readString(cache));
         } catch (Exception e) { HollowVoid.LOG.debug("updates: no cache", e); }
-        Thread th = new Thread(PackUpdates::fetch, "Event Horizon update check");
+        Thread th = new Thread(PackUpdates::fetch, "Project Gargantua update check");
         th.setDaemon(true);
         th.start();
     }
@@ -80,7 +83,7 @@ public final class PackUpdates {
             offline = false;
         } catch (Exception e) {
             offline = true;
-            HollowVoid.LOG.info("Event Horizon update check failed: {}", e.toString());
+            HollowVoid.LOG.info("Project Gargantua update check failed: {}", e.toString());
         }
         checked = true;
     }

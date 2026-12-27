@@ -1,5 +1,5 @@
-538559BEC52CED6F 0 &bEvent Horizon: first steps
-34E6D11269B5C1E2 1 &bEvent Horizon
+538559BEC52CED6F 0 &bProject Gargantua: first steps
+34E6D11269B5C1E2 1 &bProject Gargantua
 2084F3F6FB861C5B 2 Main Questline
-31EF7579F31D7E1F 3 &eEvent Horizon: every craft
-1D4B5A6E983D3482 4 &aEvent Horizon: every place
+31EF7579F31D7E1F 3 &eProject Gargantua: every craft
+1D4B5A6E983D3482 4 &aProject Gargantua: every place

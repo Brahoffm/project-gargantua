@@ -11,7 +11,7 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import java.util.*;
 import static com.daworld.ironstar.client.DevTour.*;
 
-/** Development only, -PdwShowcase=lost: draws a map of the Shattered Belt, counts the ore on each kind of island, takes pictures and quits. */
+/** Development only, -PdwShowcase=lost: draws a map of the Sundered Belt, counts the ore on each kind of island, takes pictures and quits. */
 final class DevTourLost {
     private static final String[] KINDS = {"shattered_belt", "lost_meadow", "lost_depths", "lost_nether", "lost_end"}; private static final int[] COLOUR = {0x8A6FD0, 0x5CB85C, 0x707884, 0xB03A34, 0xE4DF9C};
     private static final int N = 150, STEP = 16; private static final BlockPos[] MID = new BlockPos[5];

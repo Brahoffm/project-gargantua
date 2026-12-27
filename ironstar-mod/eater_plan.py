@@ -192,7 +192,7 @@ def write(path='src/main/resources/worldeater.json'):
     pal = sorted({*CELL.values(), *(v[1] for v in UNDER.values()), *(j[3] for j in WHEEL)}); ix = {b: n for n, b in enumerate(pal)}; assert len(pal) < 256; st = []
     for s in range(1, 12):
         mine = {**{k: CELL[k] for k, v in STAGE.items() if v == s}, **{k: b for k, (n, b) in UNDER.items() if n == s}}; q = sorted(mine, key=lambda k: (k[1], math.hypot(k[0], k[2]), k)); assert all((x, z) != (CX, CZ) for x, y, z in q)
-        assert all(abs(x - CX) <= 40 and -4 <= z - CZ <= 32 for x, y, z in q); st.append(base64.b64encode(bytes(v & 255 for x, y, z in q for v in (x - CX, y, z - CZ, ix[mine[x, y, z]]))).decode())
+        assert all(abs(x - CX) <= 40 and -4 <= z - CZ <= 32 for x, y, z in q); st.append([[x - CX, y, z - CZ, ix[mine[x, y, z]]] for x, y, z in q])
     jet = {f'jet{k}': [x - CX, 5, z - CZ] for k, (x, z) in enumerate(JETS)}
     json.dump({'palette': pal, 'stages': st, 'foot': [], 'jib': [[x, y, z, ix[b]] for x, y, z, b in WHEEL], 'side': 40, 'far': 32, 'corners': [[-37 - CX, 0, -15 - CZ], [33 - CX, 0, 15 - CZ]], 'legs': [[x - CX, 0, z - CZ] for x, z in LEGS], 'wheel': [WX - CX, WY, -CZ], 'ball': [BALL[0] - CX, BALL[1], -CZ], 'belt': [-17 - CX, 14, -CZ], 'chute': [14 - CX, 14, -CZ], **jet,
       'parts': [{'ironstar:' + k: v for k, v in p.items()} for p in PARTS]}, open(path, 'w', newline='\n'), separators=(',', ':'))

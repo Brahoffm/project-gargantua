@@ -12,10 +12,12 @@ public final class RiftConfig {
             TENTACLE_HP, TENTACLE_SLAM, UNMADE_HP, ARM_HP, ARM_SWEEP, ARM_GRAB, GAZE, ORB, POOL,
             DEVOURER_HP, BREACH, CONTACT, MAW,
             ECHO_HP, SLASH, STEP, REAP, CLONE_HP, CLONE_SLASH;
+    public static final ModConfigSpec.BooleanValue VISITS;
     public static final ModConfigSpec.IntValue REWARD, CALL_REWARD, CALL_MARKS;
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
+        VISITS = b.comment("The Hollow Merchant comes to spawn every other day").define("merchant_visits", true);
         b.comment("The Hollow's weekly bosses. Health is before the party bonus (+50% per extra player).").push("hollow");
         REWARD = b.comment("Hollow Sigils each fighter claims once a week").defineInRange("reward_sigils", 6, 0, 1000);
         CALL_REWARD = b.comment("Hollow Sigils each fighter gets for a boss that was called back, every time").defineInRange("call_sigils", 1, 0, 1000);

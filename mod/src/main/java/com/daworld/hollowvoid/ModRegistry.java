@@ -25,7 +25,7 @@ public final class ModRegistry {
     /** the Void Metal for Silent Gear (its stats and recipe are in data/dwquests) */
     public static final DeferredItem<Item> VOID_INGOT = ITEMS.registerSimpleItem("void_ingot", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
     /** the Hollow Merchant's currency, dropped by the rift bosses */
-    public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerSimpleItem("hollow_mark", new Item.Properties().rarity(Rarity.EPIC));
+    public static final DeferredItem<Item> HOLLOW_MARK = ITEMS.registerItem("hollow_mark", com.daworld.hollowvoid.rift.MarkItem::new, new Item.Properties().rarity(Rarity.EPIC));
     /** the Hollow Merchant sells it for sigils; the Star Forge's Void Ingot takes it (data/dwquests/recipe/forging) */
     public static final DeferredItem<Item> HOLLOW_SEAL = ITEMS.registerSimpleItem("hollow_seal", new Item.Properties().rarity(Rarity.EPIC).fireResistant());
     /** each calls its boss back to the Hollow */

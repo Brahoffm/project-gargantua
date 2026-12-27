@@ -33,12 +33,14 @@ import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.neoforged.neoforge.items.wrapper.InvWrapper;
 
-/** Small blocks for life in the Shattered Belt. */
+/** Small blocks for life in the Sundered Belt. */
 public final class BeltBlocks {
     /** makes air: with power, or for nothing where travellers arrive */
     public static class AirMaker extends Block implements EntityBlock {
         public final int reach, uses;
         public AirMaker(Properties p, int reach, int uses) { super(p); this.reach = reach; this.uses = uses; registerDefaultState(defaultBlockState().setValue(HeatBlock.LIT, uses == 0)); }
+        /** how far away nothing hostile appears while it makes air */
+        public int calm() { return uses == 0 ? 48 : reach + 8; }
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(HeatBlock.LIT); }
         @Override public BlockEntity newBlockEntity(BlockPos p, BlockState s) { return new AirBE(p, s); }
         @Override public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level l, BlockState s, BlockEntityType<T> t) { return l.isClientSide ? null : (lv, p, st, be) -> { if (be instanceof AirBE b) b.serverTick(); }; }
@@ -50,13 +52,13 @@ public final class BeltBlocks {
     }
     public static class AirBE extends BlockEntity implements Belt.Air {
         public final Cell cell = new Cell(100_000, 1000, 0, this::setChanged); private boolean on;
-        public AirBE(BlockPos p, BlockState s) { super(Reg6.AIR_BE.get(), p, s); }
+        public AirBE(BlockPos p, BlockState s) { super(Reg6.AIR_BE.get(), p, s); on = kind().uses == 0; }
         private AirMaker kind() { return (AirMaker) getBlockState().getBlock(); }
         @Override public boolean covers(double x, double y, double z) { return on && worldPosition.distToCenterSqr(x, y, z) <= kind().reach * kind().reach; }
         /** a Return Pad gives a little for free, so nobody is stuck there; an Air Maker keeps enough for its own air */
         @Override public int spare() { return kind().uses == 0 ? 10_000 : Math.max(0, Math.min(20_000, cell.getEnergyStored() - 20_000)); }
         @Override public void spend(int n) { if (kind().uses > 0) cell.use(n); }
-        @Override public boolean calms(BlockPos p) { int r = kind().uses == 0 ? 48 : on ? kind().reach + 8 : 0; return worldPosition.distSqr(p) < r * r; }
+        @Override public boolean calms(BlockPos p) { int r = on ? kind().calm() : 0; return worldPosition.distSqr(p) < r * r; }
         public void serverTick() { on = kind().uses == 0 || cell.use(kind().uses) && !level.hasNeighborSignal(worldPosition); if (getBlockState().getValue(HeatBlock.LIT) != on) level.setBlock(worldPosition, getBlockState().setValue(HeatBlock.LIT, on), 3); }
         @Override public void onLoad() { super.onLoad(); Belt.air(level, this); }
         @Override public void setRemoved() { super.setRemoved(); Belt.noAir(level, this); }

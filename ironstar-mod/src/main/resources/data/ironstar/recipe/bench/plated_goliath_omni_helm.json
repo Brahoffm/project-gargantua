@@ -1,0 +1,21 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_omni_helm",
+   "count": 1
+  },
+  {
+   "item": "ironstar:umbrite_plate",
+   "count": 3
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_omni_helm",
+  "count": 1,
+  "components": {
+   "ironstar:suit_umbrite": true
+  }
+ }
+}

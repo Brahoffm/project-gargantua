@@ -128,7 +128,7 @@ public final class DevBankShowcase {
             case 304 -> shot("bank_11_nyx_holding");
             case 370 -> { release(mc); shot("bank_12_nyx_unlocked"); }
             case 374 -> server(p -> {
-                Factions.testLookup = q -> new Factions.Faction(TEAM, "Event Horizon Crew", q.getUUID(), true, true);
+                Factions.parties = q -> new Factions.Faction(TEAM, "Project Gargantua Crew", q.getUUID(), true, true);
                 var n = Banks.node(p.server, false, TEAM);
                 n.putInt("tabs", 3); n.putInt("a1", 3); n.putString("name0", "Shared");
                 var l = new net.minecraft.nbt.ListTag();
@@ -147,7 +147,7 @@ public final class DevBankShowcase {
             case 450 -> press(mc, 190, 213);
             case 454 -> press(mc, 320, 44 + 66);
             case 470 -> shot("bank_16_orion_locked");
-            case 474 -> server(p -> { Factions.testLookup = q -> null; BankMenu.open(p, false, p.position()); });
+            case 474 -> server(p -> { Factions.parties = q -> null; BankMenu.open(p, false, p.position()); });
             case 500 -> shot("bank_17_orion_no_faction");
             case 510 -> mc.stop();
             default -> {}

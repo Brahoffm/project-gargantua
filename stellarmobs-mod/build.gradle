@@ -130,7 +130,7 @@ dependencies {
     if (project.hasProperty('dwWith')) localRuntime files(project.dwWith.split(';'))   // dev only: run with these jars too, such as our Hollow Void mod and geckolib
     if (project.hasProperty('dwShowcase')) localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"   // pictures of the JEI pages
     // IronStar Industries, which this mod needs: its Belt, its suit and its Star Shards. Build that first, or point dwIronstar at its jar
-    def ironstar = files(project.hasProperty('dwIronstar') ? project.dwIronstar : '../ironstar-mod/build/libs/ironstar-0.6.2.jar')
+    def ironstar = files(project.hasProperty('dwIronstar') ? project.dwIronstar : '../ironstar-mod/build/libs/ironstar-0.7.0.jar')
     compileOnly ironstar
     localRuntime ironstar
     // Example mod dependency using a mod jar from ./libs with a flat dir repository

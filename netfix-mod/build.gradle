@@ -76,8 +76,6 @@ neoForge {
         // By default, the server will crash when no gametests are provided.
         // The gametest system is also enabled by default for other run configs under the /test command.
         gameTestServer {
-            // -PdwFixOff runs the tests without the fix, to see the original error
-            if (project.hasProperty('dwFixOff')) systemProperty 'dwnetfix.off', 'true'
             type = "gameTestServer"
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }

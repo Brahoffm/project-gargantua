@@ -29,11 +29,10 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
 
     // ---- the Sides panel, hanging off the left edge
     static final int PW = 94, PH = 140;
-    private static boolean open;                                  // stays open from one machine to the next
+    static boolean open;                                  // stays open from one machine to the next
     private record Cell(int x, int y, int size, Port port, int button, Component name) { boolean at(double mx, double my) { return mx >= x && mx < x + size && my >= y && my < y + size; } }
     private int px() { return leftPos - PW; }
     public List<net.minecraft.client.renderer.Rect2i> extraAreas() { return List.of(open ? new net.minecraft.client.renderer.Rect2i(px(), topPos + 8, PW, PH) : new net.minecraft.client.renderer.Rect2i(leftPos - 17, topPos + 8, 17, 18)); }
-    public static void showSides(boolean on) { open = on; }
     /** the window makes room for the open panel when the game window is small */
     private void place() { leftPos = (width - imageWidth) / 2; if (open) leftPos = Math.max(leftPos, Math.min(PW + 2, width - imageWidth)); }
     @Override protected void init() { super.init(); place(); }

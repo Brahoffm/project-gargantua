@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=true": {
+   "model": "ironstar:block/deep_dock"
+  },
+  "lit=false": {
+   "model": "ironstar:block/deep_dock"
+  }
+ }
+}

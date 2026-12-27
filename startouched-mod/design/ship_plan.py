@@ -1,6 +1,6 @@
-"""Turns the drawing of the ship (alien.py, vox.py) into blocks: ../src/main/resources/ship.bin, read by ShipPlan.java. Then draws it from the finished blocks.
+"""Turns the drawing of the ship (alien.py, vox.py) into blocks: ../src/main/resources/ship.json, read by ShipPlan.java. Then draws it from the finished blocks.
 usage, from design/: python ship_plan.py [belt|end|room  width height ss]"""
-import sys, os, gzip, struct, io, math
+import sys, os, json, math
 ARG = sys.argv[1:]; sys.argv = ['alien.py', 'belt']
 import numpy as np, vox, alien
 from vox import *
@@ -49,8 +49,8 @@ def write(b, e):
     out = bytearray(); boxes = []; (b, bs), (e, es) = b, e; same = (b == e) & (bs == es)
     for o, s, w in ((np.where(same, b, -1), bs, 0), (np.where(same, -1, b), bs, 1), (np.where(same, -1, e), es, 2)):
         p = np.argwhere(o >= 0); q = p + LO; boxes += [q.min(0), q.max(0)] if len(q) else []; out += np.concatenate([q.astype(np.int8).view(np.uint8), o[tuple(p.T)][:, None].astype(np.uint8), s[tuple(p.T)][:, None].astype(np.uint8), np.full((len(p), 1), w, np.uint8)], 1).tobytes()
-    lo, hi = np.min(boxes, 0), np.max(boxes, 0); f = io.BytesIO(); f.write(bytes([len(KEYS)])); [f.write(struct.pack('>H', len(NAMES[k])) + NAMES[k].encode()) for k in KEYS]; f.write(struct.pack('6b', *lo, *hi)); f.write(out)
-    open('../src/main/resources/ship.bin', 'wb').write(gzip.compress(f.getvalue(), 9, mtime=0)); print('blocks', len(out) // 6, 'carved', int((bs != 255).sum()), 'from', lo, 'to', hi, len(gzip.compress(f.getvalue())) // 1024, 'KB'); print({k: int(((b == i)).sum()) for i, k in enumerate(KEYS)})
+    lo, hi = np.min(boxes, 0), np.max(boxes, 0); rows = np.concatenate([np.frombuffer(bytes(out), np.int8).reshape(-1, 6)[:, :3].astype(int), np.frombuffer(bytes(out), np.uint8).reshape(-1, 6)[:, 3:].astype(int)], 1).tolist()
+    open('../src/main/resources/ship.json', 'w', newline='\n').write('{"palette":' + json.dumps([NAMES[k] for k in KEYS]) + ',"box":' + json.dumps([int(v) for v in (*lo, *hi)]) + ',"blocks":[\n' + ',\n'.join(json.dumps(r, separators=(',', ':')) for r in rows) + ']}\n'); print('blocks', len(out) // 6, 'carved', int((bs != 255).sum()), 'from', lo, 'to', hi); print({k: int(((b == i)).sum()) for i, k in enumerate(KEYS)})
 def picture(o, kind, W, H, ss, dst):
     """the blocks themselves, as they will stand"""
     vox.S = 2; o, s = o; v = Vox(LO, LO + np.array(o.shape)); back = np.array([vox.M.get(k, 0) for k in KEYS] + [0], np.uint8); back[IX['air']] = 0; X, Y, Z = np.indices(v.g.shape); v.g = back[o].repeat(2, 0).repeat(2, 1).repeat(2, 2) * (s.repeat(2, 0).repeat(2, 1).repeat(2, 2) >> (X % 2 * 4 + Y % 2 * 2 + Z % 2) & 1).astype(np.uint8)

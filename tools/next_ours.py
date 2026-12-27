@@ -1,4 +1,4 @@
-"""By Event Horizon. Brings our own scripts and datapacks from server/ into next-pack/, so the new pack has the same features: skill trees and their perks, Voidrend,
+"""By Project Gargantua. Brings our own scripts and datapacks from server/ into next-pack/, so the new pack has the same features: skill trees and their perks, Voidrend,
 the Void Mantle, the Hollow Gate and the villagers' houses. The ATM team's items in them become ours. Run by tools/next_pack.py; can be run alone.
 The spawn hub and its lights stay out: they are built for one server's world."""
 import glob, os, re, zipfile

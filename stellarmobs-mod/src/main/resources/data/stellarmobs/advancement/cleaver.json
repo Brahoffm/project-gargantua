@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "stellarmobs:umbral_cleaver"
+  },
+  "title": {
+   "translate": "advancement.stellarmobs.cleaver"
+  },
+  "description": {
+   "translate": "advancement.stellarmobs.cleaver.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "stellarmobs:umbral_cleaver"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "stellarmobs:undermaw"
+}

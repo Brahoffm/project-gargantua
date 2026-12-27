@@ -34,14 +34,14 @@ public final class MobTests {
     static void eq(GameTestHelper h, Object want, Object got, String what) { check(h, want.equals(got), what + ": wanted " + want + ", got " + got); }
     static ServerPlayer player(GameTestHelper h) { ServerPlayer p = h.makeMockServerPlayerInLevel(); p.setGameMode(GameType.SURVIVAL); BlockPos a = h.absolutePos(new BlockPos(2, 2, 2)); p.moveTo(a.getX() + .5, a.getY(), a.getZ() + .5); p.getInventory().clearContent(); return p; }
     private static void dress(ServerPlayer p, Tier t, int power) { for (int k = 0; k < 4; k++) p.setItemSlot(Reg8.TYPES[k].getSlot(), new ItemStack(Reg8.piece(t, k))); if (power > 0) Goliath.fill(Goliath.core(p), power); }
-    private static <T extends Mob> T put(GameTestHelper h, EntityType<T> t, double x, double y, double z) { T m = t.create(h.getLevel()); Vec3 at = h.absoluteVec(new Vec3(x, y, z)); m.moveTo(at.x, at.y, at.z, 0, 0); h.getLevel().addFreshEntity(m); return m; }
+    static <T extends Mob> T put(GameTestHelper h, EntityType<T> t, double x, double y, double z) { T m = t.create(h.getLevel()); Vec3 at = h.absoluteVec(new Vec3(x, y, z)); m.moveTo(at.x, at.y, at.z, 0, 0); h.getLevel().addFreshEntity(m); return m; }
     private static void place(GameTestHelper h, ServerPlayer p, double x, double y, double z, float yaw, float pitch) { Vec3 at = h.absoluteVec(new Vec3(x, y, z)); p.moveTo(at.x, at.y, at.z, yaw, pitch); p.setYHeadRot(yaw); }
     private static void faces(ServerPlayer p, Vec3 at, boolean away) { Vec3 d = at.subtract(p.getEyePosition()); if (away) d = d.scale(-1); p.setYRot((float) Math.toDegrees(Math.atan2(d.z, d.x)) - 90); p.setXRot((float) -Math.toDegrees(Math.atan2(d.y, d.horizontalDistance()))); p.setYHeadRot(p.getYRot()); }
     private static boolean done(ServerPlayer p, String id) { return p.getAdvancements().getOrStartProgress(p.server.getAdvancements().get(StellarMobs.rl(id))).isDone(); }
 
     @GameTest(template = "arena") public static void eggsHatch(GameTestHelper h) {
-        eq(h, 5, Reg.EGGS.size(), "eggs"); int k = 0;
-        for (var e : Reg.EGGS.entrySet()) { ItemStack s = new ItemStack(e.getValue().get()); Entity m = e.getValue().get().getType(s).spawn(h.getLevel(), s, null, h.absolutePos(new BlockPos(3 + 2 * k++, 4, 8)), MobSpawnType.SPAWN_EGG, false, false); check(h, m instanceof Mob && m.isAlive() && ((Mob) m).getHealth() > 0, e.getKey() + " did not hatch"); m.discard(); }
+        eq(h, 9, Reg.EGGS.size(), "eggs"); int k = 0;
+        for (var e : Reg.EGGS.entrySet()) { ItemStack s = new ItemStack(e.getValue().get()); Entity m = e.getValue().get().getType(s).spawn(h.getLevel(), s, null, h.absolutePos(new BlockPos(3 + k++, 4, 8)), MobSpawnType.SPAWN_EGG, false, false); check(h, m instanceof Mob && m.isAlive() && ((Mob) m).getHealth() > 0, e.getKey() + " did not hatch"); m.discard(); }
         h.succeed();
     }
     @GameTest(template = "arena") public static void whaleTamesAndCarries(GameTestHelper h) {

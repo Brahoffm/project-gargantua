@@ -17,6 +17,7 @@
   "ironstar:beltium_stairs",
   "ironstar:skysteel_stairs",
   "ironstar:faultsteel_stairs",
+  "ironstar:umbrite_stairs",
   "ironstar:tarstone_stairs",
   "ironstar:bog_brick_stairs",
   "ironstar:tarcrete_stairs",
@@ -34,6 +35,7 @@
   "ironstar:dark_hull_stairs",
   "ironstar:steel_hull_stairs",
   "ironstar:deck_stairs",
-  "ironstar:beltrock_stairs"
+  "ironstar:beltrock_stairs",
+  "ironstar:faultrock_stairs"
  ]
 }

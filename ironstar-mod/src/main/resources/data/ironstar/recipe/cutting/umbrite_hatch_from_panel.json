@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:umbrite_panel"
+ },
+ "result": {
+  "id": "ironstar:umbrite_hatch",
+  "count": 1
+ }
+}

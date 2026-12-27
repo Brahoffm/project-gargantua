@@ -16,7 +16,7 @@ import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.Heightmap;
 
-/** The Shale Sounder: how much lies in reach, which way the richest rock is, and whether a Faultbreaker would stand here, facing you. It works in the Overworld and in the Shattered Belt. */
+/** The Shale Sounder: how much lies in reach, which way the richest rock is, and whether a Faultbreaker would stand here, facing you. It works in the Overworld and in the Sundered Belt. */
 public class ShaleItem extends Item {
     public ShaleItem(Properties p) { super(p); }
     @Override public InteractionResultHolder<ItemStack> use(Level l, Player p, InteractionHand h) {

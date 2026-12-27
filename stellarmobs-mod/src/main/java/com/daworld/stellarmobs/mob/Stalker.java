@@ -34,9 +34,10 @@ public class Stalker extends Monster {
     }
     public boolean frozen() { return entityData.get(FROZEN); }
     /** does this player's lamp shine on it? */
-    public boolean lit(Player p) {
-        if (!p.isAlive() || p.isSpectator() || !Goliath.lamp(p)) return false; Vec3 to = getBoundingBox().getCenter().subtract(p.getEyePosition()); double d = to.length();
-        return d <= Headlamp.REACH && (d < 1 || to.scale(1 / d).dot(p.getLookAngle()) >= WIDE) && p.hasLineOfSight(this);
+    public boolean lit(Player p) { return shines(p, this); }
+    static boolean shines(Player p, net.minecraft.world.entity.Entity e) {
+        if (!p.isAlive() || p.isSpectator() || !Goliath.lamp(p)) return false; Vec3 to = e.getBoundingBox().getCenter().subtract(p.getEyePosition()); double d = to.length();
+        return d <= Headlamp.REACH && (d < 1 || to.scale(1 / d).dot(p.getLookAngle()) >= WIDE) && p.hasLineOfSight(e);
     }
     public void look() { boolean now = false; for (Player p : level().players()) if (lit(p)) { now = true; break; } if (now == frozen()) return; entityData.set(FROZEN, now); if (now) getNavigation().stop(); else if (getTarget() != null) getNavigation().moveTo(getTarget(), 1); playSound(now ? SoundEvents.SCULK_CLICKING_STOP : SoundEvents.WARDEN_TENDRIL_CLICKS, 1.6f, now ? .5f : .8f); }
     @Override public void tick() { if (!level().isClientSide && isAlive()) look(); super.tick(); if (frozen()) { Vec3 v = getDeltaMovement(); setDeltaMovement(0, Math.min(0, v.y), 0); } }

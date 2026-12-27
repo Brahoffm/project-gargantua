@@ -85,7 +85,17 @@ public final class BankerEvents {
         if (!(e.getTarget() instanceof Banker b)) return;
         e.setCanceled(true);
         e.setCancellationResult(InteractionResult.SUCCESS);
+        if (e.getHand() == InteractionHand.MAIN_HAND && e.getEntity() instanceof ServerPlayer q && q.isShiftKeyDown() && q.getMainHandItem().isEmpty() && dismiss(q, b)) return;
         if (e.getHand() == InteractionHand.MAIN_HAND && e.getEntity() instanceof ServerPlayer p && !p.isSpectator()) { b.greet(); BankMenu.open(p, b.personal(), b.position()); }
+    }
+
+    /** a hired banker leaves when the one who hired them asks; the bank itself is not touched */
+    public static boolean dismiss(ServerPlayer p, Banker b) {
+        var d = b.getPersistentData();
+        if (p.isSpectator() || !d.hasUUID(ContractItem.OWNER) || !d.getUUID(ContractItem.OWNER).equals(p.getUUID())) return false;
+        net.neoforged.neoforge.items.ItemHandlerHelper.giveItemToPlayer(p, new net.minecraft.world.item.ItemStack((b.personal() ? ModRegistry.NYX_CONTRACT : ModRegistry.ORION_CONTRACT).get()));
+        b.discard();
+        return true;
     }
 
     /** the vault blocks on the counter open the nearest banker's window */

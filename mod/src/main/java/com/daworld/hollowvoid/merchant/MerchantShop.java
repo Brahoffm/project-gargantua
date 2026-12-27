@@ -31,6 +31,8 @@ import java.util.Random;
  */
 public final class MerchantShop {
     static final Random RND = new Random();
+    /** the skill trees his gifts go into come from another mod */
+    public static boolean SKILLS = net.neoforged.fml.ModList.get().isLoaded("puffish_skills");
 
     // ---------- messages ----------
     static void run(MinecraftServer s, String cmd) {
@@ -95,7 +97,7 @@ public final class MerchantShop {
         takeHeld(p, r.req().id(), r.req().count());
         pd.putInt("dw_hollow_done", day + 1);
         addSigils(p, tier.sigils());
-        pd.putInt("dw_hollow_points", pd.getInt("dw_hollow_points") + 1);
+        if (SKILLS) pd.putInt("dw_hollow_points", pd.getInt("dw_hollow_points") + 1);
         String date = LocalDate.now().format(DateTimeFormatter.ofPattern("EEE MMM dd yyyy", Locale.US));
         run(s, "give " + p.getGameProfile().getName() + " dwquests:hollow_mark[minecraft:lore=[" + snbt(json("Visit of " + date, "gray", false)) + ","
                 + snbt(json("Gave: " + r.req().count() + " " + r.req().name(), "dark_purple", false)) + "]]");
@@ -118,7 +120,7 @@ public final class MerchantShop {
     }
 
     static MerchantData.Ware ware(ServerPlayer p, String id) {
-        for (var w : MerchantData.SHOP) if (w.id().equals(id)) return MerchantData.offer(w, KubeData.player(p).getInt("dw_voidrend_bought"));
+        for (var w : com.daworld.hollowvoid.menu.Hub.shop(p.server)) if (w.id().equals(id)) return MerchantData.offer(w, KubeData.player(p).getInt("dw_voidrend_bought"));
         return null;
     }
 
@@ -154,7 +156,7 @@ public final class MerchantShop {
                 pd.putBoolean("dw_mantle", true);
                 pd.putBoolean("dw_mantle_on", true);
                 announce(s, n + " has taken up the Void Mantle.");
-                tell(p, "The Void Mantle is yours. Show or hide it with /hollow mantle or in the Event Horizon Menu.", ChatFormatting.LIGHT_PURPLE);
+                tell(p, "The Void Mantle is yours. Show or hide it with /hollow mantle or in the Gargantua Menu.", ChatFormatting.LIGHT_PURPLE);
             }
             case "voidrend" -> {
                 run(s, "give " + n + " minecraft:enchanted_book[minecraft:stored_enchantments={levels:{\"dwquests:voidrend\":" + w.level() + "}}," + loreOf("voidrend") + "]");
@@ -245,7 +247,7 @@ public final class MerchantShop {
         t.putString("event", event);
         t.putString("say", line == null ? "" : line);
         t.putInt("sigils", sig);
-        t.putInt("points", pd.getInt("dw_hollow_points"));
+        t.putInt("points", pd.getInt("dw_hollow_points")); t.putBoolean("skills", SKILLS);
         t.putBoolean("done", pd.getInt("dw_hollow_done") == day + 1);
         t.putInt("held", countHeld(p, r.req().id()));
         t.putInt("need", r.req().count());
@@ -253,7 +255,7 @@ public final class MerchantShop {
         t.putString("tier", tier.name());
         t.putInt("reward", tier.sigils());
         t.put("reqIcon", icon(p, stack(r.req().id(), Items.BARRIER, r.req().count())));
-        t.putString("hub", MerchantData.HUBS[MerchantData.hubIndex(day)]);
+        if (com.daworld.hollowvoid.menu.Hub.on(s)) t.putString("hub", MerchantData.HUBS[MerchantData.hubIndex(day)]);
         t.putString("next", MerchantData.isVisitDay(day + 1) ? "tomorrow" : "in 2 days");
         t.put("lore", strings("Before the first block was placed,", "there was only the Hollow.", "",
                 "He trades for what others make,", "because he has never made anything.", "",
@@ -262,7 +264,7 @@ public final class MerchantShop {
         t.putInt("entity", m == null ? -1 : m.getId());
         ListTag wares = new ListTag();
         int room = pd.getInt("dw_room");
-        for (var w0 : MerchantData.SHOP) {
+        for (var w0 : com.daworld.hollowvoid.menu.Hub.shop(s)) {
             var w = MerchantData.offer(w0, pd.getInt("dw_voidrend_bought"));
             CompoundTag c = new CompoundTag();
             String status; boolean ok = false, owned = false;

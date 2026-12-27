@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/faultrock_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/faultrock_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/faultrock"
+  }
+ }
+}

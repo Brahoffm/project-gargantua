@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "ironstar:narrows",
+ "spawners": [
+  {
+   "type": "stellarmobs:delver",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "stellarmobs:dripfang",
+   "weight": 16,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

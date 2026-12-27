@@ -21,6 +21,8 @@ import net.neoforged.neoforge.common.NeoForge;
  * test client does): takes pictures of the merchant, his shop, the bosses, the menus or the guide in a test world, then quits.
  */
 public final class DevShowcase {
+    /** opens the guide at that page */
+    private static void page(int c, int p) { HollowGuideScreen.chapters(); HollowGuideScreen.chapter = c; HollowGuideScreen.page = p; int r = HollowGuideScreen.rows.indexOf(c); HollowGuideScreen.top = Math.clamp(HollowGuideScreen.top, Math.max(0, r - HollowGuideScreen.ROWS + 1), HollowGuideScreen.rows.get(r - 1) < 0 ? r - 1 : r); HollowGuideScreen.open(); }
     private static int t = -1, frameNo = 0;
     private static boolean capturing;
 
@@ -53,7 +55,7 @@ public final class DevShowcase {
         if (t < 60) return;
         int k = (t - 60) / 12, c = 0; while (c < HollowGuideScreen.chapters().size() && k >= HollowGuideScreen.pages(c)) k -= HollowGuideScreen.pages(c++);
         if (c >= HollowGuideScreen.chapters().size()) { mc.stop(); return; }
-        if ((t - 60) % 12 == 0) HollowGuideScreen.open(c, k);
+        if ((t - 60) % 12 == 0) page(c, k);
         if ((t - 60) % 12 == 10) shot("guide_" + String.format("%02d", c) + "_" + k);
     }
 
@@ -158,7 +160,7 @@ public final class DevShowcase {
     static void mat(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) mouse(mc, s.x0 + rx, s.y0 + ry); }
     static void mpress(Minecraft mc, int rx, int ry) { var s = dm(mc); if (s != null) { mouse(mc, s.x0 + rx, s.y0 + ry); s.mouseClicked(s.x0 + rx, s.y0 + ry, 0); } }
 
-    /** -PdwShowcase=menu: the Event Horizon Menu opened, the map hovered, the pages, a trip, then the Esc menu */
+    /** -PdwShowcase=menu: the Gargantua Menu opened, the map hovered, the pages, a trip, then the Esc menu */
     static void menu(Minecraft mc) {
         if ((t < 196 || t > 252) && mc.screen instanceof com.daworld.hollowvoid.client.menu.DwPauseScreen) mc.setScreen(null);
         if (t >= 41 && t <= 50) shot("menu_open_" + String.format("%03d", t));
@@ -220,8 +222,8 @@ public final class DevShowcase {
                 lvl.setDayTime(6000); lvl.setWeatherParameters(6000, 0, false, false);
                 mx = p.getBlockX(); my = p.getBlockY(); mz = p.getBlockZ();
                 p.teleportTo(lvl, mx + 0.5, my, mz + 0.5, 0f, 10f);
-                com.daworld.hollowvoid.merchant.MerchantData.testRequest = new com.daworld.hollowvoid.merchant.MerchantData.Request(0,
-                        new com.daworld.hollowvoid.merchant.MerchantData.Req(8, "minecraft:diamond", "Diamond"));
+                { var asked = new com.daworld.hollowvoid.merchant.MerchantData.Request(0,
+                        new com.daworld.hollowvoid.merchant.MerchantData.Req(8, "minecraft:diamond", "Diamond")); com.daworld.hollowvoid.merchant.MerchantData.calendar = d -> asked; }
                 var d = com.daworld.hollowvoid.merchant.KubeData.server(p.getServer());
                 d.putBoolean("dw_hollow_here", true); d.putInt("dw_hollow_visit", com.daworld.hollowvoid.merchant.MerchantData.today());
                 var pd = com.daworld.hollowvoid.merchant.KubeData.player(p);

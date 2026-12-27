@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "stellarmobs:undermaw_tooth",
+   "count": 4
+  },
+  {
+   "tag": "c:ingots/umbrite",
+   "count": 12
+  },
+  {
+   "tag": "c:rods/faultsteel",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "stellarmobs:umbral_cleaver",
+  "count": 1
+ }
+}

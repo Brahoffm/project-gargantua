@@ -11,7 +11,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 
 /**
- * The Vault, an original mod of the Event Horizon pack. All rights reserved.
+ * The Vault, an original mod of the Project Gargantua pack. All rights reserved.
  * <p>
  * The Vault. Nyx, Orion and the bank. It stands alone: it doesn't need the Hollow Void mod.
  * <p>
@@ -19,7 +19,7 @@ import org.slf4j.Logger;
  */
 @Mod(DaVault.MODID)
 public final class DaVault {
-    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "dwvault";
     public static final Logger LOG = LogUtils.getLogger();
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }
@@ -28,6 +28,6 @@ public final class DaVault {
         ModRegistry.register(modBus);
         modBus.addListener(BankNet::register);
         NeoForge.EVENT_BUS.register(BankerEvents.class);
-        if (FMLEnvironment.dist.isClient()) { com.daworld.vault.client.ClientSetup.init(modBus); com.daworld.vault.client.DevBankShowcase.init(); }
+        if (FMLEnvironment.dist.isClient()) { com.daworld.vault.client.ClientSetup.init(modBus); }
     }
 }

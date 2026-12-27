@@ -201,6 +201,17 @@
   "ironstar:faultsteel_catwalk",
   "ironstar:faultsteel_railing",
   "ironstar:faultsteel_hatch",
+  "ironstar:umbrite_block",
+  "ironstar:umbrite_panel",
+  "ironstar:umbrite_tile",
+  "ironstar:umbrite_lamp",
+  "ironstar:umbrite_grate",
+  "ironstar:umbrite_beam",
+  "ironstar:umbrite_stairs",
+  "ironstar:umbrite_slab",
+  "ironstar:umbrite_catwalk",
+  "ironstar:umbrite_railing",
+  "ironstar:umbrite_hatch",
   "ironstar:machine_casing",
   "ironstar:pipe",
   "ironstar:fluid_tank",
@@ -233,6 +244,7 @@
   "ironstar:frack_pump",
   "ironstar:relief_valve",
   "ironstar:faultglow_lamp",
-  "ironstar:oxygen_station"
+  "ironstar:oxygen_station",
+  "ironstar:descent_capsule"
  ]
 }

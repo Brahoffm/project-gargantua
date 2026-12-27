@@ -24,7 +24,7 @@ import java.util.Random;
 import static com.daworld.hollowvoid.client.menu.DwGui.*;
 
 /**
- * The Event Horizon Menu (; or /dw). Left: a map of the spawn island; hover a dome to read about it, click to travel there
+ * The Gargantua Menu (; or /dw). Left: a map of the spawn island; hover a dome to read about it, click to travel there
  * (the server runs the warm-up). Right: today (the Hollow Merchant, this week's Rift boss), you, and the server pages.
  * The server sends the state (DwMenu.state) and does the travelling; this only draws it and sends the clicks.
  */
@@ -56,7 +56,7 @@ public class DwMenuScreen extends Screen {
     final float[] edge = new float[48];
 
     public DwMenuScreen(CompoundTag state) {
-        super(Component.literal("Event Horizon Menu"));
+        super(Component.literal("Gargantua Menu"));
         st = state;
         Random r = new Random(2);
         for (float[] s : speck) { s[0] = r.nextFloat() * Mth.TWO_PI; s[1] = (float) Math.sqrt(r.nextFloat()) * 50; s[2] = r.nextFloat(); }
@@ -69,6 +69,7 @@ public class DwMenuScreen extends Screen {
         switch (tag.getString("for")) {
             case "menu" -> { if (mc.screen instanceof DwMenuScreen s) { s.st = tag; s.gotAt = Util.getMillis(); } else mc.setScreen(new DwMenuScreen(tag)); }
             case "pause" -> { if (mc.screen instanceof DwPauseScreen p) p.setState(tag); }
+            case "hub" -> com.daworld.hollowvoid.menu.Hub.told(tag);
             case "close" -> { if (mc.screen instanceof DwMenuScreen) mc.setScreen(null); }
             default -> {}
         }
@@ -112,8 +113,8 @@ public class DwMenuScreen extends Screen {
         for (int i = 0; i < 7; i++) { int w = (int) Math.round(Math.sqrt(49 - (6 - i) * (6 - i))); g.fill(x + 15 - w, y + 7 + i, x + 15 + w, y + 8 + i, ICE); }
         for (int i = 10; i < 21; i += 3) g.fill(x + i, y + 8, x + i + 1, y + 13, ICED);
         g.fill(x + 7, y + 13, x + 24, y + 15, ICEL);
-        text(g, "Event Horizon Menu", x + 28, y + 9, ICEL);
-        if (PackUpdates.outdated()) { int bx = x + 32 + tw("Event Horizon Menu"); g.fill(bx, y + 7, bx + tw("Pack out of date") + 6, y + 18, 0xFF6A1A1A); outline(g, bx, y + 7, bx + tw("Pack out of date") + 5, y + 17, RED); flat(g, "Pack out of date", bx + 3, y + 9, 0xFFFFD0C8); }
+        text(g, "Gargantua Menu", x + 28, y + 9, ICEL);
+        if (PackUpdates.outdated()) { int bx = x + 32 + tw("Gargantua Menu"); g.fill(bx, y + 7, bx + tw("Pack out of date") + 6, y + 18, 0xFF6A1A1A); outline(g, bx, y + 7, bx + tw("Pack out of date") + 5, y + 17, RED); flat(g, "Pack out of date", bx + 3, y + 9, 0xFFFFD0C8); }
         int rx = x + W - 8;
         String pts = String.valueOf(st.getInt("points")), sig = String.valueOf(st.getInt("sigils")), name = st.getString("name");
         rx -= tw(pts); text(g, pts, rx, y + 9, GREEN); rx -= 18; g.renderItem(new ItemStack(Items.EXPERIENCE_BOTTLE), rx, y + 5);

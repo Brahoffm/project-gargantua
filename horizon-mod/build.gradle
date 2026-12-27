@@ -1,0 +1,121 @@
+// All of our mods in one jar. Nothing is copied here: the code and the files are taken from the folders of the mods next door, so a change there is in the next build.
+//   ./gradlew assemble -PdwPack=<folder with the jars of Iron's Spells, Ars Nouveau and Curios>       the jar for players, in build/libs
+//   ./gradlew runPlayer -PdwJar=<that jar>       plays the finished jar itself by the tour in src/player, in a fresh world
+//   ./gradlew runGameTestServer -PdwPack=...       every test of every mod, on the combined mod
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+if (project.hasProperty('dwBuildDir')) layout.buildDirectory = file(project.dwBuildDir)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Steady Star is not part of it
+def parts = ['mod', 'vault-mod', 'machines-mod', 'ironstar-mod', 'stellarores-mod', 'starhold-mod', 'startouched-mod', 'armory-mod', 'stellarmobs-mod', 'links-mod', 'charts-mod', 'netfix-mod']
+def own = 'src/main/java', dev = project.hasProperty('dwDev')
+
+/** tags and data maps that two or more of the mods write are joined into one; two different files of any other kind with the same name stop the build */
+abstract class JoinShared extends DefaultTask {
+    @InputFiles @PathSensitive(PathSensitivity.RELATIVE) abstract ConfigurableFileCollection getFolders()
+    @OutputDirectory abstract DirectoryProperty getInto()
+    static Object join(Object a, Object b, String at) {
+        if (a == null) return b
+        if (a instanceof Map && b instanceof Map) { def m = new LinkedHashMap(a); b.each { k, v -> m[k] = join(m[k], v, at) }; return m }
+        if (a instanceof List && b instanceof List) return (a + b).unique()
+        if (a != b) throw new GradleException("two mods say different things in $at: $a / $b")
+        return a
+    }
+    @TaskAction void run() {
+        def at = new TreeMap<String, List<File>>()
+        folders.files.each { dir -> if (dir.isDirectory()) { def base = dir.toPath(); dir.eachFileRecurse(groovy.io.FileType.FILES) { f -> at.computeIfAbsent(base.relativize(f.toPath()).toString().replace('\\', '/')) { [] } << f } } }
+        def out = into.get().asFile; if (out.exists()) out.deleteDir(); out.mkdirs(); int n = 0
+        at.each { name, files ->
+            if (files.size() < 2) return
+            if (!name.startsWith('data/') || !(name.contains('/tags/') || name.contains('/data_maps/'))) throw new GradleException("$name is in more than one mod: $files")
+            def all = null; files.each { all = join(all, new JsonSlurper().parse(it, 'UTF-8'), name) }
+            def to = new File(out, name); to.parentFile.mkdirs(); to.setText(JsonOutput.prettyPrint(JsonOutput.toJson(all)), 'UTF-8'); n++
+        }
+        println "$n shared files joined"
+    }
+}
+def joinShared = tasks.register('joinShared', JoinShared) { folders.from(parts.collect { "../$it/src/main/resources" }); into = layout.buildDirectory.dir('joined') }
+
+// the description for the game: one entry for the whole and one for each part, with the version each mod has in its own folder
+def partVersions = parts.collectEntries { p ->
+    def q = new Properties(); file("../$p/gradle.properties").withInputStream { q.load(it) }; [(q.mod_id): q.mod_version] }
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def values = [neo_version: neo_version, minecraft_version_range: minecraft_version_range, loader_version_range: loader_version_range, mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version, v: partVersions]
+    inputs.properties(values); expand(values)
+    from 'src/main/templates'; into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+
+sourceSets.main {
+    java {
+        srcDirs = [own] + parts.collect { "../$it/src/main/java" }
+        // the update check belongs to our server's player pack. This mod is updated by the launcher, so its own PackUpdates, without any network code, takes that one's place
+        exclude { f -> f.path.endsWith('hollowvoid/client/menu/PackUpdates.java') && !f.file.path.replace('\\', '/').contains('/horizon-mod/') }
+    }
+    resources { srcDirs = [joinShared, generateModMetadata, 'src/main/resources'] + parts.collect { "../$it/src/main/resources" } }
+}
+tasks.named('processResources') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE       // the joined files and our own come first
+    exclude '**/*.bbmodel', 'assets/dwquests/pack_version.txt'
+}
+
+repositories {
+    maven { url 'https://maven.blamejared.com/' }                                             // JEI
+    maven { url 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }                 // GeckoLib
+}
+
+if (project.hasProperty('dwJar')) sourceSets.create('player')
+neoForge {
+    version = project.neo_version
+    parchment { mappingsVersion = project.parchment_mappings_version; minecraftVersion = project.parchment_minecraft_version }
+    accessTransformers.from file('../mod/src/main/resources/META-INF/accesstransformer.cfg')
+    if (project.hasProperty('dwJar')) addModdingDependenciesTo(sourceSets.player)
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+    if (project.hasProperty('dwJar')) mods { horizontour { sourceSet(sourceSets.player) } }
+    runs {
+        client {
+            client()
+            if (project.hasProperty('dwShowcase')) {
+                // dev only: -PdwShowcase=<mod>:<mode> runs that mod's own tour with everything in one jar
+                def (who, mode) = project.dwShowcase.split(':') as List
+                systemProperty who + '.showcase', 'true'; systemProperty who + '.showcaseMode', mode
+                if (project.hasProperty('dwChapter')) systemProperty who + '.chapter', String.valueOf(project.dwChapter)
+                programArguments.addAll '--quickPlaySingleplayer', 'showcase'
+            }
+        }
+        if (project.hasProperty('dwJar')) player { client(); sourceSet = sourceSets.player; loadedMods = [mods.horizontour]; gameDirectory = file('run-player'); if (project.hasProperty('dwLook')) systemProperty 'tour.look', 'true' }
+        server { server(); programArgument '--nogui' }
+        gameTestServer { type = 'gameTestServer'; if (project.hasProperty('dwTests')) systemProperty 'neoforge.enabledGameTestNamespaces', project.dwTests }
+        configureEach { if (!project.hasProperty('dwJar')) systemProperty 'dwquests.noVisits', 'true'; logLevel = org.slf4j.event.Level.INFO }
+    }
+
+}
+
+configurations { runtimeClasspath.extendsFrom localRuntime }
+dependencies {
+    implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
+    if (project.hasProperty('dwShowcase')) localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    if (project.hasProperty('dwJar')) { playerImplementation files(project.dwJar); playerImplementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}" }
+    if (project.hasProperty('dwWith')) localRuntime files(project.dwWith.split(';'))
+    // the spell gear works with these when they are there
+    compileOnly fileTree(dir: project.hasProperty('dwPack') ? project.dwPack : '../armory-mod/libs', includes: ['irons_spellbooks-*.jar', 'ars_nouveau-*.jar', 'curios-neoforge-*.jar'])
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(Jar).configureEach { from('../tools/mark/ownership.txt') { into 'META-INF' } }
+// our own checks and tours stay out of the jar for players
+if (!dev) tasks.named('jar') {
+    exclude 'com/daworld/*/test/**', 'com/daworld/*/client/Dev*.class', 'com/daworld/*/client/Tour*.class', 'com/daworld/*/client/JoinTour*.class', 'com/daworld/*/client/PackCheck*.class'
+    exclude 'data/*/structure/arena.nbt', 'data/*/structure/tall.nbt'
+}

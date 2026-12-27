@@ -9,6 +9,10 @@
   {
    "name": "stellarmobs.guide.tab.1",
    "icon": "stellarmobs:rift_stalker_spawn_egg"
+  },
+  {
+   "name": "stellarmobs.guide.tab.2",
+   "icon": "stellarmobs:delver_spawn_egg"
   }
  ],
  "chapters": [
@@ -108,6 +112,97 @@
     }
    ],
    "make": []
+  },
+  {
+   "id": "stellarmobs:delver",
+   "name": "stellarmobs.guide.delver",
+   "tab": 2,
+   "icon": "stellarmobs:delver_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.delver.1",
+     "pic": "stellarmobs:delver",
+     "items": [
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:dripfang",
+   "name": "stellarmobs.guide.dripfang",
+   "tab": 2,
+   "icon": "stellarmobs:dripfang_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.dripfang.1",
+     "pic": "stellarmobs:dripfang",
+     "items": [
+      "minecraft:pointed_dripstone",
+      "ironstar:fault_shard"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:brute",
+   "name": "stellarmobs.guide.brute",
+   "tab": 2,
+   "icon": "stellarmobs:rubble_brute_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.brute.1",
+     "pic": "stellarmobs:brute",
+     "items": [
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:undermaw",
+   "name": "stellarmobs.guide.undermaw",
+   "tab": 2,
+   "icon": "stellarmobs:undermaw_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.undermaw.1",
+     "pic": "stellarmobs:maw",
+     "items": [
+      "stellarmobs:undermaw_core",
+      "stellarmobs:undermaw_tooth",
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:cleaver",
+   "name": "stellarmobs.guide.cleaver",
+   "tab": 2,
+   "icon": "stellarmobs:undermaw_core",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.cleaver.1",
+     "items": [
+      "ironstar:deep_upgrade",
+      "stellarmobs:umbral_cleaver"
+     ]
+    }
+   ],
+   "make": [
+    "stellarmobs:deep_upgrade",
+    "stellarmobs:umbral_cleaver"
+   ]
   }
  ]
 }

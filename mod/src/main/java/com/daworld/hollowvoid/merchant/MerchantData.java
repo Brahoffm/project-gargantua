@@ -98,11 +98,21 @@ public final class MerchantData {
         public double next() { s = (s * 1664525L + 1013904223L) % 4294967296L; return s / 4294967296.0; }
     }
 
-    /** for GameTests: a request to use instead of the day's */
-    public static Request testRequest;
+    /** what he asks for on a day */
+    public static java.util.function.IntFunction<Request> calendar = MerchantData::listed;
+    public static Request requestFor(int day) { return calendar.apply(day); }
 
-    public static Request requestFor(int day) {
-        if (testRequest != null) return testRequest;
+    /** the day's request; the next in his list when that item's mod isn't here */
+    public static Request listed(int day) {
+        Request r = pick(day);
+        for (int t = 0; t < TIERS.size(); t++) {
+            int tier = (r.tier() + t) % TIERS.size(); List<Req> l = TIERS.get(tier).items(); int at = t == 0 ? l.indexOf(r.req()) : 0;
+            for (int i = 0; i < l.size(); i++) { Req q = l.get((at + i) % l.size()); if (net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(net.minecraft.resources.ResourceLocation.parse(q.id()))) return new Request(tier, q); }
+        }
+        return r;
+    }
+    /** what the day's numbers say, whether or not the item exists */
+    public static Request pick(int day) {
         Rng r = new Rng(day);
         double roll = r.next() * 100, acc = 0;
         for (int i = 0; i < TIERS.size(); i++) {

@@ -235,9 +235,12 @@ public class Devourer extends RiftBoss {
         LivingEntity e = randomTarget();
         Vec3 through = e != null ? new Vec3(e.getX(), floorY(), e.getZ()) : new Vec3(c.x, floorY(), c.z);
         Vec3 dir;
-        if (forcedDir != null) { dir = forcedDir; through = new Vec3(c.x, floorY(), c.z); }
-        else if (crossing != null) dir = new Vec3(-crossing.z, 0, crossing.x).normalize();
+        if (crossing != null) dir = new Vec3(-crossing.z, 0, crossing.x).normalize();
         else { double a = random.nextDouble() * Math.PI * 2; dir = new Vec3(Math.sin(a), 0, Math.cos(a)); }
+        breach(through, dir);
+    }
+    private void breach(Vec3 through, Vec3 dir) {
+        Vec3 c = centre();
         // where the line meets the rim, both ways
         Vec3 o = through.subtract(c.x, 0, c.z);
         double b = o.x * dir.x + o.z * dir.z, cc = o.x * o.x + o.z * o.z - ARENA_R * ARENA_R;
@@ -293,17 +296,14 @@ public class Devourer extends RiftBoss {
         }
     }
 
-    /** dev showcase: a breach along `dir` through the middle */
-    public void forceBreach(Vec3 dir) { breachesLeft = 1; forcedDir = dir.multiply(1, 0, 1).normalize(); planBreach(null); forcedDir = null; }
-    /** dev showcase: the maw at the rim at angle `a` (radians, 0 = +z) */
-    public void forceMaw(double a) { forcedAngle = a; planMaw(); forcedAngle = Double.NaN; }
-    Vec3 forcedDir;
-    double forcedAngle = Double.NaN;
-
     void planMaw() {
         Vec3 c = centre();
         LivingEntity e = randomTarget();
-        double a = !Double.isNaN(forcedAngle) ? forcedAngle : e != null ? Math.atan2(e.getX() - c.x, e.getZ() - c.z) : random.nextDouble() * Math.PI * 2;
+        maw(e != null ? Math.atan2(e.getX() - c.x, e.getZ() - c.z) : random.nextDouble() * Math.PI * 2);
+    }
+    /** at the rim, at that angle (0 = +z) */
+    private void maw(double a) {
+        Vec3 c = centre();
         Vec3 out = new Vec3(Math.sin(a), 0, Math.cos(a));
         mawAt = c.add(out.scale(ARENA_R + 1.2)).add(0, 1.9, 0);
         mawOut = mawAt.add(out.scale(6)).add(0, -4, 0);

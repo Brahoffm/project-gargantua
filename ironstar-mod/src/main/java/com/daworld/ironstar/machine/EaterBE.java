@@ -36,7 +36,7 @@ import net.neoforged.neoforge.items.*;
 import java.util.*;
 
 /**
- * The Worldeater, a bucket-wheel digger for the Shattered Belt, see {@link GiantBE} for how it goes up. It makes ore by the chest from the seam below.
+ * The Worldeater, a bucket-wheel digger for the Sundered Belt, see {@link GiantBE} for how it goes up. It makes ore by the chest from the seam below.
  * One: the anchors, which catch what drifts by. Two: the hull with a reactor for two rods. Three: the wheel, for ore. Four: the crown, for twice as much and for Coreglass.
  */
 public class EaterBE extends GiantBE implements Belt.Air {
@@ -216,8 +216,6 @@ public class EaterBE extends GiantBE implements Belt.Air {
     @Override public AbstractContainerMenu createMenu(int id, Inventory inv, Player p) { ask(); return new EaterMenu(id, inv, this); }
     @Override public Plan plan() { return PLAN; }
     @Override public int fill() { int n = 0; for (int k = 0; k < STORE; k++) if (!store.getStackInSlot(k).isEmpty()) n++; return 100 * n / STORE; }
-    /** for tests and the tour: as if this much lay under it, all in its own chunk */
-    public void deposit(int n) { ChunkPos c = new ChunkPos(worldPosition); field = new ArrayList<>(List.of(new Patch(c, n + Drawn.of((ServerLevel) level).taken(Deposits.BELT, c)))); wet = true; }
     public void crush(boolean b) { crush = b; }
     @Override protected void more(CompoundTag t, HolderLookup.Provider r) { t.putString("want", want); }
     @Override protected void saveMore(CompoundTag t, HolderLookup.Provider r) { t.put("rods", rods.serializeNBT(r)); t.putBoolean("crush", crush); t.putBoolean("send", send); t.putBoolean("weight", weight); t.putBoolean("wet", wet); t.putFloat("glass", glass); t.putInt("drift", drift); ListTag l = new ListTag(); for (ItemStack s : pending) if (!s.isEmpty()) l.add(s.save(r)); t.put("pending", l); }

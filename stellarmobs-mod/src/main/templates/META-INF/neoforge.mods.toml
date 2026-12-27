@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Event Horizon"
+authors="Project Gargantua"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''An original mod of the Event Horizon pack: what lives in the Shattered Belt. Drift Whales to ride, Breathers that share their air, moths that know where the Star Shards are, and two that hunt you. Needs IronStar Industries.'''
+description='''An original mod of the Project Gargantua pack: what lives in the Sundered Belt. Drift Whales to ride, Breathers that share their air, moths that know where the Star Shards are, and two that hunt you. Needs IronStar Industries.'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]
@@ -93,6 +93,6 @@ description='''An original mod of the Event Horizon pack: what lives in the Shat
 [[dependencies.${mod_id}]]
     modId="ironstar"
     type="required"
-    versionRange="[0.6.2,)"
+    versionRange="[0.7.0,)"
     ordering="AFTER"
     side="BOTH"

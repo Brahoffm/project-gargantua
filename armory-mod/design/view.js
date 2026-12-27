@@ -1,6 +1,6 @@
 // Draws the exported files the way the game does (client/Gear3D.java): same quads, same limbs, same two layers.
 const PIV={head:[0,24,0],armL:[5,22,0],armR:[-5,22,0],legL:[1.9,12,0],legR:[-1.9,12,0],cape:[0,23.8,-3.5]};
-async function load(n){const d=new DataView(await(await fetch('/res/gear/'+n+'.bin')).arrayBuffer());let i=0;const s16=()=>{const v=d.getInt16(i,true);i+=2;return v},s8=()=>d.getInt8(i++),w=s16(),h=s16(),M={};for(let k=s8();k--;){let s='';for(let c=s8();c--;)s+=String.fromCharCode(s8());const L=[];for(let c=s16();c--;){const p=[0,1,2,3].map(()=>[s16()/256,s16()/256,s16()/256]),n=[s8()/127,s8()/127,s8()/127],uv=[s16()/w,s16()/h,s16()/w,s16()/h];L.push({p,n,uv,bone:BONES[s8()],slot:SLOTS[s8()],f:s8()})}M[s]=L}
+async function load(n){const d=await(await fetch('/res/gear/'+n+'.json')).json(),[w,h]=d.texture,M={};for(const s in d.parts)M[s]=d.parts[s].map(q=>({p:[0,3,6,9].map(k=>[q[k]/256,q[k+1]/256,q[k+2]/256]),n:[q[12]/127,q[13]/127,q[14]/127],uv:[q[15]/w,q[16]/h,q[17]/w,q[18]/h],bone:BONES[q[19]],slot:SLOTS[q[20]],f:q[21]}))
  const img=async f=>createImageBitmap(await(await fetch('/res/textures/gear/'+f+'.png')).blob(),{premultiplyAlpha:'none'});return{n,w,h,M,a:await img(n),g:await img(n+'_glow')}}
 const XF=(p,piv,r)=>{let[x,y,z]=sub(p,piv);let c=C(r[0]),s=S(r[0]);[y,z]=[y*c-z*s,y*s+z*c];c=C(r[1]);s=S(r[1]);[x,z]=[x*c+z*s,-x*s+z*c];return[x+piv[0],y+piv[1],z+piv[2]]};
 const hueJ=a=>{const m=(x,n)=>((x%n)+n)%n;return[0,4,2].map(k=>1+(Math.min(1,Math.max(0,Math.abs(m(a*6+k,6)-3)-1))-1)*.72)};

@@ -453,7 +453,7 @@ STAR = ('space', '&9Space', 'ad_astra:tier_1_rocket', 'ad_astra:launch_pad =&9Sp
         world ad:glacio @ad:glacio_stone !big =Glacio | Another star altogether. White, and very far from home.
         land ad:glacio_ice_peaks @ad:permafrost =Ice Peaks | The coldest place in this book."""),
     ('right', None, 500, [('ironstar:skysteel_ingot', 4)], """
-        world ironstar:shattered_belt @ironstar:skysteel_ingot =&bThe Shattered Belt | What is left of a world. The World Eater feeds here.
+        world ironstar:shattered_belt @ironstar:skysteel_ingot =&bThe Sundered Belt | What is left of a world. The World Eater feeds here.
         land ironstar:lost_meadow @ironstar:rig_hammer =Lost Meadow | Grass on a stone in the dark. It remembers being a field.
         land ironstar:lost_depths @deepslate =Lost Depths | The deep parts of that world, turned out to the stars.
         land ironstar:lost_nether @netherrack =Lost Nether | Even its Nether was torn loose.

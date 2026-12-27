@@ -42,16 +42,15 @@ final class SuitArt {
         for (Goliath.Tier t : Goliath.Tier.values()) SKINS.put(t, new ResourceLocation[]{IronStar.rl("gear/" + t.id + ".png"), IronStar.rl("gear/" + t.id + "_glow.png")});
         for (int k = 0; k < 256; k++) { float a = k / 256f; int c = 0; for (int i = 0; i < 3; i++) { float v = Mth.clamp(Math.abs(Mth.positiveModulo(a * 6 + new int[]{0, 4, 2}[i], 6) - 3) - 1, 0, 1); c = c << 8 | (int) (255 * (.28f + .72f * v)); } HUES[k] = 0xFF000000 | c; }
     }
-    private static short s16(DataInputStream in) throws IOException { return Short.reverseBytes(in.readShort()); }
     private static Map<String, Mesh> load(Goliath.Tier t) {
         Map<String, Mesh> out = new HashMap<>();
-        try (var in = new DataInputStream(new BufferedInputStream(Minecraft.getInstance().getResourceManager().open(IronStar.rl("gear/" + t.id + ".bin"))))) {
-            float w = s16(in), h = s16(in);
-            for (int n = in.readByte(); n > 0; n--) {
-                String name = new String(in.readNBytes(in.readByte()), java.nio.charset.StandardCharsets.US_ASCII); Mesh m = new Mesh();
-                for (int c = s16(in); c > 0; c--) {
-                    Quad q = new Quad(); for (int k = 0; k < 12; k++) q.p[k] = s16(in) / 256f; q.nx = in.readByte() / 127f; q.ny = in.readByte() / 127f; q.nz = in.readByte() / 127f;
-                    q.u0 = s16(in) / w; q.v0 = s16(in) / h; q.u1 = s16(in) / w; q.v1 = s16(in) / h; q.bone = in.readByte(); q.slot = in.readByte(); q.flags = in.readByte(); m.add(q);
+        try (var in = Minecraft.getInstance().getResourceManager().openAsReader(IronStar.rl("gear/" + t.id + ".json"))) {
+            var all = com.google.gson.JsonParser.parseReader(in).getAsJsonObject(); var size = all.getAsJsonArray("texture"); float w = size.get(0).getAsInt(), h = size.get(1).getAsInt();
+            for (var part : all.getAsJsonObject("parts").entrySet()) {
+                String name = part.getKey(); Mesh m = new Mesh();
+                for (var row : part.getValue().getAsJsonArray()) {
+                    var a = row.getAsJsonArray(); Quad q = new Quad(); for (int k = 0; k < 12; k++) q.p[k] = a.get(k).getAsInt() / 256f; q.nx = a.get(12).getAsInt() / 127f; q.ny = a.get(13).getAsInt() / 127f; q.nz = a.get(14).getAsInt() / 127f;
+                    q.u0 = a.get(15).getAsInt() / w; q.v0 = a.get(16).getAsInt() / h; q.u1 = a.get(17).getAsInt() / w; q.v1 = a.get(18).getAsInt() / h; q.bone = a.get(19).getAsByte(); q.slot = a.get(20).getAsByte(); q.flags = a.get(21).getAsByte(); m.add(q);
                     for (int k = 0; k < 4; k++) q.hue[k] = (float) (Math.atan2(q.p[k * 3 + 1] - 20, q.p[k * 3]) / (Math.PI * 2)) + .19f;
                 }
                 out.put(name, m);

@@ -1,6 +1,6 @@
 {
 	chapter.56EFB2F0F491424D.title: "IronStar Industries"
-	chapter_group.34E6D11269B5C1E2.title: "&bEvent Horizon"
+	chapter_group.34E6D11269B5C1E2.title: "&bProject Gargantua"
 	quest.10233E756A6EC3CF.quest_desc: ["Make a Dense Cell."]
 	quest.10233E756A6EC3CF.title: "Four Times the Charge"
 	quest.11BF9FB66678E541.quest_desc: ["Join gold and Singing Quartz into Chimegold."]
@@ -25,6 +25,8 @@
 	quest.1630C55D10D7DBC9.title: "Warm Bath"
 	quest.16E0599FFACE6773.quest_desc: ["Make a Field Kiln and put Bog Bricks round it."]
 	quest.16E0599FFACE6773.title: "Bigger Fire"
+	quest.172ED9E7226240C5.quest_desc: ["Make a Descent Capsule."]
+	quest.172ED9E7226240C5.title: "The Way Down"
 	quest.1841DD5F7E935C4B.quest_desc: ["Make Faultsteel."]
 	quest.1841DD5F7E935C4B.title: "Forged in Light"
 	quest.1860CB761D97792A.quest_desc: ["Make Blackbrass."]
@@ -35,6 +37,8 @@
 	quest.18E89D010F9C3587.title: "Full Set"
 	quest.19D15E16A8D691DB.quest_desc: ["Make a Perforator."]
 	quest.19D15E16A8D691DB.title: "Holes in Holes"
+	quest.19DFECD3FAB13491.quest_desc: ["Ride a Descent Capsule into the Deep Fault."]
+	quest.19DFECD3FAB13491.title: "Under Everything"
 	quest.19E1F699274A90C9.quest_desc: ["Make Cindersteel."]
 	quest.19E1F699274A90C9.title: "Won't Melt"
 	quest.1A12165FE19D1423.quest_desc: ["Make a Leviathan Drill Head."]
@@ -49,6 +53,8 @@
 	quest.1B46DDD60260B700.title: "Ready to Drill"
 	quest.1B984B3CB88E29CC.quest_desc: ["Be near when the rock cracks and everything comes up."]
 	quest.1B984B3CB88E29CC.title: "There It Goes"
+	quest.1BA3E3CF3684092D.quest_desc: ["Reach the bottom of the Deep Fault."]
+	quest.1BA3E3CF3684092D.title: "Lake of Light"
 	quest.1C0CD3F77E8F76E1.quest_desc: ["Finish all four stages of the digger."]
 	quest.1C0CD3F77E8F76E1.title: "Worldeater"
 	quest.1C397DD42A528310.quest_desc: ["Raise a Launch Gate, fill it and open it."]
@@ -99,11 +105,11 @@
 	quest.34EBB306CFFBA155.title: "The Quick Way Up"
 	quest.3537CF70A663DD43.quest_desc: ["&6Stage 4: cold power&r" "" "Make a Pressium Canister. Duskium no longer fades while you carry it."]
 	quest.3537CF70A663DD43.title: "Kept in the Dark"
-	quest.35CEB8997C2BD317.quest_desc: ["&6Stage 6: the Worldeater&r" "" "Go through the Launch Gate to the Shattered Belt."]
+	quest.35CEB8997C2BD317.quest_desc: ["&6Stage 6: the Worldeater&r" "" "Go through the Launch Gate to the Sundered Belt."]
 	quest.35CEB8997C2BD317.title: "One Small Step"
 	quest.35EF10A006B5AE97.quest_desc: ["Make a Hard Hat and Rig Boots."]
 	quest.35EF10A006B5AE97.title: "Dressed for Work"
-	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Event Horizon Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
+	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Gargantua Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
 	quest.361CAA000CBDE9EA.title: "&6IronStar Industries"
 	quest.37FCF7D8881E74FB.quest_desc: ["Find an Abyssal Heart."]
 	quest.37FCF7D8881E74FB.title: "It Beats"
@@ -135,6 +141,8 @@
 	quest.50F551CE44CC0AF7.title: "Made to Measure"
 	quest.513E153DFE391A0C.quest_desc: ["&6Stage 3: the works&r" "" "Make Pressteel in the Field Kiln."]
 	quest.513E153DFE391A0C.title: "Holds Under Load"
+	quest.5169B438327C11BC.quest_desc: ["Make a Deep Upgrade for the Faultbreaker."]
+	quest.5169B438327C11BC.title: "Pressure from Below"
 	quest.52778B0A01E5E36E.quest_desc: ["Raise the first stage of the Worldeater."]
 	quest.52778B0A01E5E36E.title: "Hold On"
 	quest.529B5A23E11140F7.quest_desc: ["Make the whole Goliath Suit again with Tidesteel. It swims fast and sees far in the deep."]
@@ -163,7 +171,7 @@
 	quest.587E052DB15D3719.title: "Rinse and Repeat"
 	quest.58D959C1DDCB169B.quest_desc: ["Make a Powered Crusher."]
 	quest.58D959C1DDCB169B.title: "No More Cranking"
-	quest.58EC38BE0F4548B3.quest_desc: ["Find Beltium in the Shattered Belt."]
+	quest.58EC38BE0F4548B3.quest_desc: ["Find Beltium in the Sundered Belt."]
 	quest.58EC38BE0F4548B3.title: "Pieces of a World"
 	quest.5A27CBF3E2E0D1AA.quest_desc: ["Make a Hover Crate. Sneak and right-click to push it."]
 	quest.5A27CBF3E2E0D1AA.title: "Push It Along"
@@ -197,6 +205,8 @@
 	quest.711C37ED8E557AEC.title: "Keep It Running"
 	quest.7157E0B5FDA17149.quest_desc: ["Find Tarstone. Shallow oil lies under it."]
 	quest.7157E0B5FDA17149.title: "Black Rock"
+	quest.721716DB8FC56968.quest_desc: ["Find Umbrite in the Deep Fault."]
+	quest.721716DB8FC56968.title: "Only in the Light"
 	quest.7295355D4F5B7D3C.quest_desc: ["Crush Bogsalt into dust."]
 	quest.7295355D4F5B7D3C.title: "Season to Taste"
 	quest.73139C795AA66EFD.quest_desc: ["Make a Field Controller. Put it down and open it."]
@@ -251,6 +261,8 @@
 	quest.7D219B0F519EF659.title: "Easy Does It"
 	quest.7D22A90DE47ED270.quest_desc: ["Let Coremelt meet Duskwater."]
 	quest.7D22A90DE47ED270.title: "Fire and Ice"
+	quest.7D759FF6C9E83556.quest_desc: ["&6Stage 8: the Deep Fault&r" "" "Tell a Faultbreaker to dig deeper, and live with what comes up."]
+	quest.7D759FF6C9E83556.title: "We Dug Too Deep"
 	quest.7DAF77ADDADC9CB3.quest_desc: ["Mix Drilling Mud in the Field Kiln."]
 	quest.7DAF77ADDADC9CB3.title: "Mostly Mud"
 	quest.7DDBA57C2122C731.quest_desc: ["Have every kind of Worldeater supply at once."]

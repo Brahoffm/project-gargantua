@@ -1,4 +1,4 @@
-// The creatures of the Shattered Belt, drawn the way Minecraft draws its own mobs: a few plain boxes, one colour to a
+// The creatures of the Sundered Belt, drawn the way Minecraft draws its own mobs: a few plain boxes, one colour to a
 // pixel, the game's own light. Units are model pixels (16 to a block), feet at y=0, front is +z.
 const rnd=(x,y,s)=>{let h=Math.imul(x+71,374761393)^Math.imul(y+53,668265263)^Math.imul(s+17,1274126177);h=Math.imul(h^h>>>13,1274126177);return((h^h>>>16)>>>0)/4294967296};
 let SEED=1;

@@ -13,7 +13,7 @@ import java.lang.reflect.Method;
  *
  * KubeJS gives every entity and the server a "persistentData" tag of its own (saved under KubeJSPersistentData).
  * The banks live there, where dw_bank.js kept them. When KubeJS is installed this reads and writes those same tags; without
- * it (the dev client, GameTests) it falls back to NeoForge's persistent data and a saved-data file of the mod's own.
+ * it it falls back to NeoForge's persistent data and a saved-data file of the mod's own.
  */
 public final class KubeData {
     private static Method entityGet, serverGet;

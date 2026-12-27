@@ -36,7 +36,7 @@ public final class HollowGuideScreen extends Screen {
     private static final String WARES = "wares";
     private static List<Chapter> chapters;
     /** the list on the left: a chapter's number, or minus the stage for the heading above its chapters */
-    private static final List<Integer> rows = new ArrayList<>();
+    static final List<Integer> rows = new ArrayList<>();
     static List<Chapter> chapters() {
         if (chapters == null) {
             chapters = List.of(
@@ -59,7 +59,7 @@ public final class HollowGuideScreen extends Screen {
     static final int W = 340, H = 208, NAV = 104, ROWS = 9;
     private static final int TEXT = 0xFFDCD2EB, DIM = 0xFF968CAA;
     private static final int[] STAGE = {MerchantScreen.GOLD_L, MerchantScreen.GLOW, 0xFFFF8CD2};
-    private static int chapter, page, top;                              // the book opens where it was closed
+    static int chapter, page, top;                              // the book opens where it was closed
     private final long opened = net.minecraft.Util.getMillis();
     private LivingEntity shown; private int shownFor = -1;
     int x0, y0;
@@ -68,8 +68,6 @@ public final class HollowGuideScreen extends Screen {
 
     HollowGuideScreen() { super(Component.translatable("item.dwquests.hollow_guide")); }
     public static void open() { Minecraft.getInstance().setScreen(new HollowGuideScreen()); }
-    /** for the dev pictures: that page */
-    static void open(int c, int p) { chapters(); chapter = c; page = p; int r = rows.indexOf(c); top = Math.clamp(top, Math.max(0, r - ROWS + 1), rows.get(r - 1) < 0 ? r - 1 : r); open(); }
     static int pages(int c) { Chapter h = chapters().get(c); return h.texts + (h.id.equals(WARES) ? 1 : 0) + h.crafts.length; }
 
     private Chapter now() { return chapters().get(chapter); }
@@ -137,8 +135,8 @@ public final class HollowGuideScreen extends Screen {
 
     /** what he sells, from the same list his window uses */
     private void wares(GuiGraphics g, int x, int y, int w) {
-        int step = Math.min(18, 156 / MerchantData.SHOP.size());
-        for (var s : MerchantData.SHOP) {
+        var shop = com.daworld.hollowvoid.menu.Hub.clientShop(); int step = Math.min(18, 156 / Math.max(1, shop.size()));
+        for (var s : shop) {
             ItemStack i = com.daworld.hollowvoid.merchant.MerchantShop.wareIcon(s.id()); g.renderItem(i, x, y);
             String cost = s.id().equals("voidrend") ? "20 / 35 / 50" : String.valueOf(s.cost()), name = s.id().equals("voidrend") ? "Voidrend I-III" : s.name();
             g.drawString(font, font.plainSubstrByWidth(name, w - 34 - font.width(cost)), x + 20, y + 4, TEXT); g.drawString(font, cost, x + w - 11 - font.width(cost), y + 4, MerchantScreen.GOLD_L); MerchantScreen.sigilPip(g, x + w - 9, y + 4);

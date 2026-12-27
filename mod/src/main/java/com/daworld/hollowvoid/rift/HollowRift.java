@@ -86,6 +86,7 @@ public final class HollowRift {
 
     public enum State { IDLE, WAKING, FIGHT, LOOT }
     public static State state = State.IDLE;
+    private static boolean island; private static long buildingUntil;
     static long tick, wakeAt, lootUntil, since;
     static int empty;
     public static final Set<String> fighters = new HashSet<>();
@@ -149,6 +150,34 @@ public final class HollowRift {
             GOLD = net.minecraft.ChatFormatting.GOLD, GRAY = net.minecraft.ChatFormatting.GRAY;
 
     // ---------- crossing ----------
+    /** the arena is there; a world that never had it starts building it now (about three seconds, once) */
+    public static boolean ready(MinecraftServer s) {
+        ServerLevel h = s.getLevel(DIM);
+        if (h == null) return false;
+        if (tick < buildingUntil) return false;
+        if (!h.getBlockState(new net.minecraft.core.BlockPos(0, ARENA_Y, 0)).isAir()) return true;
+        buildingUntil = tick + 80;
+        s.getCommands().performPrefixedCommand(s.createCommandSourceStack().withSuppressedOutput().withPermission(4), "function dwrift:build_arena");
+        return false;
+    }
+    /** a Hollow Mark was held up: across, and remember the way back */
+    public static void byMark(ServerPlayer p) { byMark(p, 20); }
+    private static void byMark(ServerPlayer p, int tries) {
+        MinecraftServer s = p.server;
+        if (p.level().dimension() == DIM || s.getLevel(DIM) == null) return;
+        if (!ready(s)) {
+            if (tries == 0) { HollowVoid.LOG.error("[hollowvoid] the Hollow's arena could not be built"); bar(p, "The Hollow does not answer.", GRAY); return; }
+            bar(p, "The Hollow is taking shape. Stay where you are...", LP);
+            com.daworld.hollowvoid.util.Scheduler.later(20, "hollow mark", () -> { if (!p.isRemoved() && !p.hasDisconnected() && p.isAlive()) byMark(p, tries - 1); });
+            return;
+        }
+        CompoundTag at = new CompoundTag();
+        at.putString("dim", p.level().dimension().location().toString()); at.putDouble("x", p.getX()); at.putDouble("y", p.getY()); at.putDouble("z", p.getZ()); at.putFloat("yaw", p.getYRot());
+        KubeData.player(p).put(FROM, at);
+        cool.put(p.getGameProfile().getName(), tick + 60);
+        toHollow(s, p);
+    }
+    static final String FROM = "dw_hollow_from";
     static void toHollow(MinecraftServer s, ServerPlayer p) {
         ServerLevel h = s.getLevel(DIM);
         if (h == null) return;
@@ -159,8 +188,17 @@ public final class HollowRift {
         title(p, "The Hollow", claimed(p) ? "You have taken its sigils this week" : "This week: " + b.title + ". " + b.hint, DP, LP);
         sound(p, SoundEvents.PORTAL_TRAVEL, 0.6f);
     }
+    /** back to where they came from: the spot a Mark was used on, the gate of the spawn island, or else the world's spawn */
     static void toIsland(MinecraftServer s, ServerPlayer p) {
-        p.teleportTo(s.overworld(), BACK.x, BACK.y, BACK.z, BACK_YAW, 0);
+        CompoundTag d = KubeData.player(p), at = d.getCompound(FROM); ResourceLocation dim = ResourceLocation.tryParse(at.getString("dim"));
+        ServerLevel to = at.isEmpty() || dim == null ? null : s.getLevel(ResourceKey.create(Registries.DIMENSION, dim));
+        d.remove(FROM);
+        if (to != null) p.teleportTo(to, at.getDouble("x"), at.getDouble("y"), at.getDouble("z"), at.getFloat("yaw"), 0);
+        else if (com.daworld.hollowvoid.menu.Hub.on(s)) p.teleportTo(s.overworld(), BACK.x, BACK.y, BACK.z, BACK_YAW, 0);
+        else {
+            var sp = com.daworld.hollowvoid.merchant.MerchantVisits.ground(s.overworld(), s.overworld().getSharedSpawnPos());
+            p.teleportTo(s.overworld(), sp.getX() + 0.5, sp.getY(), sp.getZ() + 0.5, s.overworld().getSharedSpawnAngle(), 0);
+        }
         p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 60, 0, true, false));
         sound(p, SoundEvents.ENDERMAN_TELEPORT, 0.7f);
     }
@@ -258,7 +296,7 @@ public final class HollowRift {
     }
 
     @SubscribeEvent
-    public static void onStarted(ServerStartedEvent e) { state = State.IDLE; ServerLevel h = e.getServer().getLevel(DIM); if (h != null) clearBosses(h); }
+    public static void onStarted(ServerStartedEvent e) { state = State.IDLE; buildingUntil = 0; island = com.daworld.hollowvoid.menu.Hub.on(e.getServer()); ServerLevel h = e.getServer().getLevel(DIM); if (h != null) clearBosses(h); }
 
     // ---------- every tick ----------
     @SubscribeEvent
@@ -266,15 +304,17 @@ public final class HollowRift {
         MinecraftServer s = e.getServer();
         tick++;
         ServerLevel islandLv = null, hollowLv = s.getLevel(DIM);
+        if (tick % 200 == 1) island = com.daworld.hollowvoid.menu.Hub.on(s);
         boolean anyHollow = false;
         for (ServerPlayer p : s.getPlayerList().getPlayers()) {
             String name = p.getGameProfile().getName();
             int bx = p.getBlockX(), by = p.getBlockY(), bz = p.getBlockZ();
             boolean ready = cool.getOrDefault(name, 0L) < tick && !p.isSpectator();
             if (p.level().dimension() == Level.OVERWORLD) {
+                if (!island) continue;                                    // no spawn island, no gate
                 double dx = p.getX() - ISLAND.centre.x, dz = p.getZ() - ISLAND.centre.z;
                 if (dx * dx + dz * dz < 48 * 48 && Math.abs(p.getY() - ISLAND.centre.y) < 40) islandLv = p.serverLevel();
-                if (ready && ISLAND.contains(bx, by, bz)) { cool.put(name, tick + 60); toHollow(s, p); }
+                if (ready && ISLAND.contains(bx, by, bz)) { cool.put(name, tick + 60); KubeData.player(p).remove(FROM); toHollow(s, p); }
             } else if (p.level().dimension() == DIM) {
                 anyHollow = true;
                 if (ready && HOLLOW.contains(bx, by, bz)) { cool.put(name, tick + 60); toIsland(s, p); continue; }

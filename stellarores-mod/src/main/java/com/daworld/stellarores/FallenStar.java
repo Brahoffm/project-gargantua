@@ -12,7 +12,7 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
-/** A crater with what is left of a star in it: meteorite, ores of the Shattered Belt, and a glowing heart. */
+/** A crater with what is left of a star in it: meteorite, ores of the Sundered Belt, and a glowing heart. */
 public class FallenStar extends Feature<NoneFeatureConfiguration> {
     /** the ores in one, the common ones more than once */
     private static final String[] ORES = {"nickel", "nickel", "nickel", "osmium", "osmium", "osmium", "uranium", "platinum", "platinum", "iridium"};

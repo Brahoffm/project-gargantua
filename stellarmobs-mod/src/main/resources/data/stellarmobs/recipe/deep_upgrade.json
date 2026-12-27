@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "stellarmobs:undermaw_core",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/umbrite",
+   "count": 8
+  },
+  {
+   "item": "ironstar:fault_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:deep_upgrade",
+  "count": 1
+ }
+}

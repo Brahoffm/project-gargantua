@@ -176,7 +176,8 @@
      "text": "dwquests.guide.voidrend.2"
     }
    ],
-   "make": []
+   "make": [],
+   "enchantment": "dwquests:voidrend"
   },
   {
    "id": "dwquests:metal",

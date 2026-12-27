@@ -1,4 +1,4 @@
-"""The chapters of the Event Horizon Guide about Starwrought and Hollow Void. Most of their texts are in those mods' own language files; only what reads differently in the one book is written here."""
+"""The chapters of the Gargantua Guide about Starwrought and Hollow Void. Most of their texts are in those mods' own language files; only what reads differently in the one book is written here."""
 import json
 OWN = {}
 def text(t): k = f'ironstar.guide.o.{len(OWN)}'; OWN[k] = t; return {'text': k}
@@ -44,7 +44,7 @@ def hollow():
         hv(0, 'merchant', 'minecraft:ender_eye', 1, who=who('hollow_merchant', 2.9, .1)), hv(0, 'sigils', 'hollow_mark', 1), hv(0, 'wares', 'minecraft:chest', 1, wares=True),
         hv(1, 'rift', 'minecraft:crying_obsidian', 2), hv(1, 'unmade', 'minecraft:ender_pearl', 2, who=who('unmade', 21, 0, True)), hv(1, 'devourer', 'minecraft:dragon_head', 2, who=who('devourer', 9, 0, True)), hv(1, 'echo', 'minecraft:echo_shard', 2, who=who('echo', 8.8, 1.1)),
         hv(1, 'calls', 'call_unmade', 2, 'fusing/call_unmade', 'fusing/call_devourer', 'fusing/call_echo'),
-        hv(2, 'voidrend', 'minecraft:enchanted_book', 2),
+        {**hv(2, 'voidrend', 'minecraft:enchanted_book', 2), 'enchantment': H + 'voidrend'},
         hv(2, 'metal', 'void_ingot', 1, 'forging/void_ingot', first=text('The strongest metal for Silent Gear.\n\nA Void Ingot is made in the *Star Forge*, a big machine of Starwrought. The chapters under that bookmark show how to get there.\n\nEach ingot takes two Hollow Marks, a Hollow Seal, Rift Essence, a Star Core, Void Alloy and echo shards.\n\nThe Merchant sells the Seal for 8 Sigils.'))])
 
 def build(A, L):

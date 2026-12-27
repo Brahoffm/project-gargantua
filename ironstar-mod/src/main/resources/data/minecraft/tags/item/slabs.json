@@ -17,6 +17,7 @@
   "ironstar:beltium_slab",
   "ironstar:skysteel_slab",
   "ironstar:faultsteel_slab",
+  "ironstar:umbrite_slab",
   "ironstar:tarstone_slab",
   "ironstar:bog_brick_slab",
   "ironstar:tarcrete_slab",
@@ -33,6 +34,7 @@
   "ironstar:red_hull_slab",
   "ironstar:dark_hull_slab",
   "ironstar:steel_hull_slab",
-  "ironstar:beltrock_slab"
+  "ironstar:beltrock_slab",
+  "ironstar:faultrock_slab"
  ]
 }

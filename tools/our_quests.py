@@ -7,12 +7,15 @@ OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod put
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
 KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'), ('stellarmobs', 'stellarmobs-mod'))}
 SHARED = json.load(open('tools/merged_items.json', encoding='utf-8')); SWAPPED = []      # see merged_items.py
-def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
+WAS = (('sundered_belt', 'shattered_belt'), ('gargantua_guide', 'event_horizon_guide'), ('Sundered Belt', 'Shattered Belt'), ('Gargantua Guide', 'Event Horizon Guide'), ('Project Gargantua', 'Event Horizon'))   # ids come from the first names, so that a new name never costs anyone a quest
+def uid(s):
+    for new, old in WAS: s = s.replace(new, old)
+    return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
 
 # id: (x, y, needs, items wanted, xp, rewards, title or None, text[, look[, icon]]). Wanted can also be "check" (ticked by hand, no reward) or "adv:<advancement>"
 STARWROUGHT = {
- 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:gravel', 32)], '&6Starting out', 'Craft an &6Event Horizon Guide&r from a book and an iron nugget. Its Starwrought bookmark explains every machine, in the same order as these quests.', 'gear'),
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:gravel', 32)], '&6Starting out', 'Craft a &6Gargantua Guide&r from a book and an iron nugget. Its Starwrought bookmark explains every machine, in the same order as these quests.', 'gear'),
  'sieve': (2, 0, ['start'], ['star_sieve'], 25, [('stardust', 4)], None, 'Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower.', 'big'),
  'stardust': (4, 0, ['sieve'], [('stardust', 16)], 25, [('minecraft:copper_ingot', 8), ('minecraft:iron_ingot', 8)], None, 'Everything here starts with Stardust. Keep the sieve running.'),
  'compressed': (4, -1.5, ['stardust'], ['compressed_cobblestone_1'], 25, [('stardust', 4)], 'Compressed blocks', 'Eight blocks around one Stardust. The sieve gets through compressed cobblestone faster than loose.'),
@@ -71,7 +74,7 @@ STARWROUGHT = {
 }
 
 STARHOLD = {
- 'start': (0, 0, [], ['ironstar:rigsteel_ingot'], 25, [('ironstar:rigsteel_ingot', 4)], '&bStarhold', 'Keeps what your machines make, and brings it where you need it. It all starts with &6Rigsteel&r from IronStar Industries. The Event Horizon Guide explains every part under the Starhold bookmark.', 'gear', 'silo_controller'),
+ 'start': (0, 0, [], ['ironstar:rigsteel_ingot'], 25, [('ironstar:rigsteel_ingot', 4)], '&bStarhold', 'Keeps what your machines make, and brings it where you need it. It all starts with &6Rigsteel&r from IronStar Industries. The Gargantua Guide explains every part under the Starhold bookmark.', 'gear', 'silo_controller'),
  'drum': (2, 0, ['start'], ['rigsteel_drum'], 50, [('ironstar:rigsteel_ingot', 4)], '&6Drums', 'Holds 32 buckets of one liquid or gas. Break it and the liquid stays inside.'),
  'rack': (4, 1.5, ['drum'], ['drum_rack'], 50, [], None, 'Holds one drum in each place. Racks that touch work as one big tank with many liquids.'),
  'kit2': (4, 0, ['drum'], ['pressteel_kit'], 100, [], None, 'Use it on a placed Rigsteel Drum: four times the room, and nothing is lost.'),
@@ -107,15 +110,15 @@ STARHOLD = {
 }
 
 HOLLOW = {
- 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:torch', 16)], '&dHollow Void', 'Before the first block was placed, there was only the Hollow. The &6Event Horizon Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget.', 'gear', 'dwquests:hollow_mark'),
- 'merchant': (2, 0, ['start'], 'check', 0, [], '&5The Hollow Merchant', 'He comes every other day to one of the four hubs at spawn, and leaves at midnight. &6/hollow&r says whether he is here today. Tick this once you have met him.', 'big', 'minecraft:ender_eye'),
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:torch', 16)], '&dHollow Void', 'Before the first block was placed, there was only the Hollow. The &6Gargantua Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget.', 'gear', 'dwquests:hollow_mark'),
+ 'merchant': (2, 0, ['start'], 'check', 0, [], '&5The Hollow Merchant', 'He comes to spawn every other day, and leaves at midnight. &6/hollow&r says where he is. Tick this once you have met him.', 'big', 'minecraft:ender_eye'),
  'mark': (4, 0, ['merchant'], ['hollow_mark'], 100, [('minecraft:ender_pearl', 4)], None, 'Bring him what he seeks. Each gift earns a Mark, a skill point and 1 to 3 Hollow Sigils. Keep the Marks.'),
  'seal': (6, 0, ['mark'], ['hollow_seal'], 250, [('minecraft:echo_shard', 4)], None, 'He sells it for 8 &6Sigils&r. The void metal needs one for each ingot.'),
  'emptiness': (6, 1.5, ['mark'], ['emptiness'], 500, [], None, 'A blade from the Merchant, for 22 &6Sigils&r.'),
  'voidrend': (8, 1.5, ['emptiness'], 'check', 0, [], '&5Voidrend', 'A sword enchantment only he sells. Hits charge it, and when it is full your next swing sends out a void slash. Tick this once you have it.', '', 'minecraft:enchanted_book'),
  'mantle': (10, 1.5, ['voidrend'], 'check', 0, [], '&5The Void Mantle', 'Tendrils, a crown and nothing but looks, for 100 &6Sigils&r. &6/hollow mantle&r shows or hides it. Tick this once you wear it.', 'big', 'minecraft:black_dye'),
 
- 'rift': (2, 5, ['start'], 'check', 0, [], '&5The Hollow Rift', 'A gate of void stands on a ledge past the west edge of the spawn island. Walk into its swirl. A different boss waits there each week. Bring friends, and tick this once you have crossed.', 'gear', 'minecraft:crying_obsidian'),
+ 'rift': (2, 5, ['start'], 'check', 0, [], '&5The Hollow Rift', 'Hold up a Hollow Mark to cross into the Hollow. It is not used up. On a server with our spawn island, the gate on its west ledge leads there too. A different boss waits there each week. Bring friends, and tick this once you have crossed.', 'gear', 'minecraft:crying_obsidian'),
  'unmade': (4, 3.5, ['rift'], ['starwrought:unmade_heart'], 500, [('minecraft:golden_apple', 4)], '&dThe Unmade', 'Cut down its eight tentacles and it rises. Kill both arms before you hit the eye. Everyone who is there when it dies gets its heart.', 'big'),
  'devourer': (4, 5, ['rift'], ['starwrought:devourer_fang'], 500, [('minecraft:golden_apple', 4)], '&dThe Devourer', 'Only its head can be hurt. Get off the glowing line before it bursts out of the floor. Everyone who is there when it dies gets a fang.', 'big'),
  'echo': (4, 6.5, ['rift'], ['starwrought:echo_mirror'], 500, [('minecraft:golden_apple', 4)], '&dThe Echo', 'Jump the rings, and do not hit it while it guards. Everyone who is there when it dies gets its mirror.', 'big'),
@@ -124,9 +127,9 @@ HOLLOW = {
 }
 
 TOUCHED = {
- 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&dStar Touched', 'A ship that no one here built hangs in the void. Its forge fuses singularities into the weapons you already have. The &6Event Horizon Guide&r has its chapters.', 'gear', 'rift_forge'),
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&dStar Touched', 'A ship that no one here built hangs in the void. Its forge fuses singularities into the weapons you already have. The &6Gargantua Guide&r has its chapters.', 'gear', 'rift_forge'),
  'press': (2, -1.5, ['start'], ['starwrought:singularity_press'], 250, [], None, 'Every star is a singularity. Make them in Starwrought\'s Singularity Press.'),
- 'compass': (2, 0, ['start'], ['rift_compass'], 250, [('minecraft:ender_pearl', 8)], None, 'Hold it and right-click in the &6End&r or the &6Shattered Belt&r. It points to the nearest ship. Within 200 blocks it takes you aboard.'),
+ 'compass': (2, 0, ['start'], ['rift_compass'], 250, [('minecraft:ender_pearl', 8)], None, 'Hold it and right-click in the &6End&r or the &6Sundered Belt&r. It points to the nearest ship. Within 200 blocks it takes you aboard.'),
  'aboard': (4, 0, ['compass'], 'adv:startouched:aboard', 500, [('minecraft:golden_apple', 2)], '&bOut of the void', 'Step aboard. The compass takes you back again too.', 'big', 'rift_veil'),
  'oru': (6, 0, ['aboard'], 'adv:startouched:met', 250, [], '&bThe last of the Sereth', 'Speak with Oru, beside the forge. They walk you through your first weapon and reward each step.', '', 'violet_plate'),
  'one': (8, 0, ['oru', 'press'], 'adv:startouched:first_star', 500, [('starwrought:void_matter', 4)], '&dThe first star', 'Lay a weapon and a singularity in the Rift Forge. Each kind offers four powers. The one you pick decides the look too.', 'big', 'starwrought:light_singularity'),
@@ -138,7 +141,7 @@ TOUCHED = {
 }
 
 ARMORY = {
- 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&bStar Armory', 'Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Event Horizon Guide&r says what every piece can do.', 'gear', 'fault_helmet'),
+ 'start': (0, 0, [], ['ironstar:guide'], 10, [('minecraft:golden_carrot', 8)], '&bStar Armory', 'Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Gargantua Guide&r says what every piece can do.', 'gear', 'fault_helmet'),
  'tide_metal': (2.5, -6, ['start'], [('ironstar:tidesteel_ingot', 24)], 250, [('minecraft:netherite_scrap', 2)], None, 'The metal of the Leviathan. A whole set of armor takes 24.', 'big'),
  'tide_chest': (5, -7, ['tide_metal'], ['tide_chestplate'], 500, [('ironstar:abyssal_heart', 1)], None, 'The piece with the rare part in it, so start here.', ''),
  'tide_armor': (7.5, -7.5, ['tide_chest'], ['tide_helmet', 'tide_chestplate', 'tide_leggings', 'tide_boots'], 1000, [('minecraft:diamond_block', 2)], '&bTidesteel armor', 'Breathe, see and swim fast under water. Every hit pushes a wave through the monsters around.', 'big', 'tide_helmet'),
@@ -185,10 +188,10 @@ ARMORY = {
 }
 
 # ---- IronStar: one quest for each of the mod's own advancements, a row of them for each stage
-STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000)]
+STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000), ('too_deep', '&6Stage 8: the Deep Fault', 3000)]
 GIFTS = {'seep': [('bogsalt', 4)], 'crucible': [('minecraft:coal', 16)], 'ferrotite': [('ferrotite_ingot', 4)], 'bench': [('ferrotite_ingot', 8)], 'kiln': [('bog_bricks', 16)], 'rigsteel': [('rigsteel_ingot', 8)], 'power': [('minecraft:coal_block', 4)], 'pressium': [('pressium_ingot', 4)], 'pressteel': [('pressteel_ingot', 4)], 'works': [('machine_casing', 2)],
- 'duskium': [('duskium', 2)], 'canister': [('minecraft:golden_carrot', 16)], 'reactor': [('minecraft:diamond', 4)], 'shadesteel': [('shadesteel_ingot', 2)], 'gate_open': [('minecraft:golden_apple', 2)], 'leviathan': [('minecraft:diamond_block', 2)], 'heart': [('minecraft:totem_of_undying', 1)], 'belt': [('minecraft:golden_carrot', 32)], 'worldeater': [('minecraft:netherite_ingot', 2)], 'faultbreaker': [('minecraft:nether_star', 2)], 'genesis': [('minecraft:enchanted_golden_apple', 2)], 'goliath': [('dense_cell', 2)], 'goliath_ember': [('gloam_battery', 1)], 'oxygen': [('nightsteel_ingot', 4)], 'goliath_omni': [('minecraft:enchanted_golden_apple', 4)]}
-MORE = {'leviathan': 'Any player who stands on it when it is done gets this. The Event Horizon Guide shows all four stages.'}
+ 'duskium': [('duskium', 2)], 'canister': [('minecraft:golden_carrot', 16)], 'reactor': [('minecraft:diamond', 4)], 'shadesteel': [('shadesteel_ingot', 2)], 'gate_open': [('minecraft:golden_apple', 2)], 'leviathan': [('minecraft:diamond_block', 2)], 'heart': [('minecraft:totem_of_undying', 1)], 'belt': [('minecraft:golden_carrot', 32)], 'worldeater': [('minecraft:netherite_ingot', 2)], 'faultbreaker': [('minecraft:nether_star', 2)], 'genesis': [('minecraft:enchanted_golden_apple', 2)], 'goliath': [('dense_cell', 2)], 'goliath_ember': [('gloam_battery', 1)], 'oxygen': [('nightsteel_ingot', 4)], 'goliath_omni': [('minecraft:enchanted_golden_apple', 4)], 'capsule': [('minecraft:golden_carrot', 32)], 'umbrite': [('raw_umbrite', 4)], 'lake_of_light': [('minecraft:totem_of_undying', 1)]}
+MORE = {'leviathan': 'Any player who stands on it when it is done gets this. The Gargantua Guide shows all four stages.'}
 def ironstar():
     lang = json.load(open('ironstar-mod/src/main/resources/assets/ironstar/lang/en_us.json', encoding='utf-8')); A = {}
     for f in sorted(glob.glob('ironstar-mod/src/main/resources/data/ironstar/advancement/*.json')): A[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))
@@ -201,8 +204,8 @@ def ironstar():
         at[n] = x, y; free = y + 1.5
         for k, m in enumerate(sorted(kids[n], key=lambda m: (-deep(m), m))): free = max(free, lay(m, x + 1.75, y if k == 0 else free))
         return free
-    y = 0; Q = {'book': (0, 0, [], ['guide'], 10, [('minecraft:bread', 8)], '&6IronStar Industries', 'From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Event Horizon Guide&r from a book and an iron nugget: it goes with these quests, stage by stage.', 'gear')}
-    X = [1.75, 1.75, 1.75, 25.75, 25.75, 49.75, 49.75]     # three columns: by hand to the works, the cold and the sea, the belt and the fault
+    y = 0; Q = {'book': (0, 0, [], ['guide'], 10, [('minecraft:bread', 8)], '&6IronStar Industries', 'From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Gargantua Guide&r from a book and an iron nugget: it goes with these quests, stage by stage.', 'gear')}
+    X = [1.75, 1.75, 1.75, 25.75, 25.75, 49.75, 49.75, 49.75]     # three columns: by hand to the works, the cold and the sea, the belt and the fault
     for k, (s, _, _) in enumerate(STAGES): y = lay(s, X[k], 0 if k and X[k] != X[k - 1] else y) + 1.5
     for n in sorted(at, key=lambda n: (stage(n), at[n])):
         a, k = A[n], stage(n); code = 'opened' in a['criteria']; goal = a['display']['frame'] == 'goal'; t = lang[f'advancement.ironstar.{n}']; text = lang[f'advancement.ironstar.{n}.text'] + '.'
@@ -307,26 +310,32 @@ STELLAR = {
  'gems': (8, 3, ['osmium'], ['ruby', 'sapphire', 'peridot'], 75, [('fluorite', 4)], 'Three stones', 'Ruby breaks out in jagged clusters, sapphire in long columns, and peridot in round glassy grains.'),
  'star': (8, 0, ['silver'], ['star_heart'], 150, [('raw_iridium', 2)], '&eA fallen star', 'After dark, look for a thin golden light on the horizon. Bring a diamond pickaxe and &eSilk Touch&r: without it, the Star Heart breaks into what it is made of.', 'big'),
  'nether': (10, -1.5, ['nickel'], [('nether_nickel_ore', 1)], 75, [('minecraft:gold_ingot', 8)], '&cBelow', 'The Nether has fewer ores, in bigger veins. Take one block along whole, with Silk Touch.'),
- 'platinum': (10, 0, ['star'], [('raw_platinum', 16)], 150, [('platinum_plate', 4)], None, 'Drops of bright metal that ran together. It grows in the End and in the Shattered Belt.'),
- 'iridium': (12, 0, ['platinum'], [('raw_iridium', 16)], 250, [('iridium_gear', 1)], '&dIridium', 'Square terraces that step inwards, each in another colour. Rare in the End, common in the Shattered Belt.', 'big'),
+ 'platinum': (10, 0, ['star'], [('raw_platinum', 16)], 150, [('platinum_plate', 4)], None, 'Drops of bright metal that ran together. It grows in the End and in the Sundered Belt.'),
+ 'iridium': (12, 0, ['platinum'], [('raw_iridium', 16)], 250, [('iridium_gear', 1)], '&dIridium', 'Square terraces that step inwards, each in another colour. Rare in the End, common in the Sundered Belt.', 'big'),
  'lumium': (12, -1.5, ['silver'], [('lumium_ingot', 8)], 100, [('minecraft:glowstone', 8)], None, 'Tin, silver and glowstone.'),
  'signalum': (12, -3, ['silver'], [('signalum_ingot', 8)], 100, [('minecraft:redstone_block', 4)], None, 'Copper, silver and redstone.'),
  'enderium': (14, 0, ['platinum'], [('enderium_ingot', 8)], 200, [('minecraft:ender_pearl', 8)], '&3Enderium', 'Lead, platinum and ender pearls. The hardest of the alloys.', 'gear'),
 }
 
 MOBS = {
- 'belt': (0, 0, [], 'adv:ironstar:belt', 50, [('ironstar:star_dust', 4)], '&bYou are not alone', 'Reach the &bShattered Belt&r of IronStar Industries. Its creatures are in the Event Horizon Guide, under Stellar Mobs.', 'gear', 'drift_whale_spawn_egg'),
+ 'belt': (0, 0, [], 'adv:ironstar:belt', 50, [('ironstar:star_dust', 4)], '&bYou are not alone', 'Reach the &bSundered Belt&r of IronStar Industries. Its creatures are in the Gargantua Guide, under Stellar Mobs.', 'gear', 'drift_whale_spawn_egg'),
  'breather': (2, -1.5, ['belt'], 'adv:stellarmobs:breather', 250, [('minecraft:golden_carrot', 16)], 'Borrowed Breath', 'Run short of oxygen near a &3Breather&r, and it comes to you. Stand under it until your suit is full.', '', 'breather_spawn_egg'),
  'moth': (2, 0, ['belt'], [('ironstar:star_shard', 8)], 100, [('minecraft:glowstone', 8)], 'Follow the moths', '&dLumen Moths&r circle where Star Shards grow.', '', 'lumen_moth_spawn_egg'),
  'whale': (4, 0, ['moth'], 'adv:stellarmobs:whale', 500, [('ironstar:star_dust', 8)], '&bSlow Boat', 'Feed a &bDrift Whale&r Shard Dust three times, then use an empty hand to ride it. It has room for three.', 'big', 'ironstar:star_dust'),
  'mite': (2, 1.5, ['belt'], [('kill stellarmobs:leech_mite', 5)], 150, [('minecraft:redstone_block', 4)], 'Pest control', 'Kill five &6Leech Mites&r. Each bite costs your suit 40,000 FE, and killing the thief gives it back.', '', 'leech_mite_spawn_egg'),
  'stalker': (4, 1.5, ['mite'], 'adv:stellarmobs:stalker', 500, [('ironstar:star_shard', 4)], '&dEyes Front', 'Kill a &dRift Stalker&r. It stands still while your headlamp is on it.', 'big', 'rift_stalker_spawn_egg'),
+ 'deep': (0, 4.5, [], 'adv:ironstar:deep_fault', 1000, [('minecraft:golden_carrot', 32)], '&aNobody down here is friendly', 'Go down to the &aDeep Fault&r, under a Faultbreaker that dug too deep.', 'gear', 'delver_spawn_egg'),
+ 'delver': (2, 3.75, ['deep'], [('kill stellarmobs:delver', 10)], 500, [('ironstar:raw_umbrite', 4)], 'They heard you', 'Kill ten &eDelvers&r. They hear your drill from 48 blocks away, and Faultrock does not stop them.', '', 'delver_spawn_egg'),
+ 'dripfang': (2, 5.25, ['deep'], 'adv:stellarmobs:dripfang', 500, [('ironstar:fault_shard', 2)], '&cLook Up', 'Kill a &cDripfang&r. Your headlamp holds it to the ceiling.', '', 'dripfang_spawn_egg'),
+ 'brute': (4, 4.5, ['delver', 'dripfang'], 'adv:stellarmobs:brute', 1000, [('ironstar:raw_umbrite', 8)], '&2Behind You', 'Kill a &2Rubble Brute&r. Hit the core on its back.', 'big', 'rubble_brute_spawn_egg'),
+ 'undermaw': (6, 4.5, ['brute'], 'adv:stellarmobs:undermaw', 5000, [('minecraft:nether_star', 2)], '&a&lBack to Sleep', 'Something sleeps under the &aLake of Light&r. Stay there, and it wakes.', 'gear', 'undermaw_core'),
+ 'cleaver': (8, 4.5, ['undermaw'], ['umbral_cleaver'], 2000, [], '&5Made of Teeth', 'The &5Umbral Cleaver&r hits half as hard again where it is dark.', 'big'),
 }
 
 def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bEvent Horizon"'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), write('stellarmobs', 'Stellar Mobs', 'drift_whale_spawn_egg', MOBS, 7), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bProject Gargantua"'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), write('stellarmobs', 'Stellar Mobs', 'drift_whale_spawn_egg', MOBS, 7), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     print('quests that take any version of a shared part:', len(SWAPPED))
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
@@ -334,7 +343,7 @@ def main():
     names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'
     stamp = lambda n: hashlib.sha1(b''.join(open(f'{OUT}{d}/{n}.snbt', 'rb').read() for d in ('chapters', 'lang'))).hexdigest()[:12]
     open(OUT + 'index.txt', 'w', encoding='utf-8', newline='\n').write(''.join(f'{n} {stamp(n)}\n' for n in names))
-    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{firsts} 0 {mod_quests.FIRST}\n{GROUP} 1 &bEvent Horizon\n{PACK_GROUPS[0]} 2 Main Questline\n{crafts} 3 {mod_quests.GROUP_NAME}\n{places} 4 {mod_quests.PLACES}\n')
+    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{firsts} 0 {mod_quests.FIRST}\n{GROUP} 1 &bProject Gargantua\n{PACK_GROUPS[0]} 2 Main Questline\n{crafts} 3 {mod_quests.GROUP_NAME}\n{places} 4 {mod_quests.PLACES}\n')
     # several places in one quest: a tag each. A mod that is not there does no harm
     import shutil, crafts_places
     T = 'charts-mod/src/main/resources/data/starcharts/tags/worldgen/'; shutil.rmtree(T, ignore_errors=True)

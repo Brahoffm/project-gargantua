@@ -17,7 +17,7 @@ import static com.daworld.ironstar.client.DevTour.*;
 import static com.daworld.ironstar.client.DevTourThree.is;
 import static com.daworld.ironstar.client.DevTourTwo.be;
 
-/** Development only, -PdwShowcase=tour6: goes to the Shattered Belt, raises the Worldeater as a player would, looks at every room and takes it down again. */
+/** Development only, -PdwShowcase=tour6: goes to the Sundered Belt, raises the Worldeater as a player would, looks at every room and takes it down again. */
 final class DevTourSix {
     private static EaterBE eat(ServerPlayer p) { return be(p, BlockPos.ZERO); }
     private static void find(ServerPlayer p) {

@@ -1,6 +1,6 @@
 # Star Links
 
-**An original mod of the Event Horizon pack.** All rights reserved.
+**An original mod of the Project Gargantua pack.** All rights reserved.
 
 With 500 mods in one pack, two of them often want the same crafting grid, and many bring the same thing twice. Star Links sorts that out:
 

@@ -22,7 +22,7 @@ import org.joml.Quaternionf;
 import java.io.*;
 import java.util.*;
 
-/** The creatures of the Belt as design/belt_mobs.js draws them: parts with joints, made of faces, plus a picture of what shines. The movement is made here. */
+/** The creatures as design/belt_mobs.js and design/deep_mobs.js draw them: parts with joints, made of faces, plus a picture of what shines. The movement is made here. */
 final class MobArt {
     private static final int GLOWS = 1, CLEAR = 2;
     /** a face: 4 corners, its direction, 4 numbers for the place in the picture */
@@ -109,12 +109,31 @@ final class MobArt {
         double t = swing * 1.6; for (int k = 0; k < 3; k++) { double q = wave(t + k * 2.1) * 28 * amount; m.turn("leg" + k + "L", 0, q, Math.max(0, wave(t + k * 2.1 + 1.6)) * 16 * amount); m.turn("leg" + k + "R", 0, q, -Math.max(0, wave(t + k * 2.1 + 4.7)) * 16 * amount); }
         m.look("head", yaw, pitch, 35); m.turn("rear", 0, wave(age * .1) * 3 + wave(t * .5) * 5 * amount, 0); m.turn("end", 0, wave(age * .1 - .7) * 4 + wave(t * .5 - .7) * 7 * amount, 0); m.turn("tail", wave(age * .13) * 7 + m.attackTime * 40, 0, wave(age * .09) * 8); m.grow("tail", e.full() ? 1.3f : 1);
     }
+    private static void delver(Shape<Delver> m, Delver e, float swing, float amount, float age, float yaw, float pitch) {
+        double t = swing * .8, a = 40 * amount, hit = Math.sin(m.attackTime * Math.PI) * 70; m.turn("legL", wave(t) * a, 0, 0); m.turn("legR", -wave(t) * a, 0, 0); m.turn("body", amount * 6 + wave(age * .06) * 1.5, 0, wave(t) * 4 * amount); m.move("body", 0, Math.abs(wave(t)) * amount, 0);
+        m.pair("arm", 0, 0, 0); m.turn("armL", -wave(t) * a * .7 - hit, 0, wave(age * .05) * 2); m.turn("armR", wave(t) * a * .7 - hit * .7, 0, -wave(age * .05) * 2); m.turn("foreL", -hit * .4 - 8 * amount, 0, 0); m.turn("foreR", -hit * .4 - 8 * amount, 0, 0); m.look("head", yaw, pitch * .7f, 45); m.turn("jaw", 6 + wave(age * .09) * 5 + (e.isAggressive() ? 14 : 0), 0, 0);
+    }
+    private static void dripfang(Shape<Dripfang> m, Dripfang e, float swing, float amount, float age, float yaw, float pitch) {
+        // the drawing hangs from a line 49 up; the creature itself is 39 tall
+        double open = e.hangs() ? -14 + wave(age * .05) * 1.5 : e.onGround() ? 8 : 34; m.move("body", 0, -10 + (e.hangs() ? 0 : Math.abs(wave(swing * .9)) * 3 * amount), 0); m.turn("body", 0, 0, e.hangs() ? wave(age * .03) * .6 : wave(swing * .9) * 7 * amount); if (e.hangs() || !e.onGround()) m.turn("head", 0, 0, 0); else m.look("head", yaw, 0, 40);
+        for (int k = 0; k < 4; k++) m.turn("petal" + k, -open - (e.hangs() ? 0 : wave(swing * .9 + k * Math.PI) * 18 * amount + Math.sin(m.attackTime * Math.PI) * 26), 0, 0);
+    }
+    private static void brute(Shape<Brute> m, Brute e, float swing, float amount, float age, float yaw, float pitch) {
+        double t = swing * .45, a = 30 * amount, hit = Math.sin(m.attackTime * Math.PI) * 95; m.turn("legL", wave(t) * a, 0, 0); m.turn("legR", -wave(t) * a, 0, 0); m.turn("body", amount * 3 + hit * .12, wave(t) * 5 * amount, wave(t) * 3 * amount); m.move("body", 0, wave(age * .05) * .3 + Math.abs(wave(t)) * amount, 0);
+        m.turn("armL", -wave(t) * a * .8 - hit, 0, wave(age * .04) * 1.5); m.turn("armR", wave(t) * a * .8 - hit, 0, -wave(age * .04) * 1.5); m.turn("foreL", -hit * .25, 0, 0); m.turn("foreR", -hit * .25, 0, 0); m.look("head", yaw, pitch * .5f, 35);
+    }
+    private static void maw(Shape<Undermaw> m, Undermaw e, float swing, float amount, float age, float yaw, float pitch) {
+        float pt = age - e.tickCount, out = e.out(pt); double t = e.since() + pt, bend = 0, open = -16 + wave(age * .08) * 4; var act = e.act();
+        if (act == Undermaw.Act.STRIKE) { bend = t < 18 ? -7 * t / 18 : t < 24 ? -7 + 23 * (t - 18) / 6 : 16 * Math.max(0, 1 - (t - 24) / 10); open = 26; } else if (act == Undermaw.Act.SPIT) { double k = t % 20; open = 12 + 26 * Math.max(0, wave(k / 20 * Math.PI)); bend = k > 14 ? 3 : -2; } else if (act == Undermaw.Act.CALL) { bend = -6 * wave(Math.min(1, t / 40) * Math.PI); open = 34; }
+        for (int k = 0; k < 7; k++) m.turn("seg" + k, bend + wave(age * .05 - k * .5) * 1.8, 0, wave(age * .037 - k * .45) * 2.2); m.move("seg0", 0, -68 * (1 - out), 0); m.turn("head", -bend * 2.2 + wave(age * .06) * 3, wave(age * .043) * 6, 0); for (int k = 0; k < 4; k++) m.turn("jaw" + k, -open + wave(age * .11 + k * 1.6) * 3, 0, 0);
+    }
     static void init(IEventBus bus) {
         // from outside, the camera stays behind the crystals on the whale's back
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.CalculateDetachedCameraDistanceEvent e) -> { if (e.getCamera().getEntity() != null && e.getCamera().getEntity().getVehicle() instanceof Whale) e.setDistance(Math.max(e.getDistance(), 15)); });
         bus.addListener((EntityRenderersEvent.RegisterRenderers e) -> {
             e.registerEntityRenderer(Reg.WHALE.get(), c -> new Art<>(c, "whale", 1.8f, MobArt::whale)); e.registerEntityRenderer(Reg.BREATHER.get(), c -> new Art<>(c, "breather", .9f, MobArt::breather)); e.registerEntityRenderer(Reg.MOTH.get(), c -> new Art<>(c, "moth", .3f, MobArt::moth));
             e.registerEntityRenderer(Reg.STALKER.get(), c -> new Art<>(c, "stalker", .5f, MobArt::stalker)); e.registerEntityRenderer(Reg.MITE.get(), c -> new Art<>(c, "mite", .4f, MobArt::mite));
+            e.registerEntityRenderer(Reg.DELVER.get(), c -> new Art<>(c, "delver", .5f, MobArt::delver)); e.registerEntityRenderer(Reg.DRIPFANG.get(), c -> new Art<>(c, "dripfang", .5f, MobArt::dripfang)); e.registerEntityRenderer(Reg.BRUTE.get(), c -> new Art<>(c, "brute", 1.1f, MobArt::brute)); e.registerEntityRenderer(Reg.MAW.get(), c -> new Art<>(c, "maw", 0, MobArt::maw));
         });
     }
     private MobArt() { }

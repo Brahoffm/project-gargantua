@@ -30,13 +30,14 @@ import java.util.List;
 @GameTestHolder(HollowVoid.MODID)
 @PrefixGameTestTemplate(false)
 public final class RiftTests {
+    static final String DUMMY = "dw_rift_dummy"; static { var real = RiftBoss.foe; RiftBoss.foe = e -> real.test(e) || e.getTags().contains(DUMMY); }
     static Vec3 centre(GameTestHelper h) { return h.absoluteVec(new Vec3(32, 1, 32)); }
 
     /** a tough, still stand-in for a player that the bosses treat as a target */
     static IronGolem dummy(GameTestHelper h, Vec3 at) {
         IronGolem g = EntityType.IRON_GOLEM.create(h.getLevel());
         g.setNoAi(true);
-        g.addTag(RiftBoss.DUMMY);
+        g.addTag(DUMMY);
         g.getAttribute(Attributes.MAX_HEALTH).setBaseValue(5000);
         g.setHealth(5000);
         g.moveTo(at.x, at.y, at.z, 0, 0);

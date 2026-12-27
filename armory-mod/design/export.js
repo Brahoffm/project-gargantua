@@ -1,4 +1,4 @@
-// Turns the drawings into what the game loads: gear/<set>.bin (quads) and textures/gear/<set>.png + _glow.png (their pixels, and the light on top).
+// Turns the drawings into what the game loads (then run tools/open_models.py): gear/<set>.bin (quads) and textures/gear/<set>.png + _glow.png (their pixels, and the light on top).
 // Open export.html through serve.py and run: await exportAll()
 const BONES=['body','head','armL','armR','legL','legR','cape','halo','orbit'],SLOTS=['any','head','chest','legs','feet'],FRAMES=32,LOOP=4*PI/3/.35;
 let OUT=null,DET=1;

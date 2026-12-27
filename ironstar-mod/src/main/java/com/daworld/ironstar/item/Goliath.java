@@ -112,7 +112,7 @@ public final class Goliath extends ArmorItem {
     public static int fill(ItemStack core, int n) { if (!(core.getItem() instanceof Goliath g) || g.type != Type.CHESTPLATE || g.tier == Tier.HOLE) return 0; int in = Math.max(0, Math.min(n, g.tier.room - charge(core))); if (in > 0) core.set(Reg.CHARGE.get(), charge(core) + in); return in; }
 
     // ---- every tick
-    public static boolean outside(Player p) { return Belt.here(p.level()) && !Belt.aired(p); }
+    public static boolean outside(Player p) { return Belt.airless(p.level()) && !Belt.aired(p); }
     /** only here does staying alive cost power */
     public static boolean needed(Player p) { return outside(p) || p.isUnderWater() || cool(p) && Suits.molten(p) || p.isInPowderSnow; }
     private static void give(Player p, Holder<Attribute> a, String id, double n, boolean on) { var i = p.getAttribute(a); if (i == null) return; var k = IronStar.rl(id); if (on && !i.hasModifier(k)) i.addTransientModifier(new AttributeModifier(k, n, AttributeModifier.Operation.ADD_VALUE)); else if (!on && i.hasModifier(k)) i.removeModifier(k); }
@@ -170,12 +170,18 @@ public final class Goliath extends ArmorItem {
     /** a press in the suit's window */
     public static void flip(ServerPlayer p, int n) { Tier t = whole(p); if (t == null || n < 0 || n >= Switch.values().length || t.compareTo(Switch.values()[n].from) < 0) return; ItemStack c = core(p); c.set(Reg8.SWITCHES.get(), c.getOrDefault(Reg8.SWITCHES.get(), 0) ^ 1 << n); }
 
+    /** how many pieces of a whole, working suit are covered in Umbrite */
+    public static int plated(LivingEntity e) { if (!on(e)) return 0; int n = 0; for (EquipmentSlot s : WORN) if (e.getItemBySlot(s).getOrDefault(com.daworld.ironstar.Reg9.PLATED.get(), false)) n++; return n; }
+
     /** a new piece takes over everything that was done to the one it is made from: its power, its enchantments, its name */
     public static void inherit(ItemStack from, ItemStack to) { if (from.getItem() instanceof Goliath a && to.getItem() instanceof Goliath b && a.type == b.type) { to.applyComponents(from.getComponentsPatch()); if (b.tier == Tier.HOLE) { to.remove(Reg.CHARGE.get()); to.remove(Reg8.BREATHED.get()); to.remove(Reg8.SPENT.get()); } } }
 
     public static void init() {
         var bus = NeoForge.EVENT_BUS; bus.addListener(Goliath::tick);
         bus.addListener((LivingIncomingDamageEvent e) -> { var by = e.getSource(); if (e.getEntity() instanceof Player p && (by.is(DamageTypeTags.IS_DROWNING) ? air(p) : by.is(net.minecraft.world.damagesource.DamageTypes.HOT_FLOOR) && cool(p))) e.setCanceled(true); });
+        // Umbrite swallows light and blows: a little less damage for each plated piece, and with all four of them monsters see the wearer only from half as far
+        bus.addListener((LivingIncomingDamageEvent e) -> { int n = e.getEntity() instanceof Player p ? plated(p) : 0; if (n > 0 && !e.getSource().is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) e.setAmount(e.getAmount() * (1 - .05f * n)); });
+        bus.addListener((net.neoforged.neoforge.event.entity.living.LivingEvent.LivingVisibilityEvent e) -> { if (e.getEntity() instanceof Player p && plated(p) == 4) e.modifyVisibility(.5); });
         bus.addListener((LivingFallEvent e) -> { if (e.getEntity() instanceof Player p && whole(p) != null && powered(p) && e.getDistance() > 3) { if (!p.level().isClientSide) { drain(p, LANDS); if (e.getDistance() > 8) p.level().playSound(null, p.blockPosition(), SoundEvents.MACE_SMASH_GROUND, SoundSource.PLAYERS, .5f, .8f); } e.setCanceled(true); } });
         bus.addListener((PlayerEvent.HarvestCheck e) -> { if (!e.canHarvest() && digs(e.getEntity(), e.getTargetBlock(), 0)) e.setCanHarvest(true); });
         bus.addListener((PlayerEvent.BreakSpeed e) -> { Player p = e.getEntity(); if (!digs(p, e.getState(), DIGS)) return; float v = SPEED[whole(p).ordinal()] * (uses(p, Switch.WIDE) && !p.isShiftKeyDown() ? .5f : 1); if (p.isEyeInFluid(FluidTags.WATER)) v *= (float) p.getAttributeValue(Attributes.SUBMERGED_MINING_SPEED); e.setNewSpeed(Math.max(e.getNewSpeed(), v)); });
@@ -192,6 +198,7 @@ public final class Goliath extends ArmorItem {
     @Override public void appendHoverText(ItemStack s, TooltipContext c, List<Component> out, TooltipFlag f) {
         if (type == Type.CHESTPLATE) out.add(tier == Tier.HOLE ? Component.translatable("ironstar.suit.endless").withColor(tier.color) : Component.translatable("ironstar.energy", String.format("%,d", charge(s)), String.format("%,d", tier.room)).withColor(0xF2A33A));
         if (type == Type.CHESTPLATE) out.add((tier == Tier.HOLE ? Component.translatable("ironstar.oxygen.endless") : Component.translatable("ironstar.oxygen.tank", time(oxygen(s)), time(tier.tank))).withColor(0x7FD8FF));
+        if (s.getOrDefault(com.daworld.ironstar.Reg9.PLATED.get(), false)) out.add(Component.translatable("ironstar.suit.plated").withColor(0xB98CFF));
         out.add(Component.translatable("ironstar.suit.whole").withColor(tier.color)); for (Tier t : Tier.values()) if (t.compareTo(tier) <= 0) out.add(Component.translatable("ironstar.suit.gives." + t.name().toLowerCase(Locale.ROOT)).withColor(0x9AA0BC));
     }
 }

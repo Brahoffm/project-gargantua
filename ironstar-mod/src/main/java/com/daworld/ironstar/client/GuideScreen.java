@@ -26,7 +26,7 @@ import java.util.*;
 import java.util.function.BiConsumer;
 
 /**
- * The Event Horizon Guide, one book for all our mods: a bookmark for each mod on its left edge, a tab for each part, chapters on the left and their pages on the right.
+ * The Gargantua Guide, one book for all our mods: a bookmark for each mod on its left edge, a tab for each part, chapters on the left and their pages on the right.
  * What it says comes from the files in BOOKS, which guide.py writes, and the language files. A mod that isn't there has no bookmark.
  * Parts lists and recipes are read from the game itself, so they are always what the server really asks for.
  */
@@ -41,24 +41,26 @@ public final class GuideScreen extends Screen {
     record Chapter(String id, String name, int book, int tab, ItemStack icon, List<Page> pages, List<String> make) { Component title() { return Component.translatable(name); } }
     private record Tab(Component name, ItemStack icon) { }
     private record Book(Component name, ItemStack icon, List<Tab> tabs) { }
-    private record Spot(int x, int y, int w, ItemStack stack, List<Component> more) { }
+    record Spot(int x, int y, int w, ItemStack stack, List<Component> more) { }
 
     /** set by the JEI plugin when JEI is there: opens how an item is made (true) or what it is used for (false) */
     public static BiConsumer<ItemStack, Boolean> jei;
     static final int W = 352, H = 250, NAV = 116, ROW = 16, ROWS = 11, TOP = 42, CW = W - NAV - 18, ROOM = 186;
     /** whose chapters, in this order, and where they are written down */
     private static final Map<String, ResourceLocation> BOOKS = new LinkedHashMap<>(); static { BOOKS.put(IronStar.MODID, IronStar.rl("guide.json")); BOOKS.put("stellarores", ResourceLocation.parse("stellarores:guide.json")); BOOKS.put("stellarmobs", ResourceLocation.parse("stellarmobs:guide.json")); BOOKS.put("starhold", ResourceLocation.parse("starhold:guide.json")); BOOKS.put("starwrought", IronStar.rl("guide_starwrought.json")); BOOKS.put("dwquests", IronStar.rl("guide_hollow.json")); BOOKS.put("startouched", ResourceLocation.parse("startouched:guide.json")); BOOKS.put("stararmory", ResourceLocation.parse("stararmory:guide.json")); }
-    private static List<Chapter> chapters; private static final List<Book> books = new ArrayList<>(); private static final Map<String, Integer> BLOCKS = new HashMap<>();
-    private static int chapter, page, scroll;                            // the book opens where it was closed
-    private final List<Spot> spots = new ArrayList<>(); private List<Page> pages = List.of(); private EditBox search; private int x0, y0; private float yaw = -28, pitch = 22; private boolean turned; private int layers;
+    private static int enchants = -1;                                    // a chapter about an enchantment is only there when the world has it
+    private static List<Chapter> chapters; static final List<Book> books = new ArrayList<>(); private static final Map<String, Integer> BLOCKS = new HashMap<>();
+    static int chapter, page, scroll;                            // the book opens where it was closed
+    final List<Spot> spots = new ArrayList<>(); List<Page> pages = List.of(); private EditBox search; private int x0, y0; private float yaw = -28, pitch = 22; private boolean turned; int layers;
 
-    private GuideScreen() { super(Component.translatable("item.ironstar.guide")); }
+    GuideScreen() { super(Component.translatable("item.ironstar.guide")); }
 
     // ---- the book
     private static ItemStack stack(String id) { return BuiltInRegistries.ITEM.getOptional(ResourceLocation.parse(id)).map(ItemStack::new).orElse(ItemStack.EMPTY); }
     private static String str(JsonObject o, String k) { return o.has(k) ? o.get(k).getAsString() : null; }
     static List<Chapter> chapters() {
-        if (chapters != null) return chapters; List<Chapter> l = new ArrayList<>(); books.clear(); BLOCKS.clear();
+        var ench = Minecraft.getInstance().level == null ? null : Minecraft.getInstance().level.registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT); int seen = ench == null ? enchants : ench.size();
+        if (chapters != null && seen == enchants) return chapters; enchants = seen; List<Chapter> l = new ArrayList<>(); books.clear(); BLOCKS.clear();
         for (var f : BOOKS.entrySet()) {
             var file = Minecraft.getInstance().getResourceManager().getResource(f.getValue()); if (file.isEmpty() || !net.neoforged.fml.ModList.get().isLoaded(f.getKey())) continue;
             try (var in = file.get().openAsReader()) { read(JsonParser.parseReader(in).getAsJsonObject(), l); } catch (Exception e) { LOG.error("the guide can't read {}", f.getValue(), e); }
@@ -70,7 +72,7 @@ public final class GuideScreen extends Screen {
     private static void read(JsonObject o, List<Chapter> l) {
         List<Tab> tabs = new ArrayList<>(); o.getAsJsonArray("tabs").forEach(t -> tabs.add(new Tab(Component.translatable(str(t.getAsJsonObject(), "name")), stack(str(t.getAsJsonObject(), "icon"))))); int book = books.size(); books.add(new Book(Component.translatable(str(o, "name")), stack(str(o, "icon")), tabs));
         for (JsonElement e : o.getAsJsonArray("chapters")) {
-            JsonObject c = e.getAsJsonObject(); List<Page> ps = new ArrayList<>(); List<String> make = new ArrayList<>(); c.getAsJsonArray("make").forEach(m -> make.add(m.getAsString())); int n = l.size();
+            JsonObject c = e.getAsJsonObject(); if (c.has("enchantment") && Minecraft.getInstance().level != null && !Minecraft.getInstance().level.registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT).containsKey(ResourceLocation.parse(str(c, "enchantment")))) continue; List<Page> ps = new ArrayList<>(); List<String> make = new ArrayList<>(); c.getAsJsonArray("make").forEach(m -> make.add(m.getAsString())); int n = l.size();
             for (JsonElement f : c.getAsJsonArray("pages")) {
                 JsonObject p = f.getAsJsonObject(); List<ItemStack> items = new ArrayList<>(); if (p.has("items")) p.getAsJsonArray("items").forEach(i -> { ItemStack s = stack(i.getAsString()); if (!s.isEmpty()) items.add(s); });   // things of other mods only where there are any
                 JsonArray g = p.has("stage") ? p.getAsJsonArray("stage") : null; ps.add(new Page(str(p, "text"), str(p, "pic"), str(p, "model"), str(p, "plan"), g == null ? null : g.get(0).getAsString(), g == null ? 0 : g.get(1).getAsInt(), items, List.of(), p));
@@ -81,7 +83,7 @@ public final class GuideScreen extends Screen {
         }
     }
     private static Optional<RecipeHolder<?>> recipe(String id) { var m = Minecraft.getInstance().level.getRecipeManager(); return m.byKey(ResourceLocation.parse(id)).or(() -> m.byKey(ResourceLocation.parse(id + "_alone"))); }      // "_alone" is the same thing for a pack without our other mods
-    private static int tall(String id) { return recipe(id).map(r -> r.value() instanceof CraftingRecipe ? 72 : Others.forged(r.value()) ? 160 : 42).orElse(0); }
+    static int tall(String id) { return recipe(id).map(r -> r.value() instanceof CraftingRecipe ? 72 : Others.forged(r.value()) ? 160 : 42).orElse(0); }
     /** a chapter's own pages and then its recipes, as many to a page as fit */
     static List<Page> pages(Chapter c) {
         List<Page> l = new ArrayList<>(c.pages); List<String> now = new ArrayList<>(); int h = 0;
@@ -106,7 +108,7 @@ public final class GuideScreen extends Screen {
     }
 
     // ---- the window
-    private Chapter now() { return chapters().get(chapter); }
+    Chapter now() { return chapters().get(chapter); }
     @Override protected void init() {
         x0 = (width - W) / 2; y0 = (height - H) / 2; String was = search == null ? "" : search.getValue(); chapters(); chapter = Math.min(chapter, chapters().size() - 1);
         search = new EditBox(font, x0 + 12, y0 + H - 17, NAV - 16, 10, Ui.tr("guide.search")); search.setBordered(false); search.setHint(Ui.tr("guide.search").withColor(0x5C6872)); search.setTextColor(Ui.TEXT); search.setMaxLength(24); search.setValue(was); search.setResponder(s -> scroll = 0); addRenderableWidget(search);
@@ -115,7 +117,7 @@ public final class GuideScreen extends Screen {
     /** scrolls the list so that the open chapter is in it */
     private void show() { int r = list().indexOf(chapter); if (r >= 0) scroll = Math.clamp(scroll, Math.max(0, r - ROWS + 1), r); }
     @Override public boolean isPauseScreen() { return false; }
-    private void go(int c, int p, boolean sound) {
+    void go(int c, int p, boolean sound) {
         chapter = c; pages = pages(now()); page = Math.clamp(p, 0, pages.size() - 1); turned = false; pitch = 22; layers = 0; if (sound) minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.BOOK_PAGE_TURN, 1));
     }
     /** one page on or back, into the next chapter where this one ends */
@@ -166,7 +168,7 @@ public final class GuideScreen extends Screen {
     private void item(GuiGraphics g, ItemStack s, int x, int y) { if (s.isEmpty()) return; g.renderItem(s, x, y); g.renderItemDecorations(font, s, x, y); spots.add(new Spot(x, y, 16, s, List.of())); }
 
     /** draws a page and says how tall it came out */
-    private int draw(GuiGraphics g, Page p, int x, int y) {
+    int draw(GuiGraphics g, Page p, int x, int y) {
         int y1 = y; if (page == 0 || p.text == null) { Component t = p.giant != null ? Ui.tr("guide.stage", p.stage, Ui.tr(p.giant + ".stage." + p.stage)) : !p.make.isEmpty() ? Ui.tr("guide.make") : p.plan != null || p.more.has("need") ? Ui.tr("guide.parts") : p.more.has("layers") ? Ui.tr("guide.layers") : now().title(); g.drawString(font, t, x, y, Ui.AMBER, false); g.fill(x, y + 10, x + CW, y + 11, 0xFF7A5420); y += 15; }
         if (p.pic != null || p.giant != null) { picture(g, p.pic != null ? p.pic : Map.of("leviathan", "lev", "worldeater", "eat", "faultbreaker", "fau").get(p.giant) + p.stage, x, y); y += 94; }
         if (p.model != null) { model(g, p.model, x, y); y += 102; }
@@ -265,17 +267,5 @@ public final class GuideScreen extends Screen {
     @Override public boolean keyPressed(int k, int scan, int mod) {
         if (!search.isFocused()) { if (minecraft.options.keyInventory.matches(k, scan)) { onClose(); return true; } if (k == 262 || k == 263) { turn(k == 262 ? 1 : -1); return true; } }
         return super.keyPressed(k, scan, mod);
-    }
-
-    // ---- for the tour
-    static String about(String block) { int c = chapter, p = page; String is = open(ResourceLocation.parse(block)) ? chapters().get(chapter).id : "none"; chapter = c; page = p; return is; }
-    static int book(int c) { return chapters().get(c).book; } void layer(int n) { layers = n; }
-    static int count(int c) { return pages(chapters().get(c)).size(); }
-    /** pages that don't fit and recipes that are missing */
-    static void check(BiConsumer<String, Object[]> log) {
-        GuideScreen s = new GuideScreen(); s.init(Minecraft.getInstance(), 640, 360); int bad = 0, n = 0; GuiGraphics g = new GuiGraphics(Minecraft.getInstance(), Minecraft.getInstance().renderBuffers().bufferSource());
-        for (int c = 0; c < chapters().size(); c++) { s.go(c, 0, false); for (String m : s.now().make) if (tall(m) == 0) { bad++; log.accept("GUIDE no recipe {} in {}", new Object[]{m, s.now().id}); }
-            for (int p = 0; p < s.pages.size(); p++) { s.page = p; s.spots.clear(); n++; int h = s.draw(g, s.pages.get(p), 0, 0), wide = s.spots.stream().mapToInt(q -> q.x + 16).max().orElse(0); if (h > ROOM || wide > CW + 1) { bad++; log.accept("GUIDE too big: {} page {}: {} tall, {} wide", new Object[]{s.now().id, p + 1, h, wide}); } } }
-        log.accept("GUIDE {} books, {} chapters, {} pages, {} problems", new Object[]{books.size(), chapters().size(), n, bad}); chapter = page = scroll = 0;
     }
 }

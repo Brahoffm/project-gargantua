@@ -53,7 +53,7 @@ public final class PackCheck {
             for (String i : List.of("uranium_ingot", "uranium_block", "raw_uranium", "tin_ingot")) { var q = (Optional<?>) fuel.invoke(null, new net.minecraft.world.item.ItemStack(Reg.I.containsKey(i) ? Reg.I.get(i).get() : Reg.B.get(i).get())); LOG.info("PACK reactor fuel {}: {}", i, q.isEmpty() ? "no" : map.getMethod("getProductAmount").invoke(q.get()) + " mB of " + map.getMethod("getProduct").invoke(q.get())); }
             for (var r : s.getRecipeManager().getRecipes()) if (r.id().getNamespace().equals("bigreactors") && r.id().getPath().matches("(fluidizer|reactor/.*_yellorium|.*yellorium).*")) { var j = net.minecraft.world.item.crafting.Recipe.CODEC.encodeStart(ops, r.value()).result().orElse(null); LOG.info("PACK reactor recipe {} {}", r.id(), j); } }
         where(s);
-        // the islands of the Shattered Belt: what lies in the biggest of each kind, and which ore on the list is not in this pack
+        // the islands of the Sundered Belt: what lies in the biggest of each kind, and which ore on the list is not in this pack
         var belt = s.getLevel(ResourceKey.create(Registries.DIMENSION, ResourceLocation.parse("ironstar:shattered_belt")));
         if (belt != null) for (String k : new String[]{"shattered_belt", "lost_meadow", "lost_depths", "lost_nether", "lost_end"}) {
             var g = belt.getChunkSource().getGenerator(); var rs = belt.getChunkSource().randomState(); BlockPos best = null; int most = 0; long t0 = System.nanoTime();

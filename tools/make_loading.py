@@ -1,8 +1,8 @@
-"""Event Horizon loading screen: the background scene and the characters on the feature cards.
+"""Project Gargantua loading screen: the background scene and the characters on the feature cards.
 
 sky_loading.png  1920x1080: dusk sky, the spawn island, Nyx and Orion hovering on their jets, the Hollow Merchant
                  stepping out of his void, a soft dark centre for the logo and bar
-cards.png        the Vault / Hollow Merchant / Event Horizon Menu cards (GUI 600x84): only the faces are redrawn here,
+cards.png        the Vault / Hollow Merchant / Gargantua Menu cards (GUI 600x84): only the faces are redrawn here,
                  the frames and words are kept
 """
 import math, os, random, sys
@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 import r3d, cast3d, anim3d as A
 
 NEXT = os.environ.get("DW_LOOK") == "next"      # for the pack without the server: our black hole in deep space, from make_brand.py
-OUT = os.path.join("next-pack", "config", "fancymenu", "assets", "eventhorizon") if NEXT else A.OUT
+OUT = os.path.join("next-pack", "config", "fancymenu", "assets", "gargantua") if NEXT else A.OUT
 W, H = 1920, 1080
 
 # ---------- sky ----------

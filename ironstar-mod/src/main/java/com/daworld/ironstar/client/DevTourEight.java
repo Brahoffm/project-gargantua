@@ -17,7 +17,7 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import java.util.*;
 import static com.daworld.ironstar.client.DevTour.*;
 
-/** Development only, -PdwShowcase=tour8: all five Goliath Suits side by side and on the player, the display, the window, the drill, the scanner, and a flight through the Shattered Belt. */
+/** Development only, -PdwShowcase=tour8: all five Goliath Suits side by side and on the player, the display, the window, the drill, the scanner, and a flight through the Sundered Belt. */
 final class DevTourEight {
     private static void dress(LivingEntity e, Tier t) { for (int k = 0; k < 4; k++) { ItemStack s = new ItemStack(Reg8.piece(t, k)); if (k == 1) Goliath.fill(s, (int) (t.room * .82f)); e.setItemSlot(Reg8.TYPES[k].getSlot(), s); } }
     private static void cam(CameraType t) { Minecraft.getInstance().options.setCameraType(t); }

@@ -24,16 +24,40 @@ import org.slf4j.Logger;
 /** Our quests, kept in this mod. The quest book (FTB Quests) reads files from its config folder once the server has started, so they are put there just before. */
 @Mod(StarCharts.MODID)
 public final class StarCharts {
-    @SuppressWarnings("unused") private static final String MARK = "Made for Event Horizon and exclusive to it. (c) 2026 Event Horizon (Brahoffm). All rights reserved: not to be copied, reuploaded or put in other packs.";
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starcharts";
     private static final String TABLE = "reward_tables/";     // how a table is told from a tab in starcharts.txt
     private static final Logger LOG = LogUtils.getLogger();
 
     public StarCharts() {
+        if (!net.neoforged.fml.ModList.get().isLoaded("ftbquests")) return;     // no quest book, nothing to put in it
         NeoForge.EVENT_BUS.addListener(EventPriority.HIGHEST, ServerAboutToStartEvent.class, e -> {
+            Path book = FMLPaths.CONFIGDIR.get().resolve("ftbquests");
+            if (!welcome(book)) { LOG.info("Star Charts: this quest book already has quests of its own and stays as it is. To add ours, put an empty file named starcharts.txt into config/ftbquests"); return; }
             try { LOG.info("Star Charts: {}", install(FMLPaths.CONFIGDIR.get().resolve("ftbquests/quests"))); }
             catch (Exception x) { LOG.error("Star Charts could not put its quests into the quest book", x); }
         });
+    }
+
+    /** ours only go into a book that is empty or that already has ours, never uninvited into someone else's */
+    public static boolean welcome(Path book) {
+        if (Files.exists(book.resolve("starcharts.txt"))) return true;
+        Path chapters = book.resolve("quests/chapters"); if (!Files.isDirectory(chapters)) return true;
+        try (var l = Files.list(chapters)) { return l.noneMatch(f -> f.toString().endsWith(".snbt")); } catch (IOException e) { return false; }
+    }
+    private static final java.util.regex.Pattern THING = java.util.regex.Pattern.compile("\"#?([a-z0-9_]+):[a-z0-9_/.-]+\"");
+    /** the mods whose things a tab or reward table names and that are not here; such a tab could not be finished */
+    static java.util.Set<String> missing(String file) {
+        var out = new java.util.TreeSet<String>(); var m = THING.matcher(file);
+        while (m.find()) { String n = m.group(1); if (!FREE.contains(n) && !net.neoforged.fml.ModList.get().isLoaded(n)) out.add(n); }
+        return out;
+    }
+    private static final java.util.Set<String> FREE = java.util.Set.of("c", "minecraft", "neoforge", "ftbquests");
+    private static Map<String, String> usable(Map<String, String> all, String folder) throws IOException {
+        Map<String, String> l = new LinkedHashMap<>(); java.util.Set<String> not = new java.util.TreeSet<>();
+        for (var e : all.entrySet()) { var no = missing(new String(bytes(folder + "/" + e.getKey() + ".snbt"), StandardCharsets.UTF_8)); if (no.isEmpty()) l.put(e.getKey(), e.getValue()); else not.addAll(no); }
+        if (!not.isEmpty()) LOG.info("Star Charts: {} of {} {} left out, these mods are not here: {}", all.size() - l.size(), all.size(), folder, not);
+        return l;
     }
 
     /**
@@ -43,7 +67,7 @@ public final class StarCharts {
     public static String install(Path quests) throws IOException {
         Path note = quests.resolveSibling("starcharts.txt"), chapters = quests.resolve("chapters"), langFile = quests.resolve("lang/en_us.snbt"), groupFile = quests.resolve("chapter_groups.snbt");
         Files.createDirectories(chapters); Files.createDirectories(langFile.getParent());
-        Map<String, String> had = Files.exists(note) ? pairs(Files.readAllLines(note)) : new LinkedHashMap<>(), ours = pairs(lines("index.txt"));
+        Map<String, String> had = Files.exists(note) ? pairs(Files.readAllLines(note)) : new LinkedHashMap<>(), ours = usable(pairs(lines("index.txt")), "chapters");
         CompoundTag lang = Files.exists(langFile) ? read(langFile) : new CompoundTag(); int written = 0, texts = 0;
         for (var e : ours.entrySet()) {
             String name = e.getKey(), stamp = e.getValue(); Path to = chapters.resolve(name + ".snbt"); boolean fresh = !stamp.equals(had.get(name));
@@ -52,7 +76,7 @@ public final class StarCharts {
             for (String key : words.getAllKeys()) if (fresh || !lang.contains(key)) { if (!words.get(key).equals(lang.get(key))) texts++; lang.put(key, words.get(key)); }
         }
         // rewards by chance and by choice: one file for each table, and their titles
-        Path tables = quests.resolve("reward_tables"); Files.createDirectories(tables); Map<String, String> loot = pairs(lines("tables.txt")); boolean titles = false;
+        Path tables = quests.resolve("reward_tables"); Files.createDirectories(tables); Map<String, String> loot = usable(pairs(lines("tables.txt")), "reward_tables"); boolean titles = false;
         for (var e : loot.entrySet()) {
             Path to = tables.resolve(e.getKey() + ".snbt"); boolean fresh = !e.getValue().equals(had.get(TABLE + e.getKey())); titles |= fresh;
             if (fresh || !Files.exists(to)) { Files.write(to, bytes("reward_tables/" + e.getKey() + ".snbt")); written++; }
@@ -63,7 +87,7 @@ public final class StarCharts {
             boolean table = name.startsWith(TABLE); String file = table ? name.substring(TABLE.length()) : name;
             if (!(table ? loot : ours).containsKey(file) && Files.deleteIfExists((table ? tables : chapters).resolve(file + ".snbt"))) gone++;
         }
-        CompoundTag groups = Files.exists(groupFile) ? read(groupFile) : new CompoundTag(); boolean moved = groups(groups, lang);
+        CompoundTag groups = Files.exists(groupFile) ? read(groupFile) : new CompoundTag(); boolean moved = groups(groups, lang, ours.keySet());
         if (texts > 0 || moved) write(langFile, lang);
         if (moved) write(groupFile, groups);
         List<String> now = new ArrayList<>(); ours.forEach((k, v) -> now.add(k + " " + v)); loot.forEach((k, v) -> now.add(TABLE + k + " " + v)); Files.write(note, now);
@@ -71,10 +95,11 @@ public final class StarCharts {
     }
 
     /** groups.txt: "id place title". Adds ours where they are missing; the order that is there stays */
-    private static boolean groups(CompoundTag file, CompoundTag lang) throws IOException {
+    private static boolean groups(CompoundTag file, CompoundTag lang, java.util.Set<String> tabs) throws IOException {
+        StringBuilder used = new StringBuilder(); for (String t : tabs) used.append(new String(bytes("chapters/" + t + ".snbt"), StandardCharsets.UTF_8));
         ListTag list = file.getList("chapter_groups", Tag.TAG_COMPOUND); boolean changed = false;
         for (String l : lines("groups.txt")) {
-            String[] p = l.split(" ", 3); boolean there = false; for (int i = 0; i < list.size(); i++) there |= list.getCompound(i).getString("id").equals(p[0]);
+            String[] p = l.split(" ", 3); if (used.indexOf("group: \"" + p[0] + "\"") < 0) continue; boolean there = false; for (int i = 0; i < list.size(); i++) there |= list.getCompound(i).getString("id").equals(p[0]);
             if (!there) { CompoundTag g = new CompoundTag(); g.putString("id", p[0]); list.add(Math.min(Integer.parseInt(p[1]), list.size()), g); changed = true; }
             String key = "chapter_group." + p[0] + ".title"; if (!lang.contains(key)) { lang.putString(key, p[2]); changed = true; }
         }

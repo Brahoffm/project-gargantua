@@ -41,10 +41,11 @@ public final class StageOneTests {
     static void pour(HeatBE m, net.minecraft.world.level.material.Fluid f, int n) { m.in.fill(new FluidStack(f, n), IFluidHandler.FluidAction.EXECUTE); }
 
     @GameTest(template = "arena") public static void everyFileLoads(GameTestHelper h) {
-        var srv = h.getLevel().getServer(); var files = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(IronStar.MODID)).keySet(); int bad = 0; StringBuilder s = new StringBuilder();
-        for (var f : files) { var id = f.withPath(f.getPath().substring(7, f.getPath().length() - 5)); var twin = id.withPath(p -> p.endsWith("_alone") ? p.replace("_alone", "") : p + "_alone"); if (srv.getRecipeManager().byKey(id).isEmpty() && srv.getRecipeManager().byKey(twin).isEmpty()) { bad++; s.append(id).append(' '); } }
+        var srv = h.getLevel().getServer(); var files = srv.getResourceManager().listResources("recipe", r -> r.getNamespace().equals(IronStar.MODID)).keySet(); int bad = 0; StringBuilder s = new StringBuilder(); boolean mobs = net.neoforged.fml.ModList.get().isLoaded("stellarmobs");
+        for (var f : files) { var id = f.withPath(f.getPath().substring(7, f.getPath().length() - 5)); if (mobs && id.getPath().equals("bench/deep_upgrade_alone")) continue;      // its twin is in Stellar Mobs
+            var twin = id.withPath(p -> p.endsWith("_alone") ? p.replace("_alone", "") : p + "_alone"); if (srv.getRecipeManager().byKey(id).isEmpty() && srv.getRecipeManager().byKey(twin).isEmpty()) { bad++; s.append(id).append(' '); } }
         check(h, bad == 0, bad + " recipes didn't load: " + s); check(h, files.size() > 680, "only " + files.size() + " recipe files");
-        long adv = srv.getAdvancements().getAllAdvancements().stream().filter(a -> a.id().getNamespace().equals(IronStar.MODID) && !a.id().getPath().startsWith("recipes/")).count(); eq(h, 132L, adv, "advancements");
+        long adv = srv.getAdvancements().getAllAdvancements().stream().filter(a -> a.id().getNamespace().equals(IronStar.MODID) && !a.id().getPath().startsWith("recipes/")).count(); eq(h, 138L, adv, "advancements");
         check(h, Deposits.type(h.getLevel(), Deposits.SHALLOW_OIL) != null, "no shallow oil"); h.succeed();
     }
     @GameTest(template = "arena") public static void crucibleCooks(GameTestHelper h) {

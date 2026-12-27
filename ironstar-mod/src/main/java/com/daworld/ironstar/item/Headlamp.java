@@ -44,6 +44,8 @@ public final class Headlamp {
             b.lights.put(at, until); kept.add(at); l.setBlock(at, glow.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE); l.scheduleTick(at, glow, BeamBlock.STAY);
         }
         for (BlockPos q : kept) b.lights.put(q, until);
+        // Umbrite shows itself in the beam: a few looks at random places in it every time find all there is
+        if (com.daworld.ironstar.world.Deep.here(l)) { var r = l.random; Vec3 look = p.getLookAngle(); for (int k = 0; k < 14; k++) { Vec3 way = look.add(r.nextGaussian() * .4, r.nextGaussian() * .4, r.nextGaussian() * .4).normalize(); if (way.dot(look) < .69) continue; var hit = l.clip(new ClipContext(eye, eye.add(way.scale(REACH)), ClipContext.Block.VISUAL, ClipContext.Fluid.NONE, p)); if (hit.getType() != HitResult.Type.MISS && l.isLoaded(hit.getBlockPos())) com.daworld.ironstar.block.DeepBlocks.Umbrite.shine(l, hit.getBlockPos()); } }
     }
     static void forget(UUID who) { BEAMS.remove(who); }
     private Headlamp() { }

@@ -9,11 +9,11 @@
 	quest.546C0F6D4EA5217A.quest_desc: ["Bring him what he seeks. Each gift earns a Mark, a skill point and 1 to 3 Hollow Sigils. Keep the Marks."]
 	quest.5A6A5E9F808435DB.quest_desc: ["Only its head can be hurt. Get off the glowing line before it bursts out of the floor. Everyone who is there when it dies gets a fang."]
 	quest.5A6A5E9F808435DB.title: "&dThe Devourer"
-	quest.5AE9775A932A309B.quest_desc: ["Before the first block was placed, there was only the Hollow. The &6Event Horizon Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget."]
+	quest.5AE9775A932A309B.quest_desc: ["Before the first block was placed, there was only the Hollow. The &6Gargantua Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget."]
 	quest.5AE9775A932A309B.title: "&dHollow Void"
-	quest.5B5A70A2165B47A8.quest_desc: ["He comes every other day to one of the four hubs at spawn, and leaves at midnight. &6/hollow&r says whether he is here today. Tick this once you have met him."]
+	quest.5B5A70A2165B47A8.quest_desc: ["He comes to spawn every other day, and leaves at midnight. &6/hollow&r says where he is. Tick this once you have met him."]
 	quest.5B5A70A2165B47A8.title: "&5The Hollow Merchant"
-	quest.5E8DAF69EB920FE6.quest_desc: ["A gate of void stands on a ledge past the west edge of the spawn island. Walk into its swirl. A different boss waits there each week. Bring friends, and tick this once you have crossed."]
+	quest.5E8DAF69EB920FE6.quest_desc: ["Hold up a Hollow Mark to cross into the Hollow. It is not used up. On a server with our spawn island, the gate on its west ledge leads there too. A different boss waits there each week. Bring friends, and tick this once you have crossed."]
 	quest.5E8DAF69EB920FE6.title: "&5The Hollow Rift"
 	quest.7129E437C1B2D73F.quest_desc: ["A sword enchantment only he sells. Hits charge it, and when it is full your next swing sends out a void slash. Tick this once you have it."]
 	quest.7129E437C1B2D73F.title: "&5Voidrend"

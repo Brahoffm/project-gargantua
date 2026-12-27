@@ -1,4 +1,4 @@
-# Fields of other mods that still hold a closed world: class.field, one a line; "in", "clear", "out" and "drop" before it: see Release.java. Found with tools/HeldWorlds.java in the Event Horizon pack, 2026-12-25.
+# Fields of other mods that still hold a closed world: class.field, one a line; "in", "clear", "out" and "drop" before it: see Release.java. Found with tools/HeldWorlds.java in the Project Gargantua pack, 2026-12-25.
 
 # the server of a closed world
 [server]

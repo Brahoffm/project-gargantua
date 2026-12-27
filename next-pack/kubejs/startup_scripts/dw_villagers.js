@@ -1,4 +1,4 @@
-// Event Horizon - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
+// Project Gargantua - modded villager jobs (Engineer, Network Tech, Technician) + the Vault's bankers  [version 6]
 //
 // An unemployed villager next to the workstation takes the job:
 //   Engineer      - Create   Depot

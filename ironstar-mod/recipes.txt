@@ -188,7 +188,7 @@ Salt Rod | Rod Assembler | Rod Shell, Duskium, Saltsteel | makes Duskwater while
 Spent Rod | Burnt out | any rod | a crusher gets its shell back
 Cold Reactor | Built | Reactor Controller, Nightsteel, Gloamglass, Husk Brick, Heat Exchanger, Duskwater | 5x5x5 up to 9x9x9
 Thermal Lance | Parts Bench | Nightsteel, Cutting Torch, Compressed Gas, Dusk Processor | thaws a frozen reactor, melts obsidian
-Launch Gate | Built | Dusk Processor, Shadesteel, Dusk Lens, Twinstone, Boosted Rig Fuel, Cold Core | the way to the Shattered Belt
+Launch Gate | Built | Dusk Processor, Shadesteel, Dusk Lens, Twinstone, Boosted Rig Fuel, Cold Core | the way to the Sundered Belt
 Shadesteel x2 | Arc Kiln | Nightsteel, Bellsteel, Rigsteel Dust | best metal before the giants
 Shadesteel Toolset | Parts Bench | Shadesteel, Seep Diamond, Dusk Processor | tools that charge from the reactor
 Dusk Lens | Parts Bench | Gloamglass, Chimegold Plate, Litholite | bends cold into a beam
@@ -243,8 +243,8 @@ Abyssite Cluster x2 | Parts Bench | Abyssite | crystals to set down
 Tidesteel x2 | Melt Forge | Abyssite Dust, Saltsteel, Duskwater | does not mind the deep
 Abyssal Processor | Circuit Press | Dusk Processor, Abyssite, Tidesteel Wire, Duskwater | fourth circuit
 
-== 6 Shattered Belt and Worldeater
-Beltrock | Found | Launch Gate | ground of the Shattered Belt
+== 6 Sundered Belt and Worldeater
+Beltrock | Found | Launch Gate | ground of the Sundered Belt
 Belt Dust | Found | Launch Gate | lies on the plates
 Hot Crust | Found | Launch Gate | the glowing underside
 Raw Beltium | Found | Launch Gate | ore of the belt
@@ -291,7 +291,7 @@ Faultbreaker Controller | Parts Bench | Core Processor, Works Controller, Fault 
 Shale Sounder | Parts Bench | Seam Finder, Abyssal Processor, Coreglass | what lies in reach, and whether the machine fits
 Shale Oil | Found | Faultbreaker Controller, Perforator | from the Overworld
 Lithium Brine | Found | Faultbreaker Controller | from the Overworld
-Nebula Gas | Found | Faultbreaker Controller, Perforator, Launch Gate | from the Shattered Belt
+Nebula Gas | Found | Faultbreaker Controller, Perforator, Launch Gate | from the Sundered Belt
 Faultlight | Found | Faultbreaker Controller, Perforator, Pressure Ring | light from the deepest rock
 Fault Shard | Compressor | Faultlight, Duskwater | frozen Faultlight
 Faultsteel x2 | Melt Forge | Skysteel, Shadesteel, Faultlight | the best metal

@@ -131,7 +131,7 @@ final class DevShowcase {
             case 680 -> open(o.offset(at));
             case 710 -> { shot("88_orrery_window"); server(p -> { MachineBE m = at(p, at); m.items.setStackInSlot(OrreryBE.VOID, ItemStack.EMPTY); }); }
             case 750 -> { shot("89_orrery_window_3"); server(p -> at(p, at).items.setStackInSlot(OrreryBE.STAR, ItemStack.EMPTY)); }
-            case 770 -> { shot("90_orrery_sides"); MachineScreen.showSides(false); mc.player.closeContainer(); GuideScreen.open("star_orrery", 0); }
+            case 770 -> { shot("90_orrery_sides"); MachineScreen.open = false; mc.player.closeContainer(); GuideScreen.open("star_orrery", 0); }
             case 790 -> { shot("91_guide_orrery"); GuideScreen.open("star_orrery", 1); }
             case 810 -> { shot("92_guide_orrery_parts"); GuideScreen.open("star_orrery", 2); }
             case 830 -> { shot("93_guide_orrery_craft"); jei(Reg.ORRERY, false); }
@@ -182,13 +182,13 @@ final class DevShowcase {
             case 605 -> open(o.offset(RIF));
             case 625 -> { shot("50_rift_window"); mc.player.closeContainer(); view(11, 1, 12, 0, 10); }
             case 630 -> { server(p -> fill(p, 9)); open(o.offset(FOR)); }
-            case 650 -> { shot("51_forge_window"); mc.player.closeContainer(); view(24, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, REA); Port[] w = {Port.POWER, Port.INPUT, Port.OUTPUT, Port.ANY}; for (int k = 0; k < 20; k++) p.level().setBlock(m.casings().get(k * 2).pos(), Reg.LATE.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, w[k % 4]), 3); m.look(); MachineScreen.showSides(true); }); }
+            case 650 -> { shot("51_forge_window"); mc.player.closeContainer(); view(24, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, REA); Port[] w = {Port.POWER, Port.INPUT, Port.OUTPUT, Port.ANY}; for (int k = 0; k < 20; k++) p.level().setBlock(m.casings().get(k * 2).pos(), Reg.LATE.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, w[k % 4]), 3); m.look(); MachineScreen.open = true; }); }
             case 655 -> open(o.offset(REA));
             case 675 -> { shot("52_reactor_sides"); mc.player.closeContainer(); view(0, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, RIF); p.level().setBlock(m.casings().get(0).pos(), Reg.LATE.hatch().get().defaultBlockState(), 3); m.look(); }); }
             case 680 -> open(o.offset(RIF));
             case 700 -> { shot("53_rift_sides"); mc.player.closeContainer(); view(11, 1, 12, 0, 10); }
             case 705 -> open(o.offset(FOR));
-            case 725 -> { shot("54_forge_sides"); MachineScreen.showSides(false); mc.player.closeContainer(); GuideScreen.open("stellar", 1); }
+            case 725 -> { shot("54_forge_sides"); MachineScreen.open = false; mc.player.closeContainer(); GuideScreen.open("stellar", 1); }
             case 745 -> { shot("55_guide_fusing"); GuideScreen.open("salvage_beacon", 0); }
             case 760 -> { shot("56_guide_salvage"); GuideScreen.open("start", 1); }
             case 775 -> { shot("57_guide_overview"); GuideScreen.open("singularities", 1); }
@@ -337,7 +337,7 @@ final class DevShowcase {
             case 662 -> { mc.player.closeContainer(); view(.5, 1, 1.5, 0, 25); server(p -> {
                 SieveBE s = (SieveBE) p.level().getBlockEntity(o.offset(1, 0, 4)); s.setSide(Port.Side.FRONT, Port.OUTPUT); s.setSide(Port.Side.LEFT, Port.INPUT); s.setSide(Port.Side.BACK, Port.OFF); s.setSide(Port.Side.RIGHT, Port.POWER);
                 MultiBE d = (MultiBE) p.level().getBlockEntity(o.offset(8, 0, 10)); Port[] want = {Port.OUTPUT, Port.POWER, Port.INPUT, Port.ANY};
-                for (int k = 0; k < 4; k++) p.level().setBlock(d.casings().get(k).pos(), Reg.HATCH.get().defaultBlockState().setValue(HatchBlock.PORT, want[k]), 3); d.look(); MachineScreen.showSides(true); }); }
+                for (int k = 0; k < 4; k++) p.level().setBlock(d.casings().get(k).pos(), Reg.HATCH.get().defaultBlockState().setValue(HatchBlock.PORT, want[k]), 3); d.look(); MachineScreen.open = true; }); }
             case 670 -> open(o.offset(1, 0, 4));
             case 700 -> shot("14_sieve_sides");
             case 702 -> { mc.player.closeContainer(); mc.options.hideGui = true; view(2.9, .1, 2.6, 40, 32); }
@@ -357,7 +357,7 @@ final class DevShowcase {
             case 900 -> shot("22_guide_drill");
             case 901 -> GuideScreen.open("meteor_drill", 1);
             case 920 -> shot("23_guide_drill_whole");
-            case 921 -> { GuideScreen.open("biodome", 1); ((GuideScreen) mc.screen).layer(2); }
+            case 921 -> { GuideScreen.open("biodome", 1); ((GuideScreen) mc.screen).layers = 2; }
             case 940 -> shot("24_guide_dome_layer");
             case 941 -> GuideScreen.open("multiblocks", 2);
             case 960 -> shot("25_guide_craft");

@@ -27,7 +27,7 @@ public final class Early implements GraphicsBootstrapper {
         Path f = Path.of("config", "steadystar.properties"); Properties p = new Properties();
         if (Files.exists(f)) { try (Reader r = Files.newBufferedReader(f)) { p.load(r); } return p; }
         Files.createDirectories(f.getParent()); Files.writeString(f, """
-                # Steady Star, by Event Horizon
+                # Steady Star, by Project Gargantua
                 # true: a click while the game is busy loading no longer lets Windows close it
                 window=true
                 # true: Java's background compiler works on the processor's calm cores. auto: only on Intel's 13th and 14th generation desktop processors. false: never

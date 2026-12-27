@@ -24,7 +24,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 
 import java.util.*;
 
-/** Stage 6: the Shattered Belt, what is found there, and the Worldeater that digs it. */
+/** Stage 6: the Sundered Belt, what is found there, and the Worldeater that digs it. */
 public final class Reg6 {
     private static BlockBehaviour.Properties rock() { return Reg.stone().mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).strength(1.8f, 9f); }
     private static BlockBehaviour.Properties hull() { return Reg.metal().strength(3f, 12f).pushReaction(PushReaction.BLOCK); }

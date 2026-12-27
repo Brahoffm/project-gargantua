@@ -5,7 +5,7 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 import java.util.List;
 
 /**
- * What the Event Horizon Menu says, in config/dwquests-menu.toml on the server, so the rules change
+ * What the Gargantua Menu says, in config/dwquests-menu.toml on the server, so the rules change
  * without a new jar: edit the file and the menu shows it the next time someone opens it.
  */
 public final class MenuConfig {
@@ -16,7 +16,7 @@ public final class MenuConfig {
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
-        b.comment("The Event Horizon Menu (; or /dw)").push("menu");
+        b.comment("The Gargantua Menu (; or /dw)").push("menu");
         RULES = b.comment("Server rules, one per line").defineListAllowEmpty("rules", List.of(
                 "Be kind. Everyone is here to have fun.",
                 "No griefing, stealing or killing other players' pets.",

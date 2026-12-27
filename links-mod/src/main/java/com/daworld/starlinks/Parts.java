@@ -27,7 +27,7 @@ final class Parts {
         block("charcoal_block", MapColor.COLOR_BLACK, SoundType.STONE);
         DeferredItem<Item> face = icon;
         TABS.register("tab", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.starlinks")).icon(() -> face.get().getDefaultInstance())
-            .displayItems((p, out) -> ITEMS.getEntries().forEach(i -> out.accept(i.get()))).build());
+            .displayItems((p, out) -> { if (StarLinks.on()) ITEMS.getEntries().forEach(i -> out.accept(i.get())); }).build());    // without its recipes nothing here can be made, and an empty tab is not shown
         ITEMS.register(bus); BLOCKS.register(bus); TABS.register(bus);
     }
     private static void block(String name, MapColor colour, SoundType sound) {

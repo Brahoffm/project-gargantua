@@ -33,6 +33,10 @@
   {
    "name": "ironstar.guide.tab.7",
    "icon": "ironstar:faultbreaker_controller"
+  },
+  {
+   "name": "ironstar.guide.tab.8",
+   "icon": "ironstar:descent_capsule"
   }
  ],
  "chapters": [
@@ -1613,6 +1617,87 @@
    "make": [
     "ironstar:circuit_press/genesis_upgrade"
    ]
+  },
+  {
+   "id": "ironstar:toodeep",
+   "name": "ironstar.guide.toodeep",
+   "tab": 8,
+   "icon": "ironstar:descent_capsule",
+   "pages": [
+    {
+     "text": "ironstar.guide.toodeep.1"
+    },
+    {
+     "text": "ironstar.guide.toodeep.2",
+     "pic": "capsule",
+     "items": [
+      "ironstar:descent_capsule",
+      "ironstar:fault_fuel_bucket"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/descent_capsule"
+   ]
+  },
+  {
+   "id": "ironstar:deepfault",
+   "name": "ironstar.guide.deepfault",
+   "tab": 8,
+   "icon": "ironstar:fault_vein",
+   "pages": [
+    {
+     "text": "ironstar.guide.deepfault.1",
+     "pic": "dock"
+    },
+    {
+     "text": "ironstar.guide.deepfault.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "ironstar:umbrite",
+   "name": "ironstar.guide.umbrite",
+   "tab": 8,
+   "icon": "ironstar:raw_umbrite",
+   "pages": [
+    {
+     "text": "ironstar.guide.umbrite.1",
+     "pic": "umbrite",
+     "items": [
+      "ironstar:raw_umbrite",
+      "ironstar:umbrite_ingot",
+      "ironstar:umbrite_plate"
+     ]
+    },
+    {
+     "text": "ironstar.guide.umbrite.2",
+     "items": [
+      "ironstar:umbrite_plate"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "ironstar:lakelight",
+   "name": "ironstar.guide.lakelight",
+   "tab": 8,
+   "icon": "ironstar:deep_upgrade",
+   "pages": [
+    {
+     "text": "ironstar.guide.lakelight.1",
+     "pic": "lightlake"
+    },
+    {
+     "text": "ironstar.guide.lakelight.2",
+     "items": [
+      "ironstar:deep_upgrade"
+     ]
+    }
+   ],
+   "make": []
   }
  ]
 }
