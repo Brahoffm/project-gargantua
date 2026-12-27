@@ -16,6 +16,7 @@
   "#c:wires/tidesteel",
   "#c:wires/beltium",
   "#c:wires/skysteel",
-  "#c:wires/faultsteel"
+  "#c:wires/faultsteel",
+  "#c:wires/umbrite"
  ]
 }

@@ -1,4 +1,10 @@
 {
   "entity.dwvault.nyx": "Nyx",
-  "entity.dwvault.orion": "Orion"
+  "entity.dwvault.orion": "Orion",
+  "item.dwvault.nyx_contract": "Nyx's Contract",
+  "item.dwvault.nyx_contract.tip": "Sign it on the ground: Nyx opens your personal bank there",
+  "item.dwvault.orion_contract": "Orion's Contract",
+  "item.dwvault.orion_contract.tip": "Sign it on the ground: Orion opens your faction's vault there",
+  "dwvault.contract.tip": "Sneak and click them with an empty hand to get it back",
+  "dwvault.contract.room": "Not enough room to stand here"
 }

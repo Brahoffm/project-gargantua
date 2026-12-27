@@ -34,6 +34,10 @@ T = ('startouched-mod', 'startouched')
 card('star_touched', 'Star Touched', 'Alien ships, the Rift Forge and star-touched weapons', (200, 120, 255), cut('images/star_touched.png', W, PIC, (0, .02, .5, .49)))
 O = ('stellarores-mod', 'stellarores')
 card('stellar_ores', 'Stellar Ores', 'One set of ores and metals, and fallen stars', (120, 200, 255), cut('stellarores-mod/guide_pics/ores.png', W, PIC, (0, 0, 1, 1)), [(O, i) for i in ('star_hammer', 'raw_iridium', 'raw_uranium', 'ruby', 'steel_ingot', 'platinum_gear')])
+q = 'stellarmobs-mod/guide_pics/'; mobs = Image.new('RGB', (W, PIC), (8, 5, 14)); [mobs.paste(cut(q + n + '.png', 319, 130), (k % 2 * 321, k // 2 * 132)) for k, n in enumerate(('whale', 'breather', 'stalker', 'mite'))]
+card('stellar_mobs', 'Stellar Mobs', 'Five creatures of the Sundered Belt', (140, 243, 255), mobs)
+o = 'stellarmobs-mod/run/screenshots/sm_'
+if os.path.exists(o + '900_whale.png'): collage('stellar_mobs', [('Drift Whale', o + '900_whale.png', (.27, .2, .77, .68)), ('Breather', o + '901_breather.png', (.2, .1, .8, .72)), ('Rift Stalker', o + '903_stalker.png', (.2, .22, .8, .82)), ('Leech Mites', o + '904_mite.png', (.2, .22, .8, .8))])
 o = 'stellarores-mod/run/screenshots/so_'
 if os.path.exists(o + 'near.png'): collage('stellar_ores', [('Every ore grows its own way', o + 'near.png'), ('In the dark they catch the light', o + 'ores_night.png', (.1, .1, .75, .86)), ('A fallen star', o + 'star_near.png'), ('After dark, its light shows the way', o + 'star_far.png')])
 o = 'ironstar-mod/run/screenshots/sb_lost_lost_'

@@ -87,7 +87,7 @@ public final class Reg {
     public static final DeferredBlock<GrowthBlock> BOGLIGHT = block("boglight", () -> new GrowthBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GREEN).instabreak().sound(SoundType.FUNGUS).noCollission().noOcclusion().lightLevel(s -> 9).pushReaction(PushReaction.DESTROY), 11));
 
     // ---- stones: the block, polished, cracked, stairs, slab and wall
-    public static final String[][] STONES = {{"tarstone", "tarstone"}, {"bog_bricks", "bog_brick"}, {"tarcrete", "tarcrete"}, {"hushstone", "hushstone"}, {"cinder_bricks", "cinder_brick"}, {"corestone", "corestone"}, {"husk_bricks", "husk_brick"}, {"husk_concrete", "husk_concrete"}, {"twinstone", "twinstone"}, {"beltrock", "beltrock"}};
+    public static final String[][] STONES = {{"tarstone", "tarstone"}, {"bog_bricks", "bog_brick"}, {"tarcrete", "tarcrete"}, {"hushstone", "hushstone"}, {"cinder_bricks", "cinder_brick"}, {"corestone", "corestone"}, {"husk_bricks", "husk_brick"}, {"husk_concrete", "husk_concrete"}, {"twinstone", "twinstone"}, {"beltrock", "beltrock"}, {"faultrock", "faultrock"}};
     public static final Map<String, DeferredBlock<Block>> STONE = new LinkedHashMap<>();
     static {
         for (String[] n : STONES) {
@@ -106,7 +106,7 @@ public final class Reg {
     }
 
     // ---- metals: seven forms, a storage block and ten building blocks each
-    public static final String[] METALS = {"ferrotite", "seepcopper", "rigsteel", "chimegold", "blackbrass", "pressium", "pressteel", "saltsteel", "bellsteel", "cindersteel", "nightcopper", "nightsteel", "shadesteel", "tidesteel", "beltium", "skysteel", "faultsteel"}, FORMS = {"ingot", "nugget", "dust", "plate", "rod", "gear", "wire"};
+    public static final String[] METALS = {"ferrotite", "seepcopper", "rigsteel", "chimegold", "blackbrass", "pressium", "pressteel", "saltsteel", "bellsteel", "cindersteel", "nightcopper", "nightsteel", "shadesteel", "tidesteel", "beltium", "skysteel", "faultsteel", "umbrite"}, FORMS = {"ingot", "nugget", "dust", "plate", "rod", "gear", "wire"};
     public static final Map<String, DeferredItem<Item>> PART = new LinkedHashMap<>();
     public static final Map<String, DeferredBlock<Block>> METAL_BLOCK = new LinkedHashMap<>();
     static {
@@ -225,14 +225,15 @@ public final class Reg {
         net.neoforged.neoforge.fluids.FluidInteractionRegistry.addInteraction(TARFIRE.type().get(), new net.neoforged.neoforge.fluids.FluidInteractionRegistry.InteractionInformation(net.neoforged.neoforge.common.NeoForgeMod.WATER_TYPE.value(), f -> f.isSource() ? CINDER_CRUST.get().defaultBlockState() : net.minecraft.world.level.block.Blocks.BASALT.defaultBlockState()));
     }
     static void register(IEventBus bus) {
-        Reg3.load(); Reg4.load(); Reg5.load(); Reg6.load(); Reg7.load();
+        Reg3.load(); Reg4.load(); Reg5.load(); Reg6.load(); Reg7.load(); Reg8.load(); Reg9.load();
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, FLUID_TYPES, FLUIDS, BES, MENUS, TYPES, SERIALIZERS, FEATURES, ARMOR, TABS, DATA)) r.register(bus);
         bus.addListener((DataPackRegistryEvent.NewRegistry e) -> e.dataPackRegistry(Deposits.KEY, Deposits.Type.CODEC));
-        bus.addListener((net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent e) -> e.register(com.daworld.ironstar.machine.Catalyst.TYPE)); bus.addListener(Reg3::caps); bus.addListener(Reg4::caps); bus.addListener(Reg5::caps); bus.addListener(Reg6::caps); bus.addListener(Reg7::caps); Reg5.guard();
+        bus.addListener((net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent e) -> e.register(com.daworld.ironstar.machine.Catalyst.TYPE)); bus.addListener(Reg3::caps); bus.addListener(Reg4::caps); bus.addListener(Reg5::caps); bus.addListener(Reg6::caps); bus.addListener(Reg7::caps); bus.addListener(Reg8::caps); bus.addListener(Reg9::caps); bus.addListener(Reg9::more); Reg5.guard();
         bus.addListener((RegisterCapabilitiesEvent e) -> {
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, CRUCIBLE_BE.get(), HeatBE::piped); e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, KILN_BE.get(), HeatBE::piped);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, CRUCIBLE_BE.get(), (b, side) -> b.pipes);
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, CRUSHER_BE.get(), (b, side) -> b.automation);
+            for (var t : List.of(CRUCIBLE_BE, KILN_BE, POWER_BE, Reg3.RECYCLER_BE, Reg3.AUTO_BE)) e.registerBlockEntity(HeatBE.TIMELESS, t.get(), (b, v) -> ((HeatBE) b)::hurry);
             for (var t : List.of(CRUCIBLE_BE, KILN_BE, POWER_BE, GENERATOR_BE)) { e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, t.get(), (b, side) -> ((HeatBE) b).cell); if (t != CRUCIBLE_BE) e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, t.get(), (b, side) -> ((HeatBE) b).in.getCapacity() > 0 ? ((HeatBE) b).pipes : null); }
             e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, POWER_BE.get(), HeatBE::piped); e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, GENERATOR_BE.get(), HeatBE::piped);
             e.registerBlockEntity(Capabilities.FluidHandler.BLOCK, TANK_BE.get(), (b, side) -> b.piped()); e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, WINCH_BE.get(), (b, side) -> b.cell);

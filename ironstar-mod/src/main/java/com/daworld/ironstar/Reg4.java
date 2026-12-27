@@ -39,7 +39,7 @@ public final class Reg4 {
     private static TagKey<Item> items(String n) { return TagKey.create(Registries.ITEM, IronStar.rl(n)); }
     private static TagKey<Block> blocks(String n) { return TagKey.create(Registries.BLOCK, IronStar.rl(n)); }
     /** the pieces of the two suits; boots that Bite and bare wire don't get through; food a Cold Locker grows back; what the Melt Lance burns up */
-    public static final TagKey<Item> SEALED = items("sealed_suit"), EMBER = items("ember_suit"), BITE_PROOF = items("bite_proof_boots"), GROWS_BACK = items("grows_back"), MELTS_AWAY = items("melts_away"), RADIATES_ITEM = items("radiates");
+    public static final TagKey<Item> BITE_PROOF = items("bite_proof_boots"), GROWS_BACK = items("grows_back"), MELTS_AWAY = items("melts_away"), RADIATES_ITEM = items("radiates");
     public static final TagKey<Block> LANCE_MELTS = blocks("lance_melts"), LANCE_SPARES = blocks("melt_lance_spares"), RADIATES = blocks("radiates");
 
     // ---- materials and parts
@@ -63,15 +63,8 @@ public final class Reg4 {
     public static final DeferredItem<MeltLanceItem> MELT_LANCE = Reg.ITEMS.registerItem("melt_lance", p -> new MeltLanceItem(p.stacksTo(1)));
     public static final Map<ShadeTool.Kind, DeferredItem<ShadeTool>> TOOLS = new EnumMap<>(ShadeTool.Kind.class);
     static { for (ShadeTool.Kind k : ShadeTool.Kind.values()) TOOLS.put(k, Reg.ITEMS.registerItem(k.id(), p -> new ShadeTool(p, k))); }
-    static final DeferredHolder<ArmorMaterial, ArmorMaterial> SEALED_ARMOR = Reg.ARMOR.register("sealed", () -> Suits.sealed()), EMBER_ARMOR = Reg.ARMOR.register("ember", () -> Suits.emberly()), GOGGLE_ARMOR = Reg.ARMOR.register("goggles", () -> Suits.goggles());
+    static final DeferredHolder<ArmorMaterial, ArmorMaterial> GOGGLE_ARMOR = Reg.ARMOR.register("goggles", () -> Suits.goggles());
     public static final DeferredItem<ArmorItem> GOGGLES = Reg.ITEMS.registerItem("night_goggles", p -> new ArmorItem(GOGGLE_ARMOR, ArmorItem.Type.HELMET, p.durability(ArmorItem.Type.HELMET.getDurability(25))));
-    /** by id: sealed_hood, sealed_jacket, sealed_trousers, sealed_boots, and the same of ember */
-    public static final Map<String, DeferredItem<ArmorItem>> SUIT = new LinkedHashMap<>();
-    static {
-        String[] piece = {"hood", "jacket", "trousers", "boots"}; ArmorItem.Type[] type = {ArmorItem.Type.HELMET, ArmorItem.Type.CHESTPLATE, ArmorItem.Type.LEGGINGS, ArmorItem.Type.BOOTS};
-        for (int k = 0; k < 4; k++) { ArmorItem.Type t = type[k]; String id = "sealed_" + piece[k]; SUIT.put(id, Reg.ITEMS.registerItem(id, p -> new ArmorItem(SEALED_ARMOR, t, p.durability(t.getDurability(30))))); }
-        for (int k = 0; k < 4; k++) { ArmorItem.Type t = type[k]; String id = "ember_" + piece[k]; SUIT.put(id, Reg.ITEMS.registerItem(id, p -> new ArmorItem(EMBER_ARMOR, t, p.fireResistant().durability(t.getDurability(42))))); }
-    }
 
     // ---- block entities and windows
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ReactorBE>> REACTOR_BE = Reg.be("reactor", ReactorBE::new, Reg3.cores(Works.COLD_REACTOR, Works.LARGE_REACTOR, Works.GRAND_REACTOR));

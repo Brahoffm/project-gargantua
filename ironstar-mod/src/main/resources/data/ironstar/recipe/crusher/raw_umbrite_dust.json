@@ -1,0 +1,14 @@
+{
+ "type": "ironstar:crusher",
+ "time": 16,
+ "in": [
+  {
+   "tag": "c:raw_materials/umbrite",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:umbrite_dust",
+  "count": 2
+ }
+}

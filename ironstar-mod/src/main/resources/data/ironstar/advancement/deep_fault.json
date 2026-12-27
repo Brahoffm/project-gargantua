@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:faultrock"
+  },
+  "title": {
+   "translate": "advancement.ironstar.deep_fault"
+  },
+  "description": {
+   "translate": "advancement.ironstar.deep_fault.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:capsule"
+}

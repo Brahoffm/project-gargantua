@@ -1,0 +1,36 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "#stellarmobs:belt",
+ "spawners": [
+  {
+   "type": "stellarmobs:drift_whale",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stellarmobs:breather",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stellarmobs:lumen_moth",
+   "weight": 14,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "stellarmobs:rift_stalker",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 1
+  },
+  {
+   "type": "stellarmobs:leech_mite",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 4
+  }
+ ]
+}

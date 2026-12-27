@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:faultlight_bucket"
+  },
+  "title": {
+   "translate": "advancement.ironstar.lake_of_light"
+  },
+  "description": {
+   "translate": "advancement.ironstar.lake_of_light.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:umbrite"
+}

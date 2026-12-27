@@ -1,0 +1,28 @@
+{
+ "values": [
+  "ironstar:goliath_helm",
+  "ironstar:goliath_core",
+  "ironstar:goliath_legs",
+  "ironstar:goliath_boots",
+  "ironstar:goliath_ember_helm",
+  "ironstar:goliath_ember_core",
+  "ironstar:goliath_ember_legs",
+  "ironstar:goliath_ember_boots",
+  "ironstar:goliath_dive_helm",
+  "ironstar:goliath_dive_core",
+  "ironstar:goliath_dive_legs",
+  "ironstar:goliath_dive_boots",
+  "ironstar:goliath_belt_helm",
+  "ironstar:goliath_belt_core",
+  "ironstar:goliath_belt_legs",
+  "ironstar:goliath_belt_boots",
+  "ironstar:goliath_fault_helm",
+  "ironstar:goliath_fault_core",
+  "ironstar:goliath_fault_legs",
+  "ironstar:goliath_fault_boots",
+  "ironstar:goliath_omni_helm",
+  "ironstar:goliath_omni_core",
+  "ironstar:goliath_omni_legs",
+  "ironstar:goliath_omni_boots"
+ ]
+}

@@ -37,7 +37,7 @@ material = {
             'magic_damage': 12.0,
             'enchantment_value': 1500.0,
             'harvest_speed': 30.0,
-            'harvest_tier': {'incorrect_blocks_for_tool': 'c:incorrect_for_unobtainium_tool', 'level_hint': '7', 'name': 'unobtainium'},
+            'harvest_tier': {'incorrect_blocks_for_tool': 'dwquests:incorrect_for_void_tool', 'level_hint': '7', 'name': 'void'},
             'armor': 92.0, 'armor/helmet': 20.0, 'armor/chestplate': 26.0, 'armor/leggings': 26.0, 'armor/boots': 20.0,
             'armor_durability': 125.0,
             'armor_toughness': 100.0,
@@ -86,7 +86,7 @@ recipe = {
     'result': {'id': 'dwquests:void_ingot', 'count': 1},
 }
 files = {
-    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Da World Inc. - the Void Metal for Silent Gear, and the Void Ingot recipe'}},
+    'pack.mcmeta': {'pack': {'pack_format': 48, 'description': 'Event Horizon - the Void Metal for Silent Gear, and the Void Ingot recipe'}},
     'data/dwquests/silentgear_materials/void_metal.json': material,
     'data/dwquests/recipe/void_ingot.json': recipe,
 }

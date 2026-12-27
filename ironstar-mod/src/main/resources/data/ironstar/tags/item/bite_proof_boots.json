@@ -1,7 +1,11 @@
 {
  "values": [
   "ironstar:rig_boots",
-  "ironstar:sealed_boots",
-  "ironstar:ember_boots"
+  "ironstar:goliath_boots",
+  "ironstar:goliath_ember_boots",
+  "ironstar:goliath_dive_boots",
+  "ironstar:goliath_belt_boots",
+  "ironstar:goliath_fault_boots",
+  "ironstar:goliath_omni_boots"
  ]
 }

@@ -12,9 +12,9 @@ import java.lang.reflect.Method;
  * The data the KubeJS scripts already keep, so nothing is lost when the Merchant moves into the mod.
  *
  * KubeJS gives every entity and the server a "persistentData" tag of its own (saved under KubeJSPersistentData).
- * Players' sigils, rooms, titles, the Void Mantle and Voidrend purchases live there, and other scripts (the Da World
+ * Players' sigils, rooms, titles, the Void Mantle and Voidrend purchases live there, and other scripts (the Project Gargantua
  * menu, the Void Mantle) keep reading them. When KubeJS is installed this reads and writes those same tags; without
- * it (the dev client, GameTests) it falls back to NeoForge's persistent data and a saved-data file of the mod's own.
+ * it it falls back to NeoForge's persistent data and a saved-data file of the mod's own.
  */
 public final class KubeData {
     private static Method entityGet, serverGet;

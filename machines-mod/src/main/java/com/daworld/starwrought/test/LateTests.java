@@ -77,6 +77,49 @@ public final class LateTests {
         eq(h, 5, m.automation.insertItem(0, new ItemStack(Items.IRON_INGOT, 5), false).getCount(), "iron where gold is");
         run(m, 200); eq(h, 2, held(m, Reg.STELLAR.get()), "alloy after one round"); run(m, 1000); eq(h, 6, held(m, Reg.STELLAR.get()), "alloy at the end"); eq(h, 1, held(m, Items.GOLD_INGOT), "gold left"); eq(h, 1, held(m, Reg.ALLOY.get()), "star alloy left"); eq(h, 0, held(m, Items.DIAMOND), "diamonds left"); eq(h, MachineBE.Status.IDLE, m.status(), "status"); h.succeed();
     }
+    /** ore, raw ore and blocks of it, with three, four and five planets, and what lights them is used up at the right pace */
+    @GameTest(template = "arena") public static void orreryMultipliesOre(GameTestHelper h) {
+        OrreryBE m = built(h, Reg.ORRERY.get(), Direction.EAST); m.energy.set(2_000_000);
+        var raw = net.minecraft.world.item.Items.RAW_IRON; var ore = Ores.of(new ItemStack(raw)); if (ore.isEmpty()) { check(h, !net.neoforged.fml.ModList.get().isLoaded("stellarores"), "no dust for raw iron"); h.succeed(); return; }
+        Item dust = ore.get().dust(); int t = OrreryBE.TIME;
+        // nothing happens without Stardust, whatever else is in it
+        m.items.setStackInSlot(0, new ItemStack(raw, 7)); run(m, 2 * t); eq(h, 7, held(m, raw), "raw ore used without Stardust"); eq(h, 0, held(m, dust), "dust without Stardust"); eq(h, MachineBE.Status.NO_STAR, m.status(), "status without Stardust"); eq(h, 2_000_000, m.energy.getEnergyStored(), "power used without Stardust"); eq(h, 0, m.planets(1), "planets without Stardust");
+        m.items.setStackInSlot(OrreryBE.VOID, new ItemStack(Reg.MATTER_ITEM.get(), 2)); run(m, 2 * t); eq(h, 0, m.planets(1), "Void Matter alone lights nothing"); eq(h, 0, held(m, dust), "dust with only Void Matter"); eq(h, 2, held(m, Reg.MATTER_ITEM.get()), "Void Matter used alone");
+        // Stardust: three
+        m.items.setStackInSlot(OrreryBE.VOID, ItemStack.EMPTY); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 1)); eq(h, 3, m.planets(1), "with Stardust"); run(m, t); eq(h, 1, m.items.getStackInSlot(0).getCount(), "raw ore left over"); eq(h, 12, held(m, dust), "2 x 3 raw with Stardust"); eq(h, 14, left(m, "star"), "Stardust for two"); eq(h, 2_000_000 - t * 2_000, m.energy.getEnergyStored(), "power left");
+        run(m, t); eq(h, 12, held(m, dust), "one raw ore is too few"); eq(h, MachineBE.Status.IDLE, m.status(), "status with too few");
+        // it goes as far as the Stardust does, then waits for more
+        clear(m); m.items.setStackInSlot(0, new ItemStack(net.minecraft.world.item.Items.DEEPSLATE_IRON_ORE, 20)); run(m, t); eq(h, 42, held(m, dust), "14 ores on what was left of the Stardust"); eq(h, 6, m.items.getStackInSlot(0).getCount(), "ore kept"); run(m, t); eq(h, 42, held(m, dust), "went on without Stardust"); eq(h, MachineBE.Status.NO_STAR, m.status(), "status when the Stardust ran out");
+        // Stardust and Void Matter: five
+        clear(m); m.items.setStackInSlot(OrreryBE.VOID, new ItemStack(Reg.MATTER_ITEM.get(), 2)); m.items.setStackInSlot(0, new ItemStack(net.minecraft.world.item.Items.IRON_ORE, 20)); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 1)); eq(h, 5, m.planets(1), "both");
+        run(m, t); eq(h, 4, m.items.getStackInSlot(0).getCount(), "16 ores a cycle"); eq(h, 80, held(m, dust), "16 ores with both"); eq(h, 0, held(m, Reg.STARDUST.get()), "Stardust used"); eq(h, 1, held(m, Reg.MATTER_ITEM.get()), "Void Matter used"); eq(h, 48, left(m, "dark"), "Void Matter for 48 more"); run(m, t); eq(h, 80, held(m, dust), "nothing more without Stardust");
+        // a block of raw ore counts as three ores
+        clear(m); m.items.setStackInSlot(1, new ItemStack(net.minecraft.world.item.Items.RAW_IRON_BLOCK, 1)); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 1)); run(m, t); eq(h, 30, held(m, dust), "a raw block with both"); eq(h, 13, left(m, "star"), "Stardust for three"); eq(h, 45, left(m, "dark"), "Void Matter for three");
+        // it waits when full, and loses nothing
+        clear(m); for (int k = m.ins; k < m.ins + m.outs; k++) m.items.setStackInSlot(k, new ItemStack(net.minecraft.world.item.Items.DIRT, 64)); m.items.setStackInSlot(0, new ItemStack(net.minecraft.world.item.Items.IRON_ORE, 5)); run(m, 2 * t); eq(h, 5, m.items.getStackInSlot(0).getCount(), "ore kept when full"); eq(h, MachineBE.Status.FULL, m.status(), "status when full");
+        for (Item i : new Item[]{net.minecraft.world.item.Items.DIAMOND_ORE, net.minecraft.world.item.Items.COAL_ORE, net.minecraft.world.item.Items.IRON_INGOT, dust}) check(h, !m.items.isItemValid(0, new ItemStack(i)), "takes " + i);
+        check(h, !m.items.isItemValid(0, new ItemStack(Reg.STARDUST.get())) && !m.items.isItemValid(OrreryBE.STAR, new ItemStack(raw)) && m.items.isItemValid(OrreryBE.VOID, new ItemStack(Reg.MATTER_ITEM.get())), "wrong things in the wrong slots");
+        if (net.neoforged.fml.ModList.get().isLoaded("stellarores")) for (String s : "aluminum iridium lead nickel osmium platinum silver tin uranium zinc".split(" ")) {
+            var r = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse("stellarores:raw_" + s)); var o = Ores.of(new ItemStack(r)); check(h, o.isPresent() && net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(o.get().dust()).toString().equals("stellarores:" + s + "_dust"), "wrong dust for " + s);
+        }
+        com.daworld.starwrought.Starwrought.LOG.info("ORRERY pages {}: {}", Ores.pages().size(), Ores.pages().stream().map(x -> net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(x.ore().dust()).toString()).distinct().toList());
+        h.succeed();
+    }
+    /** pipes put ore and what lights the planets in through a hatch and take only dust out; half-used fuel is still there after saving */
+    @GameTest(template = "arena") public static void orreryPipesAndSaving(GameTestHelper h) {
+        OrreryBE m = built(h, Reg.ORRERY.get(), Direction.SOUTH); m.energy.set(2_000_000); var l = h.getLevel(); var iron = net.minecraft.world.item.Items.IRON_ORE; if (Ores.of(new ItemStack(iron)).isEmpty()) { h.succeed(); return; }
+        BlockPos at = m.casings().get(0).pos(); l.setBlock(at, Reg.MID.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, Port.INPUT), 3); check(h, m.look(), "a hatch broke it"); var side = java.util.Arrays.stream(Direction.values()).filter(d -> l.getCapability(Capabilities.ItemHandler.BLOCK, at, d) != null).findFirst().orElseThrow();
+        var in = l.getCapability(Capabilities.ItemHandler.BLOCK, at, side); int kept = 0;
+        for (ItemStack s : new ItemStack[]{new ItemStack(iron, 64), new ItemStack(iron, 64), new ItemStack(iron, 64), new ItemStack(iron, 64), new ItemStack(Reg.STARDUST.get(), 1), new ItemStack(Reg.MATTER_ITEM.get(), 1)}) kept += net.neoforged.neoforge.items.ItemHandlerHelper.insertItemStacked(in, s, false).getCount();
+        eq(h, 64, kept, "a fourth stack of the same ore stays in the pipe"); eq(h, 1, held(m, Reg.STARDUST.get()), "Stardust through the pipe"); eq(h, 1, held(m, Reg.MATTER_ITEM.get()), "Void Matter through the pipe");
+        m.items.setStackInSlot(0, new ItemStack(iron, 10)); m.items.setStackInSlot(1, ItemStack.EMPTY); m.items.setStackInSlot(2, ItemStack.EMPTY); run(m, OrreryBE.TIME); Item dust = Ores.of(new ItemStack(iron)).orElseThrow().dust(); eq(h, 50, held(m, dust), "ten ores with five planets");
+        var saved = m.saveWithFullMetadata(l.registryAccess()); OrreryBE again = (OrreryBE) net.minecraft.world.level.block.entity.BlockEntity.loadStatic(m.getBlockPos(), m.getBlockState(), saved, l.registryAccess()); eq(h, 6, left(m, "star"), "Stardust left"); eq(h, 54, left(m, "dark"), "Void Matter left"); eq(h, 5, again.planets(1), "planets after loading"); eq(h, 50, held(again, dust), "dust after loading");
+        l.setBlock(at, Reg.MID.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, Port.OUTPUT), 3); m.look(); m.items.setStackInSlot(0, new ItemStack(iron, 9)); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 3)); var out = l.getCapability(Capabilities.ItemHandler.BLOCK, at, side); int n = 0;
+        for (int k = 0; k < out.getSlots(); k++) { ItemStack s = out.extractItem(k, 64, false); check(h, s.isEmpty() || s.is(dust), "a pipe took " + s); n += s.getCount(); }
+        eq(h, 50, n, "dust taken by the pipe"); eq(h, 9, held(m, iron), "ore stays"); eq(h, 3, held(m, Reg.STARDUST.get()), "Stardust stays"); h.succeed();
+    }
+    private static void clear(MachineBE m) { for (int k = 0; k < m.items.getSlots(); k++) m.items.setStackInSlot(k, ItemStack.EMPTY); }
+    private static int left(MachineBE m, String n) { return m.saveWithoutMetadata(m.getLevel().registryAccess()).getInt(n); }
     @GameTest(template = "arena") public static void foundryWorksInBulk(GameTestHelper h) {
         FoundryBE m = built(h, Reg.FOUNDRY.get(), Direction.EAST);
         m.items.setStackInSlot(0, new ItemStack(Items.RAW_COPPER, 40)); m.items.setStackInSlot(1, new ItemStack(Items.GOLD_INGOT, 20)); m.items.setStackInSlot(2, new ItemStack(Reg.ALLOY.get(), 20)); m.items.setStackInSlot(3, new ItemStack(Items.DIAMOND, 10)); m.items.setStackInSlot(4, new ItemStack(Items.SAND, 5));
@@ -111,10 +154,15 @@ public final class LateTests {
     /** the drill works by itself in that dimension, and brings up everything on its list there and nothing else */
     static void drillsIn(GameTestHelper h, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dim) {
         DrillBE m = elsewhere(h, dim, Reg.DRILL.get(), 4);
-        h.runAfterDelay(230, () -> {
+        firstDrop(h, m, dim, 230);
+    }
+    /** the chunks around it load in the background, so its first job may start late; it has 600 ticks */
+    static void firstDrop(GameTestHelper h, DrillBE m, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dim, int wait) {
+        h.runAfterDelay(wait, () -> {
+            if (out(m) == 0 && m.status() == MachineBE.Status.WORKING && h.getTick() < 600) { firstDrop(h, m, dim, 10); return; }
             check(h, out(m) > 0 && m.status() == MachineBE.Status.WORKING, "after 230 ticks of the game: " + m.status() + ", holds " + out(m));
             java.util.Map<String, Integer> times = new java.util.TreeMap<>(); java.util.Set<String> want = new java.util.TreeSet<>();
-            var r = m.ground().orElseThrow(); eq(h, dim.location(), r.dimension().orElse(null), "list used"); for (var d : r.drops()) { check(h, d.get().isPresent(), "unknown item " + d.item()); want.add(d.item().toString()); }
+            var r = m.ground().orElseThrow(); eq(h, dim.location(), r.dimension().orElse(null), "list used"); for (var d : r.drops()) { check(h, d.get().isPresent() || !net.neoforged.fml.ModList.get().isLoaded(d.item().getNamespace()), "unknown item " + d.item()); if (d.get().isPresent()) want.add(d.item().toString()); }
             for (int i = 0; i < 3000; i++) {
                 for (int k = m.ins; k < m.ins + m.outs; k++) m.items.setStackInSlot(k, ItemStack.EMPTY);
                 full(m); run(m, m.ground().get().time());
@@ -124,8 +172,8 @@ public final class LateTests {
             Integer relics = times.remove("starwrought:fallen_core"); eq(h, 1, relics == null ? 0 : relics, "relics in " + 3000 * m.ground().get().time() + " ticks of work"); eq(h, want, times.keySet(), "kinds of items"); ((net.minecraft.server.level.ServerLevel) m.getLevel()).setChunkForced(4, 4, false); h.succeed();
         });
     }
-    @GameTest(template = "arena", timeoutTicks = 400) public static void drillsInTheNether(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.NETHER); }
-    @GameTest(template = "arena", timeoutTicks = 400) public static void drillsInTheEnd(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.END); }
+    @GameTest(template = "arena", timeoutTicks = 800) public static void drillsInTheNether(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.NETHER); }
+    @GameTest(template = "arena", timeoutTicks = 800) public static void drillsInTheEnd(GameTestHelper h) { drillsIn(h, net.minecraft.world.level.Level.END); }
     @GameTest(template = "arena") public static void collectorIsFasterInTheEnd(GameTestHelper h) {
         CollectorBE m = elsewhere(h, net.minecraft.world.level.Level.END, Reg.COLLECTOR.get(), 8); run(m, 299); eq(h, 0, held(m, Reg.MATTER_ITEM.get()), "too early"); run(m, 1); eq(h, 1, held(m, Reg.MATTER_ITEM.get()), "Void Matter after 300 ticks");
         ((net.minecraft.server.level.ServerLevel) m.getLevel()).setChunkForced(8, 8, false); h.succeed();
@@ -240,12 +288,12 @@ public final class LateTests {
         int n = held(m, Reg.ESSENCE.get()); check(h, n >= 6 && n <= 9, n + " essence"); check(h, held(m, Reg.MATTER_ITEM.get()) >= 24, "Void Matter"); eq(h, 0, held(m, Reg.HEART.get()), "hearts left"); h.succeed();
     }
     @GameTest(template = "arena") public static void forgeMakesEveryPattern(GameTestHelper h) {
-        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, net.neoforged.fml.ModList.get().isLoaded("dwquests") ? 10 : 9, all.size(), "patterns");
+        ForgeBE m = built(h, Reg.FORGE.get(), Direction.SOUTH); var all = h.getLevel().getRecipeManager().getAllRecipesFor(Reg.FORGING.get()); eq(h, (net.neoforged.fml.ModList.get().isLoaded("dwquests") ? 18 : 17) + (net.neoforged.fml.ModList.get().isLoaded("ironstar") ? 4 : 0) + (net.neoforged.fml.ModList.get().isLoaded("stararmory") ? 14 : 0), all.size(), "patterns"); var named = net.minecraft.core.component.DataComponents.CUSTOM_NAME; var name = net.minecraft.network.chat.Component.literal("Old Friend");
         for (var r : all) {
-            ForgeRecipe f = r.value(); for (int k = 0; k < 81; k++) { ItemStack[] i = f.at(k).getItems(); m.items.setStackInSlot(k, i.length == 0 ? ItemStack.EMPTY : i[0].copyWithCount(1)); }
+            ForgeRecipe f = r.value(); for (int k = 0; k < 81; k++) { ItemStack[] i = f.at(k).getItems(); m.items.setStackInSlot(k, i.length == 0 ? ItemStack.EMPTY : i[0].copyWithCount(1)); if (m.items.getStackInSlot(k).is(ForgeBE.HANDS_DOWN)) m.items.getStackInSlot(k).set(named, name); }
             for (int i = 0; i < f.time(); i++) { if (i % 100 == 0) full(m); m.serverTick(); }
-            if (f.result().is(Reg.COSMIC_HOLE.get())) { eq(h, 9, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(Reg.BLACK_HOLE_1.get()))).count(), "Black Holes 1x in the last recipe"); for (var q : Reg.MACHINE_RELICS.values()) eq(h, 9, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(q.get()))).count(), "in the last recipe: " + q.getId()); }
-            eq(h, 1, held(m, f.result().getItem()), "made of " + r.id()); for (int k = 0; k < 81; k++) check(h, m.items.getStackInSlot(k).isEmpty(), "left in slot " + k); m.items.setStackInSlot(81, ItemStack.EMPTY);
+            if (f.result().is(Reg.COSMIC_HOLE.get())) { eq(h, 4, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(Reg.BLACK_HOLE_1.get()))).count(), "Black Holes 1x in the last recipe"); for (var q : Reg.MACHINE_RELICS.values()) eq(h, 4, (int) java.util.stream.IntStream.range(0, 81).filter(k -> f.at(k).test(new ItemStack(q.get()))).count(), "in the last recipe: " + q.getId()); }
+            eq(h, 1, held(m, f.result().getItem()), "made of " + r.id()); eq(h, f.result().is(ForgeBE.HANDS_DOWN), name.equals(m.items.getStackInSlot(81).get(named)), "gear keeps its name: " + r.id()); for (int k = 0; k < 81; k++) check(h, m.items.getStackInSlot(k).isEmpty(), "left in slot " + k); m.items.setStackInSlot(81, ItemStack.EMPTY);
         }
         m.items.setStackInSlot(4, new ItemStack(Items.DIRT)); eq(h, 5, m.automation.insertItem(3, new ItemStack(Items.DIRT, 5), false).getCount(), "pipe into an empty place"); eq(h, 0, m.automation.insertItem(4, new ItemStack(Items.DIRT, 5), false).getCount(), "pipe topping up"); h.succeed();
     }

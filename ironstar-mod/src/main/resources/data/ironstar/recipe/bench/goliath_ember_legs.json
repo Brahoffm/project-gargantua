@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_legs",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 5
+  },
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 5
+  },
+  {
+   "item": "ironstar:twinstone",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_ember_legs",
+  "count": 1
+ }
+}

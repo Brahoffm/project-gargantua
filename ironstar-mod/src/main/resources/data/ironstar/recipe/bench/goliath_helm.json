@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 4
+  },
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 4
+  },
+  {
+   "item": "ironstar:gloamglass",
+   "count": 4
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_helm",
+  "count": 1
+ }
+}

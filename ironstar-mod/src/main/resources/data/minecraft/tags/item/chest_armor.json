@@ -1,8 +1,11 @@
 {
  "values": [
   "ironstar:warm_jacket",
-  "ironstar:sealed_jacket",
-  "ironstar:ember_jacket",
-  "ironstar:dive_jacket"
+  "ironstar:goliath_core",
+  "ironstar:goliath_ember_core",
+  "ironstar:goliath_dive_core",
+  "ironstar:goliath_belt_core",
+  "ironstar:goliath_fault_core",
+  "ironstar:goliath_omni_core"
  ]
 }

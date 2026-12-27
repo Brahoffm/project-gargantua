@@ -44,13 +44,14 @@ import java.util.UUID;
 
 /**
  * Shared by the Hollow's bosses and their pieces: they don't despawn, drift, burn, drown or get pushed; they fight
- * whoever stands in their arena (players in survival or adventure, and in development armour stands tagged
- * dw_rift_dummy); they can have a boss bar and hit boxes along their bodies; health grows with the party.
+ * whoever stands in their arena (players in survival or adventure); they can have a boss bar and hit boxes along their bodies; health grows with the party.
  *
- * Each remembers its arena's centre (the floor's top, at the middle), so the same code runs in the Hollow and in tests.
+ * Each remembers its arena's centre (the floor's top, at the middle).
  */
 public abstract class RiftBoss extends Monster implements GeoEntity {
-    public static final String TAG = "dw_rift_boss", MAIN = "dw_rift_main", DUMMY = "dw_rift_dummy";
+    public static final String TAG = "dw_rift_boss", MAIN = "dw_rift_main";
+    /** whom they fight */
+    public static java.util.function.Predicate<LivingEntity> foe = e -> e instanceof Player p && !p.isSpectator() && !p.isCreative();
     public static final double ARENA_R = 20.5;
     static final ResourceLocation PARTY = ResourceLocation.fromNamespaceAndPath("dwquests", "party");
 
@@ -89,9 +90,7 @@ public abstract class RiftBoss extends Monster implements GeoEntity {
         AABB box = new AABB(c.x - 32, c.y - 6, c.z - 32, c.x + 32, c.y + 24, c.z + 32);
         List<LivingEntity> out = new ArrayList<>();
         for (LivingEntity e : level().getEntitiesOfClass(LivingEntity.class, box)) {
-            if (!e.isAlive() || e instanceof RiftBoss) continue;
-            if (e instanceof Player p) { if (p.isSpectator() || p.isCreative()) continue; }
-            else if (!e.getTags().contains(DUMMY)) continue;
+            if (!e.isAlive() || e instanceof RiftBoss || !foe.test(e)) continue;
             out.add(e);
         }
         return out;

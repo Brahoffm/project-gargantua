@@ -7,9 +7,16 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
 import org.slf4j.Logger;
 
-/** Starwrought. Single blocks and multiblocks on one shared base; it stands alone, like the Vault. */
+/**
+ * Starwrought, an original mod of the Project Gargantua pack. All rights reserved.
+ * <p>
+ * Single blocks and multiblocks on one shared base; it stands alone, like the Vault.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod.
+ */
 @Mod(Starwrought.MODID)
 public final class Starwrought {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starwrought";
     public static final Logger LOG = LogUtils.getLogger();
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }
@@ -18,7 +25,9 @@ public final class Starwrought {
         Reg.register(modBus); mod.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, Config.SPEC);
         com.daworld.starwrought.singularity.Worth.init(modBus); com.daworld.starwrought.singularity.Souls.init();
         net.minecraft.world.item.crafting.ShapedRecipePattern.setCraftingSize(9, 9);        // lets recipe files hold the Star Forge's big patterns
-        com.daworld.starwrought.gear.Relics.init();
+        com.daworld.starwrought.gear.Relics.init(); com.daworld.starwrought.creative.Crown.init(); com.daworld.starwrought.creative.Unmaker.init();
+        modBus.addListener(com.daworld.starwrought.creative.HorizonKey::register);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.TagsUpdatedEvent e) -> com.daworld.starwrought.machine.Ores.forget());
         if (FMLEnvironment.dist.isClient()) com.daworld.starwrought.client.ClientSetup.init(modBus);
     }
 }

@@ -66,7 +66,7 @@ public abstract class GiantBE extends BlockEntity implements MenuProvider, Big {
         store = new ItemStackHandler(room) { @Override protected void onContentsChanged(int k) { setChanged(); } };
         cata = new ItemStackHandler(1) { @Override public boolean isItemValid(int k, ItemStack i) { return Catalyst.of(i) != null; } @Override protected void onContentsChanged(int k) { setChanged(); } };
         ups = new ItemStackHandler(4) {
-            @Override public boolean isItemValid(int k, ItemStack i) { return i.getItem() instanceof Upgrade.Card c && c.kind != Upgrade.HEAT && c.kind != Upgrade.OVERCLOCK; }
+            @Override public boolean isItemValid(int k, ItemStack i) { return i.getItem() instanceof Upgrade.Card c && c.kind != Upgrade.HEAT && c.kind != Upgrade.OVERCLOCK && (c.kind != Upgrade.DEEP || GiantBE.this instanceof FaultBE); }
             @Override public int getSlotLimit(int k) { return 1; }
             @Override protected void onContentsChanged(int k) { upgraded(); setChanged(); }
         };
@@ -316,12 +316,7 @@ public abstract class GiantBE extends BlockEntity implements MenuProvider, Big {
     /** how far the building has got, in thousandths */
     protected int built() { return job < 0 ? 0 : (int) (1000L * cursor / Math.max(1, spots(job).length)); }
 
-    // ---- for tests and the tour
-    public int count(int n) { return spots(n).length; }
-    public List<Blueprint.Spot> plan(int n) { return List.of(spots(n)); }
     public List<BlockPos> places(int n) { return Arrays.stream(spots(n)).map(s -> worldPosition.offset(s.at())).toList(); }
-    public void mendAll() { mend(); }
-    public void fizz(int n) { fizz = n; }
 
     // ---- saving
     protected void sync() { moved = false; setChanged(); level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), Block.UPDATE_CLIENTS); }

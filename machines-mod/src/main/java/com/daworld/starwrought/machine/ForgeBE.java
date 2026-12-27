@@ -24,6 +24,8 @@ public class ForgeBE extends MultiBE {
         if (t.getCompound("items").getInt("Size") == 85) { t = t.copy(); for (var e : t.getCompound("items").getList("Items", 10)) { var s = (net.minecraft.nbt.CompoundTag) e; if (s.getInt("Slot") > 81) s.putInt("Slot", s.getInt("Slot") + 1); } }
         super.loadAdditional(t, r);
     }
+    /** gear that is made again out of itself: the new piece keeps the enchantments, the name and everything else of the old one */
+    public static final net.minecraft.tags.TagKey<net.minecraft.world.item.Item> HANDS_DOWN = net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("starwrought", "hands_down"));
     private ForgeRecipe now;
     public ForgeRecipe pattern() {
         List<ItemStack> l = new ArrayList<>(ins); boolean any = false;
@@ -39,7 +41,8 @@ public class ForgeBE extends MultiBE {
     @Override protected void finish() {
         ForgeRecipe r = pattern();                                       // looked up again: the grid may have changed this tick
         if (r == null || !fits(r.result())) return;
-        for (int k = 0; k < ins; k++) items.extractItem(k, 1, false);
-        put(r.result().copy(), 0, outs);
+        net.minecraft.world.item.ItemStack made = r.result().copy();
+        for (int k = 0; k < ins; k++) { net.minecraft.world.item.ItemStack s = items.extractItem(k, 1, false); if (s.is(HANDS_DOWN) && made.is(HANDS_DOWN)) made.applyComponents(s.getComponentsPatch()); }
+        put(made, 0, outs);
     }
 }

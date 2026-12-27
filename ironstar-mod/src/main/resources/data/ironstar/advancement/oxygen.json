@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:oxygen_station"
+  },
+  "title": {
+   "translate": "advancement.ironstar.oxygen"
+  },
+  "description": {
+   "translate": "advancement.ironstar.oxygen.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "oxygen_station": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:oxygen_station"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:goliath"
+}

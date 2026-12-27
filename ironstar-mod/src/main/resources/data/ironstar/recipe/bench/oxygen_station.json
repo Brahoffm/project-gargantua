@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:gloamglass",
+   "count": 4
+  },
+  {
+   "item": "ironstar:pump_core",
+   "count": 1
+  },
+  {
+   "item": "ironstar:pressium_canister",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:oxygen_station",
+  "count": 1
+ }
+}

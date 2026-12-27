@@ -52,11 +52,16 @@
     "starwrought:alloy_fuser",
     "starwrought:salvage_beacon",
     "starwrought:star_foundry",
+    "starwrought:star_orrery",
     "starwrought:void_collector",
     "starwrought:singularity_press",
     "starwrought:soul_lantern",
     "starwrought:rift_extractor",
     "starwrought:star_forge",
-    "starwrought:hollow_reactor"
+    "starwrought:hollow_reactor",
+    "starwrought:endless_cell",
+    "starwrought:endless_drum",
+    "starwrought:boundless_crate",
+    "starwrought:timeless_rune"
   ]
 }

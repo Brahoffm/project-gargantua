@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:goliath_dive_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.goliath_dive"
+  },
+  "description": {
+   "translate": "advancement.ironstar.goliath_dive.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "goliath_dive_helm": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_dive_helm"
+     }
+    ]
+   }
+  },
+  "goliath_dive_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_dive_core"
+     }
+    ]
+   }
+  },
+  "goliath_dive_legs": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_dive_legs"
+     }
+    ]
+   }
+  },
+  "goliath_dive_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_dive_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:tidesteel"
+}

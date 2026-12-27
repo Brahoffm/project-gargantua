@@ -1,0 +1,208 @@
+{
+ "name": "stellarmobs.guide.book",
+ "icon": "stellarmobs:drift_whale_spawn_egg",
+ "tabs": [
+  {
+   "name": "stellarmobs.guide.tab.0",
+   "icon": "stellarmobs:drift_whale_spawn_egg"
+  },
+  {
+   "name": "stellarmobs.guide.tab.1",
+   "icon": "stellarmobs:rift_stalker_spawn_egg"
+  },
+  {
+   "name": "stellarmobs.guide.tab.2",
+   "icon": "stellarmobs:delver_spawn_egg"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "stellarmobs:start",
+   "name": "stellarmobs.guide.start",
+   "tab": 0,
+   "icon": "stellarmobs:breather_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.start.1"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:whale",
+   "name": "stellarmobs.guide.whale",
+   "tab": 0,
+   "icon": "stellarmobs:drift_whale_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.whale.1",
+     "pic": "stellarmobs:whale",
+     "items": [
+      "ironstar:star_dust"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:breather",
+   "name": "stellarmobs.guide.breather",
+   "tab": 0,
+   "icon": "stellarmobs:breather_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.breather.1",
+     "pic": "stellarmobs:breather"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:moth",
+   "name": "stellarmobs.guide.moth",
+   "tab": 0,
+   "icon": "stellarmobs:lumen_moth_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.moth.1",
+     "pic": "stellarmobs:moth",
+     "items": [
+      "ironstar:star_shard"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:stalker",
+   "name": "stellarmobs.guide.stalker",
+   "tab": 1,
+   "icon": "stellarmobs:rift_stalker_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.stalker.1",
+     "pic": "stellarmobs:stalker",
+     "items": [
+      "ironstar:star_shard",
+      "minecraft:ender_pearl"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:mite",
+   "name": "stellarmobs.guide.mite",
+   "tab": 1,
+   "icon": "stellarmobs:leech_mite_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.mite.1",
+     "pic": "stellarmobs:mite",
+     "items": [
+      "minecraft:redstone",
+      "ironstar:raw_beltium"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:delver",
+   "name": "stellarmobs.guide.delver",
+   "tab": 2,
+   "icon": "stellarmobs:delver_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.delver.1",
+     "pic": "stellarmobs:delver",
+     "items": [
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:dripfang",
+   "name": "stellarmobs.guide.dripfang",
+   "tab": 2,
+   "icon": "stellarmobs:dripfang_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.dripfang.1",
+     "pic": "stellarmobs:dripfang",
+     "items": [
+      "minecraft:pointed_dripstone",
+      "ironstar:fault_shard"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:brute",
+   "name": "stellarmobs.guide.brute",
+   "tab": 2,
+   "icon": "stellarmobs:rubble_brute_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.brute.1",
+     "pic": "stellarmobs:brute",
+     "items": [
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:undermaw",
+   "name": "stellarmobs.guide.undermaw",
+   "tab": 2,
+   "icon": "stellarmobs:undermaw_spawn_egg",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.undermaw.1",
+     "pic": "stellarmobs:maw",
+     "items": [
+      "stellarmobs:undermaw_core",
+      "stellarmobs:undermaw_tooth",
+      "ironstar:raw_umbrite"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "stellarmobs:cleaver",
+   "name": "stellarmobs.guide.cleaver",
+   "tab": 2,
+   "icon": "stellarmobs:undermaw_core",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "stellarmobs.guide.cleaver.1",
+     "items": [
+      "ironstar:deep_upgrade",
+      "stellarmobs:umbral_cleaver"
+     ]
+    }
+   ],
+   "make": [
+    "stellarmobs:deep_upgrade",
+    "stellarmobs:umbral_cleaver"
+   ]
+  }
+ ]
+}

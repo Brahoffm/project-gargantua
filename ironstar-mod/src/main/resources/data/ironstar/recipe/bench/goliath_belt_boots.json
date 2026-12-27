@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_dive_boots",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/beltium",
+   "count": 4
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_belt_boots",
+  "count": 1
+ }
+}

@@ -9,13 +9,21 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
+/**
+ * Starhold, an original mod of the Project Gargantua pack. All rights reserved.
+ * <p>
+ * Storage and transport for the big machines: drums, silos, docks, pipes and conveyors.
+ * <p>
+ * The code, the pictures, the models and the recipes were made for this mod; none of it is taken from another mod.
+ */
 @Mod(Starhold.MODID)
 public final class Starhold {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starhold";
     public static ResourceLocation rl(String p) { return ResourceLocation.fromNamespaceAndPath(MODID, p); }
     public static net.minecraft.network.chat.MutableComponent tr(String k, Object... a) { return net.minecraft.network.chat.Component.translatable(MODID + "." + k, a); }
-    public Starhold(IEventBus bus) { com.daworld.starhold.test.ServerCheck.init();
-        Reg.init(bus); bus.addListener(Starhold::caps);
+    public Starhold(IEventBus bus) {
+        Reg.init(bus); bus.addListener(Starhold::caps); net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(com.daworld.starhold.silo.SiloBE::closed);
         bus.addListener((RegisterPayloadHandlersEvent e) -> e.registrar("1").playToClient(Glide.TYPE, Glide.CODEC, (m, c) -> c.enqueueWork(() -> Glide.show.accept(m))));
     }
     private static void caps(RegisterCapabilitiesEvent e) {

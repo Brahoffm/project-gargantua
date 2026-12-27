@@ -34,7 +34,7 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * The Da World Menu (was kubejs/server_scripts/dw_menu.js): /dw or the ; key opens it. The server keeps the logic
+ * The Gargantua Menu (was kubejs/server_scripts/dw_menu.js): /dw or the ; key opens it. The server keeps the logic
  * (travel with a warm-up and cooldown, home, the wild, the Void Mantle toggle) and sends the client what to draw:
  * where the Hollow Merchant is today, this week's Rift boss, the player's sigils and skill points, the rules and news.
  * The player keys are the scripts' own (dw_tp_ready, dw_sigils, dw_hollow_points, dw_mantle, dw_mantle_on).
@@ -90,6 +90,7 @@ public final class DwMenu {
 
     // ---------- what the player did ----------
     public static void act(ServerPlayer p, String action, String arg) {
+        if (!Hub.on(p.server)) return;                // no spawn island: nowhere to go
         switch (action) {
             case "open" -> open(p);
             case "status" -> PacketDistributor.sendToPlayer(p, new MenuNet.Show(state(p, "pause")));
@@ -116,7 +117,7 @@ public final class DwMenu {
             }
             case "link" -> {                       // the client opens links itself; this is the fallback in chat
                 String url = "guide".equals(arg) ? MenuConfig.get(MenuConfig.GUIDE_URL) : MenuConfig.get(MenuConfig.PACK_URL);
-                p.sendSystemMessage(Component.literal("Da World: ").withStyle(ChatFormatting.AQUA).append(Component.literal("[open link]")
+                p.sendSystemMessage(Component.literal("Project Gargantua: ").withStyle(ChatFormatting.AQUA).append(Component.literal("[open link]")
                         .withStyle(Style.EMPTY.withColor(ChatFormatting.GOLD).withUnderlined(true).withClickEvent(new ClickEvent(ClickEvent.Action.OPEN_URL, url)))));
             }
             default -> {}
@@ -175,7 +176,7 @@ public final class DwMenu {
     @SubscribeEvent
     public static void onCommands(RegisterCommandsEvent e) {
         e.getDispatcher().register(Commands.literal("dw").executes(c -> {
-            if (c.getSource().getEntity() instanceof ServerPlayer p) open(p);
+            if (c.getSource().getEntity() instanceof ServerPlayer p) { if (Hub.on(p.server)) open(p); else p.sendSystemMessage(Component.literal("The Gargantua Menu belongs to the spawn island, and this world has none.").withStyle(ChatFormatting.GRAY)); }
             return 1;
         }));
     }

@@ -1,0 +1,57 @@
+{
+ "type": "ironstar:deep_fault",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "ironstar:deep_fault",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "ironstar:lake_of_light",
+     "parameters": {
+      "temperature": 0,
+      "humidity": 0,
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "offset": 0,
+      "depth": [
+       -1.0,
+       -0.516
+      ]
+     }
+    },
+    {
+     "biome": "ironstar:narrows",
+     "parameters": {
+      "temperature": 0,
+      "humidity": 0,
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "offset": 0,
+      "depth": [
+       -0.516,
+       0.094
+      ]
+     }
+    },
+    {
+     "biome": "ironstar:broken_halls",
+     "parameters": {
+      "temperature": 0,
+      "humidity": 0,
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "offset": 0,
+      "depth": [
+       0.094,
+       1.0
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

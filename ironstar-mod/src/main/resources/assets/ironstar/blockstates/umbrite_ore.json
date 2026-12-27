@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "seen=true": {
+   "model": "ironstar:block/umbrite_ore"
+  },
+  "seen=false": {
+   "model": "ironstar:block/faultrock"
+  }
+ }
+}

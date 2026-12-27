@@ -1,9 +1,12 @@
 {
  "values": [
   "ironstar:hard_hat",
-  "ironstar:sealed_hood",
-  "ironstar:ember_hood",
   "ironstar:night_goggles",
-  "ironstar:dive_hood"
+  "ironstar:goliath_helm",
+  "ironstar:goliath_ember_helm",
+  "ironstar:goliath_dive_helm",
+  "ironstar:goliath_belt_helm",
+  "ironstar:goliath_fault_helm",
+  "ironstar:goliath_omni_helm"
  ]
 }

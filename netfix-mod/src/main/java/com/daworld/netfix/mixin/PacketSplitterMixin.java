@@ -20,7 +20,7 @@ import java.util.Arrays;
 public abstract class PacketSplitterMixin {
     @ModifyConstant(method = "<clinit>", constant = @Constant(intValue = 8388608))
     private static int dwnetfix$splitSooner(int limit) {
-        return Boolean.getBoolean("dwnetfix.off") ? limit : JoinFix.SPLIT_ABOVE;
+        return JoinFix.SPLIT_ABOVE;
     }
 
     /** The buffer's array is usually longer than what was written. Send only the written part, not the empty tail. */

@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:sealed_cloth",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/nightsteel",
+   "count": 8
+  },
+  {
+   "item": "ironstar:pressium_canister",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dense_cell",
+   "count": 2
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_core",
+  "count": 1
+ }
+}

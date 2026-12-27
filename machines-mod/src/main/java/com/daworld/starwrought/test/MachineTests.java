@@ -135,7 +135,7 @@ public final class MachineTests {
         h.runAfterDelay(25, () -> { eq(h, 30, ((ChestBlockEntity) l.getBlockEntity(a)).countItem(Items.FLINT), "flint in the Output chest"); eq(h, 0, ((ChestBlockEntity) l.getBlockEntity(b)).countItem(Items.FLINT), "flint in the other chest"); eq(h, 0, held(m, Items.FLINT), "flint left"); h.succeed(); });
     }
     @GameTest(template = "arena") public static void multiblocksFormInEveryDirection(GameTestHelper h) {
-        for (MachineBlock b : List.of(Reg.DRILL.get(), Reg.DOME.get(), Reg.SALVAGE.get(), Reg.FOUNDRY.get(), Reg.RIFT.get(), Reg.FORGE.get(), Reg.REACTOR.get())) for (Direction f : Direction.Plane.HORIZONTAL) {
+        for (MachineBlock b : List.of(Reg.DRILL.get(), Reg.DOME.get(), Reg.SALVAGE.get(), Reg.FOUNDRY.get(), Reg.ORRERY.get(), Reg.RIFT.get(), Reg.FORGE.get(), Reg.REACTOR.get())) for (Direction f : Direction.Plane.HORIZONTAL) {
             BlockPos at = new BlockPos(12, 2, 12); MultiBE m = place(h, b, at, f); ServerPlayer p = player(h, GameType.CREATIVE);
             check(h, !m.look(), "formed out of nothing"); m.build(p); check(h, m.look(), b + " facing " + f + " misses " + m.missing());
             for (MultiBE.Part q : List.copyOf(m.parts())) if (q.what() != '.') h.getLevel().setBlock(q.pos(), Blocks.AIR.defaultBlockState(), 2);

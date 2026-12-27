@@ -17,7 +17,7 @@ import net.minecraft.world.phys.AABB;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
 import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
 
-/** The Launch Gate: filled with power and Boosted Rig Fuel it opens once and for all, and leads to the Shattered Belt. */
+/** The Launch Gate: filled with power and Boosted Rig Fuel it opens once and for all, and leads to the Sundered Belt. */
 public class GateBE extends WorksBE {
     public static final int POWER = 50_000_000, FUEL = 64_000;
     public final FluidTank tank = tank(FUEL, f -> f.is(Reg3.BOOSTED.still().get()));

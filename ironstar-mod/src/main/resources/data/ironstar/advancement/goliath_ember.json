@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:goliath_ember_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.goliath_ember"
+  },
+  "description": {
+   "translate": "advancement.ironstar.goliath_ember.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "goliath_ember_helm": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_ember_helm"
+     }
+    ]
+   }
+  },
+  "goliath_ember_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_ember_core"
+     }
+    ]
+   }
+  },
+  "goliath_ember_legs": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_ember_legs"
+     }
+    ]
+   }
+  },
+  "goliath_ember_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_ember_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:goliath"
+}

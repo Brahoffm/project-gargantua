@@ -1,0 +1,27 @@
+{
+	chapter.53A65BD824BC608D.title: "Stellar Mobs"
+	quest.1B3062486AF3601F.quest_desc: ["Kill ten &eDelvers&r. They hear your drill from 48 blocks away, and Faultrock does not stop them."]
+	quest.1B3062486AF3601F.title: "They heard you"
+	quest.3B5867F9FA6EBC28.quest_desc: ["&dLumen Moths&r circle where Star Shards grow."]
+	quest.3B5867F9FA6EBC28.title: "Follow the moths"
+	quest.3B9A047081987244.quest_desc: ["Go down to the &aDeep Fault&r, under a Faultbreaker that dug too deep."]
+	quest.3B9A047081987244.title: "&aNobody down here is friendly"
+	quest.3BCD490B1D04C555.quest_desc: ["Kill five &6Leech Mites&r. Each bite costs your suit 40,000 FE, and killing the thief gives it back."]
+	quest.3BCD490B1D04C555.title: "Pest control"
+	quest.529963DC55956A0A.quest_desc: ["The &5Umbral Cleaver&r hits half as hard again where it is dark."]
+	quest.529963DC55956A0A.title: "&5Made of Teeth"
+	quest.557D646FA977EA59.quest_desc: ["Something sleeps under the &aLake of Light&r. Stay there, and it wakes."]
+	quest.557D646FA977EA59.title: "&a&lBack to Sleep"
+	quest.5A4FF056B74E2058.quest_desc: ["Run short of oxygen near a &3Breather&r, and it comes to you. Stand under it until your suit is full."]
+	quest.5A4FF056B74E2058.title: "Borrowed Breath"
+	quest.7604CBFF532BAB10.quest_desc: ["Kill a &cDripfang&r. Your headlamp holds it to the ceiling."]
+	quest.7604CBFF532BAB10.title: "&cLook Up"
+	quest.785FF1E3B312C504.quest_desc: ["Feed a &bDrift Whale&r Shard Dust three times, then use an empty hand to ride it. It has room for three."]
+	quest.785FF1E3B312C504.title: "&bSlow Boat"
+	quest.7A9A12119075A148.quest_desc: ["Reach the &bSundered Belt&r of IronStar Industries. Its creatures are in the Gargantua Guide, under Stellar Mobs."]
+	quest.7A9A12119075A148.title: "&bYou are not alone"
+	quest.7CAC71F78975C3DE.quest_desc: ["Kill a &dRift Stalker&r. It stands still while your headlamp is on it."]
+	quest.7CAC71F78975C3DE.title: "&dEyes Front"
+	quest.7D06A51BB967556B.quest_desc: ["Kill a &2Rubble Brute&r. Hit the core on its back."]
+	quest.7D06A51BB967556B.title: "&2Behind You"
+}

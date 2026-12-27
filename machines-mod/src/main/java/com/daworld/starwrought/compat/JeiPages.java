@@ -44,21 +44,24 @@ public final class JeiPages implements IModPlugin {
     static { for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) MAKE.put(k, RecipeType.create(Starwrought.MODID, k.id, MakeRecipe.class)); }
     static final RecipeType<ForgeRecipe> FORGE = RecipeType.create(Starwrought.MODID, "forging", ForgeRecipe.class);
 
+    static final RecipeType<Ores.Page> SPIN = RecipeType.create(Starwrought.MODID, "spinning", Ores.Page.class);
     record Pressing(Kind kind, int step) { }
     static final RecipeType<Pressing> PRESS = RecipeType.create(Starwrought.MODID, "pressing", Pressing.class); static final RecipeType<MachineRelic> RELIC = RecipeType.create(Starwrought.MODID, "relics", MachineRelic.class);
     static ItemLike machine(MachineRelic k) { return switch (k) { case DRILL -> Reg.DRILL; case DOME -> Reg.DOME; case SALVAGE -> Reg.SALVAGE; case FOUNDRY -> Reg.FOUNDRY; case RIFT -> Reg.RIFT; case FORGE -> Reg.FORGE; case REACTOR -> Reg.REACTOR; case PRESS -> Reg.PRESS; }; }
 
     @Override public ResourceLocation getPluginUid() { return Starwrought.rl("jei"); }
-    @Override public void registerCategories(IRecipeCategoryRegistration r) { for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCategories(new MakePage(k, r.getJeiHelpers().getGuiHelper())); r.addRecipeCategories(new ForgePage(r.getJeiHelpers().getGuiHelper()), new PressPage(r.getJeiHelpers().getGuiHelper()), new RelicPage(r.getJeiHelpers().getGuiHelper())); }
+    @Override public void registerCategories(IRecipeCategoryRegistration r) { for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCategories(new Page(k, r.getJeiHelpers().getGuiHelper())); for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCategories(new MakePage(k, r.getJeiHelpers().getGuiHelper())); r.addRecipeCategories(new OrreryPage(r.getJeiHelpers().getGuiHelper()), new ForgePage(r.getJeiHelpers().getGuiHelper()), new PressPage(r.getJeiHelpers().getGuiHelper()), new RelicPage(r.getJeiHelpers().getGuiHelper())); }
     @Override public void registerRecipes(IRecipeRegistration r) {
         var rm = Minecraft.getInstance().level.getRecipeManager();
         for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipes(PAGE.get(k), rm.getAllRecipesFor(Reg.TYPE.get(k).get()).stream().map(RecipeHolder::value).filter(x -> !x.real().isEmpty()).toList());
         for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipes(MAKE.get(k), rm.getAllRecipesFor(Reg.MAKE.get(k).get()).stream().map(RecipeHolder::value).filter(MakeRecipe::possible).toList());
+        r.addRecipes(SPIN, Ores.pages());
         r.addRecipes(PRESS, java.util.Arrays.stream(Kind.ALL).flatMap(k -> java.util.stream.IntStream.rangeClosed(0, Kind.STEPS).mapToObj(s -> new Pressing(k, s))).toList()); r.addRecipes(RELIC, List.of(MachineRelic.values()));
         r.addRecipes(FORGE, rm.getAllRecipesFor(Reg.FORGING.get()).stream().map(RecipeHolder::value).toList());
     }
     @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration r) {
         for (RollRecipe.Kind k : RollRecipe.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), PAGE.get(k));
+        r.addRecipeCatalyst(new ItemStack(Reg.ORRERY), SPIN);
         r.addRecipeCatalyst(new ItemStack(Reg.KILN), RecipeTypes.SMELTING); r.addRecipeCatalyst(new ItemStack(Reg.FOUNDRY), RecipeTypes.SMELTING);
         for (MakeRecipe.Kind k : MakeRecipe.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), MAKE.get(k));
         r.addRecipeCatalyst(new ItemStack(Reg.FOUNDRY), MAKE.get(MakeRecipe.Kind.FUSING)); r.addRecipeCatalyst(new ItemStack(Reg.FORGE), FORGE); r.addRecipeCatalyst(new ItemStack(Reg.PRESS), PRESS); r.addRecipeCatalyst(new ItemStack(Reg.LANTERN), PRESS); for (MachineRelic k : MachineRelic.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), RELIC);
@@ -150,6 +153,28 @@ public final class JeiPages implements IModPlugin {
             Component s = kind == MakeRecipe.Kind.FUSING ? Component.translatable("starwrought.jei.power", num(r.power())) : Component.empty();
             g.drawString(font, s, 2, 68, 0xFF606060, false);
             String t = String.format("%,.0f s", r.time() / 20f); g.drawString(font, t, 174 - font.width(t), 68, 0xFF606060, false);
+        }
+    }
+
+    /** one way in for one metal, and what comes out with Stardust, and with Void Matter too */
+    static final class OrreryPage implements IRecipeCategory<Ores.Page> {
+        private final IDrawable icon, slot, arrow;
+        OrreryPage(IGuiHelper g) { icon = g.createDrawableItemStack(new ItemStack(Reg.ORRERY)); slot = g.getSlotDrawable(); arrow = g.getRecipeArrow(); }
+        @Override public RecipeType<Ores.Page> getRecipeType() { return SPIN; }
+        @Override public Component getTitle() { return Component.translatable("block.starwrought.star_orrery"); }
+        @Override public IDrawable getIcon() { return icon; }
+        @Override public int getWidth() { return 176; }
+        @Override public int getHeight() { return 78; }
+        @Override public void setRecipe(IRecipeLayoutBuilder b, Ores.Page r, IFocusGroup f) {
+            b.addSlot(RecipeIngredientRole.INPUT, 55, 25).setBackground(slot, -1, -1).addItemStacks(r.in());
+            for (int k = 0; k < 2; k++) {
+                b.addSlot(RecipeIngredientRole.INPUT, 83, 14 + k * 22).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.STARDUST.get())).addRichTooltipCallback((v, t) -> t.add(Component.translatable("starwrought.jei.lasts", OrreryBE.STAR_LASTS).withColor(Page.MCOLOR)));
+                if (k > 0) b.addSlot(RecipeIngredientRole.INPUT, 101, 14 + k * 22).setBackground(slot, -1, -1).addItemStack(new ItemStack(Reg.MATTER_ITEM.get())).addRichTooltipCallback((v, t) -> t.add(Component.translatable("starwrought.jei.lasts", OrreryBE.VOID_LASTS).withColor(Page.MCOLOR)));
+                b.addSlot(RecipeIngredientRole.OUTPUT, 154, 14 + k * 22).setBackground(slot, -1, -1).addItemStack(r.ore().made(3 + k * 2));
+            }
+        }
+        @Override public void draw(Ores.Page r, IRecipeSlotsView v, GuiGraphics g, double mx, double my) {
+            whole(g, Reg.ORRERY); for (int k = 0; k < 2; k++) arrow.draw(g, 127, 14 + k * 22);
         }
     }
 

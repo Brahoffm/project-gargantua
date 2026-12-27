@@ -1,6 +1,6 @@
 # Star Touched
 
-**An original mod by Da World Inc.** All rights reserved.
+**An original mod of the Project Gargantua pack.** All rights reserved.
 
 Alien ships, their keeper Oru, and the Rift Forge, which fuses weapons with singularities.
 
@@ -8,6 +8,6 @@ The code, art, models and recipes were made for this mod. None of it is taken fr
 
 ## Working with other mods
 - It works on the weapons of other mods without changing or copying them.
-- With our own mods: the singularities come from Starwrought, and the ships hang over IronStar's Shattered Belt.
+- With our own mods: the singularities come from Starwrought, and the ships hang over IronStar's Sundered Belt.
 
 The build files started from the NeoForge project template (`TEMPLATE_LICENSE.txt`).

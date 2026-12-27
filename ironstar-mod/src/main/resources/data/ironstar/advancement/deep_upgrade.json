@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:deep_upgrade"
+  },
+  "title": {
+   "translate": "advancement.ironstar.deep_upgrade"
+  },
+  "description": {
+   "translate": "advancement.ironstar.deep_upgrade.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "deep_upgrade": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:deep_upgrade"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:lake_of_light"
+}

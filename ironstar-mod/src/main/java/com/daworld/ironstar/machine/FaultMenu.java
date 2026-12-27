@@ -9,7 +9,7 @@ import net.minecraft.world.item.ItemStack;
 
 /** The Faultbreaker's window: what the next stage needs, the pressure and what the pumps are set to, its store, and its rooms */
 public class FaultMenu extends AbstractContainerMenu {
-    public static final int LOAD = 100, MODE = 101, EXPORT = 102, STEER = 103, RELEASE = 104, LESS = 110, MORE = 111, LESS_1 = 112, MORE_1 = 113, STAGE = 199, ROOM = 200, SAND = 1, HUSK = 3, STORE = 4, UPS = 13, ROOMS = 17, SUPPLIES = 24, OWN = 31;
+    public static final int LOAD = 100, MODE = 101, EXPORT = 102, STEER = 103, RELEASE = 104, DEEP = 105, LESS = 110, MORE = 111, LESS_1 = 112, MORE_1 = 113, STAGE = 199, ROOM = 200, SAND = 1, HUSK = 3, STORE = 4, UPS = 13, ROOMS = 17, SUPPLIES = 24, OWN = 31;
     public final FaultBE be; public final ContainerData data; public final DataSlot burn;
     public FaultMenu(int id, Inventory inv, FaultBE b) {
         super(Reg7.FAULT_MENU.get(), id); be = b; data = b.getLevel().isClientSide ? new SimpleContainerData(21) : b.data;
@@ -24,6 +24,8 @@ public class FaultMenu extends AbstractContainerMenu {
     public int stage() { return data.get(1) & 7; }
     public boolean building() { return (data.get(1) & 8) > 0; }
     public boolean folding() { return (data.get(1) & 16) > 0; }
+    public boolean mayDig() { return (data.get(1) & 32) > 0; }
+    public boolean quaking() { return (data.get(1) & 64) > 0; }
     public int energy() { return two(2); }
     public int mode() { return data.get(4) & 3; }
     public boolean export() { return (data.get(4) & 4) > 0; }
@@ -44,7 +46,7 @@ public class FaultMenu extends AbstractContainerMenu {
     @Override public boolean clickMenuButton(Player p, int id) {
         if (!be.near(p) || !(p instanceof ServerPlayer sp)) return false; if (id >= STAGE && id < ROOM + 7) { be.pick(id - ROOM); return true; }
         switch (id) { case LOAD -> { return be.load(sp); } case MODE -> be.mode(be.mode() + 1); case EXPORT -> be.export(!be.export()); case LESS -> be.throttle(be.throttle() - 5); case MORE -> be.throttle(be.throttle() + 5); case LESS_1 -> be.throttle(be.throttle() - 1); case MORE_1 -> be.throttle(be.throttle() + 1);
-            case STEER -> { if (!be.has(Shed.QUAKE)) return false; be.act(sp, Shed.QUAKE.ordinal(), sp.blockPosition()); } case RELEASE -> { if (!be.has(Shed.SURGE)) return false; be.act(sp, Shed.SURGE.ordinal(), sp.blockPosition()); } default -> { return false; } } return true;
+            case DEEP -> { return be.dig(sp); } case STEER -> { if (!be.has(Shed.QUAKE)) return false; be.act(sp, Shed.QUAKE.ordinal(), sp.blockPosition()); } case RELEASE -> { if (!be.has(Shed.SURGE)) return false; be.act(sp, Shed.SURGE.ordinal(), sp.blockPosition()); } default -> { return false; } } return true;
     }
     @Override public boolean stillValid(Player p) { return be.near(p); }
     @Override public ItemStack quickMoveStack(Player p, int i) {

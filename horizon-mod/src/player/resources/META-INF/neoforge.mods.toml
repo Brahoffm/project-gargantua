@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="horizontour"
+version="1"
+displayName="Tour"
+[[dependencies.horizontour]]
+modId="projectgargantua"
+type="required"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,21 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_fault_legs",
+   "count": 1
+  },
+  {
+   "item": "ironstar:umbrite_plate",
+   "count": 5
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_fault_legs",
+  "count": 1,
+  "components": {
+   "ironstar:suit_umbrite": true
+  }
+ }
+}

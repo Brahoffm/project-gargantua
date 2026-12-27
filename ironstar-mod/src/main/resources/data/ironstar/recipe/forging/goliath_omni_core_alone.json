@@ -1,0 +1,43 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:mod_loaded",
+    "modid": "starwrought"
+   }
+  }
+ ],
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_fault_core",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 8
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 8
+  },
+  {
+   "item": "ironstar:drowned_moon",
+   "count": 1
+  },
+  {
+   "item": "ironstar:planet_seed",
+   "count": 1
+  },
+  {
+   "item": "ironstar:first_ember",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_omni_core",
+  "count": 1
+ }
+}

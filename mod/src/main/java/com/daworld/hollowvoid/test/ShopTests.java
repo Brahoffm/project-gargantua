@@ -26,7 +26,7 @@ public final class ShopTests {
 
     /** a visit with him standing in the arena, and a player beside him */
     static ServerPlayer setup(GameTestHelper h, double px) {
-        MerchantData.testRequest = DIAMONDS;
+        MerchantData.calendar = d -> DIAMONDS; com.daworld.hollowvoid.menu.Hub.seller = (q, w) -> true; MerchantShop.SKILLS = true;
         var s = h.getLevel().getServer();
         CompoundTag d = KubeData.server(s);
         d.putBoolean("dw_hollow_here", true);
@@ -39,7 +39,8 @@ public final class ShopTests {
         KubeData.player(p).putInt("dw_sigils", 0);
         return p;
     }
-    static void done(GameTestHelper h) { MerchantData.testRequest = null; h.succeed(); }
+    static final java.util.function.BiPredicate<net.minecraft.server.MinecraftServer, String> SELLER = com.daworld.hollowvoid.menu.Hub.seller;
+    static void done(GameTestHelper h) { MerchantData.calendar = MerchantData::listed; com.daworld.hollowvoid.menu.Hub.seller = SELLER; h.succeed(); }
     static void eq(GameTestHelper h, Object want, Object got, String what) { Checks.check(h, want.equals(got), what + ": wanted " + want + ", got " + got); }
 
     @GameTest(template = "arena", timeoutTicks = 40)
@@ -105,7 +106,7 @@ public final class ShopTests {
         var lang = net.minecraft.locale.Language.getInstance(); var pages = java.util.Map.of("start", 2, "merchant", 1, "sigils", 1, "wares", 1, "rift", 2, "unmade", 2, "devourer", 2, "echo", 2, "voidrend", 2);
         pages.forEach((id, n) -> { for (int i = 1; i <= n; i++) Checks.check(h, lang.has("dwquests.guide." + id + "." + i) && lang.has("dwquests.guide." + id), "no text for " + id + " " + i); });
         for (String k : new String[]{"metal.1", "metal.1.table", "stage.1", "stage.2", "stage.3"}) Checks.check(h, lang.has("dwquests.guide." + k), "no text for " + k);
-        Checks.check(h, h.getLevel().getRecipeManager().byKey(net.minecraft.resources.ResourceLocation.parse("dwquests:hollow_guide")).isPresent(), "no recipe for the guide"); h.succeed();
+        eq(h, !net.neoforged.fml.ModList.get().isLoaded("ironstar"), h.getLevel().getRecipeManager().byKey(net.minecraft.resources.ResourceLocation.parse("dwquests:hollow_guide")).isPresent(), "recipe for the guide"); h.succeed();   // with IronStar the one book has these chapters
     }
 
     /** with Starwrought he sells the Hollow Seal and seeks its items, and its Star Forge makes the ingot */
@@ -125,15 +126,33 @@ public final class ShopTests {
         done(h);
     }
 
+    /** every part of the arena can be read with the mods that are here */
+    @GameTest(template = "arena", timeoutTicks = 10)
+    public static void arenaCanBeBuilt(GameTestHelper h) {
+        var f = h.getLevel().getServer().getFunctions(); for (String s : new String[]{"build_arena", "build_arena_1_blocks", "build_arena_2_blocks", "build_arena_3_blocks", "build_arena_4_blocks", "reset_arena", "reset_arena_1_blocks", "reset_arena_2_blocks", "reset_arena_3_blocks", "reset_arena_4_blocks", "reset_arena_5_blocks"})
+            Checks.check(h, f.get(net.minecraft.resources.ResourceLocation.parse("dwrift:" + s)).isPresent(), "can't read dwrift:" + s);
+        h.succeed();
+    }
+
+    /** whatever the day, he asks for something that exists, and without the spawn island he keeps back what would do nothing */
+    @GameTest(template = "arena", timeoutTicks = 10)
+    public static void onlyWhatWorksHere(GameTestHelper h) {
+        var kept = MerchantData.calendar; MerchantData.calendar = MerchantData::listed;
+        for (int d = 20000; d < 20400; d++) { var q = MerchantData.requestFor(d); Checks.check(h, net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(net.minecraft.resources.ResourceLocation.parse(q.req().id())), "asks for " + q.req().id()); Checks.check(h, MerchantData.TIERS.get(q.tier()).items().contains(q.req()), "wrong tier"); }
+        MerchantData.calendar = kept; var was = com.daworld.hollowvoid.menu.Hub.seller; com.daworld.hollowvoid.menu.Hub.seller = SELLER; var s = h.getLevel().getServer();
+        eq(h, false, com.daworld.hollowvoid.menu.Hub.on(s), "a spawn island"); var ids = com.daworld.hollowvoid.menu.Hub.shop(s).stream().map(MerchantData.Ware::id).toList(); com.daworld.hollowvoid.menu.Hub.seller = was;
+        for (String w : new String[]{"veil", "blade"}) Checks.check(h, ids.contains(w), "no " + w); for (String w : new String[]{"room", "title", "pearl", "mantle", "voidrend"}) Checks.check(h, !ids.contains(w), w + " for sale"); h.succeed();
+    }
+
     /** the same request and hub as the old script for the same day */
     @GameTest(template = "arena", timeoutTicks = 10)
     public static void shopSameMathsAsScript(GameTestHelper h) {
-        MerchantData.testRequest = null;
+        MerchantData.calendar = MerchantData::listed;
         var r = new MerchantData.Rng(20440);
         eq(h, 0.4575483703520149, r.next(), "first roll for day 20440");
         eq(h, 0.9372281604446471, r.next(), "second roll for day 20440");
         eq(h, 2, MerchantData.hubIndex(20440), "hub for day 20440");
-        var q = MerchantData.requestFor(20443);       // roll 52.3 -> Offering; 0.6568 * 10 -> item 6
+        var q = MerchantData.pick(20443);       // roll 52.3 -> Offering; 0.6568 * 10 -> item 6
         eq(h, MerchantData.STARWROUGHT ? "mekanism:supercharged_coil" : "mekanism:pellet_polonium", q.req().id(), "request for day 20443");   // 12 offerings with Starwrought
         h.succeed();
     }

@@ -1,4 +1,74 @@
+# Project Gargantua
+
+<p align="center"><img src="images/gargantua/logo.png" alt="Project Gargantua" width="640"></p>
+
+One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
+
+- **The mod:** all of our mods in one file. Submitted to CurseForge and waiting for review. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
+- **The modpack:** our own pack built around it, without the All the Mods team's own mods. Still being tested. Settings in [`next-pack/`](next-pack).
+
+**Playing on the Da World server?** Nothing changes for you: the download and setup are [further down](#da-world-inc--atm10-server-files).
+
+| | |
+| --- | --- |
+| ![The Worldeater](images/gargantua/01_worldeater.png) | ![The Goliath Suit in six tiers](images/gargantua/02_goliath_suits.png) |
+| **The Worldeater**, one of three giant machines | **The Goliath Suit** in six tiers, with rechargeable oxygen |
+| ![The Singularity Press](images/gargantua/04_singularity_press.png) | ![The Grand Reactor](images/gargantua/06_grand_reactor.png) |
+| **The Singularity Press** | **The Grand Reactor** |
+| ![The Undermaw](images/gargantua/08_undermaw.png) | ![The Hollow](images/gargantua/10_the_hollow.png) |
+| **The Undermaw**, asleep in the Deep Fault | **The Hollow** and its three bosses |
+
+## How it got its name
+
+The older names stay in this repository's history, releases and pages, so you can follow how it grew.
+
+| Name | What it was |
+| --- | --- |
+| **Da World Inc.** (`da-world-atm10`) | Where it began: a server on All the Mods 10 with a few scripts, then mods of our own. The server still runs, with its own downloads. |
+| **Starwrought, IronStar Industries, Starhold, Star Touched, Stellar Ores, Stellar Mobs, Star Armory, Star Charts, Star Links, Hollow Void, The Vault** | Our mods, one by one. They are now the parts of Project Gargantua, and each still has its folder here. |
+| **Event Horizon** | The first name of our own pack. |
+| **The Shattered Belt** | Now **The Sundered Belt**. |
+| **Project Gargantua** | All of it together, since December 2026. |
+
+## New in Project Gargantua
+
+### Stellar Ores
+
+Our own ores and metals, made for Project Gargantua. **It isn't on the Da World server, and you don't need it to join.** Don't add it to your ATM10 yet: you would get every ore twice.
+
+Many mods bring their own version of the same metal. This is our own fix: one set that the whole pack shares, so a steel ingot is a steel ingot in every recipe. It works with the machines of other mods and with our own.
+
+- **17 ores, each with its own look:** ruby breaks out in jagged clusters, sapphire in long columns, nickel in fine golden needles, and uranium glows. They grow in the Overworld, the Nether, the End and the Sundered Belt.
+- **More to dig in the Sundered Belt:** these ores also grow on the lost islands of IronStar, each on the island of its own world.
+- **Fallen stars:** craters with a Star Heart in the middle. After dark a thin golden light rises from them.
+- **9 alloys**, from bronze and steel to enderium, with plates, gears, rods and dusts for every metal.
+- **The Star Hammer** makes parts by hand before you have a machine.
+- **With our own mods:** Starwrought's Star Sieve and Meteor Drill find these ores, its Alloy Fuser and Star Foundry make the alloys, and the Gargantua Guide has the chapters.
+
+![Stellar Ores: the ores by day and in the dark, a fallen star and its light at night](images/stellar_ores.png)
+
+Not in the server's download: it comes with Project Gargantua. Source in `stellarores-mod/`, settings for the next pack in `next-pack/`.
+
+### Stellar Mobs
+
+What lives in the Sundered Belt and the Deep Fault, made for Project Gargantua. **It isn't on the Da World server, and you don't need it to join.** It needs IronStar Industries.
+
+- **Drift Whale:** shy and huge. Feed it Shard Dust three times, then ride it. It seats three and goes where the first one looks.
+- **Breather:** a bell full of air. It comes when you run short, and fills the oxygen of your Goliath Suit.
+- **Lumen Moths** circle where Star Shards grow.
+- **Rift Stalker:** hunts you, but freezes while your headlamp points at it.
+- **Leech Mites** bite power out of your suit. Kill the thief and you get it back.
+- **In the Deep Fault** nothing is friendly: Delvers hear your drill and dig to you, Dripfangs drop from the ceiling, Rubble Brutes can only be hurt well from behind, and the Undermaw sleeps under the Lake of Light.
+
+![Stellar Mobs: a Drift Whale, a Breather, a Rift Stalker and three Leech Mites](images/stellar_mobs.png)
+
+Not in the server's download: it comes with Project Gargantua. Source in `stellarmobs-mod/`.
+
+---
+
 # Da World Inc. – ATM10 server files
+
+The server this project grew out of. It keeps its own name, and everything below is about that server.
 
 Everything you need to play on the Da World Inc. server: what to install, the mods we added on top of ATM10, and the custom files that run the server.
 

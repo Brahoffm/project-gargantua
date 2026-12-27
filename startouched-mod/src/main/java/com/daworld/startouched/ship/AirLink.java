@@ -6,7 +6,7 @@ import net.neoforged.fml.ModList;
 
 import java.lang.reflect.*;
 
-/** The ship keeps its air and its weight in the Shattered Belt. IronStar Industries may be missing, so it is only reached by name. */
+/** The ship keeps its air and its weight in the Sundered Belt. IronStar Industries may be missing, so it is only reached by name. */
 public final class AirLink {
     public static final double REACH = 44;
     private static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();

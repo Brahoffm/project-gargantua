@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_dive_core",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 5
+  },
+  {
+   "item": "ironstar:boosted_rig_fuel_bucket",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_belt_core",
+  "count": 1
+ }
+}

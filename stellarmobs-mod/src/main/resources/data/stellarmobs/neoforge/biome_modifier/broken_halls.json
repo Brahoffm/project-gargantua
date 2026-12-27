@@ -1,0 +1,24 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": "ironstar:broken_halls",
+ "spawners": [
+  {
+   "type": "stellarmobs:delver",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stellarmobs:dripfang",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "stellarmobs:rubble_brute",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

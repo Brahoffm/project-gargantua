@@ -70,7 +70,7 @@ final class Others {
     /** what the Hollow Merchant sells, from the list his own window uses. Says how far down it got */
     static int wares(GuiGraphics g, Font font, int x, int y, int w) {
         try {
-            var shop = Class.forName("com.daworld.hollowvoid.merchant.MerchantShop").getMethod("wareIcon", String.class); List<?> all = (List<?>) Class.forName("com.daworld.hollowvoid.merchant.MerchantData").getField("SHOP").get(null); int step = Math.min(18, 160 / all.size());
+            var shop = Class.forName("com.daworld.hollowvoid.merchant.MerchantShop").getMethod("wareIcon", String.class); List<?> all = (List<?>) Class.forName("com.daworld.hollowvoid.menu.Hub").getMethod("clientShop").invoke(null); int step = Math.min(18, 160 / Math.max(1, all.size()));
             for (Object s : all) {
                 String id = ask(s, "id"), name = ask(s, "name"), cost = String.valueOf(Others.<Integer>ask(s, "cost")); if (id.equals("voidrend")) { name = "Voidrend I-III"; cost = "20 / 35 / 50"; }
                 g.renderItem((ItemStack) shop.invoke(null, id), x, y); g.drawString(font, font.plainSubstrByWidth(name, w - 34 - font.width(cost)), x + 20, y + 4, Ui.TEXT, false); g.drawString(font, cost, x + w - 11 - font.width(cost), y + 4, Ui.AMBER, false);

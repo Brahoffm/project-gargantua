@@ -42,10 +42,10 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="Da World Inc."
+authors="Project Gargantua"
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''The Vault: Nyx (personal banking) and Orion (faction vaults) for the Da World Inc. server.'''
+description='''An original mod of the Project Gargantua pack. The Vault: Nyx (personal banking) and Orion (faction vaults).'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]

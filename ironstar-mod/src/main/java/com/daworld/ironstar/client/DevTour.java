@@ -53,6 +53,7 @@ public final class DevTour {
     static final boolean FIVE = "tour5".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean SIX = "tour6".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean SEVEN = "tour7".equals(System.getProperty("ironstar.showcaseMode"));
+    static final boolean EIGHT = "tour8".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean BOOK = "guide".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean QUESTS = "quests".equals(System.getProperty("ironstar.showcaseMode"));
     static final boolean PACK = "pack".equals(System.getProperty("ironstar.showcaseMode"));
@@ -63,7 +64,7 @@ public final class DevTour {
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> {
             Minecraft mc = Minecraft.getInstance(); if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear(); if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if (!planned) { planned = true; if ("lost".equals(System.getProperty("ironstar.showcaseMode"))) DevTourLost.plan(mc); else if (QUESTS) DevTourQuests.plan(mc); else if (BOOK) DevTourGuide.plan(mc); else if (SEVEN) DevTourSeven.plan(mc); else if (SIX) DevTourSix.plan(mc); else if (FIVE) DevTourFive.plan(mc); else if (FOUR) DevTourFour.plan(mc); else if (THREE) DevTourThree.plan(mc); else if (TWO) DevTourTwo.plan(mc); else { if (!Boolean.getBoolean("ironstar.quick")) plan(mc); if (PACK) { at(5, () -> server(DevTour::clashes)); if (Boolean.getBoolean("ironstar.quick")) { at(20, () -> { log("DONE"); mc.stop(); }); return; } DevTourTwo.plan(mc); DevTourThree.plan(mc); DevTourFour.plan(mc); DevTourFive.plan(mc); DevTourSix.plan(mc); DevTourGuide.plan(mc); DevTourSeven.plan(mc); } } }
+            if (!planned) { planned = true; if ("tour9".equals(System.getProperty("ironstar.showcaseMode"))) DevTourNine.plan(mc); else if ("lost".equals(System.getProperty("ironstar.showcaseMode"))) DevTourLost.plan(mc); else if (QUESTS) DevTourQuests.plan(mc); else if (BOOK) DevTourGuide.plan(mc); else if (EIGHT) DevTourEight.plan(mc); else if (SEVEN) DevTourSeven.plan(mc); else if (SIX) DevTourSix.plan(mc); else if (FIVE) DevTourFive.plan(mc); else if (FOUR) DevTourFour.plan(mc); else if (THREE) DevTourThree.plan(mc); else if (TWO) DevTourTwo.plan(mc); else { if (!Boolean.getBoolean("ironstar.quick")) plan(mc); if (PACK) { at(5, () -> server(DevTour::clashes)); if (Boolean.getBoolean("ironstar.quick")) { at(20, () -> { log("DONE"); mc.stop(); }); return; } DevTourTwo.plan(mc); DevTourThree.plan(mc); DevTourFour.plan(mc); DevTourFive.plan(mc); DevTourSix.plan(mc); DevTourGuide.plan(mc); DevTourSeven.plan(mc); DevTourEight.plan(mc); } } }
             if (busy) return;
             Step s = STEPS.peek(); if (s != null && ++since >= s.after) { STEPS.poll(); since = 0; try { s.job.run(); } catch (Exception x) { LOG.error("TOUR step failed", x); } }
         });
@@ -71,8 +72,8 @@ public final class DevTour {
     static void world(Minecraft mc) {
         if (made || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return;
         made = true; mc.options.onboardAccessibility = false;
-        mc.createWorldOpenFlows().createFreshLevel(SEVEN ? "showcase7" : SIX ? "showcase6" : FIVE ? "showcase5" : FOUR ? "showcase4" : THREE ? "showcase3" : TWO ? "showcase2" : "showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(20261222L, true, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(TWO || THREE || FOUR || BOOK || QUESTS ? WorldPresets.FLAT : WorldPresets.NORMAL).value().createWorldDimensions(), new TitleScreen());
+        mc.createWorldOpenFlows().createFreshLevel(EIGHT ? "showcase8" : SEVEN ? "showcase7" : SIX ? "showcase6" : FIVE ? "showcase5" : FOUR ? "showcase4" : THREE ? "showcase3" : TWO ? "showcase2" : "showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
+                new WorldOptions(20261222L, true, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(EIGHT || TWO || THREE || FOUR || BOOK || QUESTS ? WorldPresets.FLAT : WorldPresets.NORMAL).value().createWorldDimensions(), new TitleScreen());
     }
     static void at(int after, Runnable r) { STEPS.add(new Step(after, r)); }
     static void log(String s, Object... a) { LOG.info("TOUR " + s, a); }

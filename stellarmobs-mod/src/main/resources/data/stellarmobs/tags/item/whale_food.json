@@ -1,0 +1,9 @@
+{
+ "values": [
+  "ironstar:star_dust",
+  {
+   "id": "starwrought:stardust",
+   "required": false
+  }
+ ]
+}

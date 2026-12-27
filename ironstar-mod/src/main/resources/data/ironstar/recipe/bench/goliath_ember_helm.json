@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_helm",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/shadesteel",
+   "count": 3
+  },
+  {
+   "tag": "c:ingots/cindersteel",
+   "count": 3
+  },
+  {
+   "item": "ironstar:emberglass",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_ember_helm",
+  "count": 1
+ }
+}

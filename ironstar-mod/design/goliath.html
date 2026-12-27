@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><title>Goliath Suit</title><body style="margin:0;background:#0b0910"><canvas id=c width=1500 height=820></canvas>
+<script src=/lib/gl.js></script><script src=/lib/gear.js></script><script src=/lib/export.js></script><script src=goliath.js></script>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d'),off=document.createElement('canvas');off.width=500;off.height=820;const V=new View(off);
+// three sides; q = which modules are on
+function show(n,q='',ys=[-.5,0,2.6],span=52,mid=[0,18,0]){REST=q?1:0;const m=goliath(n);for(const k of q.split(' ').filter(Boolean))worn(k,n,m);REST=0;V.load(m);x.fillStyle='#0b0910';x.fillRect(0,0,1500,820);ys.forEach((yaw,i)=>{V.draw({yaw,pitch:.12,mid,span,time:2,rim:TH[n].rim,glow:TH[n].gc});x.drawImage(off,i*500,0)})}
+// all six side by side
+function all(q=['','ring lamp','ring','ring jets flame','ring jets drill bit','ring jets lamp'],yaw=-.45){off.width=250;V.size(250,820);x.fillStyle='#0b0910';x.fillRect(0,0,1500,820);Object.keys(TH).filter(k=>k.startsWith('goliath')).forEach((n,i)=>{REST=1;const m=goliath(n);for(const k of q[i].split(' ').filter(Boolean))worn(k,n,m);REST=0;V.load(m);V.draw({yaw,pitch:.12,mid:[0,18,0],span:100,time:2,rim:TH[n].rim,glow:TH[n].gc});x.drawImage(off,i*250,0)})}
+const Q=new URLSearchParams(location.search);Q.has('all')?all(undefined,+(Q.get('all')||-.45)):show(Q.get('n')||'goliath',Q.get('q')||'');
+</script>

@@ -36,7 +36,7 @@ import net.neoforged.neoforge.items.*;
 import java.util.*;
 
 /**
- * The Worldeater, a bucket-wheel digger for the Shattered Belt, see {@link GiantBE} for how it goes up. It makes ore by the chest from the seam below.
+ * The Worldeater, a bucket-wheel digger for the Sundered Belt, see {@link GiantBE} for how it goes up. It makes ore by the chest from the seam below.
  * One: the anchors, which catch what drifts by. Two: the hull with a reactor for two rods. Three: the wheel, for ore. Four: the crown, for twice as much and for Coreglass.
  */
 public class EaterBE extends GiantBE implements Belt.Air {
@@ -122,6 +122,9 @@ public class EaterBE extends GiantBE implements Belt.Air {
     @Override public Component about(int k, int n) { return about(Deck.values()[k], n); }
     /** the Air Room: everyone near it breathes, and has their weight back if they like */
     @Override public boolean covers(double x, double y, double z) { if (room(Deck.AIR) == 0) return false; BlockPos[] c = print.corners(facing()); BlockPos a = worldPosition.offset(c[0]), b = worldPosition.offset(c[1]); return x > Math.min(a.getX(), b.getX()) - 3 && x < Math.max(a.getX(), b.getX()) + 4 && z > Math.min(a.getZ(), b.getZ()) - 3 && z < Math.max(a.getZ(), b.getZ()) + 4 && y > worldPosition.getY() - 12 && y < worldPosition.getY() + 40; }
+    @Override public int spare() { return Math.max(0, Math.min(100_000, cell.getEnergyStored() - POWER / 10)); }
+    @Override public void spend(int n) { cell.use(n); }
+    @Override public boolean calms(BlockPos p) { return stage() > 0 && worldPosition.distSqr(p) < 64 * 64; }
     @Override public boolean weighs() { return weight && room(Deck.AIR) >= 2; }
     @Override protected void crew() { int n = room(Deck.AIR); if (n >= 3) for (Player p : aboard(12, 40)) { calmly(p, MobEffects.DIG_SPEED); if (n >= 4) calmly(p, MobEffects.DAMAGE_RESISTANCE); if (n >= 5) calmly(p, MobEffects.REGENERATION); if (n >= 6) calmly(p, MobEffects.MOVEMENT_SPEED); } }
     @Override public void onLoad() { super.onLoad(); Belt.air(level, this); }
@@ -213,8 +216,6 @@ public class EaterBE extends GiantBE implements Belt.Air {
     @Override public AbstractContainerMenu createMenu(int id, Inventory inv, Player p) { ask(); return new EaterMenu(id, inv, this); }
     @Override public Plan plan() { return PLAN; }
     @Override public int fill() { int n = 0; for (int k = 0; k < STORE; k++) if (!store.getStackInSlot(k).isEmpty()) n++; return 100 * n / STORE; }
-    /** for tests and the tour: as if this much lay under it, all in its own chunk */
-    public void deposit(int n) { ChunkPos c = new ChunkPos(worldPosition); field = new ArrayList<>(List.of(new Patch(c, n + Drawn.of((ServerLevel) level).taken(Deposits.BELT, c)))); wet = true; }
     public void crush(boolean b) { crush = b; }
     @Override protected void more(CompoundTag t, HolderLookup.Provider r) { t.putString("want", want); }
     @Override protected void saveMore(CompoundTag t, HolderLookup.Provider r) { t.put("rods", rods.serializeNBT(r)); t.putBoolean("crush", crush); t.putBoolean("send", send); t.putBoolean("weight", weight); t.putBoolean("wet", wet); t.putFloat("glass", glass); t.putInt("drift", drift); ListTag l = new ListTag(); for (ItemStack s : pending) if (!s.isEmpty()) l.add(s.save(r)); t.put("pending", l); }

@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:goliath_omni_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.goliath_omni"
+  },
+  "description": {
+   "translate": "advancement.ironstar.goliath_omni.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "goliath_omni_helm": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_omni_helm"
+     }
+    ]
+   }
+  },
+  "goliath_omni_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_omni_core"
+     }
+    ]
+   }
+  },
+  "goliath_omni_legs": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_omni_legs"
+     }
+    ]
+   }
+  },
+  "goliath_omni_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_omni_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:goliath_fault"
+}

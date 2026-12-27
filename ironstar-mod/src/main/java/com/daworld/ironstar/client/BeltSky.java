@@ -13,7 +13,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
 import org.joml.Matrix4f;
 
-/** The sky of the Shattered Belt: stars and clouds of gas that turn slowly, and the broken planet with its rings and its beating core. */
+/** The sky of the Sundered Belt: stars and clouds of gas that turn slowly, and the broken planet with its rings and its beating core. */
 final class BeltSky extends DimensionSpecialEffects {
     private static final ResourceLocation STARS = IronStar.rl("textures/environment/belt_sky.png"), PLANET = IronStar.rl("textures/environment/belt_planet.png"), GLOW = IronStar.rl("textures/environment/belt_glow.png");
     /** north, east, south, west, up, down: the middle of a face, its right and its down */

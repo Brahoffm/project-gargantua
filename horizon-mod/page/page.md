@@ -1,0 +1,72 @@
+# The CurseForge page
+
+**Name:** Project Gargantua
+**Summary:** Mine a sundered star belt with giant machines, wear a mech suit into the dark, and end up with a black hole on your back.
+**Category:** Technology (main), Ores and Resources, Armor Tools and Weapons, Dimensions, Mobs, Storage
+**License:** All Rights Reserved
+**Environment:** client and server, NeoForge, 1.21.1, Java 21
+**Required:** GeckoLib. **Optional:** JEI, Curios, Iron's Spells 'n Spellbooks, Ars Nouveau, FTB Teams, FTB Quests, Compact Machines
+**Avatar:** `avatar.png` (400 x 400). **Gallery:** `pictures/`, all taken in the game and not edited, only cropped
+
+---
+
+## Description
+
+Project Gargantua is one long tech and magic progression, from a handful of stardust to gear made of a black hole. It adds about 1,250 blocks and items, two dimensions to work in, an arena with three bosses, and an in-game guide that explains all of it.
+
+**Start here:** craft the Gargantua Guide from a book and an iron nugget. Its first chapter walks you through the first hour.
+
+### Machines
+- Single-block machines and multiblocks that make, fuse, press and salvage. Every side can be set to input or output.
+- **Singularities:** press blocks, liquids, power, food or souls into five kinds, up to five tiers each, and join them into a Black Hole.
+- **Star Orrery:** a multiblock that spins raw ore of any metal, from this mod or others, into twice as much dust.
+- **Reactors** in three sizes, plus batteries, pipes and power lines.
+
+### Ores and mining
+- New ores, metals, gems and alloys with plates, gears, rods and dusts, all with the common `c:` tags.
+- Fallen stars that land in the world and can be mined.
+- Drill rigs for deposits of ore, oil and gas, and three giant machines you build in stages: the **Leviathan** at sea, the **Faultbreaker** on land and the **Worldeater** in space.
+
+### Dimensions
+- **The Sundered Belt:** floating islands, each kind with its own ores. There is no air, so wear a whole Goliath Suit and watch its oxygen.
+- **The Deep Fault:** a dark, three-layer cave world. The Faultbreaker can dig it open late in the game, by a button. It never opens by itself.
+
+### Gear
+- **The Goliath Suit:** a mech suit in six tiers with an oxygen tank that a machine refills, a headlamp and a built-in drill that grows from 3x3 to 7x7.
+- Four late sets with armor, robes, a weapon, a bow, a shield, a mace, a tool and a spell book. The robes and spell books work with Iron's Spells and Ars Nouveau.
+- **The Rift Forge**, in an alien ship above the Belt, fuses your weapons with singularities.
+
+### Creatures and bosses
+- Nine creatures in the Belt and the Deep Fault. Some help you: the Drift Whale can be ridden by three players, the Breather refills your air. One is a boss, the Undermaw.
+- **The Hollow:** an arena in the void with a different boss each week: the Unmade, the Devourer or the Echo.
+- The Hollow Merchant visits the world's spawn every other day and trades for the item he is looking for. This can be turned off in the config.
+
+### Storage
+- Drums, silos, conveyors with sorters and splitters, pipes, and docks that send shuttles.
+- **Nyx**, a banker you hire with a contract, keeps a personal vault for each player. With FTB Teams installed, **Orion** keeps one for each team.
+
+### Good to know
+- **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Stellar Ores and so on). They always come together.
+- **FTB Quests:** if it is installed and your quest book is empty, the mod fills it with its own quests. A book that already has quests is left alone.
+- **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
+- **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
+- **Large packs:** the mod also splits very big recipe and tag packets when a player joins, so that they get through.
+- **Commands for server operators:** `/hollow admin` and `/hollowrift` manage the Merchant and the weekly boss, `/dwbank` places the bankers.
+- The mod makes no internet connections and collects no data.
+
+### Credits
+Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.0.0
+
+First release as one mod. It joins what used to be separate projects: Starwrought, IronStar Industries, Stellar Ores, Starhold, Star Touched, Star Armory, Star Charts and Star Links, and adds four parts that were not published before.
+
+- New: Stellar Mobs, nine creatures for the Sundered Belt and the Deep Fault
+- New: the Deep Fault, opened from the Faultbreaker
+- New: the Goliath Suit in six tiers, with rechargeable oxygen
+- New: the Hollow with its three bosses, the Hollow Merchant, and the Void Metal
+- New: the bankers Nyx and Orion, hired with contracts
+- Changed: recipe changes for other mods are off by default
+- Changed: works on its own, with GeckoLib as the only required mod

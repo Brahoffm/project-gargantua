@@ -45,7 +45,7 @@ public class BatteryBE extends SmallBE {
     }
     @Override public boolean click(Player p, ItemStack held) {
         if (held.is(Reg3.item("dense_cell")) && !dense && !gloam) { if (!level.isClientSide) { dense = true; held.consume(1, p); level.playSound(null, worldPosition, SoundEvents.COPPER_BULB_TURN_ON, SoundSource.BLOCKS, 1, .7f); sync(); } }
-        var tool = held.getCapability(Capabilities.EnergyStorage.ITEM); if (tool != null && tool.canReceive() && !level.isClientSide) { int n = tool.receiveEnergy(energy, false); energy -= n; if (n > 0) { level.playSound(null, worldPosition, SoundEvents.COPPER_BULB_TURN_ON, SoundSource.BLOCKS, .7f, 1.4f); sync(); } }
+        var tool = held.getCapability(Capabilities.EnergyStorage.ITEM); if (tool != null && tool.canReceive() && !level.isClientSide) { int n = held.getItem() instanceof com.daworld.ironstar.item.Goliath ? com.daworld.ironstar.item.Goliath.fill(held, energy) : tool.receiveEnergy(energy, false); energy -= n; if (n > 0) { level.playSound(null, worldPosition, SoundEvents.COPPER_BULB_TURN_ON, SoundSource.BLOCKS, .7f, 1.4f); sync(); } }
         if (!level.isClientSide) p.displayClientMessage(Component.translatable("ironstar.energy", String.format("%,d", energy), String.format("%,d", room())).withColor(0xF2A33A), true); return true;
     }
     @Override public int signal() { return (int) Math.ceil(15.0 * energy / room()); }

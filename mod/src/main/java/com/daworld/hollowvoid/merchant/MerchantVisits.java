@@ -19,14 +19,15 @@ import java.util.UUID;
 /**
  * His visits: every other day (server's local date) he appears at one of four spots on the spawn island and leaves
  * at midnight. Server data keys are the script's own (dw_hollow_here, dw_hollow_visit, dw_hollow_uuid), which the
- * Da World menu reads to show where he is.
+ * Gargantua menu reads to show where he is.
  */
 public final class MerchantVisits {
     static int ticks;
 
     @SubscribeEvent
     public static void tick(ServerTickEvent.Post e) {
-        if (++ticks % 600 != 0 || Boolean.getBoolean("dwquests.noVisits")) return;     // every 30 seconds
+        if (++ticks % 600 != 0) return;     // every 30 seconds
+        if (!com.daworld.hollowvoid.rift.RiftConfig.VISITS.get()) { if (here(e.getServer())) endVisit(e.getServer()); return; }
         check(e.getServer());
     }
 
@@ -73,12 +74,25 @@ public final class MerchantVisits {
         return new BlockPos(x, y, z);
     }
 
+    /** open ground at or near a place, for worlds without our spawn island */
+    public static BlockPos ground(ServerLevel lvl, BlockPos near) {
+        BlockPos first = null;
+        for (int r = 0; r <= 24; r += 4) for (int dx = -r; dx <= r; dx += 4) for (int dz = -r; dz <= r; dz += 4) {
+            if (Math.max(Math.abs(dx), Math.abs(dz)) != r) continue;
+            lvl.getChunk(near.getX() + dx >> 4, near.getZ() + dz >> 4);
+            BlockPos at = lvl.getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, near.offset(dx, 0, dz));
+            if (first == null) first = at;
+            if (at.getY() > lvl.getMinBuildHeight() && lvl.getFluidState(at.below()).isEmpty() && lvl.getBlockState(at.below()).isFaceSturdy(lvl, at.below(), net.minecraft.core.Direction.UP)) return at;
+        }
+        return first;
+    }
+
     public static HollowMerchant summon(MinecraftServer s, int day) {
         removeAll(s, false);
         ServerLevel lvl = s.overworld();
         BlockPos sp = lvl.getSharedSpawnPos();
         int[] spot = MerchantData.SPOTS[MerchantData.hubIndex(day)];
-        BlockPos at = findStand(lvl, sp.getX() + spot[0], sp.getY(), sp.getZ() + spot[1]);
+        BlockPos there = sp.offset(spot[0], 0, spot[1]), at = com.daworld.hollowvoid.menu.Hub.on(s) ? findStand(lvl, there.getX(), there.getY(), there.getZ()) : ground(lvl, there);
         return place(lvl, at, (float) (Mth.atan2(spot[0], -spot[1]) * Mth.RAD_TO_DEG));   // faces the middle of the island
     }
 
@@ -103,7 +117,7 @@ public final class MerchantVisits {
         d.putBoolean("dw_hollow_here", true);
         summon(s, day);
         var r = MerchantData.requestFor(day);
-        MerchantShop.announce(s, "The Hollow Merchant has arrived in one of the spawn hubs. He seeks: " + r.req().count() + " " + r.req().name()
+        MerchantShop.announce(s, (com.daworld.hollowvoid.menu.Hub.on(s) ? "The Hollow Merchant has arrived in one of the spawn hubs. He seeks: " : "The Hollow Merchant waits near the world's spawn. He seeks: ") + r.req().count() + " " + r.req().name()
                 + " (" + MerchantData.TIERS.get(r.tier()).name() + ").");
     }
 

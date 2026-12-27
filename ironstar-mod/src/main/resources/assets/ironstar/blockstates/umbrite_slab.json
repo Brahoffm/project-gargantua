@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "ironstar:block/umbrite_slab"
+  },
+  "type=top": {
+   "model": "ironstar:block/umbrite_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/umbrite_panel"
+  }
+ }
+}

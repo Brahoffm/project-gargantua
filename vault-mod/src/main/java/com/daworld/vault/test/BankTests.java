@@ -44,7 +44,7 @@ public final class BankTests {
     static final Set<UUID> GONE = ConcurrentHashMap.newKeySet();
 
     static ServerPlayer player(GameTestHelper h) {
-        Factions.testLookup = p -> TEAMS.get(p.getUUID()); Factions.testExists = id -> !GONE.contains(id);
+        Factions.parties = p -> TEAMS.get(p.getUUID()); Factions.known = id -> !GONE.contains(id);
         ServerPlayer p = h.makeMockServerPlayerInLevel();
         p.setGameMode(GameType.SURVIVAL);
         Vec3 at = h.absoluteVec(new Vec3(12.5, 2, 12.5)); p.moveTo(at.x, at.y, at.z, 0, 0);
@@ -235,5 +235,19 @@ public final class BankTests {
         l.get(0).hurt(lvl.damageSources().fall(), 1000);
         check(h, l.get(0).getHealth() == 20, "hurt");
         mk.discard(); l.get(0).discard(); h.succeed();
+    }
+
+    /** a contract brings a banker, only its signer can send them off, and then gets it back */
+    @GameTest(template = "arena", timeoutTicks = 20)
+    public static void contractsHireAndDismiss(GameTestHelper h) {
+        ServerPlayer p = player(h), other = player(h); var floor = h.absolutePos(new net.minecraft.core.BlockPos(6, 1, 6)); h.getLevel().setBlockAndUpdate(floor, net.minecraft.world.level.block.Blocks.STONE.defaultBlockState());
+        for (boolean personal : new boolean[]{true, false}) {
+            Item paper = (personal ? com.daworld.vault.ModRegistry.NYX_CONTRACT : com.daworld.vault.ModRegistry.ORION_CONTRACT).get(); p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new ItemStack(paper));
+            var hit = new net.minecraft.world.phys.BlockHitResult(Vec3.upFromBottomCenterOf(floor, 1), net.minecraft.core.Direction.UP, floor, false);
+            p.getMainHandItem().useOn(new net.minecraft.world.item.context.UseOnContext(p, net.minecraft.world.InteractionHand.MAIN_HAND, hit)); eq(h, 0, inv(p, paper), "contract after signing");
+            var there = h.getLevel().getEntitiesOfClass(Banker.class, new net.minecraft.world.phys.AABB(floor).inflate(3)); eq(h, 1, there.size(), "bankers"); eq(h, personal, there.getFirst().personal(), "the right one");
+            check(h, !BankerEvents.dismiss(other, there.getFirst()), "a stranger sent them off"); check(h, BankerEvents.dismiss(p, there.getFirst()), "the signer could not"); eq(h, 1, inv(p, paper), "contract back"); check(h, there.getFirst().isRemoved(), "still there"); p.getInventory().clearContent();
+        }
+        h.succeed();
     }
 }

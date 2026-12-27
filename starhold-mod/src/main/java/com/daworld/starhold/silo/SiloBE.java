@@ -35,6 +35,8 @@ public class SiloBE extends BlockEntity implements MenuProvider {
     private static final int QUIET = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE; public enum Phase { PLANNING, BUILDING, STANDING, FOLDING }
     /** every silo that is loaded, so that its blocks can find it. Kept apart for each side */
     private static final Map<Level, Set<SiloBE>> ALL = Collections.synchronizedMap(new WeakHashMap<>());
+    /** a silo knows its world, so a closed world would never leave the list by itself */
+    public static void closed(net.neoforged.neoforge.event.level.LevelEvent.Unload e) { if (e.getLevel() instanceof Level l) ALL.remove(l); }
     public Silo kind = Silo.PLAIN; public Phase phase = Phase.PLANNING; public int[] given = new int[0]; private int cursor, mend; private long age; private boolean dirty, announce = true; private UUID folder;
     public final Tank tank = new Tank();
     public final ItemStackHandler kit = new ItemStackHandler(1) {

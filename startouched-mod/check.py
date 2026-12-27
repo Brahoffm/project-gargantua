@@ -24,9 +24,7 @@ def ids(x):
     if isinstance(x,list): return [i for v in x for i in ids(v)]
     return [x] if isinstance(x,str) and re.fullmatch(r'(ironstar|starwrought|dwquests|starhold):[a-z_0-9]+',x) else []
 for f in glob.glob(R+'data/**/recipe/**/*.json',recursive=True)+[A+'guide.json']+glob.glob(R+'data/startouched/tags/item/*.json')+glob.glob(R+'data/startouched/advancement/*.json'): bad+=[(f,i) for i in ids(json.load(open(f,encoding='utf8'))) if i not in IT]
-import gzip,struct
-b=gzip.open(R+'ship.bin').read(); p=1; pal=[]
-for _ in range(b[0]): k=struct.unpack('>H',b[p:p+2])[0]; pal.append(b[p+2:p+2+k].decode()); p+=2+k
+pal=json.load(open(R+'ship.json',encoding='utf8'))['palette']
 for q in pal: bad+=[('ship',q)] if not any(i.startswith('minecraft:') or i in IT for i in q.split('|')) else []
 txt=' '.join(L.values()).lower(); bad+=[('names another mod',w) for w in ('mekanism','immersive','tetra','silent gear','apotheosis','allthemod','atm') if re.search(r'\b'+w,txt)]
 print(n,'models,',len(keys),'text keys, ship made of',len(pal),'blocks; problems:',bad or 'none')

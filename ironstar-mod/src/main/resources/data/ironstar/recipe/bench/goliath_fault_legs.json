@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:goliath_belt_legs",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/faultsteel",
+   "count": 7
+  },
+  {
+   "item": "ironstar:fault_shard",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:goliath_fault_legs",
+  "count": 1
+ }
+}

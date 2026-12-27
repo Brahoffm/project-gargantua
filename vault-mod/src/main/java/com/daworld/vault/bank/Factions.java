@@ -8,14 +8,14 @@ import java.util.UUID;
 import java.util.function.Function;
 import java.util.function.Predicate;
 
-/** FTB Teams parties ("factions"), read by reflection so the mod still runs without FTB Teams (dev client, tests). */
+/** FTB Teams parties ("factions"), read by reflection so the mod still runs without FTB Teams. */
 public final class Factions {
     public record Faction(UUID id, String name, UUID leader, boolean owner, boolean officer) {}
     private static final String API = "dev.ftb.mods.ftbteams.api.";
     private static boolean warned;
-    /** for GameTests */
-    public static Function<ServerPlayer, Faction> testLookup;
-    public static Predicate<UUID> testExists;
+    /** where parties come from: whose a player is in, and which there still are */
+    public static Function<ServerPlayer, Faction> parties = Factions::ftbTeams;
+    public static Predicate<UUID> known = Factions::inFtbTeams;
 
     private static Object call(String type, Object on, String name, Class<?>[] sig, Object... args) throws ReflectiveOperationException {
         return Class.forName(API + type).getMethod(name, sig).invoke(on, args);
@@ -26,8 +26,8 @@ public final class Factions {
     private static void warn(Exception e) { if (!warned) { warned = true; DaVault.LOG.warn("[bank] FTB Teams isn't available; faction vaults are closed", e); } }
 
     /** the player's party, or null */
-    public static Faction of(ServerPlayer p) {
-        if (testLookup != null) return testLookup.apply(p);
+    public static Faction of(ServerPlayer p) { return parties.apply(p); }
+    private static Faction ftbTeams(ServerPlayer p) {
         try {
             Class<?>[] none = {}, uuid = {UUID.class};
             Object team = ((Optional<?>) call("TeamManager", manager(), "getTeamForPlayer", new Class<?>[]{ServerPlayer.class}, p)).orElse(null);
@@ -40,8 +40,8 @@ public final class Factions {
     }
 
     /** whether a party still exists; true when unsure, so a vault is never taken from a living party */
-    static boolean exists(UUID id) {
-        if (testExists != null) return testExists.test(id);
+    static boolean exists(UUID id) { return known.test(id); }
+    private static boolean inFtbTeams(UUID id) {
         try { return ((Optional<?>) call("TeamManager", manager(), "getTeamByID", new Class<?>[]{UUID.class}, id)).isPresent(); }
         catch (ReflectiveOperationException | RuntimeException e) { warn(e); return true; }
     }

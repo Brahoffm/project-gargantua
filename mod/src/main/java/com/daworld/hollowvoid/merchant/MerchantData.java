@@ -18,12 +18,18 @@ public final class MerchantData {
     public static final boolean STARWROUGHT = ModList.get().isLoaded("starwrought");
     @SafeVarargs private static <T> List<T> plus(List<T> base, T... ours) { List<T> l = new ArrayList<>(base); if (STARWROUGHT) l.addAll(List.of(ours)); return List.copyOf(l); }
 
+    /** a metal of ours, or netherite without its mod: always one of them, so that the same day asks for the same place in the list */
+    private static Req metal(int count, String id, String name) {
+        return has(id) ? new Req(count, id, name) : new Req(count, "minecraft:netherite_ingot", "Netherite Ingot");
+    }
+    private static boolean has(String id) { return ModList.get().isLoaded(id.substring(0, id.indexOf(':'))); }
+
     public static final List<Tier> TIERS = List.of(
             new Tier("Offering", 1, 55, plus(List.of(
                     new Req(8, "mysticalagriculture:supremium_ingot", "Supremium Ingot"),
                     new Req(4, "mekanism:ultimate_control_circuit", "Ultimate Control Circuit"),
                     new Req(1, "ae2:cell_component_256k", "256k ME Storage Component"),
-                    new Req(4, "allthemodium:vibranium_allthemodium_alloy_ingot", "Vibranium-Allthemodium Alloy Ingot"),
+                    metal(4, "ironstar:shadesteel_ingot", "Shadesteel Ingot"),
                     new Req(8, "powah:crystal_nitro", "Nitro Crystal"),
                     new Req(1, "draconicevolution:awakened_core", "Draconic Core"),
                     new Req(16, "mekanism:pellet_polonium", "Polonium Pellet"),
@@ -37,7 +43,7 @@ public final class MerchantData {
                     new Req(4, "mysticalagradditions:insanium_ingot", "Insanium Ingot"),
                     new Req(1, "powah:energy_cell_nitro", "Nitro Energy Cell"),
                     new Req(4, "mekanism:sps_casing", "SPS Casing"),
-                    new Req(4, "allthemodium:unobtainium_ingot", "Unobtainium Ingot"),
+                    metal(4, "ironstar:faultsteel_ingot", "Faultsteel Ingot"),
                     new Req(1, "modern_industrialization:quantum_helmet", "Quantum Helmet"),
                     new Req(1, "mekanism:qio_drive_supermassive", "Supermassive QIO Drive")),
                     new Req(8, "starwrought:void_alloy", "Void Alloy Ingot"),
@@ -92,11 +98,21 @@ public final class MerchantData {
         public double next() { s = (s * 1664525L + 1013904223L) % 4294967296L; return s / 4294967296.0; }
     }
 
-    /** for GameTests: a request to use instead of the day's */
-    public static Request testRequest;
+    /** what he asks for on a day */
+    public static java.util.function.IntFunction<Request> calendar = MerchantData::listed;
+    public static Request requestFor(int day) { return calendar.apply(day); }
 
-    public static Request requestFor(int day) {
-        if (testRequest != null) return testRequest;
+    /** the day's request; the next in his list when that item's mod isn't here */
+    public static Request listed(int day) {
+        Request r = pick(day);
+        for (int t = 0; t < TIERS.size(); t++) {
+            int tier = (r.tier() + t) % TIERS.size(); List<Req> l = TIERS.get(tier).items(); int at = t == 0 ? l.indexOf(r.req()) : 0;
+            for (int i = 0; i < l.size(); i++) { Req q = l.get((at + i) % l.size()); if (net.minecraft.core.registries.BuiltInRegistries.ITEM.containsKey(net.minecraft.resources.ResourceLocation.parse(q.id()))) return new Request(tier, q); }
+        }
+        return r;
+    }
+    /** what the day's numbers say, whether or not the item exists */
+    public static Request pick(int day) {
         Rng r = new Rng(day);
         double roll = r.next() * 100, acc = 0;
         for (int i = 0; i < TIERS.size(); i++) {

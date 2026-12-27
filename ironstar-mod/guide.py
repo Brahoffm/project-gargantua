@@ -1,26 +1,28 @@
-"""The IronStar chapters of the Da World Guide, with their pictures and recipe pages. Run inside gen.py just before the names are written.
+"""The IronStar chapters of the Gargantua Guide, with their pictures and recipe pages. Run inside gen.py just before the names are written.
 The chapters about Starwrought and Hollow Void are in guide_others.py, those about Starhold in that mod.
 On its own, "python guide.py" cuts the pictures out of the tours' screenshots in run/screenshots into guide_pics (kept in git).
 In a text, *word* is shown in amber. A page is a text, or T(text, pic=, model=, items=), PARTS(plan) or STAGE(giant, n)."""
 import json, os, re, sys, glob, shutil
 PICS = {  # name: (screenshot, middle x, middle y, width), all as a share of the picture
  'pool': ('01_cave_pool', .47, .52, .75), 'scan': ('08_scanner_seep', .5, .5, .98), 'kiln': ('19_kiln', .44, .3, .55), 'rigs': ('42_overview', .5, .6, .7), 'drill': ('43_drill', .5, .62, .62), 'pump': ('45_pump_a', .5, .66, .62),
- 'machines': ('53_machines', .5, .52, .8), 'works': ('73_row_one', .5, .52, .75), 'liquids': ('85_liquids', .55, .55, .85), 'reactor': ('105_grand_reactor', .56, .6, .75), 'gate': ('108_gate_open', .52, .62, .8), 'suits': ('122_sealed', .5, .62, .7),
- 'lev1': ('206_stage1', .56, .42, .6), 'lev2': ('206_stage2', .56, .42, .6), 'lev3': ('206_stage3', .56, .3, .72), 'lev4': ('206_stage4', .55, .3, .72), 'lev': ('206h_all_rooms', .5, .42, .95), 'levnight': ('225_night', .5, .45, .9), 'walk': ('212_walkway', .5, .55, .95), 'dive': ('227_dive_suit', .5, .65, .8),
+ 'machines': ('53_machines', .5, .52, .8), 'works': ('73_row_one', .5, .52, .75), 'liquids': ('85_liquids', .55, .55, .85), 'reactor': ('105_grand_reactor', .56, .6, .75), 'gate': ('108_gate_open', .52, .62, .8), 'suits': ('500_all', .505, .51, .7),
+ 'lev1': ('206_stage1', .56, .42, .6), 'lev2': ('206_stage2', .56, .42, .6), 'lev3': ('206_stage3', .56, .3, .72), 'lev4': ('206_stage4', .55, .3, .72), 'lev': ('206h_all_rooms', .5, .42, .95), 'levnight': ('225_night', .5, .45, .9), 'walk': ('212_walkway', .5, .55, .95), 'dive': ('526_water_outside', .5, .645, .8),
  'lost': ('lost_lost_meadow', .5, .6, .95), 'belt': ('300_land', .5, .5, .95), 'eat': ('321_with_planet', .5, .5, 1), 'eat1': ('310_stage1', .55, .5, .5), 'eat2': ('310_stage2', .55, .45, .5), 'eat3': ('310_stage3', .6, .45, .5), 'eat4': ('310_stage4', .58, .42, .55),
- 'fau1': ('405_stage1', .56, .42, .8), 'fau2': ('405_stage2', .56, .42, .8), 'fau3': ('405_stage3', .56, .42, .8), 'fau4': ('405_stage4', .56, .42, .8), 'fau': ('409_all_rooms', .56, .4, .9), 'surge': ('415_surge', .56, .32, .75), 'valve': ('424_valve', .5, .6, .8)}
+ 'fau1': ('405_stage1', .56, .42, .8), 'fau2': ('405_stage2', .56, .42, .8), 'fau3': ('405_stage3', .56, .42, .8), 'fau4': ('405_stage4', .56, .42, .8), 'fau': ('409_all_rooms', .56, .4, .9), 'surge': ('415_surge', .56, .32, .75), 'valve': ('424_valve', .5, .6, .8),
+ 'capsule': ('907_capsule', .5, .5, .6), 'dock': ('910_dock', .48, .58, .62), 'umbrite': ('915_ore_seen', .44, .58, .6), 'lightlake': ('919_lake', .5, .55, .95)}
 W, H = 448, 184
 def cut():
     from PIL import Image
     os.makedirs('guide_pics', exist_ok=True)
     for n, (s, x, y, w) in PICS.items():
+        if sys.argv[1:] and n not in sys.argv[1:]: continue                            # with names behind it: only these
         im = Image.open(f'run/screenshots/sb_{s}.png').convert('RGB'); a, b = im.size; cw = a * w; ch = cw * H / W; l = min(max(0, a * x - cw / 2), a - cw); t = min(max(0, b * y - ch / 2), b - ch)
-        im.crop((int(l), int(t), int(l + cw), int(t + ch))).resize((W, H), Image.LANCZOS).quantize(112, dither=Image.FLOYDSTEINBERG).save(f'guide_pics/{n}.png', optimize=True)
+        im.crop((int(l), int(t), int(l + cw), int(t + ch))).resize((W, H), Image.LANCZOS).quantize(112, method=2 if n == 'suits' else None, dither=Image.FLOYDSTEINBERG).save(f'guide_pics/{n}.png', optimize=True)
 
 def T(t, pic=None, model=None, items=''): return dict(t=t, pic=pic, model=model, items=items.split())
 def PARTS(plan): return dict(plan=plan)
 def STAGE(g, n): return dict(stage=[g, n])
-TABS = [('Start here', 'guide'), ('1. Prospector', 'rig_hammer'), ('2. Field', 'field_controller'), ('3. Works', 'works_controller'), ('4. Fissile', 'dusk_rod'), ('5. Leviathan', 'leviathan_controller'), ('6. Worldeater', 'worldeater_controller'), ('7. Faultbreaker', 'faultbreaker_controller')]
+TABS = [('Start here', 'guide'), ('1. Prospector', 'rig_hammer'), ('2. Field', 'field_controller'), ('3. Works', 'works_controller'), ('4. Fissile', 'dusk_rod'), ('5. Leviathan', 'leviathan_controller'), ('6. Worldeater', 'worldeater_controller'), ('7. Faultbreaker', 'faultbreaker_controller'), ('8. Deep Fault', 'descent_capsule')]
 C = []
 def ch(tab, id, title, icon, *pages, make=''): C.append((tab, id, title, icon, [T(p) if isinstance(p, str) else p for p in pages], make.split()))
 
@@ -31,7 +33,7 @@ ch(0, 'welcome', 'Welcome', 'guide',
  'How to use this book\n\n*Click a chapter* on the left, turn pages with the arrows or the mouse wheel.\n\n*Search* at the bottom left looks through every chapter.\n\n*Click any item* in the book to see how it is made, right-click to see what it is used for (with JEI).\n\n*Drag a machine* to turn it.\n\n*Sneak and right-click* one of our machines with the book in your hand, and it opens at the page about it.', make='guide')
 ch(0, 'road', 'The way ahead', 'core_sampler',
  'The first half\n\n*1. Prospector.* Find Seep, cook iron in it, set up a bench. No power yet.\n\n*2. Field.* The first power, the first circuit, and two rigs that bring up ore and oil.\n\n*3. Works.* Oil and gas split into useful parts, better metals and circuits, and super lava. The biggest stage.',
- 'The second half\n\n*4. Fissile.* Duskium and reactors that run on cold. Ends at the Launch Gate.\n\n*5. Leviathan.* An oil platform out at sea.\n\n*6. Worldeater.* A digger in the Shattered Belt, a broken world of our own.\n\n*7. Faultbreaker.* It cracks the rock and brings up light.\n\nEach giant gives the one thing that the next one is built from.')
+ 'The second half\n\n*4. Fissile.* Duskium and reactors that run on cold. Ends at the Launch Gate.\n\n*5. Leviathan.* An oil platform out at sea.\n\n*6. Worldeater.* A digger in the Sundered Belt, a broken world of our own.\n\n*7. Faultbreaker.* It cracks the rock and brings up light.\n\n*8. Deep Fault.* What was down there all along.\n\nEach giant gives the one thing that the next one is built from.')
 ch(0, 'first_hour', 'Your first hour', 'hand_scanner',
  T('1. Craft a *Hand Scanner* and set it to Seep.\n2. Walk to a bright chunk, find the pool, fill a bucket.\n3. Take *Bogsalt* and *Boglight* from its shore.\n4. Craft a *Seep Crucible*. Cook iron in Seep over coal: that is *Ferrotite*.\n5. Craft a *Rig Hammer* and a *Parts Bench*.\n6. Make a *Hand Crusher*, then Tar Resin and Seals.\n7. Make a *Field Kiln* and wall it with Bog Bricks.\n8. Join Ferrotite and Coke into *Rigsteel*. Stage 2 is open.', items='hand_scanner seep_bucket seep_crucible ferrotite_ingot rig_hammer parts_bench field_kiln rigsteel_ingot'))
 ch(0, 'scanning', 'Finding things', 'survey_scanner',
@@ -106,7 +108,7 @@ ch(3, 'comfort', 'Handy machines', 'auto_bench',
 
 # ================================================================ 4
 ch(4, 'cold', 'Living with Duskium', 'pressium_canister',
- T('Duskium drinks in heat. While you carry it, it *slows you down*, dims your sight and *fades to Husk*.\n\nA *Pressium Canister* on you stops the fading. A *Cold Locker* keeps it for good, and plain food in it grows back.\n\nThe whole *Sealed Suit* takes away the rest: no slowing, no dimming, air under water. You need it again for the Shattered Belt.', items='pressium_canister cold_locker radiation_meter sealed_hood sealed_jacket sealed_trousers sealed_boots'), make='pressium_canister sealed_cloth radiation_meter sealed_hood sealed_jacket sealed_trousers sealed_boots cold_locker')
+ T('Duskium drinks in heat. While you carry it, it *slows you down*, dims your sight and *fades to Husk*.\n\nA *Pressium Canister* on you stops the fading. A *Cold Locker* keeps it for good, and plain food in it grows back.\n\nThe *Goliath Suit* takes away the rest: no slowing, no dimming. Its first tier is made of *Sealed Cloth* and Nightsteel, so make it soon. It has a chapter of its own.', items='pressium_canister cold_locker radiation_meter sealed_cloth goliath_core'), make='pressium_canister sealed_cloth radiation_meter cold_locker')
 ch(4, 'processor', 'Dusk Processor', 'dusk_processor',
  'The third circuit. It takes three new things:\n\n*Nightcopper,* from Seepcopper and Duskium in the Arc Kiln. It carries power without loss.\n\n*Dusk Wafers,* cut from Duskium with acid.\n\n*Nightsteel,* the walls of a reactor.\n\nNearly every machine of this stage asks for one, so make a stack.', make='nightcopper_ingot nightcopper_wire nightsteel_ingot dusk_wafer dusk_processor cold_core duskwater_bucket')
 ch(4, 'rods', 'Fuel rods', 'dusk_rod', T('The *Rod Assembler* fills Rod Shells. What stands next to a rod in the reactor matters.', model='rod_assembler'), PARTS('rod_assembler'),
@@ -117,12 +119,19 @@ ch(4, 'reactor', 'Cold Reactor', 'reactor_controller',
  T('Nine rods.', model='cold_reactor'), PARTS('cold_reactor'), T('Twenty-five rods. Changes more slowly.', model='large_reactor'), PARTS('large_reactor'), T('Forty-nine rods, up to 45,000 FE a tick with Dusk Rods alone.', model='grand_reactor'), PARTS('grand_reactor'), make='reactor_controller heat_exchanger gloamglass husk_bricks thermal_lance gloam_battery')
 ch(4, 'clash', 'Clash Generator', 'twinstone', T('Something molten on one side, *Duskwater* on the other. In FE a tick: lava 3,000, Tarfire 6,000, Coremelt 12,000.', model='clash_generator'), PARTS('clash_generator'), make='twinstone')
 ch(4, 'beacon', 'Dusk Beacon', 'dusk_lens', T('While it has power, *no monster appears* by itself within 96 blocks. Spawners still work.', model='dusk_beacon'), PARTS('dusk_beacon'), make='dusk_lens')
-ch(4, 'gear4', 'Shadesteel and suits', 'shadesteel_pickaxe',
- T('*Shadesteel* tools charge like the Powered Drill. Sneak and right-click: 3 by 3, or a whole tree with the axe.', pic='suits', items='shadesteel_pickaxe shadesteel_axe shadesteel_sword night_goggles ember_hood melt_lance'),
- '*Night Goggles:* see in the dark and through liquids. They work in the off hand too.\n\n*Ember Suit:* the whole set lets you swim in lava, even in Coremelt, on top of all the Sealed Suit does.\n\n*Melt Lance:* fill it with Coremelt and it melts a tunnel 3 wide, 3 high and 6 long. Ores come out smelted.\n\n*Gloam Lamp:* sheds darkness or violet light.', make='shadesteel_ingot shadesteel_pickaxe shadesteel_axe shadesteel_sword night_goggles ember_jacket melt_lance')
+ch(4, 'gear4', 'Shadesteel tools', 'shadesteel_pickaxe',
+ T('*Shadesteel* tools charge like the Powered Drill. Sneak and right-click: 3 by 3, or a whole tree with the axe.', items='shadesteel_pickaxe shadesteel_axe shadesteel_sword night_goggles melt_lance'),
+ '*Night Goggles:* see in the dark and through liquids. They work in the off hand too.\n\n*Melt Lance:* fill it with Coremelt and it melts a tunnel 3 wide, 3 high and 6 long. Ores come out smelted.\n\n*Gloam Lamp:* sheds darkness or violet light.', make='shadesteel_ingot shadesteel_pickaxe shadesteel_axe shadesteel_sword night_goggles melt_lance')
+ch(4, 'goliath', 'The Goliath Suit', 'goliath_core',
+ T('Our own *mech suit*, and the only suit there is. It has *six tiers*: Sealed, Ember, Dive, Beltium, Faultsteel and Black Hole.', pic='suits', items='goliath_helm goliath_core goliath_legs goliath_boots'),
+ T('With all four pieces on and power in its core you have air from its tank, Duskium does nothing to you, and neither cold nor falls hurt you. Its *headlamp* lights up what you look at, up to 40 blocks away, and it has a *drill*: with an empty hand you dig *3 by 3*, whatever the best tools can. Hold *Sneak* to take one block.', items='goliath_helm goliath_core goliath_legs goliath_boots'),
+ 'Power\n\nThe *core* holds 2 million FE for the whole suit, and more with every tier. Hold it and click a battery, or put it in any charger. An *Air Maker*, a *Return Pad* and the *Worldeater* charge it while you stand in their air.\n\nStaying alive costs 20 FE a tick, but only where there is no air, or in something hot.\n\nWhen it is empty, a *reserve* keeps the suit going for one more minute.',
+ T('Oxygen\n\nEvery suit has a *tank* of a set size, and the display shows how long it lasts. It empties only where there is no air: under water and out in the Sundered Belt.\n\nOnly an *Oxygen Station* fills it. Give it power and stand within *4 blocks* with the suit on: every second gives a minute of oxygen, for 5,000 FE. It works in any world and under water, so take one along. You can also click it with a core in your hand.\n\n*Tank:* Sealed 10 minutes, Ember 12, Dive 15, Beltium 20, Faultsteel 30, Black Hole endless.', items='oxygen_station'),
+ 'Switches\n\nPress *apostrophe* for its window: every part of the suit has a switch there. With *Sneak* held, the same key scans for ores.\n\nYou can pick another key in the game\'s controls.',
+ T('Six tiers\n\nThe first is *Sealed*. Each piece is made again *out of the one before it*. It keeps its power, enchantments and name, and the drill gets faster.\n\n*Ember:* swims in lava, even in Coremelt. Drills *5 by 5*.\n*Dive:* swims fast, sees far in the deep.\n*Beltium:* thrusters. Jump twice to fly.\n*Faultsteel:* drills *7 by 7*, and an ore scanner.\n*Black Hole:* needs no power, ever.\n\nThe suit can do what the *lowest* of its four pieces can.', items='goliath_ember_core goliath_dive_core goliath_belt_core goliath_fault_core goliath_omni_core'), make='oxygen_station goliath_helm goliath_core goliath_legs goliath_boots goliath_ember_core goliath_dive_core goliath_belt_core goliath_fault_core goliath_omni_core')
 ch(4, 'gate', 'Launch Gate', 'boosted_rig_fuel_bucket',
- T('The way to the *Shattered Belt*. You need it for the Worldeater, not for the Leviathan.', pic='gate'), PARTS('launch_gate'),
- 'Fill it with *50 million FE* and *64 buckets of Boosted Rig Fuel*, then open it. That is needed only once: the gate stays open.\n\nWalk through and you stand on a pad of your own. *Click the arrow* in the middle of the pad to go home.\n\nDo not go without a whole *Sealed Suit*: there is no air out there.')
+ T('The way to the *Sundered Belt*. You need it for the Worldeater, not for the Leviathan.', pic='gate'), PARTS('launch_gate'),
+ 'Fill it with *50 million FE* and *64 buckets of Boosted Rig Fuel*, then open it. That is needed only once: the gate stays open.\n\nWalk through and you stand on a pad of your own. *Click the arrow* in the middle of the pad to go home.\n\nDo not go without a whole *Goliath Suit* and a full tank: there is no air out there.')
 
 # ================================================================ 5
 ch(5, 'giants', 'How giants work', 'leviathan_controller',
@@ -139,13 +148,13 @@ ch(5, 'run5', 'Running the Leviathan', 'leviathan_drill_head',
 ch(5, 'rooms5', 'Its rooms', 'sea_filter',
  T('*Pump:* more brine. (Legs)\n*Engine:* more power from the same fuel. (Decks)\n*Switch House:* everything takes less power. (Decks)\n*Bunk Room:* feeds and heals everyone on board, and you wake up here. (Decks)\n*Drill Floor:* more oil and gas. (Derrick)\n*Workshop:* drill heads last longer. (Bunk Room)\n*Control Room:* more Abyssite. (Workshop)\n\nIn brackets: what has to stand first.\n\nBelow: the supplies, in the same order.', items='sea_filter oil_cartridge power_fuse ration_crate mud_cartridge grinding_wheel sounding_tape'), make='sea_filter oil_cartridge power_fuse ration_crate mud_cartridge grinding_wheel sounding_tape')
 ch(5, 'abyssite', 'Abyssite', 'abyssite',
- T('Deep-sea crystal. Only the Leviathan brings it up, and the Worldeater is built from it.', pic='dive', items='abyssite tidesteel_ingot abyssal_processor abyssal_heart dive_hood dive_jacket dive_trousers dive_boots'),
- '*Tidesteel* is Abyssite and Saltsteel, quenched in Duskwater in a Melt Forge.\n\n*Abyssal Processor:* the fourth circuit, and the best yet for a room.\n\n*Dive Suit:* all four pieces give air and sight under water. You swim far faster and dig as if on land. It is sealed too, so it also works in the Shattered Belt.', make='abyssite_dust tidesteel_ingot abyssal_processor dive_hood dive_jacket dive_trousers dive_boots')
+ T('Deep-sea crystal. Only the Leviathan brings it up, and the Worldeater is built from it.', pic='dive', items='abyssite tidesteel_ingot abyssal_processor abyssal_heart goliath_dive_core'),
+ '*Tidesteel* is Abyssite and Saltsteel, quenched in Duskwater in a Melt Forge.\n\n*Abyssal Processor:* the fourth circuit, and the best yet for a room.\n\n*Dive tier:* make your Goliath Suit again with Tidesteel. You swim far faster, dig as if on land and see far under water, and its tank lasts 15 minutes.', make='abyssite_dust tidesteel_ingot abyssal_processor goliath_dive_helm goliath_dive_core goliath_dive_legs goliath_dive_boots')
 
 # ================================================================ 6
-ch(6, 'belt', 'The Shattered Belt', 'star_shard',
- T('A broken world: slabs of rock adrift under a cracked planet.', pic='belt', items='beltrock raw_beltium star_shard air_maker sealed_hood'),
- '*No air.* Wear a whole Sealed, Ember or Dive Suit, or stay near a powered *Air Maker* (10 blocks).\n\n*Little weight.* You jump far and land softly.\n\n*No monsters.* If you fall off, the pad pulls you back, with half your health.\n\n*Raw Beltium* is the ore of the dark rock of the Belt itself. *Star Shards* grow on top of the plates. You can mine both by hand, and you need both for the Worldeater.\n\n*Drift Boots* halve your weight anywhere, and no fall hurts.', make='air_maker star_dust beltium_ingot skysteel_ingot drift_boots')
+ch(6, 'belt', 'The Sundered Belt', 'star_shard',
+ T('A broken world: slabs of rock adrift under a cracked planet.', pic='belt', items='beltrock raw_beltium star_shard air_maker goliath_helm'),
+ '*No air.* Wear a whole *Goliath Suit* and watch its oxygen, or stay near a powered *Air Maker* (10 blocks). Take an *Oxygen Station* along.\n\n*Little weight.* You jump far and land softly.\n\n*Look around.* With *Stellar Mobs*, things live here, and some of them hunt. If you fall off, the pad pulls you back, with half your health.\n\n*Raw Beltium* is the ore of the dark rock of the Belt itself. *Star Shards* grow on top of the plates. You can mine both by hand, and you need both for the Worldeater.\n\n*Drift Boots* halve your weight anywhere, and no fall hurts.', make='air_maker star_dust beltium_ingot skysteel_ingot drift_boots')
 ch(6, 'lost', 'The lost islands', 'seam_finder',
  'The Belt is what is left of many worlds. *Pieces of them drift here*, each with the ore of its own world, and far more of it than at home. A rift runs around each kind.\n\nThis is the place to dig. The thickest islands go down more than sixty blocks.',
  T('A green island, seen from its edge.', pic='lost'),
@@ -163,8 +172,8 @@ ch(6, 'coreglass', 'Coreglass', 'coreglass',
 
 # ================================================================ 7
 ch(7, 'site7', 'Finding a site', 'shale_sounder',
- T('It works in the *Overworld* and in the *Shattered Belt*, on open ground, 96 blocks from the next one.\n\nIt levels dirt, sand and stone by itself. Trees and buildings stop it.', pic='fau'), T('Use a *Shale Sounder* first. It tells what lies in reach, where the richest rock is, and whether the machine fits here.\n\nClear any trees, and leave open sky above: the tower is about 44 blocks tall.', items='shale_sounder faultbreaker_controller'),
- T('What it brings up\n\nIn the Overworld: *Shale Oil*, *Natural Gas* and *Lithium Brine*.\n\nIn the Shattered Belt: *Sunmelt*, *Nebula Gas* and *Duskwater*. There you can also feed it Duskwater in place of water, a quarter as much.\n\n*Faultlight* comes in both, three times as much in the Belt.', items='shale_oil_bucket natural_gas_bucket lithium_brine_bucket sunmelt_bucket nebula_gas_bucket duskwater_bucket faultlight_bucket'), make='shale_sounder faultbreaker_controller fault_casing')
+ T('It works in the *Overworld* and in the *Sundered Belt*, on open ground, 96 blocks from the next one.\n\nIt levels dirt, sand and stone by itself. Trees and buildings stop it.', pic='fau'), T('Use a *Shale Sounder* first. It tells what lies in reach, where the richest rock is, and whether the machine fits here.\n\nClear any trees, and leave open sky above: the tower is about 44 blocks tall.', items='shale_sounder faultbreaker_controller'),
+ T('What it brings up\n\nIn the Overworld: *Shale Oil*, *Natural Gas* and *Lithium Brine*.\n\nIn the Sundered Belt: *Sunmelt*, *Nebula Gas* and *Duskwater*. There you can also feed it Duskwater in place of water, a quarter as much.\n\n*Faultlight* comes in both, three times as much in the Belt.', items='shale_oil_bucket natural_gas_bucket lithium_brine_bucket sunmelt_bucket nebula_gas_bucket duskwater_bucket faultlight_bucket'), make='shale_sounder faultbreaker_controller fault_casing')
 ch(7, 'build7', 'Building the Faultbreaker', 'fault_casing', *[STAGE('faultbreaker', n) for n in range(1, 5)], make='pad_concrete frack_pump pressure_ring relief_valve')
 ch(7, 'run7', 'Pressure and surges', 'perforator',
  T('Put in a *Perforator*, water and any sand. Then set the *pumps* in the window, from 0 to 100.', pic='surge'),
@@ -177,6 +186,20 @@ ch(7, 'faultlight', 'Faultlight', 'fault_shard',
 ch(7, 'catalysts', 'Catalysts', 'first_ember',
  T('Every giant has a violet slot. Put a rare item in, and the giant finds things it never would alone. *One is used up every ten minutes* of work, and it does not come back.\n\nFrom weak to strong: Star Shard, Coreglass, Abyssal Heart, and from our other mods *Void Alloy* and the *Void Ingot*.\n\nThey bring diamonds, emeralds and more. Point at the slot to see what yours can find, and how likely it is.', items='star_shard coreglass abyssal_heart starwrought:void_alloy dwquests:void_ingot'),
  T('Three things are found in no other way, about one for every twelve Void Ingots:\n\n*Drowned Moon,* in the Leviathan.\n*Planet Seed,* in the Worldeater.\n*First Ember,* in the Faultbreaker.\n\nTogether they make the *Genesis Upgrade*. It counts as two each of Speed, Thrift, Yield and Reach, and as one Silent. One fits in each machine.\n\nThis is the end of the road, for now.', items='drowned_moon planet_seed first_ember genesis_upgrade'), make='genesis_upgrade')
+
+# ================================================================ 8
+ch(8, 'toodeep', 'Too deep', 'descent_capsule',
+ T('After *three surges* the Faultbreaker\'s window has a new button: *Dig deeper*. Nothing happens unless you press it, twice.\n\nThen the alarm rings, the ground shakes, and the well breaks through. *Something comes up.* Have your suit on.\n\nThe machine loses no block and works on as before. You can take it apart and build it again anywhere, only not on top of the way down.'),
+ T('The way down is under the machine. *Take the Faultbreaker apart* with a sneaking right-click of the Cutting Torch, or break its controller, and a *hatch* stays behind in the ground.\n\nPut a *Descent Capsule* on the hatch.', pic='capsule', items='descent_capsule fault_fuel_bucket'), make='descent_capsule')
+ch(8, 'deepfault', 'The Deep Fault', 'fault_vein',
+ T('Fill the capsule with *Fault Fuel* and right-click it. A trip down takes one bucket, it holds four, and the way back up is free.\n\nIt lands on a dock with *air around it*. Nothing hostile appears near the dock.', pic='dock'),
+ 'Three layers\n\n*Broken Halls:* wide caves under the dock. Beltium suit or better.\n\n*The Narrows:* cracks that go straight down. Faultsteel suit or better. The rock *shifts* here now and then, and rubble falls.\n\n*Lake of Light:* the bottom. It carries you, but it burns whoever has no suit.\n\nIn a suit that is too weak, *the weight crushes you*. There is no air anywhere but at the dock.')
+ch(8, 'umbrite', 'Umbrite', 'raw_umbrite',
+ T('It drinks light, so it looks like *plain Faultrock* until your *headlamp* shines on it. Look away and it hides again.\n\nThere is some in the Broken Halls, and ten times as much in the Narrows.', pic='umbrite', items='raw_umbrite umbrite_ingot umbrite_plate'),
+ T('Umbrite plating\n\nOn the *Parts Bench*, eight plates cover one piece of a *Faultsteel* or *Black Hole* suit. The piece keeps all it had.\n\nEach piece takes *5% off all damage*. With all four, monsters see you only from *half as far*, and your drill makes half the noise.', items='umbrite_plate'))
+ch(8, 'lakelight', 'Under the light', 'deep_upgrade',
+ T('The *Undermaw* sleeps under the Lake of Light. Stay there long enough and it wakes. The Stellar Mobs chapters say how to fight it.', pic='lightlake'),
+ T('Its core makes the *Deep Upgrade*. It fits the *Faultbreaker* and nothing else, and makes every surge last *twice as long*.', items='deep_upgrade'))
 
 def build(A, D, L, NAME, ID='ironstar'):
     """writes guide.json and the pictures, and adds the texts to L"""

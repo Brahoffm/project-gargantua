@@ -14,13 +14,13 @@ While a test game loads, click nowhere outside its window.
 
 ## What is where
 - `gen.py` writes every texture, model, recipe, tag, text and world file, with `texts.py` (names and texts), `guide.py` (guide chapters) and `keeper_art.py` (Oru). Change those, not the files they write.
-- `design/ship_plan.py` writes the ship (`ship.bin`), from the drawing in `design/alien.py`.
+- `design/ship_plan.py` writes the ship (`ship.json`), from the drawing in `design/alien.py`.
 - `check.py` checks that every text, texture and item exists.
 - Java: `power` (stars and powers), `forge`, `oru` (guide, story, weapons being worked on), `ship`, `client`, `test`.
-- Changed elsewhere: IronStar 0.4.1 shows the chapters in the Da World Guide, and `tools/our_quests.py` has the Star Touched quests.
+- Changed elsewhere: IronStar 0.4.1 shows the chapters in the Gargantua Guide, and `tools/our_quests.py` has the Star Touched quests.
 
 ## Approved design
-- An alien ship torn out of the void, in the Shattered Belt and over the outer End, only in new chunks. A guide of a unique race: no robot, and no ship from Earth.
+- An alien ship torn out of the void, in the Sundered Belt and over the outer End, only in new chunks. A guide of a unique race: no robot, and no ship from Earth.
 - The Rift Forge fuses any mod's weapon with a singularity, up to five stars. The singularity used most sets the look. Later stars need IronStar metals, Void Ingots and a Rift boss relic.
 - At five stars, Oru awakens the weapon with a Cosmic Singularity.
 
@@ -31,4 +31,4 @@ While a test game loads, click nowhere outside its window.
 The ship is drawn at two cells to a block. `ship/CarvedBlock.java` is a hull block with some of its eight corners missing; the ship uses 254 shapes of it to look round. It breaks into the whole block. End ships only appear where the ground stays below them.
 
 ## Rules for our mods
-Nothing made by the ATM team. Don't name or compare with other mods in descriptions. New mods get chapters in the one Da World Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.
+Nothing made by the ATM team. Don't name or compare with other mods in descriptions. New mods get chapters in the one Gargantua Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.

@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "ironstar:faultrock"
+ },
+ "result": {
+  "id": "ironstar:faultrock_wall",
+  "count": 1
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:goliath_belt_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.goliath_belt"
+  },
+  "description": {
+   "translate": "advancement.ironstar.goliath_belt.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "goliath_belt_helm": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_belt_helm"
+     }
+    ]
+   }
+  },
+  "goliath_belt_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_belt_core"
+     }
+    ]
+   }
+  },
+  "goliath_belt_legs": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_belt_legs"
+     }
+    ]
+   }
+  },
+  "goliath_belt_boots": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:goliath_belt_boots"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:belt"
+}

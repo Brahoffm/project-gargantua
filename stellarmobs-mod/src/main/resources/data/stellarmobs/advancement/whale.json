@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_dust"
+  },
+  "title": {
+   "translate": "advancement.stellarmobs.whale"
+  },
+  "description": {
+   "translate": "advancement.stellarmobs.whale.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:star"
+}

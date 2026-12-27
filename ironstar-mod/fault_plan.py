@@ -158,7 +158,7 @@ def write(path='src/main/resources/faultbreaker.json'):
     pal = sorted(set(CELL.values())); ix = {b: n for n, b in enumerate(pal)}; assert len(pal) < 256; st = []
     for s in range(1, 12):
         mine = {k: CELL[k] for k, v in STAGE.items() if v == s}; q = sorted(mine, key=lambda k: (k[1], math.hypot(k[0], k[2]), k)); assert all((x, z) != (CX, CZ) for x, y, z in q)
-        assert all(abs(x - CX) <= 24 and -4 <= z - CZ <= 40 for x, y, z in q); st.append(base64.b64encode(bytes(v & 255 for x, y, z in q for v in (x - CX, y, z - CZ, ix[mine[x, y, z]]))).decode())
+        assert all(abs(x - CX) <= 24 and -4 <= z - CZ <= 40 for x, y, z in q); st.append([[x - CX, y, z - CZ, ix[mine[x, y, z]]] for x, y, z in q])
     mark = {**{f'pump{k}': [x, y, z - CZ] for k, (x, y, z) in enumerate(PUMPS)}, **{f'vent{k}': [x, y + 2, z - CZ] for k, (x, y, z) in enumerate(VENTS)}, 'well': [0, 4, -CZ], 'crown': [0, TOP, -CZ]}
     json.dump({'palette': pal, 'stages': st, 'foot': [], 'jib': [], 'sink': 0, 'side': 24, 'far': 40, 'corners': [[-20, 0, 0], [20, 0, 20 - CZ]], 'legs': [[x, 0, z - CZ] for x in (-14, 0, 14) for z in (-14, 0, 14)], **mark, 'parts': [{'ironstar:' + k: v for k, v in p.items()} for p in PARTS]}, open(path, 'w', newline='\n'), separators=(',', ':'))
     return [sum(v == s for v in STAGE.values()) for s in range(1, 12)], len(pal)

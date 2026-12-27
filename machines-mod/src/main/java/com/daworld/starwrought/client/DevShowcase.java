@@ -44,14 +44,16 @@ final class DevShowcase {
             if (mc.player == null || mc.level == null) { world(mc); return; }
             mc.options.pauseOnLostFocus = false; mc.getTutorial().setStep(net.minecraft.client.tutorial.TutorialSteps.NONE); mc.getToasts().clear();
             if (mc.screen instanceof PauseScreen) mc.setScreen(null);
-            if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
+            if ("orrery".equals(System.getProperty("starwrought.showcaseMode"))) { orrery(mc, ++time); return; }
+            if ("gear".equals(System.getProperty("starwrought.showcaseMode"))) { if ("done".equals(System.getProperty("stararmory.tour"))) DevWonders.tick(mc); return; }          // Star Armory's own tour comes first
+            if ("wonders".equals(System.getProperty("starwrought.showcaseMode")) || "places".equals(System.getProperty("starwrought.showcaseMode")) || "rest".equals(System.getProperty("starwrought.showcaseMode")) || "crafts".equals(System.getProperty("starwrought.showcaseMode")) || "book".equals(System.getProperty("starwrought.showcaseMode"))) DevWonders.tick(mc); else if ("film".equals(System.getProperty("starwrought.showcaseMode"))) film(mc, ++time); else if ("sing".equals(System.getProperty("starwrought.showcaseMode"))) sing(mc, ++time); else if (QUESTS) quests(mc, ++time); else if (LATE) late(mc, ++time); else tick(mc, ++time);
         });
     }
     static void world(Minecraft mc) {
         if (made || mc.getOverlay() != null || mc.screen == null || ++wait < 60) return;
         made = true; mc.options.onboardAccessibility = false;
         mc.createWorldOpenFlows().createFreshLevel("showcase", new LevelSettings("showcase", GameType.CREATIVE, false, Difficulty.PEACEFUL, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, false, false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
+                new WorldOptions(1, "places".equals(System.getProperty("starwrought.showcaseMode")), false), r -> r.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow("places".equals(System.getProperty("starwrought.showcaseMode")) ? WorldPresets.NORMAL : WorldPresets.FLAT).value().createWorldDimensions(), new TitleScreen());
     }
     static void server(Consumer<ServerPlayer> job) {
         Minecraft mc = Minecraft.getInstance(); var srv = mc.getSingleplayerServer();
@@ -106,6 +108,38 @@ final class DevShowcase {
         catch (Exception e) { Starwrought.LOG.error("QUESTS claim {}", e.toString(), e); }
     }
 
+    /** -PdwShowcase=orrery: the Star Orrery by itself, from all sides, its window, guide and recipe pages */
+    static void orrery(Minecraft mc, int t) {
+        BlockPos at = new BlockPos(0, 0, 9);
+        switch (t) {
+            case 5 -> { mc.getWindow().setWindowed(1600, 900); mc.options.guiScale().set(3); mc.options.fov().set(60); mc.resizeDisplay(); }
+            case 30 -> { mc.options.hideGui = true; server(p -> {
+                o = p.blockPosition(); ServerLevel l = p.serverLevel(); l.setDayTime(5000); l.getGameRules().getRule(GameRules.RULE_DAYLIGHT).set(false, l.getServer());
+                for (BlockPos q : BlockPos.betweenClosed(o.offset(-24, -1, -14), o.offset(24, -1, 30))) l.setBlock(q, Blocks.DEEPSLATE_TILES.defaultBlockState(), 2);
+                MultiBE m = (MultiBE) place(p, o.offset(at), Reg.ORRERY.get()); m.build(p); m.energy.set(m.energy.getMaxEnergyStored()); if (!m.look()) Starwrought.LOG.warn("showcase: not whole {}", m.missing());
+            }); view(-6.6, 3.6, 2.4, -34, 10); }
+            case 90 -> { shot("80_orrery_off"); server(p -> { MachineBE m = at(p, at); put(m, Items.RAW_IRON, Items.RAW_GOLD, Items.RAW_COPPER); m.items.setStackInSlot(OrreryBE.STAR, new ItemStack(Reg.STARDUST.get(), 64)); }); }
+            case 160, 170, 180, 190, 200, 210, 220, 230, 240, 250 -> shot("81_orrery_3_" + t);
+            case 285 -> { server(p -> at(p, at).items.setStackInSlot(OrreryBE.VOID, new ItemStack(Reg.MATTER_ITEM.get(), 16))); }
+            case 310, 320, 330, 340, 350, 360, 370, 380, 390, 400 -> shot("83_orrery_5_" + t);
+            case 402 -> view(.5, .2, .4, 0, -8);
+            case 440 -> { shot("84_orrery_front"); view(.5, 13, 3, 0, 48); }
+            case 480 -> { shot("85_orrery_above"); view(4.6, 3.2, 8.4, 47, 2); }
+            case 520 -> { shot("86_orrery_close"); server(p -> { p.serverLevel().setDayTime(18000); put(at(p, at), Items.RAW_IRON, Items.RAW_GOLD, Items.RAW_COPPER); }); view(-6.6, 3.6, 2.4, -34, 10); }
+            case 560, 568, 576, 584, 592, 600, 608, 616, 624, 632, 640, 648, 656 -> shot("87_orrery_night_" + t);
+            case 660 -> { mc.options.hideGui = false; server(p -> { p.serverLevel().setDayTime(5000); p.getInventory().clearContent(); p.getInventory().add(new ItemStack(Reg.ORRERY.get())); p.getInventory().add(new ItemStack(Reg.FOUNDRY.get())); p.getInventory().add(new ItemStack(Items.RAW_IRON, 32)); p.getInventory().add(new ItemStack(Reg.STARDUST.get(), 20)); }); view(.5, .5, 5, 0, 10); }
+            case 680 -> open(o.offset(at));
+            case 710 -> { shot("88_orrery_window"); server(p -> { MachineBE m = at(p, at); m.items.setStackInSlot(OrreryBE.VOID, ItemStack.EMPTY); }); }
+            case 750 -> { shot("89_orrery_window_3"); server(p -> at(p, at).items.setStackInSlot(OrreryBE.STAR, ItemStack.EMPTY)); }
+            case 770 -> { shot("90_orrery_sides"); MachineScreen.open = false; mc.player.closeContainer(); GuideScreen.open("star_orrery", 0); }
+            case 790 -> { shot("91_guide_orrery"); GuideScreen.open("star_orrery", 1); }
+            case 810 -> { shot("92_guide_orrery_parts"); GuideScreen.open("star_orrery", 2); }
+            case 830 -> { shot("93_guide_orrery_craft"); jei(Reg.ORRERY, false); }
+            case 860 -> { shot("94_jei_orrery"); mc.stop(); }
+            default -> { }
+        }
+    }
+
     /** -PdwShowcase=late: the mid and late machines, their windows, the guide and the recipe pages */
     static final BlockPos SAL = new BlockPos(-22, 0, 14), FOU = new BlockPos(-11, 0, 14), RIF = new BlockPos(0, 0, 14), FOR = new BlockPos(11, 0, 14), REA = new BlockPos(24, 0, 14);
     static MachineBE at(ServerPlayer p, int x, int z) { return (MachineBE) p.level().getBlockEntity(o.offset(x, 0, z)); }
@@ -148,13 +182,13 @@ final class DevShowcase {
             case 605 -> open(o.offset(RIF));
             case 625 -> { shot("50_rift_window"); mc.player.closeContainer(); view(11, 1, 12, 0, 10); }
             case 630 -> { server(p -> fill(p, 9)); open(o.offset(FOR)); }
-            case 650 -> { shot("51_forge_window"); mc.player.closeContainer(); view(24, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, REA); Port[] w = {Port.POWER, Port.INPUT, Port.OUTPUT, Port.ANY}; for (int k = 0; k < 20; k++) p.level().setBlock(m.casings().get(k * 2).pos(), Reg.LATE.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, w[k % 4]), 3); m.look(); MachineScreen.showSides(true); }); }
+            case 650 -> { shot("51_forge_window"); mc.player.closeContainer(); view(24, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, REA); Port[] w = {Port.POWER, Port.INPUT, Port.OUTPUT, Port.ANY}; for (int k = 0; k < 20; k++) p.level().setBlock(m.casings().get(k * 2).pos(), Reg.LATE.hatch().get().defaultBlockState().setValue(HatchBlock.PORT, w[k % 4]), 3); m.look(); MachineScreen.open = true; }); }
             case 655 -> open(o.offset(REA));
             case 675 -> { shot("52_reactor_sides"); mc.player.closeContainer(); view(0, 1, 12, 0, 10); server(p -> { MultiBE m = (MultiBE) at(p, RIF); p.level().setBlock(m.casings().get(0).pos(), Reg.LATE.hatch().get().defaultBlockState(), 3); m.look(); }); }
             case 680 -> open(o.offset(RIF));
             case 700 -> { shot("53_rift_sides"); mc.player.closeContainer(); view(11, 1, 12, 0, 10); }
             case 705 -> open(o.offset(FOR));
-            case 725 -> { shot("54_forge_sides"); MachineScreen.showSides(false); mc.player.closeContainer(); GuideScreen.open("stellar", 1); }
+            case 725 -> { shot("54_forge_sides"); MachineScreen.open = false; mc.player.closeContainer(); GuideScreen.open("stellar", 1); }
             case 745 -> { shot("55_guide_fusing"); GuideScreen.open("salvage_beacon", 0); }
             case 760 -> { shot("56_guide_salvage"); GuideScreen.open("start", 1); }
             case 775 -> { shot("57_guide_overview"); GuideScreen.open("singularities", 1); }
@@ -303,7 +337,7 @@ final class DevShowcase {
             case 662 -> { mc.player.closeContainer(); view(.5, 1, 1.5, 0, 25); server(p -> {
                 SieveBE s = (SieveBE) p.level().getBlockEntity(o.offset(1, 0, 4)); s.setSide(Port.Side.FRONT, Port.OUTPUT); s.setSide(Port.Side.LEFT, Port.INPUT); s.setSide(Port.Side.BACK, Port.OFF); s.setSide(Port.Side.RIGHT, Port.POWER);
                 MultiBE d = (MultiBE) p.level().getBlockEntity(o.offset(8, 0, 10)); Port[] want = {Port.OUTPUT, Port.POWER, Port.INPUT, Port.ANY};
-                for (int k = 0; k < 4; k++) p.level().setBlock(d.casings().get(k).pos(), Reg.HATCH.get().defaultBlockState().setValue(HatchBlock.PORT, want[k]), 3); d.look(); MachineScreen.showSides(true); }); }
+                for (int k = 0; k < 4; k++) p.level().setBlock(d.casings().get(k).pos(), Reg.HATCH.get().defaultBlockState().setValue(HatchBlock.PORT, want[k]), 3); d.look(); MachineScreen.open = true; }); }
             case 670 -> open(o.offset(1, 0, 4));
             case 700 -> shot("14_sieve_sides");
             case 702 -> { mc.player.closeContainer(); mc.options.hideGui = true; view(2.9, .1, 2.6, 40, 32); }
@@ -323,7 +357,7 @@ final class DevShowcase {
             case 900 -> shot("22_guide_drill");
             case 901 -> GuideScreen.open("meteor_drill", 1);
             case 920 -> shot("23_guide_drill_whole");
-            case 921 -> { GuideScreen.open("biodome", 1); ((GuideScreen) mc.screen).layer(2); }
+            case 921 -> { GuideScreen.open("biodome", 1); ((GuideScreen) mc.screen).layers = 2; }
             case 940 -> shot("24_guide_dome_layer");
             case 941 -> GuideScreen.open("multiblocks", 2);
             case 960 -> shot("25_guide_craft");

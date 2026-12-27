@@ -1,0 +1,200 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Project Gargantua"
+logoFile="projectgargantua.png"
+logoBlur=false
+description='''Tech and magic from a first handful of stardust to a black hole you can wear: machines and multiblocks, ore rigs, the Sundered Belt and the Deep Fault, a mech suit, storage and pipes, an alien ship, creatures, and three bosses.'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="starwrought"
+version="${v.starwrought}"
+displayName="Starwrought"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Machines of metal and magic, singularities and the gear of the Star Forge.'''
+[[dependencies.starwrought]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.21,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mods]]
+modId="ironstar"
+version="${v.ironstar}"
+displayName="IronStar Industries"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Finding and mining ore on a large scale, the Sundered Belt, the Deep Fault and the Goliath Suit.'''
+[[dependencies.ironstar]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.21,)"
+    ordering="BEFORE"
+    side="CLIENT"
+
+[[mods]]
+modId="stellarores"
+version="${v.stellarores}"
+displayName="Stellar Ores"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Ores, metals, gems and alloys, all their parts, and fallen stars.'''
+
+[[mods]]
+modId="starhold"
+version="${v.starhold}"
+displayName="Starhold"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Drums, silos, pipes and belts.'''
+[[dependencies.starhold]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.21,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mods]]
+modId="startouched"
+version="${v.startouched}"
+displayName="Star Touched"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. The crashed alien ship and its Rift Forge, where singularities go into weapons.'''
+[[dependencies.startouched]]
+    modId="jei"
+    type="optional"
+    versionRange="[19.21,)"
+    ordering="NONE"
+    side="CLIENT"
+[[dependencies.startouched]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="stararmory"
+version="${v.stararmory}"
+displayName="Star Armory"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Late armor, weapons, tools and spell gear.'''
+[[dependencies.stararmory]]
+    modId="curios"
+    type="optional"
+    versionRange="[9,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.stararmory]]
+    modId="irons_spellbooks"
+    type="optional"
+    versionRange="[1.21.1-3.15,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.stararmory]]
+    modId="ars_nouveau"
+    type="optional"
+    versionRange="[5.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="stellarmobs"
+version="${v.stellarmobs}"
+displayName="Stellar Mobs"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. The creatures of the Sundered Belt and the Deep Fault.'''
+
+[[mods]]
+modId="dwquests"
+version="${v.dwquests}"
+displayName="Hollow Void"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. The Hollow Merchant, and the three bosses of the Hollow.'''
+[[dependencies.dwquests]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="dwvault"
+version="${v.dwvault}"
+displayName="The Vault"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Nyx and Orion, who keep personal and faction banks.'''
+[[dependencies.dwvault]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.dwvault]]
+    modId="ftbteams"
+    type="optional"
+    versionRange="[2101,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="starlinks"
+version="${v.starlinks}"
+displayName="Star Links"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Settles crafting clashes in the Project Gargantua pack. Off by default.'''
+[[dependencies.starlinks]]
+    modId="compactmachines"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="starcharts"
+version="${v.starcharts}"
+displayName="Star Charts"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. A questline for FTB Quests. Does nothing without it.'''
+[[dependencies.starcharts]]
+    modId="ftbquests"
+    type="optional"
+    versionRange="[2101.1.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
+modId="dwnetfix"
+version="${v.dwnetfix}"
+displayName="Join Fix"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Splits login packets that are too large, so that players are not dropped in big packs.'''
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+[[mixins]]
+config="startouched.mixins.json"
+[[mixins]]
+config="dwnetfix.mixins.json"

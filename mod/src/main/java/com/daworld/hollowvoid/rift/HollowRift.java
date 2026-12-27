@@ -49,6 +49,7 @@ import java.util.Set;
  *   Step onto the arena: the boss wakes after 10 s; its health grows with every player in the arena.
  *   Kill it: everyone who fought gets the week's Hollow Sigils (once a week each). 10 s later everyone is sent home
  *   and the arena rebuilds itself.
+ *   A Call (CallItem) wakes the boss of the player's choice at any time, also after this week's sigils are taken.
  *
  * The player keys (dw_rift_week, dw_sigils) are the script's, in KubeJS's persistent data, so nothing resets.
  * Admins: /hollowrift status | reset | unclaim | start | boss <unmade|devourer|echo|auto>
@@ -83,13 +84,36 @@ public final class HollowRift {
         Boss(String title, String hint) { this.title = title; this.hint = hint; }
     }
 
-    enum State { IDLE, WAKING, FIGHT, LOOT }
-    static State state = State.IDLE;
+    public enum State { IDLE, WAKING, FIGHT, LOOT }
+    public static State state = State.IDLE;
+    private static boolean island; private static long buildingUntil;
     static long tick, wakeAt, lootUntil, since;
     static int empty;
-    static final Set<String> fighters = new HashSet<>();
+    public static final Set<String> fighters = new HashSet<>();
     static final Map<String, Long> cool = new HashMap<>();
-    static Boss current;
+    public static Boss current;
+    /** who called this boss back, and with what; null for the week's own */
+    static java.util.UUID caller; static net.minecraft.world.item.ItemStack callItem = net.minecraft.world.item.ItemStack.EMPTY;
+    static boolean called() { return caller != null; }
+    static void forget() { caller = null; callItem = net.minecraft.world.item.ItemStack.EMPTY; }
+    /** the boss never got to fight: whoever called it gets the Call back */
+    public static void giveBack(MinecraftServer s) {
+        ServerPlayer p = caller == null ? null : s.getPlayerList().getPlayer(caller);
+        if (p != null) net.neoforged.neoforge.items.ItemHandlerHelper.giveItemToPlayer(p, callItem.copy());
+        forget();
+    }
+    /** wakes the boss of a Call. Returns why not, or null when it did */
+    public static String call(ServerPlayer p, CallItem item) {
+        return p.level().dimension() != DIM || !inArena(p) ? "where" : answer(p, item);
+    }
+    /** the rest of a Call, once its user stands on the arena */
+    public static String answer(ServerPlayer p, CallItem item) {
+        if (p.isSpectator() || state == State.FIGHT || state == State.LOOT || state == State.WAKING && called()) return "busy";
+        MinecraftServer s = p.server;
+        wake(s, hollowPlayers(s), item.boss);
+        caller = p.getUUID(); callItem = new net.minecraft.world.item.ItemStack(item);
+        return null;
+    }
 
     // ---------- the week ----------
     public static int weekNow() { return Math.floorDiv((int) LocalDate.now().toEpochDay() + 3, 7); }   // 1 Jan 1970 was a Thursday
@@ -126,6 +150,34 @@ public final class HollowRift {
             GOLD = net.minecraft.ChatFormatting.GOLD, GRAY = net.minecraft.ChatFormatting.GRAY;
 
     // ---------- crossing ----------
+    /** the arena is there; a world that never had it starts building it now (about three seconds, once) */
+    public static boolean ready(MinecraftServer s) {
+        ServerLevel h = s.getLevel(DIM);
+        if (h == null) return false;
+        if (tick < buildingUntil) return false;
+        if (!h.getBlockState(new net.minecraft.core.BlockPos(0, ARENA_Y, 0)).isAir()) return true;
+        buildingUntil = tick + 80;
+        s.getCommands().performPrefixedCommand(s.createCommandSourceStack().withSuppressedOutput().withPermission(4), "function dwrift:build_arena");
+        return false;
+    }
+    /** a Hollow Mark was held up: across, and remember the way back */
+    public static void byMark(ServerPlayer p) { byMark(p, 20); }
+    private static void byMark(ServerPlayer p, int tries) {
+        MinecraftServer s = p.server;
+        if (p.level().dimension() == DIM || s.getLevel(DIM) == null) return;
+        if (!ready(s)) {
+            if (tries == 0) { HollowVoid.LOG.error("[hollowvoid] the Hollow's arena could not be built"); bar(p, "The Hollow does not answer.", GRAY); return; }
+            bar(p, "The Hollow is taking shape. Stay where you are...", LP);
+            com.daworld.hollowvoid.util.Scheduler.later(20, "hollow mark", () -> { if (!p.isRemoved() && !p.hasDisconnected() && p.isAlive()) byMark(p, tries - 1); });
+            return;
+        }
+        CompoundTag at = new CompoundTag();
+        at.putString("dim", p.level().dimension().location().toString()); at.putDouble("x", p.getX()); at.putDouble("y", p.getY()); at.putDouble("z", p.getZ()); at.putFloat("yaw", p.getYRot());
+        KubeData.player(p).put(FROM, at);
+        cool.put(p.getGameProfile().getName(), tick + 60);
+        toHollow(s, p);
+    }
+    static final String FROM = "dw_hollow_from";
     static void toHollow(MinecraftServer s, ServerPlayer p) {
         ServerLevel h = s.getLevel(DIM);
         if (h == null) return;
@@ -136,16 +188,26 @@ public final class HollowRift {
         title(p, "The Hollow", claimed(p) ? "You have taken its sigils this week" : "This week: " + b.title + ". " + b.hint, DP, LP);
         sound(p, SoundEvents.PORTAL_TRAVEL, 0.6f);
     }
+    /** back to where they came from: the spot a Mark was used on, the gate of the spawn island, or else the world's spawn */
     static void toIsland(MinecraftServer s, ServerPlayer p) {
-        p.teleportTo(s.overworld(), BACK.x, BACK.y, BACK.z, BACK_YAW, 0);
+        CompoundTag d = KubeData.player(p), at = d.getCompound(FROM); ResourceLocation dim = ResourceLocation.tryParse(at.getString("dim"));
+        ServerLevel to = at.isEmpty() || dim == null ? null : s.getLevel(ResourceKey.create(Registries.DIMENSION, dim));
+        d.remove(FROM);
+        if (to != null) p.teleportTo(to, at.getDouble("x"), at.getDouble("y"), at.getDouble("z"), at.getFloat("yaw"), 0);
+        else if (com.daworld.hollowvoid.menu.Hub.on(s)) p.teleportTo(s.overworld(), BACK.x, BACK.y, BACK.z, BACK_YAW, 0);
+        else {
+            var sp = com.daworld.hollowvoid.merchant.MerchantVisits.ground(s.overworld(), s.overworld().getSharedSpawnPos());
+            p.teleportTo(s.overworld(), sp.getX() + 0.5, sp.getY(), sp.getZ() + 0.5, s.overworld().getSharedSpawnAngle(), 0);
+        }
         p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 60, 0, true, false));
         sound(p, SoundEvents.ENDERMAN_TELEPORT, 0.7f);
     }
 
     // ---------- the fight ----------
-    static void wake(MinecraftServer s, List<ServerPlayer> ps) {
-        state = State.WAKING; wakeAt = tick + WAKE_AFTER; fighters.clear();
-        current = thisWeek(s);
+    static void wake(MinecraftServer s, List<ServerPlayer> ps) { wake(s, ps, thisWeek(s)); }
+    static void wake(MinecraftServer s, List<ServerPlayer> ps, Boss which) {
+        state = State.WAKING; wakeAt = tick + WAKE_AFTER; fighters.clear(); forget();
+        current = which;
         for (ServerPlayer p : ps) { title(p, current.title + " stirs", "It wakes in 10 seconds", DP, LP); sound(p, SoundEvents.WARDEN_EMERGE, 0.6f); }
     }
 
@@ -174,7 +236,7 @@ public final class HollowRift {
         };
     }
 
-    static void bossDied(MinecraftServer s) {
+    public static void bossDied(MinecraftServer s) {
         state = State.LOOT; lootUntil = tick + HOME_AFTER;
         int week = weekNow(), reward = RiftConfig.REWARD.get();
         List<String> paid = new ArrayList<>();
@@ -182,7 +244,8 @@ public final class HollowRift {
         for (ServerPlayer p : s.getPlayerList().getPlayers()) {
             String n = p.getGameProfile().getName();
             if (!fighters.contains(n)) continue;
-            if (claimed(p)) { tell(p, Component.literal("You have already taken the Hollow's sigils this week. They return on Monday.").withStyle(GRAY)); continue; }
+            if (called()) called(p);
+            if (claimed(p)) { if (!called()) tell(p, Component.literal("You have already taken the Hollow's sigils this week. They return on Monday.").withStyle(GRAY)); continue; }
             CompoundTag d = KubeData.player(p);
             d.putInt("dw_rift_week", week);
             d.putInt("dw_sigils", d.getInt("dw_sigils") + reward);
@@ -192,10 +255,17 @@ public final class HollowRift {
                     .append(Component.literal(" (" + d.getInt("dw_sigils") + " now).").withStyle(GRAY)));
         }
         for (ServerPlayer p : hollowPlayers(s)) {
-            title(p, "UNDONE", paid.contains(p.getGameProfile().getName()) ? "+" + reward + " Hollow Sigils" : "The Hollow is quiet again", DP, GOLD);
+            title(p, "UNDONE", paid.contains(p.getGameProfile().getName()) ? "+" + reward + " Hollow Sigils" : called() ? "It can be called again" : "The Hollow is quiet again", DP, GOLD);
             sound(p, SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1);
         }
         HollowVoid.LOG.info("[hollowvoid] {} was killed; sigils for: {}", current, paid);
+    }
+
+    /** what a boss that was called back leaves each of its fighters, on top of its relic: no week to wait for */
+    static void called(ServerPlayer p) {
+        int n = RiftConfig.CALL_REWARD.get(), marks = RiftConfig.CALL_MARKS.get(); CompoundTag d = KubeData.player(p);
+        if (n > 0) { d.putInt("dw_sigils", d.getInt("dw_sigils") + n); tell(p, Component.literal("+" + n + " Hollow Sigil" + (n > 1 ? "s" : "")).withStyle(GOLD).append(Component.literal(" (" + d.getInt("dw_sigils") + " now) for the boss you called back.").withStyle(GRAY))); }
+        if (marks > 0) net.neoforged.neoforge.items.ItemHandlerHelper.giveItemToPlayer(p, new net.minecraft.world.item.ItemStack(com.daworld.hollowvoid.ModRegistry.HOLLOW_MARK.get(), marks));
     }
 
     static void closeHollow(MinecraftServer s) {
@@ -207,7 +277,7 @@ public final class HollowRift {
         ServerLevel h = s.getLevel(DIM);
         if (h != null) clearBosses(h);
         s.getCommands().performPrefixedCommand(s.createCommandSourceStack().withSuppressedOutput().withPermission(4), "function dwrift:reset_arena");
-        state = State.IDLE; fighters.clear(); empty = 0;
+        state = State.IDLE; fighters.clear(); empty = 0; forget();
     }
 
     static void clearBosses(ServerLevel h) {
@@ -226,7 +296,7 @@ public final class HollowRift {
     }
 
     @SubscribeEvent
-    public static void onStarted(ServerStartedEvent e) { state = State.IDLE; ServerLevel h = e.getServer().getLevel(DIM); if (h != null) clearBosses(h); }
+    public static void onStarted(ServerStartedEvent e) { state = State.IDLE; buildingUntil = 0; island = com.daworld.hollowvoid.menu.Hub.on(e.getServer()); ServerLevel h = e.getServer().getLevel(DIM); if (h != null) clearBosses(h); }
 
     // ---------- every tick ----------
     @SubscribeEvent
@@ -234,15 +304,17 @@ public final class HollowRift {
         MinecraftServer s = e.getServer();
         tick++;
         ServerLevel islandLv = null, hollowLv = s.getLevel(DIM);
+        if (tick % 200 == 1) island = com.daworld.hollowvoid.menu.Hub.on(s);
         boolean anyHollow = false;
         for (ServerPlayer p : s.getPlayerList().getPlayers()) {
             String name = p.getGameProfile().getName();
             int bx = p.getBlockX(), by = p.getBlockY(), bz = p.getBlockZ();
             boolean ready = cool.getOrDefault(name, 0L) < tick && !p.isSpectator();
             if (p.level().dimension() == Level.OVERWORLD) {
+                if (!island) continue;                                    // no spawn island, no gate
                 double dx = p.getX() - ISLAND.centre.x, dz = p.getZ() - ISLAND.centre.z;
                 if (dx * dx + dz * dz < 48 * 48 && Math.abs(p.getY() - ISLAND.centre.y) < 40) islandLv = p.serverLevel();
-                if (ready && ISLAND.contains(bx, by, bz)) { cool.put(name, tick + 60); toHollow(s, p); }
+                if (ready && ISLAND.contains(bx, by, bz)) { cool.put(name, tick + 60); KubeData.player(p).remove(FROM); toHollow(s, p); }
             } else if (p.level().dimension() == DIM) {
                 anyHollow = true;
                 if (ready && HOLLOW.contains(bx, by, bz)) { cool.put(name, tick + 60); toIsland(s, p); continue; }
@@ -263,13 +335,13 @@ public final class HollowRift {
                 boolean eligible = false;
                 for (ServerPlayer p : ps) if (inArena(p) && !p.isSpectator() && !p.isCreative() && !claimed(p)) eligible = true;
                 if (eligible) wake(s, ps);
-                else for (ServerPlayer p : ps) if (inArena(p) && claimed(p)) bar(p, thisWeek(s).title + " sleeps. Your sigils return on Monday.", GRAY);
+                else for (ServerPlayer p : ps) if (inArena(p) && claimed(p)) bar(p, thisWeek(s).title + " sleeps until Monday. A Call wakes it sooner.", GRAY);
             }
             case WAKING -> {
                 long left = (wakeAt - tick + 19) / 20;
                 for (ServerPlayer p : ps) bar(p, current.title + " wakes in " + left + "...", DP);
                 if (hollowLv != null) hollowLv.sendParticles(ParticleTypes.PORTAL, CENTRE.x, CENTRE.y + 1, CENTRE.z, 20, 0, 0, 0, 2.5);
-                if (ps.isEmpty()) state = State.IDLE;
+                if (ps.isEmpty()) { giveBack(s); state = State.IDLE; }
                 else if (tick >= wakeAt) summon(s, ps);
             }
             case FIGHT -> {
@@ -278,6 +350,7 @@ public final class HollowRift {
                 else empty = 0;
                 if (tick % 100 == 0 && tick - since > 100 && hollowLv != null && !bossAlive(hollowLv) && state == State.FIGHT) {
                     HollowVoid.LOG.warn("[hollowvoid] the Hollow's boss is gone without dying: back to sleep");
+                    giveBack(s);
                     for (ServerPlayer p : ps) p.teleportTo(hollowLv, ARRIVE.x, ARRIVE.y, ARRIVE.z, 0, 0);
                     reset(s);
                 }
@@ -354,7 +427,7 @@ public final class HollowRift {
                 }))
                 .then(Commands.literal("start").executes(c -> {                 // wake it now (testing)
                     MinecraftServer s = c.getSource().getServer();
-                    current = thisWeek(s);
+                    forget(); current = thisWeek(s);
                     summon(s, hollowPlayers(s));
                     return 1;
                 }))

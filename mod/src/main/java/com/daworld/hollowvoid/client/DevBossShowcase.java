@@ -25,6 +25,8 @@ import net.minecraft.world.phys.Vec3;
  * turn against armoured stand-ins, filming from a spectator camera, then quits.
  */
 final class DevBossShowcase {
+    static final String DUMMY = "dw_rift_dummy"; static { var real = RiftBoss.foe; RiftBoss.foe = e -> real.test(e) || e.getTags().contains(DUMMY); }
+    private static void make(Devourer d, String what, Class<?>[] sig, Object... in) { try { var f = Devourer.class.getDeclaredField("breachesLeft"); f.setAccessible(true); if (what.equals("breach")) f.set(d, 1); var m = Devourer.class.getDeclaredMethod(what, sig); m.setAccessible(true); m.invoke(d, in); } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); } }
     /** the arena's standing centre: fixed, away from spawn and earlier runs, so every run builds one arena in one place */
     static final Vec3 ARENA = new Vec3(4000.5, 121, 4000.5);
     static Vec3 c;
@@ -85,7 +87,7 @@ final class DevBossShowcase {
             case 40 -> DevShowcase.server(p -> { build(p.serverLevel()); clear(p.serverLevel()); });
             case 60 -> DevShowcase.server(p -> { standIns(p.serverLevel(), 3, 8); HollowRift.start(p.serverLevel(), HollowRift.Boss.DEVOURER, c, 1); });
             case 380 -> DevShowcase.server(p -> { look(p, c.add(14, 6, -12), c.add(0, 3, -22));
-                each(p.serverLevel(), Devourer.class, d -> d.forceMaw(Math.PI)); });
+                each(p.serverLevel(), Devourer.class, d -> make(d, "maw", new Class<?>[]{double.class}, Math.PI)); });
             case 540 -> DevShowcase.server(p -> look(p, c.add(3, 5, -7), c.add(0, 3, -21)));     // and from the front
             case 710 -> mc.stop();
             default -> {}
@@ -115,9 +117,9 @@ final class DevBossShowcase {
                 HollowRift.start(p.serverLevel(), HollowRift.Boss.DEVOURER, c, 1); });
             case 820 -> DevShowcase.server(p -> look(p, c.add(0, 12, -36), c.add(0, -2, 0)));
             case 900 -> DevShowcase.server(p -> { look(p, c.add(0, 9, -32), c.add(0, 5, 0));
-                each(p.serverLevel(), Devourer.class, d -> d.forceBreach(new Vec3(1, 0, 0))); });
+                each(p.serverLevel(), Devourer.class, d -> { var c = d.centre(); make(d, "breach", new Class<?>[]{Vec3.class, Vec3.class}, new Vec3(c.x, d.floorY(), c.z), new Vec3(1, 0, 0)); }); });
             case 1160 -> DevShowcase.server(p -> { look(p, c.add(0, 5, -6), c.add(0, 2, -21));
-                each(p.serverLevel(), Devourer.class, d -> d.forceMaw(Math.PI)); });
+                each(p.serverLevel(), Devourer.class, d -> make(d, "maw", new Class<?>[]{double.class}, Math.PI)); });
             // ---- the Echo: from the front, from the side, then its mirrors ----
             case 1500 -> DevShowcase.server(p -> { clear(p.serverLevel()); standIns(p.serverLevel(), 3, 6); cam(p, 0, 5, -13, 2);
                 HollowRift.start(p.serverLevel(), HollowRift.Boss.ECHO, c, 1); });
@@ -207,7 +209,7 @@ final class DevBossShowcase {
         for (int i = 0; i < n; i++) {
             double a = Math.PI * 2 * i / n + 0.4;
             ArmorStand s = new ArmorStand(lv, c.x + Math.sin(a) * r, c.y, c.z + Math.cos(a) * r);
-            s.addTag(RiftBoss.DUMMY);
+            s.addTag(DUMMY);
             s.setShowArms(true);
             s.setInvulnerable(true);
             s.setYRot((float) Math.toDegrees(Math.atan2(Math.sin(a), -Math.cos(a))));
@@ -222,7 +224,7 @@ final class DevBossShowcase {
 
     /** stand-ins thrown off the arena are put back */
     static void keepStandIns(ServerLevel lv) {
-        for (ArmorStand s : lv.getEntitiesOfClass(ArmorStand.class, new AABB(c, c).inflate(60), s -> s.getTags().contains(RiftBoss.DUMMY))) {
+        for (ArmorStand s : lv.getEntitiesOfClass(ArmorStand.class, new AABB(c, c).inflate(60), s -> s.getTags().contains(DUMMY))) {
             if (s.getY() < c.y - 4 || RiftBoss.dist2D(s.position(), c) > 20) {
                 double a = lv.random.nextDouble() * Math.PI * 2;
                 s.teleportTo(c.x + Math.sin(a) * 8, c.y, c.z + Math.cos(a) * 8);

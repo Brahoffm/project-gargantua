@@ -1,4 +1,4 @@
-"""The Star Touched chapters of the Da World Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
+"""The Star Touched chapters of the Gargantua Guide, the one book for all our mods (its window and item are in IronStar Industries). Run inside gen.py. In a text, *word* is shown in amber."""
 import json, os
 import texts
 ID = 'startouched'; S = ID + ':'; W = 'starwrought:'
@@ -8,13 +8,13 @@ def T(t, items='', **more): return dict(t=t, items=items.split(), **more)
 def ch(tab, id, title, icon, *pages, make='', blocks=''): C.append((tab, id, title, icon, [T(p) if isinstance(p, str) else p for p in pages], make.split(), blocks.split()))
 ch(0, 'welcome', 'Star Touched', 'rift_compass',
  'Something has torn its way out of the void: a ship that no one here built.\n\nIn it stands the *Rift Forge*. It fuses *singularities* into weapons you already have, from any mod, and makes them *Star Touched*.\n\nEach singularity adds a star, a power you pick, and a look.',
- '*1.* Press your first singularity in Starwrought\'s Singularity Press.\n\n*2.* Make a *Rift Compass* and go to the End or the Shattered Belt.\n\n*3.* Step aboard, and speak with *Oru*.\n\n*4.* Give your weapon its first star.\n\n*5.* Go on to five stars, and let Oru awaken it.')
+ '*1.* Press your first singularity in Starwrought\'s Singularity Press.\n\n*2.* Make a *Rift Compass* and go to the End or the Sundered Belt.\n\n*3.* Step aboard, and speak with *Oru*.\n\n*4.* Give your weapon its first star.\n\n*5.* Go on to five stars, and let Oru awaken it.')
 ch(0, 'finding', 'Finding a ship', 'rift_compass',
- T('Ships hang over the *Shattered Belt*, and over the outer islands of the *End*, far from the dragon.\n\nHold a *Rift Compass* and right-click. It tells you how far the nearest ship is, and its needle points there.\n\nShips are only found where no one has been before.', items='rift_compass'),
- 'Within *200 blocks*, right-click again and the compass takes you aboard. No bridge needed.\n\nUse it on the ship to go back to where you stood.\n\nThe ship keeps air and weight in the Shattered Belt, so you can take off your helmet there. If you fall off over the End, it catches you.', make='rift_compass')
+ T('Ships hang over the *Sundered Belt*, and over the outer islands of the *End*, far from the dragon.\n\nHold a *Rift Compass* and right-click. It tells you how far the nearest ship is, and its needle points there.\n\nShips are only found where no one has been before.', items='rift_compass'),
+ 'Within *200 blocks*, right-click again and the compass takes you aboard. No bridge needed.\n\nUse it on the ship to go back to where you stood.\n\nThe ship keeps air and weight in the Sundered Belt, so you can take off your helmet there. If you fall off over the End, it catches you.', make='rift_compass')
 ch(0, 'oru', 'Oru', W + 'black_hole_singularity',
  T('The last of the *Sereth*, who built the ship. Right-click to talk.\n\nOru walks you through your first weapon in five steps, with a reward for each, and can show you the way to the forge.', who=S + 'keeper', tall=5.2, up=0),
- 'What Oru asks\n\n*1.* Give a weapon its first star.\n\n*2.* Bring down 20 monsters with it.\n\n*3.* Give one weapon three stars.\n\n*4.* Give one weapon five stars.\n\n*5.* Bring a Black Hole, and let Oru awaken it.\n\nAt the end you get a *Rift Forge of your own*.')
+ 'What Oru asks\n\n*1.* Give a weapon its first star.\n\n*2.* Bring down 20 monsters with it.\n\n*3.* Give one weapon three stars.\n\n*4.* Give one weapon five stars.\n\n*5.* Bring a Black Hole, and let Oru awaken it.\n\nAt the end you get a *Rift Forge of your own*. From then on Oru also makes a *Star of the Sereth*, the heart of a Cosmic Black Hole, for 8 Rift Essence, 16 Star Cores and 256 Souls. Ask as often as you like.')
 ch(0, 'hull', 'The ship\'s skin', 'violet_plate',
  T('The hull is grown from scales, bone and living light. You can take blocks of it home, or make them yourself. It takes a diamond pickaxe or better.\n\nMonsters never appear on any of it.', items='umbral_plate dusk_plate tide_plate violet_plate inner_shell pale_bone vein heartvein rift_edge floor_vein rift_veil'),
  make='umbral_plate dusk_plate tide_plate violet_plate inner_shell pale_bone vein heartvein rift_edge floor_vein rift_veil', blocks='umbral_plate dusk_plate tide_plate violet_plate inner_shell pale_bone vein heartvein rift_edge floor_vein rift_veil')

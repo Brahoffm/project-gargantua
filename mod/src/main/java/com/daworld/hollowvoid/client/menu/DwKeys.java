@@ -14,7 +14,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import org.lwjgl.glfw.GLFW;
 
 /**
- * The menus' client hooks: the ; key (Options > Controls > Da World Inc.; was the player pack's kubejs dw_keys.js),
+ * The menus' client hooks: the ; key (Options > Controls > Project Gargantua; was the player pack's kubejs dw_keys.js),
  * the server's menu messages, and the Esc menu swapped for DwPauseScreen.
  */
 public final class DwKeys {
@@ -25,12 +25,13 @@ public final class DwKeys {
         modBus.addListener((RegisterKeyMappingsEvent e) -> e.register(MENU));
         MenuNet.clientShow = DwMenuScreen::show;
         UpdateNotice.init();
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent.LoggingOut e) -> com.daworld.hollowvoid.menu.Hub.here = false);
         NeoForge.EVENT_BUS.addListener((ClientTickEvent.Post e) -> {
             Minecraft mc = Minecraft.getInstance();
-            while (MENU.consumeClick()) if (mc.screen == null && mc.getConnection() != null) DwMenuScreen.send("open", "");
+            while (MENU.consumeClick()) if (com.daworld.hollowvoid.menu.Hub.here && mc.screen == null && mc.getConnection() != null) DwMenuScreen.send("open", "");
         });
         NeoForge.EVENT_BUS.addListener((ScreenEvent.Opening e) -> {
-            if (e.getNewScreen() instanceof PauseScreen p && p.showsPauseMenu() && !Boolean.getBoolean("dwquests.vanillaPause"))
+            if (com.daworld.hollowvoid.menu.Hub.here && e.getNewScreen() instanceof PauseScreen p && p.showsPauseMenu())
                 e.setNewScreen(new DwPauseScreen());
         });
     }

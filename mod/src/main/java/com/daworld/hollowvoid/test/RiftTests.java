@@ -4,6 +4,7 @@ import com.daworld.hollowvoid.HollowVoid;
 import com.daworld.hollowvoid.merchant.KubeData;
 import com.daworld.hollowvoid.ModRegistry;
 import com.daworld.hollowvoid.rift.HollowRift;
+import com.daworld.hollowvoid.rift.CallItem;
 import com.daworld.hollowvoid.rift.RiftBoss;
 import com.daworld.hollowvoid.rift.devourer.Devourer;
 import com.daworld.hollowvoid.rift.echo.Echo;
@@ -29,13 +30,14 @@ import java.util.List;
 @GameTestHolder(HollowVoid.MODID)
 @PrefixGameTestTemplate(false)
 public final class RiftTests {
+    static final String DUMMY = "dw_rift_dummy"; static { var real = RiftBoss.foe; RiftBoss.foe = e -> real.test(e) || e.getTags().contains(DUMMY); }
     static Vec3 centre(GameTestHelper h) { return h.absoluteVec(new Vec3(32, 1, 32)); }
 
     /** a tough, still stand-in for a player that the bosses treat as a target */
     static IronGolem dummy(GameTestHelper h, Vec3 at) {
         IronGolem g = EntityType.IRON_GOLEM.create(h.getLevel());
         g.setNoAi(true);
-        g.addTag(RiftBoss.DUMMY);
+        g.addTag(DUMMY);
         g.getAttribute(Attributes.MAX_HEALTH).setBaseValue(5000);
         g.setHealth(5000);
         g.moveTo(at.x, at.y, at.z, 0, 0);
@@ -145,6 +147,25 @@ public final class RiftTests {
                 .thenExecute(() -> { e.kill(); })
                 .thenExecuteAfter(3, () -> check(h, near(h, EchoClone.class).isEmpty(), "its mirrors outlived it"))
                 .thenSucceed();
+    }
+
+    // ---------- calling one back ----------
+    @GameTest(template = "arena", timeoutTicks = 40, batch = "rift_call")
+    public static void callsWakeTheirBoss(GameTestHelper h) {
+        var s = h.getLevel().getServer();                                                              // a test server has no Hollow: only the place itself is not checked
+        net.minecraft.server.level.ServerPlayer p = h.makeMockServerPlayerInLevel(); p.setGameMode(net.minecraft.world.level.GameType.SURVIVAL);
+        CallItem echo = ModRegistry.CALLS.get(HollowRift.Boss.ECHO).get(), dev = ModRegistry.CALLS.get(HollowRift.Boss.DEVOURER).get();
+        check(h, "where".equals(HollowRift.call(p, echo)), "it answered outside the Hollow");
+        KubeData.player(p).putInt("dw_rift_week", HollowRift.weekNow());                                  // this week's sigils are taken: only a Call wakes anything
+        int was = KubeData.player(p).getInt("dw_sigils");
+        check(h, HollowRift.answer(p, echo) == null, "the Echo didn't answer"); check(h, HollowRift.current == HollowRift.Boss.ECHO && HollowRift.state == HollowRift.State.WAKING, "woke " + HollowRift.current);
+        check(h, "busy".equals(HollowRift.answer(p, dev)), "two at once");
+        HollowRift.fighters.add(p.getGameProfile().getName()); HollowRift.bossDied(s);
+        check(h, KubeData.player(p).getInt("dw_sigils") == was + 1, "sigils for a called boss: " + (KubeData.player(p).getInt("dw_sigils") - was));
+        check(h, p.getInventory().countItem(ModRegistry.HOLLOW_MARK.get()) == 1, "no Mark");
+        HollowRift.reset(s); check(h, HollowRift.answer(p, dev) == null && HollowRift.current == HollowRift.Boss.DEVOURER, "not a second time in one week");
+        HollowRift.giveBack(s); check(h, p.getInventory().countItem(dev) == 1, "the Call wasn't given back"); HollowRift.reset(s);
+        h.succeed();
     }
 
     // ---------- the rotation ----------

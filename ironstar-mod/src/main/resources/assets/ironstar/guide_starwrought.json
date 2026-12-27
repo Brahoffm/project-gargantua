@@ -283,6 +283,24 @@
    ]
   },
   {
+   "id": "starwrought:star_orrery",
+   "name": "starwrought.guide.star_orrery",
+   "tab": 1,
+   "icon": "starwrought:star_orrery",
+   "pages": [
+    {
+     "scene": "starwrought:star_orrery",
+     "text": "starwrought.guide.star_orrery.1"
+    },
+    {
+     "layers": "starwrought:star_orrery"
+    }
+   ],
+   "make": [
+    "starwrought:star_orrery"
+   ]
+  },
+  {
    "id": "starwrought:beyond",
    "name": "starwrought.guide.beyond",
    "tab": 2,
@@ -460,6 +478,37 @@
     "starwrought:forging/cosmic_chestplate",
     "starwrought:forging/cosmic_leggings",
     "starwrought:forging/cosmic_boots"
+   ]
+  },
+  {
+   "id": "starwrought:wonders",
+   "name": "starwrought.guide.wonders",
+   "tab": 2,
+   "icon": "starwrought:cosmic_black_hole",
+   "pages": [
+    {
+     "text": "starwrought.guide.wonders.1"
+    },
+    {
+     "text": "starwrought.guide.wonders.2"
+    },
+    {
+     "text": "starwrought.guide.wonders.3"
+    },
+    {
+     "text": "starwrought.guide.wonders.4"
+    }
+   ],
+   "make": [
+    "starwrought:forging/cosmic_black_hole",
+    "starwrought:forging/endless_cell",
+    "starwrought:forging/endless_drum",
+    "starwrought:forging/boundless_crate",
+    "starwrought:forging/timeless_rune",
+    "starwrought:forging/perfect_singularity",
+    "starwrought:forging/voidwalker_crown",
+    "starwrought:forging/the_unmaker",
+    "starwrought:forging/horizon_key"
    ]
   }
  ]

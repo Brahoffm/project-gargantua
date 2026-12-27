@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:perforator"
+  },
+  "title": {
+   "translate": "advancement.ironstar.too_deep"
+  },
+  "description": {
+   "translate": "advancement.ironstar.too_deep.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:surge"
+}

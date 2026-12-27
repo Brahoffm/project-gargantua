@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "stellarmobs:item/umbral_cleaver"
+ }
+}

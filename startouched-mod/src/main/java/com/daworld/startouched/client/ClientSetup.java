@@ -17,8 +17,9 @@ import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 
 @Mod(value = StarTouched.MODID, dist = Dist.CLIENT)
 public final class ClientSetup {
+    @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public ClientSetup(IEventBus bus) {
-        DevTour.init(); Talk.show = s -> Minecraft.getInstance().setScreen(new TalkScreen(s));
+        Talk.show = s -> Minecraft.getInstance().setScreen(new TalkScreen(s));
         bus.addListener((RegisterMenuScreensEvent e) -> e.register(Reg.FORGE_MENU.get(), ForgeScreen::new));
         bus.addListener((EntityRenderersEvent.RegisterRenderers e) -> { e.registerBlockEntityRenderer(Reg.FORGE_BE.get(), c -> new Renderers.Forge()); e.registerEntityRenderer(Reg.KEEPER.get(), Renderers.Oru::new); e.registerEntityRenderer(Reg.HORIZON.get(), Renderers.Hole::new); });
         bus.addListener(Shimmer::register); bus.addListener((RegisterClientTooltipComponentFactoriesEvent e) -> e.register(Look.Row.class, r -> new Look.Stars(r.touch())));

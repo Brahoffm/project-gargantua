@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:raw_umbrite"
+  },
+  "title": {
+   "translate": "advancement.ironstar.umbrite"
+  },
+  "description": {
+   "translate": "advancement.ironstar.umbrite.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "raw_umbrite": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:raw_umbrite"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:deep_fault"
+}

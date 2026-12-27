@@ -53,13 +53,6 @@ public final class Reg5 {
     public static final Map<GiantBlocks.Room, DeferredItem<Item>> SUPPLY = new EnumMap<>(GiantBlocks.Room.class), USED = new EnumMap<>(GiantBlocks.Room.class);
     static { String[] id = {"sea_filter", "oil_cartridge", "power_fuse", "mud_cartridge", "grinding_wheel", "ration_crate", "sounding_tape"}; for (var r : GiantBlocks.Room.values()) { SUPPLY.put(r, Reg.ITEMS.registerItem(id[r.ordinal()], p -> new Item(p.stacksTo(16)))); USED.put(r, Reg.item("used_" + id[r.ordinal()])); } }
     public static final DeferredItem<Item> USED_HEAD = Reg.item("used_leviathan_drill_head");
-    public static final TagKey<Item> DIVE = TagKey.create(Registries.ITEM, IronStar.rl("dive_suit"));
-    static final DeferredHolder<ArmorMaterial, ArmorMaterial> DIVE_ARMOR = Reg.ARMOR.register("dive", Suits::dive);
-    public static final Map<String, DeferredItem<ArmorItem>> SUIT = new LinkedHashMap<>();
-    static {
-        String[] piece = {"hood", "jacket", "trousers", "boots"}; ArmorItem.Type[] type = {ArmorItem.Type.HELMET, ArmorItem.Type.CHESTPLATE, ArmorItem.Type.LEGGINGS, ArmorItem.Type.BOOTS};
-        for (int k = 0; k < 4; k++) { ArmorItem.Type t = type[k]; String id = "dive_" + piece[k]; SUIT.put(id, Reg.ITEMS.registerItem(id, p -> new ArmorItem(DIVE_ARMOR, t, p.durability(t.getDurability(40))))); }
-    }
     // ---- the machine
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PlatformBE>> PLATFORM_BE = Reg.be("leviathan", PlatformBE::new, CONTROLLER);
     public static final DeferredHolder<MenuType<?>, MenuType<PlatformMenu>> PLATFORM_MENU = Reg3.menu("leviathan", PlatformBE.class, PlatformMenu::new);
