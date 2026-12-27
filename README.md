@@ -73,7 +73,7 @@ The server this project grew out of. It keeps its own name, and everything below
 Everything you need to play on the Da World Inc. server: what to install, the mods we added on top of ATM10, and the custom files that run the server.
 
 <p align="center">
-  <a href="https://github.com/Brahoffm/da-world-atm10/releases/latest/download/DaWorld-PlayerPack.zip">
+  <a href="https://github.com/Brahoffm/project-gargantua/releases/latest/download/DaWorld-PlayerPack.zip">
     <img src="https://img.shields.io/badge/Download-Da%20World%20Player%20Pack-2ea44f?style=for-the-badge&logo=windows" alt="Download Da World Player Pack">
   </a>
 </p>
@@ -93,12 +93,12 @@ Only needed if you skip the one-click pack, or aren't on Windows.
    - [Pufferfish's Skills](https://modrinth.com/mod/skills) 0.19.2
    - [Pufferfish's Attributes](https://modrinth.com/mod/attributes) 0.8.4
    - [Lucky Block](https://modrinth.com/mod/luckyblock) 0.5.0
-   - **Da World: Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
-   - **Starwrought** 1.2.0: [`starwrought-1.2.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar) (our own mod)
-   - **IronStar Industries** 0.5.1: [`ironstar-0.5.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/ironstar-0.5.1.jar) (our own mod)
-   - **Star Touched** 0.2.1: [`startouched-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/startouched-0.2.1.jar) (our own mod)
-   - **Starhold** 0.2.1: [`starhold-0.2.1.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar) (our own mod)
-   - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
+   - **Da World: Hollow Void** 1.3.1: [`dwquests-1.3.1.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.11/dwquests-1.3.1.jar) (our own mod)
+   - **Starwrought** 1.2.0: [`starwrought-1.2.0.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.11/starwrought-1.2.0.jar) (our own mod)
+   - **IronStar Industries** 0.5.1: [`ironstar-0.5.1.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.12.1/ironstar-0.5.1.jar) (our own mod)
+   - **Star Touched** 0.2.1: [`startouched-0.2.1.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.12.1/startouched-0.2.1.jar) (our own mod)
+   - **Starhold** 0.2.1: [`starhold-0.2.1.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.11/starhold-0.2.1.jar) (our own mod)
+   - **Da World: The Vault** 1.0.0: [`dwvault-1.0.0.jar`](https://github.com/Brahoffm/project-gargantua/releases/download/v2.2/dwvault-1.0.0.jar) (our own mod)
 4. Download [`player/DWVillagers_Player.zip`](player/DWVillagers_Player.zip) and **extract it into the modpack folder** (the one with `mods`, `config` and `kubejs`). Afterwards this file must exist:
    `kubejs/startup_scripts/dw_villagers.js`
    - Shortcut: you can instead drop [`player/dw_villagers.js`](player/dw_villagers.js) straight into `kubejs/startup_scripts/`. That alone stops the join error; the zip adds the villager outfits and names too.
