@@ -1270,41 +1270,6 @@
    ]
   },
   {
-   "id": "ironstar:mobs",
-   "name": "ironstar.guide.mobs",
-   "tab": 6,
-   "icon": "ironstar:breather_spawn_egg",
-   "pages": [
-    {
-     "text": "ironstar.guide.mobs.1",
-     "pic": "whale",
-     "items": [
-      "ironstar:star_dust"
-     ]
-    },
-    {
-     "text": "ironstar.guide.mobs.2",
-     "pic": "breather"
-    },
-    {
-     "text": "ironstar.guide.mobs.3",
-     "pic": "moth"
-    },
-    {
-     "text": "ironstar.guide.mobs.4",
-     "pic": "stalker"
-    },
-    {
-     "text": "ironstar.guide.mobs.5",
-     "pic": "mite"
-    },
-    {
-     "text": "ironstar.guide.mobs.6"
-    }
-   ],
-   "make": []
-  },
-  {
    "id": "ironstar:lost",
    "name": "ironstar.guide.lost",
    "tab": 6,

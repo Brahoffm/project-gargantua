@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "stellarmobs:breather_spawn_egg"
+  },
+  "title": {
+   "translate": "advancement.stellarmobs.breather"
+  },
+  "description": {
+   "translate": "advancement.stellarmobs.breather.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:belt"
+}

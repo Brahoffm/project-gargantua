@@ -82,7 +82,7 @@ explore_space b424c0bd78ef
 explore_the_end 40bfd90c1800
 explore_worlds 96355571b6ac
 first_light 79b08341cc32
-ironstar b7f0113103c6
+ironstar c0fd433614a0
 road_to_the_stars abaafad6e796
 stararmory 60eb02a58434
 starhold c83a8612b45d
@@ -96,5 +96,6 @@ start_tombstone c40c1cabeac5
 start_welcome 48da587b56ed
 startouched ec807ff8182e
 starwrought 8ba776856832
+stellarmobs 91748090c798
 stellarores 1790b52221e9
 without_end 70d71c98726d

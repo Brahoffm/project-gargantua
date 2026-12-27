@@ -1,11 +1,11 @@
-"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched, Star Armory, Stellar Ores.
+"""Our own quest chapters for FTB Quests, in a section of their own at the top of the quest book: IronStar Industries, Starhold, Starwrought, Hollow Void, Star Touched, Star Armory, Stellar Ores, Stellar Mobs.
 Chapters 3 and 4 of the main questline are in main_quests.py.
 Run from the repo root. Writes them into the Star Charts mod (charts-mod).
 The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
 import glob, hashlib, json, os
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
-KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'))}
+KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'), ('stellarmobs', 'stellarmobs-mod'))}
 SHARED = json.load(open('tools/merged_items.json', encoding='utf-8')); SWAPPED = []      # see merged_items.py
 def uid(s): return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
 GROUP = uid('daworld/group'); PACK_GROUPS = '2084F3F6FB861C5B 15E5B587D291A4AA 1AC60211DE7427FC 3D4E23B1100491AB 6614EE2378B8AFB9 2B51AC12041E3F89 6700DB960E16A321 49AECADBA9E79A3B 02FE661031A105D8 5A4775CCD6D26C80'.split()
@@ -187,7 +187,7 @@ ARMORY = {
 # ---- IronStar: one quest for each of the mod's own advancements, a row of them for each stage
 STAGES = [('root', '&6Stage 1: by hand', 25), ('casing', '&6Stage 2: drilling', 50), ('pressteel', '&6Stage 3: the works', 100), ('canister', '&6Stage 4: cold power', 250), ('platform_frame', '&6Stage 5: the Leviathan', 500), ('belt', '&6Stage 6: the Worldeater', 1000), ('fault_start', '&6Stage 7: the Faultbreaker', 2000)]
 GIFTS = {'seep': [('bogsalt', 4)], 'crucible': [('minecraft:coal', 16)], 'ferrotite': [('ferrotite_ingot', 4)], 'bench': [('ferrotite_ingot', 8)], 'kiln': [('bog_bricks', 16)], 'rigsteel': [('rigsteel_ingot', 8)], 'power': [('minecraft:coal_block', 4)], 'pressium': [('pressium_ingot', 4)], 'pressteel': [('pressteel_ingot', 4)], 'works': [('machine_casing', 2)],
- 'duskium': [('duskium', 2)], 'canister': [('minecraft:golden_carrot', 16)], 'reactor': [('minecraft:diamond', 4)], 'shadesteel': [('shadesteel_ingot', 2)], 'gate_open': [('minecraft:golden_apple', 2)], 'leviathan': [('minecraft:diamond_block', 2)], 'heart': [('minecraft:totem_of_undying', 1)], 'belt': [('minecraft:golden_carrot', 32)], 'worldeater': [('minecraft:netherite_ingot', 2)], 'faultbreaker': [('minecraft:nether_star', 2)], 'genesis': [('minecraft:enchanted_golden_apple', 2)], 'goliath': [('dense_cell', 2)], 'goliath_ember': [('gloam_battery', 1)], 'oxygen': [('nightsteel_ingot', 4)], 'whale': [('star_dust', 8)], 'breather': [('minecraft:golden_carrot', 16)], 'stalker': [('star_shard', 4)], 'goliath_omni': [('minecraft:enchanted_golden_apple', 4)]}
+ 'duskium': [('duskium', 2)], 'canister': [('minecraft:golden_carrot', 16)], 'reactor': [('minecraft:diamond', 4)], 'shadesteel': [('shadesteel_ingot', 2)], 'gate_open': [('minecraft:golden_apple', 2)], 'leviathan': [('minecraft:diamond_block', 2)], 'heart': [('minecraft:totem_of_undying', 1)], 'belt': [('minecraft:golden_carrot', 32)], 'worldeater': [('minecraft:netherite_ingot', 2)], 'faultbreaker': [('minecraft:nether_star', 2)], 'genesis': [('minecraft:enchanted_golden_apple', 2)], 'goliath': [('dense_cell', 2)], 'goliath_ember': [('gloam_battery', 1)], 'oxygen': [('nightsteel_ingot', 4)], 'goliath_omni': [('minecraft:enchanted_golden_apple', 4)]}
 MORE = {'leviathan': 'Any player who stands on it when it is done gets this. The Event Horizon Guide shows all four stages.'}
 def ironstar():
     lang = json.load(open('ironstar-mod/src/main/resources/assets/ironstar/lang/en_us.json', encoding='utf-8')); A = {}
@@ -314,10 +314,19 @@ STELLAR = {
  'enderium': (14, 0, ['platinum'], [('enderium_ingot', 8)], 200, [('minecraft:ender_pearl', 8)], '&3Enderium', 'Lead, platinum and ender pearls. The hardest of the alloys.', 'gear'),
 }
 
+MOBS = {
+ 'belt': (0, 0, [], 'adv:ironstar:belt', 50, [('ironstar:star_dust', 4)], '&bYou are not alone', 'Reach the &bShattered Belt&r of IronStar Industries. Its creatures are in the Event Horizon Guide, under Stellar Mobs.', 'gear', 'drift_whale_spawn_egg'),
+ 'breather': (2, -1.5, ['belt'], 'adv:stellarmobs:breather', 250, [('minecraft:golden_carrot', 16)], 'Borrowed Breath', 'Run short of oxygen near a &3Breather&r, and it comes to you. Stand under it until your suit is full.', '', 'breather_spawn_egg'),
+ 'moth': (2, 0, ['belt'], [('ironstar:star_shard', 8)], 100, [('minecraft:glowstone', 8)], 'Follow the moths', '&dLumen Moths&r circle where Star Shards grow.', '', 'lumen_moth_spawn_egg'),
+ 'whale': (4, 0, ['moth'], 'adv:stellarmobs:whale', 500, [('ironstar:star_dust', 8)], '&bSlow Boat', 'Feed a &bDrift Whale&r Shard Dust three times, then use an empty hand to ride it. It has room for three.', 'big', 'ironstar:star_dust'),
+ 'mite': (2, 1.5, ['belt'], [('kill stellarmobs:leech_mite', 5)], 150, [('minecraft:redstone_block', 4)], 'Pest control', 'Kill five &6Leech Mites&r. Each bite costs your suit 40,000 FE, and killing the thief gives it back.', '', 'leech_mite_spawn_egg'),
+ 'stalker': (4, 1.5, ['mite'], 'adv:stellarmobs:stalker', 500, [('ironstar:star_shard', 4)], '&dEyes Front', 'Kill a &dRift Stalker&r. It stands still while your headlamp is on it.', 'big', 'rift_stalker_spawn_egg'),
+}
+
 def main():
     import main_quests, mod_quests
     crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bEvent Horizon"'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bEvent Horizon"'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), write('stellarmobs', 'Stellar Mobs', 'drift_whale_spawn_egg', MOBS, 7), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     print('quests that take any version of a shared part:', len(SWAPPED))
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places

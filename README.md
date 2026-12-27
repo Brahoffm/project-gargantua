@@ -51,7 +51,7 @@ Only needed if you skip the one-click pack, or aren't on Windows.
 
 ## Our own mods
 
-Eight mods of our own. Seven run on this server; Stellar Ores is for our next pack. Click one to read about it.
+Nine mods of our own. Seven run on this server; Stellar Ores and Stellar Mobs are for our next pack. Click one to read about it.
 
 <table>
 <tr>
@@ -69,6 +69,10 @@ Eight mods of our own. Seven run on this server; Stellar Ores is for our next pa
 <tr>
 <td width="50%"><a href="#the-vault"><img src="images/mods/the_vault.png" alt="The Vault"></a></td>
 <td width="50%"><a href="#what-we-added-to-atm10"><img src="images/mods/join_fix.png" alt="Join Fix"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="#stellar-mobs"><img src="images/mods/stellar_mobs.png" alt="Stellar Mobs"></a></td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -253,6 +257,20 @@ Many mods bring their own version of the same metal. This is our own fix: one se
 ![Stellar Ores: the ores by day and in the dark, a fallen star and its light at night](images/stellar_ores.png)
 
 Not released yet: it stays on the `stellar-ores` and `creative-items` branches, out of the downloads and off the server, until the new pack is ready. Source in `stellarores-mod/`, settings for the next pack in `next-pack/`.
+
+### Stellar Mobs
+
+What lives in the Shattered Belt, made for our next pack. **It isn't on the server, and you don't need it to join.** It needs IronStar Industries.
+
+- **Drift Whale:** shy and huge. Feed it Shard Dust three times, then ride it. It seats three and goes where the first one looks.
+- **Breather:** a bell full of air. It comes when you run short, and fills the oxygen of your Goliath Suit.
+- **Lumen Moths** circle where Star Shards grow.
+- **Rift Stalker:** hunts you, but freezes while your headlamp points at it.
+- **Leech Mites** bite power out of your suit. Kill the thief and you get it back.
+
+![Stellar Mobs: a Drift Whale, a Breather, a Rift Stalker and three Leech Mites](images/stellar_mobs.png)
+
+Not released yet: it stays on the `creative-items` branch, out of the downloads and off the server, until the new pack is ready. Source in `stellarmobs-mod/`.
 
 ### Starhold
 

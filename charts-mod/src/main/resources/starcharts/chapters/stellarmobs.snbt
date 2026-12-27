@@ -1,0 +1,108 @@
+{
+	autofocus_id: "7A9A12119075A148"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stellarmobs"
+	group: "34E6D11269B5C1E2"
+	icon: { id: "stellarmobs:drift_whale_spawn_egg" }
+	id: "53A65BD824BC608D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "stellarmobs:drift_whale_spawn_egg" }
+			id: "7A9A12119075A148"
+			rewards: [
+				{ count: 4, id: "7D3C08E26D1D6741", item: { count: 1, id: "ironstar:star_dust" }, type: "item" }
+				{ id: "3AEF0025FAF63D65", type: "xp", xp: 50 }
+				{ id: "7AFE78341379F310", table_id: 6157656341584226561L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ advancement: "ironstar:belt", criterion: "", id: "5E6F5E25E81DB358", type: "advancement" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A9A12119075A148"]
+			icon: { id: "stellarmobs:breather_spawn_egg" }
+			id: "5A4FF056B74E2058"
+			rewards: [
+				{ count: 16, id: "113CAD8E264FE326", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ id: "5864441DECFEB569", type: "xp", xp: 250 }
+				{ exclude_from_claim_all: true, id: "746C6C0A925E82A6", table_id: 4436195549521129445L, type: "choice" }
+			]
+			tasks: [
+				{ advancement: "stellarmobs:breather", criterion: "", id: "330708D9B4E82525", type: "advancement" }
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7A9A12119075A148"]
+			icon: { id: "stellarmobs:lumen_moth_spawn_egg" }
+			id: "3B5867F9FA6EBC28"
+			rewards: [
+				{ count: 8, id: "5C6B4C5A070B5A4A", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }
+				{ id: "55D3DEB3EEC5C2CD", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 8L, id: "197007061EA2D4BC", item: { count: 1, id: "ironstar:star_shard" }, type: "item" }
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B5867F9FA6EBC28"]
+			icon: { id: "ironstar:star_dust" }
+			id: "785FF1E3B312C504"
+			rewards: [
+				{ count: 8, id: "59158F981DBC086B", item: { count: 1, id: "ironstar:star_dust" }, type: "item" }
+				{ id: "575B96C4E60729FD", type: "xp", xp: 500 }
+				{ id: "78F844D581E5CF03", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "14B29DACA8487052", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ advancement: "stellarmobs:whale", criterion: "", id: "345BAE34DE70801C", type: "advancement" }
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A9A12119075A148"]
+			icon: { id: "stellarmobs:leech_mite_spawn_egg" }
+			id: "3BCD490B1D04C555"
+			rewards: [
+				{ count: 4, id: "16E51756E69170B2", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }
+				{ id: "72B1D319DF532C6F", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ entity: "stellarmobs:leech_mite", id: "116F67DE79CB633B", type: "kill", value: 5L }
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3BCD490B1D04C555"]
+			icon: { id: "stellarmobs:rift_stalker_spawn_egg" }
+			id: "7CAC71F78975C3DE"
+			rewards: [
+				{ count: 4, id: "3A1763FA9D777C7D", item: { count: 1, id: "ironstar:star_shard" }, type: "item" }
+				{ id: "50D0F21BD5D1E896", type: "xp", xp: 500 }
+				{ id: "7496761F70C01406", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "52D352EC175FE0B2", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ advancement: "stellarmobs:stalker", criterion: "", id: "3FBE1F8023517E05", type: "advancement" }
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+}

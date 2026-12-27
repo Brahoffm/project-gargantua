@@ -3,7 +3,7 @@ usage: python tools/next_pack.py <mods folder>   (from the repo root). Not for t
 A few recipes name their own ingot or dust in places the unifier does not look. "gradlew runServer -PdwPack=<pack folder>" in stellarores-mod finds them and writes leftovers.json there;
 python tools/next_pack.py <mods folder> <leftovers.json>   adds them to tools/next_pack_leftovers.json (kept), and from then on those recipes are rewritten to give and take ours."""
 import collections, glob, json, os, re, shutil, sys, zipfile
-OUT = 'next-pack/'; OURS = ('stellarores', 'starlinks', 'starcharts', 'stararmory', 'ironstar', 'starwrought', 'starhold', 'dwquests', 'startouched'); ATM = ('allthemodium', 'alltheores', 'allthetweaks', 'potionsmaster', 'atmcompat', 'allthecompressed')
+OUT = 'next-pack/'; OURS = ('stellarores', 'stellarmobs', 'starlinks', 'starcharts', 'stararmory', 'ironstar', 'starwrought', 'starhold', 'dwquests', 'startouched'); ATM = ('allthemodium', 'alltheores', 'allthetweaks', 'potionsmaster', 'atmcompat', 'allthecompressed')
 METALS = 'aluminum iridium lead nickel osmium platinum silver tin uranium zinc cinnabar fluorite peridot ruby sapphire salt sulfur'.split()
 ORE = re.compile(r'^(?!.*(azure|block|glowrose|cluster))(?=.*(^|_)ore(_|$)).*(^|_)(' + '|'.join(METALS) + r')(_|$)')
 def js(p, o): os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write(json.dumps(o, indent=2) + '\n')
