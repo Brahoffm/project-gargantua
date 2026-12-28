@@ -1,5 +1,11 @@
 # Da World player pack 3.0
 
-**[Download DaWorld-Files-3.0.zip](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Files-3.0.zip)** and follow `READ ME FIRST.txt` inside. No installer: you copy three folders into the game.
+**[Download the one-click installer](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Installer-3.0.zip)**
 
-The one-click installer of 3.0 is away for now. Windows Defender mistakes its script for a virus.
+1. Close Minecraft.
+2. Extract the whole zip (right-click, Extract All).
+3. Double-click `Install Da World.bat`.
+
+You need All the Mods 10, version 8.8, from CurseForge. The installer only copies the files that come with it into your game. It downloads nothing, and your old Da World mods are moved to a backup folder.
+
+Rather copy the files yourself? [Download just the files](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Files-3.0.zip).
