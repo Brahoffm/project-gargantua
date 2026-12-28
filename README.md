@@ -1,5 +1,5 @@
-# Da World player pack
+# Da World player pack 3.0
 
-**[Download DaWorld-PlayerPack.zip](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-PlayerPack.zip)**, extract it and double-click `Install Da World Pack.bat`.
+**[Download DaWorld-Files-3.0.zip](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Files-3.0.zip)** and follow `READ ME FIRST.txt` inside. No installer: you copy three folders into the game.
 
-Version 3.0: all of our mods are one file now, Project Gargantua. The installer puts it in and moves the separate ones to a backup folder.
+The one-click installer of 3.0 is away for now. Windows Defender mistakes its script for a virus.
