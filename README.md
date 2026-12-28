@@ -7,7 +7,7 @@ One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a hand
 - **The mod:** all of our mods in one file. Submitted to CurseForge and waiting for review. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 - **The modpack:** our own pack built around it, with one shared set of metals across every mod. Still being tested. Settings in [`next-pack/`](next-pack).
 
-**Playing on the Da World server?** Get the [player pack 3.0](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-PlayerPack.zip), extract it and double-click `Install Da World Pack.bat`. The server runs Project Gargantua now, so older packs can't join any more.
+**Playing on the Da World server?** Get the [player pack 3.0](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Files-3.0.zip) and follow `READ ME FIRST.txt` inside. The server runs Project Gargantua now, so older packs can't join any more.
 
 | | |
 | --- | --- |
