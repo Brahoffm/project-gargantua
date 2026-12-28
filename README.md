@@ -7,7 +7,7 @@ One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a hand
 - **The mod:** all of our mods in one file. Submitted to CurseForge and waiting for review. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 - **The modpack:** our own pack built around it, with one shared set of metals across every mod. Still being tested. Settings in [`next-pack/`](next-pack).
 
-**Playing on the Da World server?** Nothing changes for you: your download is under [Releases](https://github.com/Brahoffm/project-gargantua/releases/latest), with the instructions inside.
+**Playing on the Da World server?** Get the [player pack 3.0](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-PlayerPack.zip), extract it and double-click `Install Da World Pack.bat`. The server runs Project Gargantua now, so older packs can't join any more.
 
 | | |
 | --- | --- |
@@ -34,7 +34,7 @@ The older names stay in this repository's history, releases and pages, so you ca
 
 ### Stellar Ores
 
-Our own ores and metals, made for Project Gargantua. **It isn't on the Da World server, and you don't need it to join.**
+Our own ores and metals, made for Project Gargantua.
 
 Many mods bring their own version of the same metal. This is our own fix: one set that the whole pack shares, so a steel ingot is a steel ingot in every recipe. It works with the machines of other mods and with our own.
 
@@ -47,11 +47,11 @@ Many mods bring their own version of the same metal. This is our own fix: one se
 
 ![Stellar Ores: the ores by day and in the dark, a fallen star and its light at night](images/stellar_ores.png)
 
-Not in the server's download: it comes with Project Gargantua. Source in `stellarores-mod/`, settings for the next pack in `next-pack/`.
+It comes with Project Gargantua. Source in `stellarores-mod/`, settings for the next pack in `next-pack/`.
 
 ### Stellar Mobs
 
-What lives in the Sundered Belt and the Deep Fault, made for Project Gargantua. **It isn't on the Da World server, and you don't need it to join.** It needs IronStar Industries.
+What lives in the Sundered Belt and the Deep Fault, made for Project Gargantua. It needs IronStar Industries.
 
 - **Drift Whale:** shy and huge. Feed it Shard Dust three times, then ride it. It seats three and goes where the first one looks.
 - **Breather:** a bell full of air. It comes when you run short, and fills the oxygen of your Goliath Suit.
@@ -62,13 +62,13 @@ What lives in the Sundered Belt and the Deep Fault, made for Project Gargantua. 
 
 ![Stellar Mobs: a Drift Whale, a Breather, a Rift Stalker and three Leech Mites](images/stellar_mobs.png)
 
-Not in the server's download: it comes with Project Gargantua. Source in `stellarmobs-mod/`.
+It comes with Project Gargantua. Source in `stellarmobs-mod/`.
 
 ---
 
 # The parts
 
-What each part does. Some run on the Da World server already, where the Sundered Belt still has its old name, the Shattered Belt.
+What each part does. All of them run on the Da World server too. Below, some still go by their first names: the Shattered Belt is the Sundered Belt, and the Da World Guide is the Gargantua Guide.
 
 ## Our own mods
 
