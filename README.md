@@ -5,7 +5,7 @@
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
 - **The mod:** all of our mods in one file. Submitted to CurseForge and waiting for review. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
-- **The modpack:** our own pack built around it, without the All the Mods team's own mods. Still being tested. Settings in [`next-pack/`](next-pack).
+- **The modpack:** our own pack built around it, with one shared set of metals across every mod. Still being tested. Settings in [`next-pack/`](next-pack).
 
 **Playing on the Da World server?** Nothing changes for you: the download and setup are [further down](#da-world-inc--atm10-server-files).
 

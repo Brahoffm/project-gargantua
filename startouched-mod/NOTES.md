@@ -31,4 +31,4 @@ While a test game loads, click nowhere outside its window.
 The ship is drawn at two cells to a block. `ship/CarvedBlock.java` is a hull block with some of its eight corners missing; the ship uses 254 shapes of it to look round. It breaks into the whole block. End ships only appear where the ground stays below them.
 
 ## Rules for our mods
-Nothing made by the ATM team. Don't name or compare with other mods in descriptions. New mods get chapters in the one Gargantua Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.
+Our own work only. Don't name or compare with other mods in descriptions. New mods get chapters in the one Gargantua Guide, quests, and recipes linked to our other mods (`_alone` files for packs without them). Never change ids in `tools/our_quests.py`.

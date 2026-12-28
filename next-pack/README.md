@@ -8,7 +8,7 @@ Put together by Project Gargantua for the coming pack in which [Stellar Ores](..
 - `config/almostunified`: our rules for which version wins, Star Links' shared parts included.
 - `config/mysticalcustomization`: seeds of our own for things Mystical Agriculture has none for.
 - `config/mekanismcovers.json`: turns off a way of drawing that crashes with the Sodium in this pack as soon as a world opens.
-- Skill trees and their perks, Voidrend, the Void Mantle, the Hollow Gate and the villagers' houses: brought over from `server/` by `tools/next_ours.py`, with the ATM metals in them replaced by ours. It stops if one is left.
+- Skill trees and their perks, Voidrend, the Void Mantle, the Hollow Gate and the villagers' houses: brought over from `server/` by `tools/next_ours.py`, with the metals in them switched to ours. It stops if one is left.
 - `config/fancymenu`: the Project Gargantua title and loading screens, drawn by `tools/make_brand.py` and then `DW_LOOK=next python tools/make_loading.py`.
 - `config/fml.toml`: makes Moonlight, Supplementaries and Amendments load after Create. Without it the game now and then stopped while loading.
 - `kubejs/startup_scripts`, `server_scripts`, `client_scripts`, `assets`: the villager jobs, their trades and their looks.
@@ -21,7 +21,7 @@ Extreme Reactors keeps its own yellorite and yellorium, because they are part of
 ## Can everything be found early enough?
 `tools/reach.py` works out the earliest place each item can come from, using every recipe of the running pack. Side routes such as bees, seeds and transmutation are left out. Run PackCheck of `stellarores-mod` on the pack first; it writes the two files the tool reads.
 
-Result with IronStar 0.5.0 and Stellar Ores 0.1.0, without the ATM mods:
+Result with IronStar 0.5.0 and Stellar Ores 0.1.0:
 - Beltium is the only material that needs the Sundered Belt.
 - Titanium ore grows only in the Belt, but titanium also comes out of bauxite, which is common in the Overworld.
 - Platinum and iridium ore grow in the End and the Belt. Platinum is also a by-product of grinding nickel or osmium.
