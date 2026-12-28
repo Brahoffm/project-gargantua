@@ -15,7 +15,7 @@ PREV = os.path.join(HERE, "..", "..", "previews")
 OUT = os.path.join(PREV, "menus"); os.makedirs(OUT, exist_ok=True)
 VT = os.environ['DW_TEXTURES'].rstrip('/') + '/assets/minecraft/textures/'   # a folder with the game's own textures unpacked
 FM = os.path.join(HERE, "..", "player-pack", "installer", "config", "fancymenu", "assets", "daworld")
-SHOT = os.path.expanduser(r"~/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/screenshots/2026-12-21_19.27.18.png")
+SHOT = os.path.expanduser(r"~/curseforge/minecraft/Instances/Project Gargantua/screenshots/2026-12-21_19.27.18.png")
 S = 3
 CW, CH = 427, 240
 
@@ -415,7 +415,7 @@ def bank(kind="personal"):
                 put(base, icon(inv[c][0]), x + 1, y + 1); count(base, x + 1, y + 1, inv[c][1])
     if kind == "personal":
         ty = Y0 + 28 + 3 * 22
-        tooltip(top, X0 + 84, ty - 2, [("Tab 4 - locked", RED), ("Costs 32 Vibranium-Allthemodium", GRAY), ("Alloy. You have 12.", GOLD_L),
+        tooltip(top, X0 + 84, ty - 2, [("Tab 4 - locked", RED), ("Costs 32 Shadesteel", GRAY), ("Ingots. You have 12.", GOLD_L),
                                         ("Click with them to unlock.", GRAY)], edge=GOLD_D)
         cursor(top, X0 + 50, ty + 10)
     return finish(base, top)
@@ -447,7 +447,7 @@ def pause():
     text(base, X0 + 7, Y0 + 70, "Merchant", VIOL); text(base, X0 + 7, Y0 + 80, "Mushroom Hub", ICEL)
     text(base, X0 + 7, Y0 + 94, "Rift boss", (255, 170, 230)); text(base, X0 + 7, Y0 + 104, "The Devourer", ICEL)
     sigil(base, X0 + 5, Y0 + 118); text(base, X0 + 23, Y0 + 122, "7 Sigils", GOLD_L)
-    text(base, 8, CH - 11, "Event Horizon  -  ATM10 8.8  -  pack v2.0", DIM)
+    text(base, 8, CH - 11, "Event Horizon  -  pack v2.0", DIM)
     cursor(top, bx + 120, by + 34)
     return finish(base, top)
 

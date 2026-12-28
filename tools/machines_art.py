@@ -434,7 +434,7 @@ for k, (t, ps) in G.items():
 L.update({f'{ID}.guide.stage.1': 'Starting out', f'{ID}.guide.stage.2': 'Mid game', f'{ID}.guide.stage.3': 'Very late game', f'{ID}.guide.whole': 'Whole machine', f'{ID}.guide.layer': 'Layer %s of %s', f'{ID}.guide.needs': 'Blocks', f'{ID}.guide.needs_layer': 'This layer', f'{ID}.guide.jei': 'Click for its recipe', f'item.{ID}.machine_guide.tip': 'How to build and use every machine'})
 js(A + 'lang/en_us.json', L)
 
-# ---- crafting. Nothing here comes from the ATM team's mods
+# ---- crafting. Vanilla items, our own and other mods' only
 def res(n, c=1): return {'id': n if ':' in n else f'{ID}:{n}', 'count': c}
 def ing(n): return {'tag': n[1:]} if n[0] == '#' else {'item': n if ':' in n else (f'{ID}:{n}' if n in OURS else f'minecraft:{n}')}
 OURS = {k.split('.')[2] for k in L if k.startswith(('block.', 'item.'))}

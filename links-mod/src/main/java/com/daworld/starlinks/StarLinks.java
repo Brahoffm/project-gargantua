@@ -20,7 +20,6 @@ import org.slf4j.Logger;
 public final class StarLinks {
     @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starlinks";
-    private static final String OLD = "allthetweaks";       // while this one is there, so are the old scripts
     private static final Logger LOG = LogUtils.getLogger();
 
     private static final net.neoforged.neoforge.common.ModConfigSpec.BooleanValue ON; private static final net.neoforged.neoforge.common.ModConfigSpec SPEC;
@@ -31,13 +30,13 @@ public final class StarLinks {
 
     public StarLinks(IEventBus bus, net.neoforged.fml.ModContainer me) { me.registerConfig(net.neoforged.fml.config.ModConfig.Type.STARTUP, SPEC, "starlinks.toml"); Parts.init(bus); bus.addListener(StarLinks::packs); }
     /** read once at the start: a startup setting is there before anything is registered */
-    static boolean on() { return ON.get() && !ModList.get().isLoaded(OLD); }
+    static boolean on() { return ON.get(); }
 
     private static void packs(AddPackFindersEvent e) {
         if (e.getPackType() != PackType.SERVER_DATA) return;
         boolean on = on();
         LOG.info("Star Links: recipes {}", on ? "on" : "off");
-        if (on) e.addPackFinders(ResourceLocation.fromNamespaceAndPath(MODID, "packs/without_atm"), PackType.SERVER_DATA, Component.literal("Star Links"), PackSource.BUILT_IN, true, Pack.Position.TOP);
+        if (on) e.addPackFinders(ResourceLocation.fromNamespaceAndPath(MODID, "packs/links"), PackType.SERVER_DATA, Component.literal("Star Links"), PackSource.BUILT_IN, true, Pack.Position.TOP);
         // Compact Machines keeps its rooms in a pack of its own that is off unless someone picks it when the world is made; without it no room can be crafted
         if (on && ModList.get().isLoaded("compactmachines")) e.addPackFinders(ResourceLocation.fromNamespaceAndPath("compactmachines", "data/compactmachines/datapacks/basic_templates"), PackType.SERVER_DATA, Component.literal("Compact Machines rooms"), PackSource.BUILT_IN, true, Pack.Position.BOTTOM);
     }

@@ -5,8 +5,8 @@ Version 0.1.0 came out with player pack v2.10. All 24 automatic checks pass, and
 ## Carry on on another computer
 Needed: Git (with Git Bash) and a Java 21 JDK. Python with `numpy` and `pillow` only to change textures, recipes or texts.
 
-    git clone https://github.com/Brahoffm/da-world-atm10.git
-    cd da-world-atm10
+    git clone https://github.com/Brahoffm/project-gargantua.git
+    cd project-gargantua
     bash tools/test_startouched.sh          # builds the mods and runs the checks
     bash tools/test_startouched.sh tour     # opens a small test game; pictures land in startouched-mod/run/screenshots
 

@@ -1,6 +1,6 @@
 """Rewards by chance and by choice.
 A pouch gives one thing at random, a crate gives three, a pick lets you choose one. No mark: common; ~ uncommon; ! rare.
-Never in here: creative things, black holes and singularities, boss relics, sigils, anything made by the ATM team."""
+Never in here: creative things, black holes and singularities, boss relics, sigils."""
 
 # tab: name, items. The materials a tab is about, so that a lucky pull helps with the next quest
 POUCH = {

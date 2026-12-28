@@ -11,7 +11,7 @@ import math, sys
 sys.path.insert(0, os.path.expanduser(r"~/AppData/Local/Temp/claude/s/079786613245/scratchpad/pylib"))
 from PIL import Image, ImageDraw
 
-PROF = "da-world-atm10/player-pack/installer/kubejs/assets/dwquests/textures/entity/villager/profession/"
+PROF = "player-pack/installer/kubejs/assets/dwquests/textures/entity/villager/profession/"
 
 
 def skin(profession):

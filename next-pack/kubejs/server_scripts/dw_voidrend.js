@@ -333,7 +333,7 @@ var dwVoidrend = (function () {
     try { trail(p) } catch (e) { note('trail-error', String(e)) }
     if (release(p, level)) note('release', 'left-click')
   }
-  // left-click at the air: KubeJS forwards it from the player's game (every ATM10 player has KubeJS)
+  // left-click at the air: KubeJS forwards it from the player's game (every player of the pack has KubeJS)
   try { ItemEvents.firstLeftClicked(guard('click', function (event) { swing(event.player) })) }
   catch (e) { console.warn('[dw_voidrend] no left-click-air event: ' + e) }
   // left-click at a block

@@ -135,8 +135,8 @@ def main():
     dim = {"type": DIM, "generator": {"type": "minecraft:flat", "settings": {"biome": "minecraft:the_void", "layers": [],
            "lakes": False, "features": False, "structure_overrides": []}}}
 
-    os.makedirs("da-world-atm10/server/datapacks", exist_ok=True)
-    out = "da-world-atm10/server/datapacks/HollowRift.zip"
+    os.makedirs("server/datapacks", exist_ok=True)
+    out = "server/datapacks/HollowRift.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("pack.mcmeta", json.dumps({"pack": {"pack_format": 48, "description": "Project Gargantua - The Hollow Rift: a void boss arena in its own dimension"}}, indent=2))
         z.writestr("data/dwquests/dimension_type/the_hollow.json", json.dumps(dim_type, indent=2))

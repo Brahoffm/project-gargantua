@@ -1,6 +1,6 @@
 """Builds the Event Horizon modded villagers:
   DWVillagers.zip        - server datapack: 3 workshop huts added to all 5 vanilla village types
-  DWVillagers_Player.zip - for players: unzip into the ATM10 instance (kubejs/ startup script + outfits)
+  DWVillagers_Player.zip - for players: unzip into the modpack folder (kubejs/ startup script + outfits)
   previews/*.png         - images of the huts and outfits for review
 """
 import sys, os, io, gzip, json, zipfile, random
@@ -431,7 +431,7 @@ def build():
             "entity.minecraft.villager.dwquests.engineer": "Engineer",
             "entity.minecraft.villager.dwquests.network_tech": "Network Tech",
             "entity.minecraft.villager.dwquests.technician": "Technician"}, indent=1))
-        z.writestr("README.txt", "Event Horizon villagers\n\nUnzip this INTO your ATM10 instance folder (the one that has the mods\n"
+        z.writestr("README.txt", "Event Horizon villagers\n\nUnzip this INTO your modpack folder (the one that has the mods\n"
                    "and kubejs folders), let it merge the kubejs folder, then restart Minecraft.\n")
     for f in ("DWVillagers.zip", "DWVillagers_Player.zip"):
         print(f, os.path.getsize(os.path.join(HERE, f)), "bytes")

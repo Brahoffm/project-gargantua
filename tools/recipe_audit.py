@@ -1,4 +1,4 @@
-"""Which items lose their recipe when the ATM team's mods and scripts are gone.
+"""Which items lose their recipe when the old pack's mods and scripts are gone.
 Reads the mods themselves and a dump of every recipe the pack loads now. Holds nothing of theirs.
   python tools/recipe_audit.py scan   read all jars (about a minute), keep the result
   python tools/recipe_audit.py        compare
@@ -97,7 +97,7 @@ class World:
                 if v not in seen: s|=w.tag(v,seen+(v,))
             elif v.split(':')[0] in w.mods and v.split(':')[0] not in ATM: s.add(v)
         w._t[t]=s; return s
-    def was(w,t):   # did the tag hold any item while ATM's mods were in?
+    def was(w,t):   # did the tag hold any item while the old mods were in?
         t=t.lstrip('#'); return any(not v.startswith('#') or v!='#'+t and w.was(v) for v in w.full.get(t,[]))
     def lost(w,s):  # this need could be met before and can't be now
         return not w.opt(s) and any(w.was(x) if x[0]=='#' else x.split(':')[0] in ATM for x in s)

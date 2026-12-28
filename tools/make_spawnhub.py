@@ -1,4 +1,4 @@
-"""Generates the SpawnHub datapack (v2) for Minecraft 1.21.1 / All the Mods 10.
+"""Generates the SpawnHub datapack (v2) for Minecraft 1.21.1.
 
 A main glass dome with four smaller themed hub domes around it, joined by glass tunnels,
 all on white quartz bases with dark ribs, floating high above spawn on stepped legs.

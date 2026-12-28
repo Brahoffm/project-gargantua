@@ -10,7 +10,7 @@ With 500 mods in one pack, two of them often want the same crafting grid, and ma
 - **One version of a part.** The settings in [`next-pack`](../next-pack) make every recipe give our version. Things that only look alike keep to themselves (a list in `parts.py`).
 - **Handy recipes.** Crops in a cloche, logs in a saw, old gear back into metal, ores in every crusher, and more. They are made by rules from what each mod says about itself, so new trees and crops join in by themselves.
 
-The recipes are one data pack inside the mod (`src/main/resources/packs/without_atm`) that lies on top of every other mod's data. **It stays off while All the Tweaks is installed**, because such a pack still has its old scripts.
+The recipes are one data pack inside the mod (`src/main/resources/packs/links`) that lies on top of every other mod's data. It is off unless `config/starlinks.toml` turns it on, as our own pack does.
 
 ## Working on it
 | | |

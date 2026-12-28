@@ -35,7 +35,7 @@ public final class PackCheck {
         }
         LOG.info("PACK {} mods, {} recipes, {} of them ours, {} from files", ModList.get().size(), s.getRecipeManager().getRecipes().size(), s.getRecipeManager().getRecipes().stream().filter(r -> r.id().getNamespace().equals(StellarOres.MODID)).count(), live);
         LOG.info("PACK empty tags of our materials: {}", empty.isEmpty() ? "none" : ""); empty.forEach((k, v) -> LOG.info("PACK   {} x{} {}", k, v.size(), v.subList(0, Math.min(4, v.size()))));
-        LOG.info("PACK recipes naming ATM items: {}", gone.isEmpty() ? "none" : ""); gone.forEach((k, v) -> LOG.info("PACK   {} x{} {}", k, v.size(), v.subList(0, Math.min(8, v.size()))));
+        LOG.info("PACK recipes naming items that are gone: {}", gone.isEmpty() ? "none" : ""); gone.forEach((k, v) -> LOG.info("PACK   {} x{} {}", k, v.size(), v.subList(0, Math.min(8, v.size()))));
         // every loaded recipe, written out again as it is after unification: does it still name another mod's version of something of ours?
         Map<String, String> other = new HashMap<>(); String[] forms = {"ingots", "nuggets", "dusts", "plates", "gears", "rods", "gems", "raw_materials", "storage_blocks", "storage_blocks/raw_"};
         for (Mat m : Mat.values()) for (String f : forms) for (var h : BuiltInRegistries.ITEM.getTagOrEmpty(TagKey.create(Registries.ITEM, ResourceLocation.parse("c:" + (f.endsWith("_") && f.contains("/") ? f : f + "/") + m.id())))) { var id = BuiltInRegistries.ITEM.getKey(h.value()); if (!id.getNamespace().equals(StellarOres.MODID) && !id.getNamespace().equals("minecraft")) other.put(id.toString(), f + "/" + m.id()); }

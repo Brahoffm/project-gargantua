@@ -1,11 +1,11 @@
 """Void Metal previews: the Void Ingot item (drawn on the netherite ingot's shape) and Silent Gear swords and katanas
 tinted the way Silent Gear tints parts (grayscale part texture x material colour, highlight on top), next to the
-pack's Uru Metal and Unobtainium. Writes previews/voidmetal/void_metal.png.
+pack's Uru Metal. Writes previews/voidmetal/void_metal.png.
 """
 import zipfile, io, os, random
 from PIL import Image, ImageDraw
 
-MODS = os.path.expanduser(r'~/curseforge/minecraft/Instances/All the Mods 10 - ATM10 (1)/mods/')
+MODS = os.path.expanduser(r'~/curseforge/minecraft/Instances/Project Gargantua/mods/')
 SG = zipfile.ZipFile(MODS + 'silent-gear-1.21.1-neoforge-4.2.7.jar')
 VAN = zipfile.ZipFile(os.path.expanduser(r'~/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar'))
 os.makedirs('previews/voidmetal', exist_ok=True)

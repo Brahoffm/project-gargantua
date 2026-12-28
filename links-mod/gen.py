@@ -1,11 +1,11 @@
-"""Star Links: writes our own recipes for a pack without the ATM team's mods and scripts.
+"""Star Links: writes our own recipes for our own pack.
 Two jobs: no crafting grid may make two different things, and nothing may be left without a recipe.
 Run `python tools/recipe_audit.py scan` first. Run tools/next_pack.py and parts.py before it when they have changed."""
 import sys,os,json,re,shutil,collections
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H+'/../tools')
 from recipe_audit import *
 sys.path.insert(0,H); from handy import handy
-OUTD=H+'/src/main/resources/packs/without_atm/data/'
+OUTD=H+'/src/main/resources/packs/links/data/'
 def I(x):
     if isinstance(x,(list,dict)): return x
     return {'tag':x[1:]} if x[0]=='#' else {'item':x}
@@ -164,6 +164,6 @@ def main():
         else: r={'neoforge:conditions':[{'type':'neoforge:false'}],**{a:b for a,b in r.items() if a!='neoforge:conditions'}}
         save(f'{n}/recipe/{p}.json',r)
     for t,s in sorted(tags.items()): save(f'starlinks/tags/item/not_for/{t}.json',{'values':[{'id':i,'required':False} for i in sorted(s)]})
-    open(os.path.dirname(OUTD.rstrip('/'))+'/pack.mcmeta','w',newline='\n').write(json.dumps({'pack':{'pack_format':48,'description':'Our recipes for a pack without the ATM mods'}},indent=1)+'\n')
+    open(os.path.dirname(OUTD.rstrip('/'))+'/pack.mcmeta','w',newline='\n').write(json.dumps({'pack':{'pack_format':48,'description':'Our own recipes for Project Gargantua'}},indent=1)+'\n')
     print(len(F),'recipes,',sum(r is OFF for r in F.values()),'of them switched off,',len(tags),'tags')
 main()

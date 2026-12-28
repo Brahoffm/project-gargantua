@@ -76,7 +76,7 @@
        }
       ]
      },
-     "atm": {
+     "beltium": {
       "operations": [
        {
         "type": "get_mined_block_state"
@@ -89,7 +89,7 @@
        }
       ]
      },
-     "vib": {
+     "iridium": {
       "operations": [
        {
         "type": "get_mined_block_state"
@@ -102,7 +102,7 @@
        }
       ]
      },
-     "unob": {
+     "abyssite": {
       "operations": [
        {
         "type": "get_mined_block_state"
@@ -118,19 +118,19 @@
     },
     "experience": [
      {
-      "condition": "ore & !deep & !nether & !end & !debris & !atm & !vib & !unob",
+      "condition": "ore & !deep & !nether & !end & !debris & !beltium & !iridium & !abyssite",
       "expression": "4"
      },
      {
-      "condition": "deep & !atm & !vib & !unob",
+      "condition": "deep & !beltium & !iridium & !abyssite",
       "expression": "6"
      },
      {
-      "condition": "nether & !atm & !vib & !unob",
+      "condition": "nether & !beltium & !iridium & !abyssite",
       "expression": "6"
      },
      {
-      "condition": "end & !atm & !vib & !unob",
+      "condition": "end & !beltium & !iridium & !abyssite",
       "expression": "10"
      },
      {
@@ -138,15 +138,15 @@
       "expression": "25"
      },
      {
-      "condition": "atm",
+      "condition": "beltium",
       "expression": "20"
      },
      {
-      "condition": "vib",
+      "condition": "iridium",
       "expression": "30"
      },
      {
-      "condition": "unob",
+      "condition": "abyssite",
       "expression": "40"
      }
     ]

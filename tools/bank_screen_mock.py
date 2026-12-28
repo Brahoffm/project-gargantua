@@ -164,7 +164,7 @@ def base(who, f, line, right):
     text(im, X + W - 24 - tw(right), Y + 8, right, th["accl"]); text(im, X + W - 17, Y + 7, "x", th["trim"]); return im, th
 
 
-PCOST = ["27 slots", "27 slots", "16 ATM Ingot", "32 Vibranium", "64 Unobtain.", "1 ATM Star"]
+PCOST = ["27 slots", "27 slots", "16 Beltium", "32 Shadesteel", "64 Faultsteel", "1 Black Hole"]
 def nyx():
     im, th = base("nyx", 9, "Nothing is lost out here. Only stored.", "2 of 6 tabs"); text(im, GX + 1, Y + 24, "Tools", th["accl"]); text(im, GX + 161 - tw("11 / 27"), Y + 24, "11 / 27", GRAY)
     st = [(0, 0, "netherite_sword", 1), (1, 0, "netherite_pickaxe", 1), (2, 0, "elytra", 1), (3, 0, "totem_of_undying", 1), (4, 0, "nether_star", 3), (0, 1, "diamond", 64), (1, 1, "diamond", 41), (2, 1, "emerald", 64), (3, 1, "netherite_ingot", 22), (0, 2, "golden_apple", 16), (1, 2, "ender_pearl", 16),
@@ -179,7 +179,7 @@ def nyx():
 def orion():
     im, th = base("orion", 14, "Your leader sets the rules. I just guard the airlock.", "Event Horizon"); text(im, GX + 1, Y + 24, "Shared Ores", th["accl"]); text(im, GX + 161 - tw("Full access"), Y + 24, "Full access", th["acc"])
     st = [(c, r, n, k) for c, r, n, k in [(0, 0, "netherite_ingot", 64), (1, 0, "netherite_ingot", 64), (2, 0, "netherite_ingot", 12), (0, 1, "diamond", 64), (1, 1, "diamond", 64), (2, 1, "diamond", 64), (3, 1, "diamond", 9), (0, 2, "gold_ingot", 64), (1, 2, "gold_ingot", 50), (0, 3, "iron_ingot", 64), (1, 3, "iron_ingot", 64), (2, 3, "iron_ingot", 64), (0, 4, "redstone", 64), (1, 4, "lapis_lazuli", 64), (2, 4, "coal", 64), (0, 13, "netherite_pickaxe", 1), (1, 13, "cooked_beef", 40), (0, 11, "emerald", 12)]]
-    slots(im, th, 14, 5, st, (3, 1)); tabs(im, th, 14, 3, 0, ["Shared Ores", "Gear", "Officers"], ["Full", "Deposit", "View only", "160 Vibran.", "320 Unobt.", "5 ATM Stars"])
+    slots(im, th, 14, 5, st, (3, 1)); tabs(im, th, 14, 3, 0, ["Shared Ores", "Gear", "Officers"], ["Full", "Deposit", "View only", "160 Shades.", "320 Faults.", "5 Bl. Holes"])
     button(im, th, X + 284, Y + 172, X + 325, Y + 188, "Log", True); button(im, th, X + 329, Y + 172, X + W - 10, Y + 188, "Rules"); d = ImageDraw.Draw(im)
     panel(d, X + 284, Y + 192, X + W - 10, Y + 223, mix(th["bg"], (0, 0, 0), .4), th["edge"]); text(im, X + 288, Y + 196, "Member +64", GREEN); text(im, X + 288, Y + 208, "Officer -16", RED)
     compose(im, "orion", 14, None).save(os.path.join(OUT, "orion_screen.png"))
@@ -189,7 +189,7 @@ def locked(f, hold, turn, swing, done=False):
     im, th = base("nyx", f, "The void keeps what you give it. I keep the void." if not done else "There. A little more of the dark is yours.", "3 of 6 tabs" if done else "2 of 6 tabs"); cx, cy = GX + 81, Y + 92
     text(im, cx, Y + 24, "PERSONAL TAB 3", th["trim"], True); door(im, th, f, cx, cy, 50, 1 if done else hold, turn, swing)
     if done and swing > .95: text(im, cx, cy - 4, "UNLOCKED", th["accl"], True)
-    else: text(im, cx, Y + 157, "16x Allthemodium Ingot", WHITE, True); text(im, cx, Y + 168, "You carry 21", GREEN, True)
+    else: text(im, cx, Y + 157, "16x Beltium Ingot", WHITE, True); text(im, cx, Y + 168, "You carry 21", GREEN, True)
     button(im, th, cx - 52, Y + 184, cx + 52, Y + 204, "Open tab" if done else "Hold..." if hold else "Hold to unlock", True, 0 if done else hold); text(im, cx, Y + 211, "Taken from your inventory", GRAY, True)
     tabs(im, th, f, 3 if done else 2, 2, ["Tools", "Ores", "New tab"], PCOST[:2] + (["27 slots"] if done else PCOST[2:3]) + PCOST[3:]); return compose(im, "nyx", f)
 

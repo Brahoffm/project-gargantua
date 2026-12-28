@@ -26,7 +26,7 @@ import java.util.List;
  * reached.
  */
 public final class PackUpdates {
-    static final String REPO = "Brahoffm/da-world-atm10";
+    static final String REPO = "Brahoffm/project-gargantua";
     static final String API = "https://api.github.com/repos/" + REPO + "/releases?per_page=12";
     static final String LATEST_PAGE = "https://github.com/" + REPO + "/releases/latest";
 

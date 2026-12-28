@@ -1,4 +1,4 @@
-"""Builds SkillTrees.zip: five gated Pufferfish's Skills trees for ATM10 (MC 1.21.1).
+"""Builds SkillTrees.zip: five gated Pufferfish's Skills trees for MC 1.21.1.
 
 Every tree: root -> 4 branches. Each branch has 3 tiers; each tier ends in that branch's god-tier perk.
 Tier 1 opens from the root. Tier 2 and 3 of a branch open only through a Link node that needs the

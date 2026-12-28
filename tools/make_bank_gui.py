@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw
 
 STEEL, STEEL3, RIVET = (30, 32, 40), (62, 66, 78), (120, 124, 136)
 GOLD, GOLD_D = (214, 168, 70), (140, 100, 36)
-OUT = "da-world-atm10/player-pack/installer/kubejs/assets/dwquests/textures/font"
+OUT = "player-pack/installer/kubejs/assets/dwquests/textures/font"
 
 
 def base(h):
