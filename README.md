@@ -1,6 +1,8 @@
 # Da World player pack 3.0
 
-**[Download the one-click installer](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Installer-3.0.zip)**
+**[All the mods as plain downloads](https://github.com/Brahoffm/project-gargantua/blob/main/MODS.md)**, with nothing to run.
+
+Or [the one-click installer](https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/DaWorld-Installer-3.0.zip):
 
 1. Close Minecraft.
 2. Extract the whole zip (right-click, Extract All).
