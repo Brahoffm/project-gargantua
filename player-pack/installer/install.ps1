@@ -1,9 +1,6 @@
 ﻿# Da World Inc. player pack installer
 # Adds everything a player needs to join the Da World Inc. ATM10 server:
-#   - the Da World: Hollow Void mod (the Hollow Merchant, the rift bosses, the Void Ingot)
-#   - the Da World: Vault mod (the banks) Starwrought (the machines) and IronStar Industries (rigs, metals and the three giants)
-#   - Star Touched (alien ships, the Rift Forge and star-touched weapons)
-#   - Starhold (silos, drums, shuttle docks and conveyors)
+#   - Project Gargantua, all of our mods in one file. The separate ones it replaces go to the backup folder
 #   - the villager job files (kubejs/startup_scripts/dw_villagers.js + textures and names)
 #   - the Da World title and loading screens (the Esc menu, the Da World Menu and its ; key are in the mod)
 #   - the required extra mods, downloaded from CurseForge (Lucky Block 0.5.0 only exists on Modrinth)
@@ -20,31 +17,16 @@ param(
 )
 
 # The pack version this installer brings. The game compares it with the newest GitHub release and says when it's out of date.
-$PackVersion = '2.12.1'
+$PackVersion = '3.0'
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $required = @(
-    @{ Name = 'Da World: Hollow Void 1.3.1 (the menus, the Hollow Merchant, the rift bosses)'; Prefix = 'dwquests-'; File = 'dwquests-1.3.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/dwquests-1.3.1.jar';
-       Sha512 = '61302fbbb917b45c6517f3759de1f8746d7c72f5402374c7de712e97c3fa795d850130b9781a5f476e92e0811e634fb1e97506530491e7fef63934d2d4d6daca' },
-    @{ Name = 'Starwrought 1.2.0 (machines, singularities and cosmic gear)'; Prefix = 'starwrought-'; File = 'starwrought-1.2.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starwrought-1.2.0.jar';
-       Sha512 = '1411f386802f9bd8e5e6553297f9f7c6b68ca94bc5114fdfdfa97703409009ddc9d0e393bb228f6437663bc81136732b6ff7e2fa08f4b1af7f3ab13d673f410f' },
-    @{ Name = 'IronStar Industries 0.5.1 (drilling, own metals, reactors, the three giants and the lost islands)'; Prefix = 'ironstar-'; File = 'ironstar-0.5.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/ironstar-0.5.1.jar';
-       Sha512 = '96d5041d0ad28b52565363d1e9a0d8850c0c79b30b95bef107fe3f00b4381b992a385cc02d815e81b98de61d742872d15ba0d254c3e363908067e0e770cdde67' },
-    @{ Name = 'Star Touched 0.2.1 (alien ships, the Rift Forge and star-touched weapons)'; Prefix = 'startouched-'; File = 'startouched-0.2.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.12.1/startouched-0.2.1.jar';
-       Sha512 = 'ff76359873afbe2b8a9815e3ea213941d3553de527ec91b9ac91f58bce35385ba27758a041b5168559195b387aac7ab5b4d598fab3b50b9764398c55ea6660fe' },
-    @{ Name = 'Starhold 0.2.1 (silos, drums, shuttle docks and conveyors)'; Prefix = 'starhold-'; File = 'starhold-0.2.1.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.11/starhold-0.2.1.jar';
-       Sha512 = '8ecdaa85a76822179b987a56ced9598bac5c19ccbaacd922422645451e2f93536914fdf3736d25a7080ac1317a76a2f9b6d8414b28e8552f05d69bc68087cf2f' },
-    @{ Name = 'Da World: The Vault 1.0.0 (Nyx, Orion and the banks)'; Prefix = 'dwvault-'; File = 'dwvault-1.0.0.jar';
-       Url = 'https://github.com/Brahoffm/da-world-atm10/releases/download/v2.2/dwvault-1.0.0.jar';
-       Sha512 = '28443bdd155b15be2ec1fe9b9a984d4adfce5b53d0c556a82b14237c17c67f48b565c35029b5f39d1d7db4133e1c870920adaefee3247b0d21091f720708d4f1' },
+    @{ Name = 'Project Gargantua 1.0.1 (all of our mods in one)'; Prefix = 'projectgargantua-'; File = 'projectgargantua-1.0.1.jar';
+       Url = 'https://github.com/Brahoffm/project-gargantua/raw/da-world-pack/projectgargantua-1.0.1.jar';
+       Sha512 = '35d4bbe5b8ba4282c00bb772713b74f6572dd28558b1f0695ab6d62d7310d3715c0a1476790e5515f65b7bb6b02d207519f46d547992df154976a5eee1bcfb8c' },
     @{ Name = 'Create Slice & Dice 4.3.4'; Prefix = 'sliceanddice-'; File = 'sliceanddice-4.3.4-neoforge.jar';
        Url = 'https://mediafilez.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar';
        Sha512 = '18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3' },
@@ -191,6 +173,13 @@ try {
     Write-Host ''
     Write-Host 'Adding the required mods...'
     foreach ($m in $required) { Install-Mod $m $modsDir $backupDir }
+    # v3.0: these are all inside Project Gargantua now, and the game won't start with both. Only after its download worked
+    $inside = 'dwquests-*.jar', 'dwvault-*.jar', 'dwnetfix-*.jar', 'starwrought-*.jar', 'ironstar-*.jar', 'startouched-*.jar', 'starhold-*.jar', 'stararmory-*.jar', 'starcharts-*.jar', 'starlinks-*.jar', 'stellarores-*.jar', 'stellarmobs-*.jar'
+    Get-ChildItem -LiteralPath $modsDir -File | Where-Object { $n = $_.Name; $inside | Where-Object { $n -like $_ } } | ForEach-Object {
+        if (-not (Test-Path -LiteralPath $backupDir)) { New-Item -ItemType Directory -Path $backupDir | Out-Null }
+        Move-Item -LiteralPath $_.FullName -Destination (Join-Path $backupDir $_.Name) -Force
+        Write-Host ('  now part of Project Gargantua, moved to backup: ' + $_.Name) -ForegroundColor Yellow
+    }
 
     $wantOptional = $Optional
     if (-not $Optional -and -not $NoOptional) {

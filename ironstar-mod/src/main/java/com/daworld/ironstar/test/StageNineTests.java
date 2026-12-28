@@ -57,6 +57,12 @@ public final class StageNineTests {
         var side = l.getCapability(Capabilities.FluidHandler.BLOCK, h.absolutePos(a), null); check(h, side != null && side.fill(new FluidStack(net.minecraft.world.level.material.Fluids.WATER, 1000), IFluidHandler.FluidAction.EXECUTE) == 0, "takes water"); eq(h, 4000, side.fill(new FluidStack(Reg7.FAULT_FUEL.still().get(), 9000), IFluidHandler.FluidAction.EXECUTE), "Fault Fuel");
         check(h, !Deep.descend(p, b) && b.tank.getFluidAmount() == 4000, "without a suit"); var t = b.saveWithoutMetadata(l.registryAccess()); CapsuleBE d = new CapsuleBE(b.getBlockPos(), b.getBlockState()); d.loadWithComponents(t, l.registryAccess()); eq(h, 4000, d.tank.getFluidAmount(), "after a restart"); h.setBlock(a, Blocks.AIR); h.setBlock(a.below(), Blocks.STONE); h.succeed();
     }
+    /** pieces of the three old suits load as the first tiers of the Goliath Suit */
+    @GameTest(template = "arena") public static void oldSuits(GameTestHelper h) {
+        String[] was = {"hood", "jacket", "trousers", "boots"}, tier = {"sealed", "ember", "dive"}; Tier[] now = {Tier.SEALED, Tier.EMBER, Tier.DIVE};
+        for (int t = 0; t < 3; t++) for (int k = 0; k < 4; k++) { var tag = new net.minecraft.nbt.CompoundTag(); tag.putString("id", "ironstar:" + tier[t] + "_" + was[k]); tag.putInt("count", 1); check(h, ItemStack.parseOptional(h.getLevel().registryAccess(), tag).is(Reg8.piece(now[t], k)), tier[t] + " " + was[k] + " is lost"); }
+        h.succeed();
+    }
     /** which suit bears which depth */
     @GameTest(template = "arena") public static void theWeight(GameTestHelper h) {
         ServerPlayer p = player(h); int halls = 180, low = 100; check(h, !Deep.bears(p, halls), "bare skin"); for (Tier t : Tier.values()) { StageEightTests.dress(p, t, t == Tier.HOLE ? 0 : 100_000); eq(h, t.compareTo(Tier.BELT) >= 0, Deep.bears(p, halls), t + " in the halls"); eq(h, t.compareTo(Tier.FAULT) >= 0, Deep.bears(p, low), t + " in the Narrows"); }

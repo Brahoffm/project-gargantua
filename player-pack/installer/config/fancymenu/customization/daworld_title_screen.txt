@@ -554,7 +554,7 @@ vanilla_button {
 
 element {
   button_element_executable_block_identifier = b4688b3a-aa9f-4c18-b5c7-6b113ec8a115-1766200000000
-  [executable_action_instance:348ffc7f-df0c-4b18-bfbf-5dbe036828ca-1766200000000][action_type:openlink] = https://github.com/Brahoffm/da-world-atm10/releases/latest
+  [executable_action_instance:348ffc7f-df0c-4b18-bfbf-5dbe036828ca-1766200000000][action_type:openlink] = https://github.com/Brahoffm/project-gargantua/releases/latest
   [executable_block:b4688b3a-aa9f-4c18-b5c7-6b113ec8a115-1766200000000][type:generic] = [executables:348ffc7f-df0c-4b18-bfbf-5dbe036828ca-1766200000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/daworld/btn.png
   backgroundhovered = [source:local]/config/fancymenu/assets/daworld/btn_hover.png
@@ -613,7 +613,7 @@ element {
 
 element {
   button_element_executable_block_identifier = e5e96461-a43f-4a93-8ea4-c2133ebf2898-1766200000000
-  [executable_action_instance:6796cdcb-b634-4748-a9d4-51de430c9a47-1766200000000][action_type:openlink] = https://github.com/Brahoffm/da-world-atm10#readme
+  [executable_action_instance:6796cdcb-b634-4748-a9d4-51de430c9a47-1766200000000][action_type:openlink] = https://github.com/Brahoffm/project-gargantua#readme
   [executable_block:e5e96461-a43f-4a93-8ea4-c2133ebf2898-1766200000000][type:generic] = [executables:6796cdcb-b634-4748-a9d4-51de430c9a47-1766200000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/daworld/btn.png
   backgroundhovered = [source:local]/config/fancymenu/assets/daworld/btn_hover.png

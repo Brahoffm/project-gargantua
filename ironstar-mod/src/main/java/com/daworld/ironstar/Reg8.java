@@ -39,6 +39,8 @@ public final class Reg8 {
             SUIT.put(t, all);
         }
     }
+    /** the three suits from before the Goliath Suit are its first three tiers now; pieces that players still own turn into those */
+    static { String[] was = {"hood", "jacket", "trousers", "boots"}, tier = {"sealed", "ember", "dive"}; for (int t = 0; t < 3; t++) for (int k = 0; k < 4; k++) Reg.ITEMS.addAlias(IronStar.rl(tier[t] + "_" + was[k]), IronStar.rl(Goliath.Tier.values()[t].id + "_" + PIECE[k])); }
     public static Goliath piece(Goliath.Tier t, int k) { return SUIT.get(t).get(k).get(); }
     static void caps(RegisterCapabilitiesEvent e) { e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, OXYGEN_BE.get(), (b, side) -> b.cell); for (Goliath.Tier t : Goliath.Tier.values()) if (t != Goliath.Tier.HOLE) e.registerItem(Capabilities.EnergyStorage.ITEM, (s, c) -> new ComponentEnergyStorage(s, Reg.CHARGE.get(), t.room, t.room / 200, 0), piece(t, 1)); }
     static void load() { }
