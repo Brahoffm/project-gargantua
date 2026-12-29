@@ -62,7 +62,7 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
 - **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
 - **Large packs:** the mod also splits very big recipe and tag packets when a player joins, so that they get through.
-- **Commands for server operators:** `/hollow admin` and `/hollowrift` manage the Merchant and the weekly boss, `/dwbank` places the bankers. `/dw` opens a menu in worlds that have our spawn island; elsewhere it does nothing.
+- **Commands for server operators:** `/hollow admin` and `/hollowrift` manage the Merchant and the weekly boss, `/dwbank` places the bankers. `/dw` opens a menu in worlds that have our spawn island; in other worlds it only shows a message.
 - The mod makes no internet connections and collects no data.
 
 ### Credits
