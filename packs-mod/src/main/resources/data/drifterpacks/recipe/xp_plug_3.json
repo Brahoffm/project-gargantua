@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IEI",
+  "EBE",
+  "IEI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/beltium"
+  },
+  "E": {
+   "item": "minecraft:echo_shard"
+  },
+  "B": {
+   "item": "drifterpacks:xp_plug_2"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:xp_plug_3",
+  "count": 1
+ }
+}

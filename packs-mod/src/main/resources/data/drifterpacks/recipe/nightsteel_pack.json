@@ -1,0 +1,27 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "NEN",
+  "NPN",
+  "NCN"
+ ],
+ "key": {
+  "N": {
+   "tag": "c:ingots/nightsteel"
+  },
+  "E": {
+   "item": "minecraft:ender_pearl"
+  },
+  "C": {
+   "item": "ironstar:core_processor"
+  },
+  "P": {
+   "item": "drifterpacks:netherite_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:nightsteel_pack",
+  "count": 1
+ }
+}

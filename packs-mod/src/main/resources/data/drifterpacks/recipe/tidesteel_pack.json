@@ -1,0 +1,24 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "TBT",
+  "TPT",
+  "TBT"
+ ],
+ "key": {
+  "T": {
+   "tag": "c:ingots/tidesteel"
+  },
+  "B": {
+   "item": "minecraft:bucket"
+  },
+  "P": {
+   "item": "drifterpacks:nightsteel_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:tidesteel_pack",
+  "count": 1
+ }
+}

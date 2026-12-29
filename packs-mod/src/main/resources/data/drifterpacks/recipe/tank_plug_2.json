@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IGI",
+  "GBG",
+  "IGI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/gold"
+  },
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "B": {
+   "item": "drifterpacks:tank_plug_1"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:tank_plug_2",
+  "count": 1
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "IPI",
+  "ICI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "P": {
+   "item": "drifterpacks:leather_pack"
+  },
+  "C": {
+   "tag": "c:chests/wooden"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:iron_pack",
+  "count": 1
+ }
+}

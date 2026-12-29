@@ -1,0 +1,27 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "VHV",
+  "APA",
+  "VAV"
+ ],
+ "key": {
+  "V": {
+   "item": "starwrought:void_alloy"
+  },
+  "H": {
+   "item": "starwrought:black_hole_singularity"
+  },
+  "A": {
+   "item": "starwrought:stellar_alloy"
+  },
+  "P": {
+   "item": "drifterpacks:faultsteel_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:black_hole_pack",
+  "count": 1
+ }
+}

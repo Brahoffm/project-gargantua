@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>Drifter Packs</title><body style="margin:0;background:#0b0910"><canvas id=c></canvas>
+<script src=/lib/gl.js></script><script src=/lib/gear.js></script><script src=/lib/export.js></script><script src=goliath.js></script><script src=packs.js></script>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d'),off=document.createElement('canvas');off.width=off.height=320;const V=new View(off);
+const T=(s,X,Y,z,c='#c9cede',al='center',w=400)=>{x.font=`${w} ${z}px "Segoe UI",sans-serif`;x.fillStyle=c;x.textAlign=al;x.fillText(s,X,Y)};
+const INFO=[['27 slots','one chest of space'],['54 slots','two chests of space'],['81 slots','three chests of space'],['108 slots','four chests of space'],['135 slots','lava and fire can\'t burn it'],
+ ['162 slots, stacks x2','Pull: loose items fly in'],['189 slots, stacks x4','Tanks: carries liquids'],['216 slots, stacks x8','Beam: unload from anywhere'],['243 slots, stacks x16','Bound: stays with you on death'],['270 slots, stacks x64','Endless: runs without power']];
+const start=(w,h,t,s)=>{cv.width=w;cv.height=h;x.fillStyle='#0b0910';x.fillRect(0,0,w,h);for(let i=0;i<w*h/9000;i++){x.fillStyle=`rgba(200,210,255,${.1+.3*((i*37%10)/10)})`;x.fillRect((i*7919)%w,(i*104729)%h,2,2)}T(t,w/2,58,38,'#ffffff','center',700);T(s,w/2,92,20,'#9aa2b8')};
+const shot=(m,o,w,h,X,Y)=>{V.size(w,h);V.load(m);V.draw({time:2,rim:[.5,.5,.8],...o});x.drawImage(off,X,Y)};
+// the pack's own black hole takes the place of the suit's halo
+let NOHALO=0;const hole0=hole;hole=(m,c,r,o)=>NOHALO&&r==7?0:hole0(m,c,r,o);
+const cut=(m,o,w,h)=>{V.size(w,h);V.load(m);V.draw({time:2,rim:[.5,.5,.8],...o});const g=V.g,S=V.S,d=new Uint8Array(w*S*h*S*4);g.bindFramebuffer(g.FRAMEBUFFER,V.f);g.readPixels(0,0,w*S,h*S,g.RGBA,g.UNSIGNED_BYTE,d);const t=document.createElement('canvas');t.width=w;t.height=h;const c=t.getContext('2d');c.drawImage(off,0,0);const p=c.getImageData(0,0,w,h);for(let y=0;y<h;y++)for(let i=0;i<w;i++)p.data[(y*w+i)*4+3]=d[((h-1-y)*S*w*S+i*S)*4+3];c.putImageData(p,0,0);return t};
+const over=(m,o,w,h,X,Y)=>x.drawImage(cut(m,o,w,h),X,Y);
+// each pack by itself on nothing, for tools/pack_screen_mock.py
+async function alone(){for(let k=0;k<10;k++){const t=cut(pack(k),{yaw:-.45,pitch:.16,mid:[0,k==3||k==8?1.6:.4,0],span:k==7?24:k==9?20:21,glow:gl(k)},246,246);await new Promise(r=>t.toBlob(b=>fetch('/save/pack_'+k+'.png',{method:'POST',body:b}).then(r)))}}
+const gl=k=>PK[k].glow==RAIN?RAIN:hex(PK[k].glow);
+const post=n=>new Promise(r=>cv.toBlob(b=>fetch('/save/'+n,{method:'POST',body:b}).then(r)));
+async function line(){start(1600,1150,'Drifter Packs','ten tiers: five of vanilla materials, then five of ours');for(let k=0;k<10;k++){const c=k%5,r=k/5|0,X=c*320,Y=112+r*520;x.fillStyle=r?'#141126':'#12131b';x.fillRect(X+8,Y,304,500);x.fillStyle=PK[k].c;x.fillRect(X+8,Y,304,4);
+  shot(k==9?new Mesh:pack(k),{yaw:-.5,pitch:.2,mid:[0,k==3||k==8?1.6:.4,0],span:k==7?27:23,glow:gl(k)},304,350,X+8,Y+12);T((k+1)+'. '+PK[k].name,X+160,Y+400,27,PK[k].c,'center',700);INFO[k].forEach((s,i)=>T(s,X+160,Y+434+i*28,18.5))}await post('packs_1_all_tiers.png')}
+async function worn2(){start(1600,1010,'On your back','top: on a player    bottom: on the Goliath Suit');for(let k=0;k<5;k++){const m=new Mesh;steve(m);const q=[0,2,4,6,9][k],o={yaw:PI-.55,pitch:.12,mid:[0,17,-2],span:42};if(q<9)on(q,m);shot(m,{...o,glow:q<9?gl(q):[1,1,1]},320,400,k*320,105);T(PK[q].name,k*320+160,530,22,PK[q].c,'center',700)}
+ const S5=['goliath','goliath_dive','goliath_belt','goliath_fault','goliath_omni'];for(let k=0;k<5;k++){REST=1;NOHALO=1;const m=goliath(S5[k]);NOHALO=0;REST=0;if(k<4)on(k+5,m,-11.5,.95,19.5);shot(m,{yaw:PI-.55,pitch:.12,mid:[0,18,-3],span:47,glow:gl(k+5)},320,420,k*320,545);T(PK[k+5].name,k*320+160,985,22,PK[k+5].c,'center',700)}await post('packs_2_worn.png')}
+// the last one in parts: its shape, and a square where its window sits, for each view it is shown in
+async function night(){const send=async(t,n)=>new Promise(r=>t.toBlob(b=>fetch('/save/'+n,{method:'POST',body:b}).then(r)));const A={yaw:-.5,pitch:.2,mid:[0,.4,0],span:25},W={yaw:PI-.55,pitch:.12},all={big:[A,230,250,m=>m],tile:[A,152,175,m=>m],steve:[{...W,mid:[0,17,-2],span:42},160,200,(m,f)=>f(m,-5.6,.86,17.6)],suit:[{...W,mid:[0,18,-3],span:47},160,210,(m,f)=>f(m,-11.5,.95,19.5)]};
+ for(const n in all){const[o,w,h,g]=all[n];for(const[p,fn]of[['body',m=>SHAPE[9](m)],['mark',m=>m.b([0,-.2,4],[6.4,6.4,.1],lit('#ffffff'))]]){const m=new Mesh;if(g.length==2)g(m,(m,z,s,y)=>m.at({t:[0,y,z],r:[0,180,0],s:[s,s,s]},()=>fn(m)));else fn(m);await send(cut(m,{...o,glow:[1,1,1]},w,h),'night_'+n+'_'+p+'.png')}}}
+// packs.html?export: every pack as the quads and pixels the game loads (same rows as armory-mod/design/export.js); tools/pack_art.py puts them into packs-mod
+async function exportPacks(){const send=(n,b)=>fetch('/save/'+n,{method:'POST',body:b}),info=[];for(let k=0;k<10;k++){PH='';const q=collect('goliath',()=>pack(k)),B=new Bake(k);for(const o of q)o.r=B.rect(o);const[a,g]=await B.draw(gl(k)),rows=q.map(o=>{const r=o.r,u0=o.flip?r.x+r.w:r.x,u1=o.flip?r.x:r.x+r.w;return[...o.q.flat().map(c=>Math.round(c*256)),...o.n.map(c=>Math.round(c*127)),u0,r.y,u1,r.y+r.h,0,0,(r.lit?1:0)|(k==9?2:0)]});
+ await send('mesh_'+k+'.json',JSON.stringify({texture:[B.w,B.h],parts:{pack:rows}}));await send('mesh_'+k+'.png',a);await send('mesh_'+k+'_glow.png',g);info.push([k,rows.length,B.w,B.h])}return info}
+if(location.search=='?export')exportPacks().then(i=>document.title='done '+JSON.stringify(i)).catch(e=>document.title='ERR '+e.stack);else (async()=>{await line();await worn2();await alone();await night();document.title='done'})().catch(e=>document.title='ERR '+e.stack);
+</script>

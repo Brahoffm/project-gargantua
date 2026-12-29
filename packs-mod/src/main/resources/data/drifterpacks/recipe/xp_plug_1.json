@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "ILI",
+  "LBL",
+  "IRI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "L": {
+   "tag": "c:gems/lapis"
+  },
+  "B": {
+   "item": "minecraft:glass_bottle"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:xp_plug_1",
+  "count": 1
+ }
+}

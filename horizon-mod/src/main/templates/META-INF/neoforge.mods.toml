@@ -9,7 +9,7 @@ displayName="${mod_name}"
 authors="Project Gargantua"
 logoFile="projectgargantua.png"
 logoBlur=false
-description='''Tech and magic from a first handful of stardust to a black hole you can wear: machines and multiblocks, ore rigs, the Sundered Belt and the Deep Fault, a mech suit, storage and pipes, an alien ship, creatures, and three bosses.'''
+description='''Tech and magic from a first handful of stardust to a black hole you can wear: machines and multiblocks, ore rigs, the Sundered Belt and the Deep Fault, a mech suit, storage and pipes, backpacks, an alien ship, creatures, and three bosses.'''
 
 [[dependencies.${mod_id}]]
     modId="neoforge"
@@ -126,6 +126,19 @@ version="${v.stellarmobs}"
 displayName="Stellar Mobs"
 authors="Project Gargantua"
 description='''Part of Project Gargantua. The creatures of the Sundered Belt and the Deep Fault.'''
+
+[[mods]]
+modId="drifterpacks"
+version="${v.drifterpacks}"
+displayName="Drifter Packs"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Ten packs to carry on your back, with plug-ins, tanks and a socket for a singularity.'''
+[[dependencies.drifterpacks]]
+    modId="curios"
+    type="optional"
+    versionRange="[9,)"
+    ordering="AFTER"
+    side="BOTH"
 
 [[mods]]
 modId="dwquests"

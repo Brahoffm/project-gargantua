@@ -1,0 +1,27 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "FRF",
+  "FPF",
+  "FCF"
+ ],
+ "key": {
+  "F": {
+   "tag": "c:ingots/faultsteel"
+  },
+  "R": {
+   "item": "minecraft:recovery_compass"
+  },
+  "C": {
+   "item": "ironstar:fault_processor"
+  },
+  "P": {
+   "item": "drifterpacks:beltium_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:faultsteel_pack",
+  "count": 1
+ }
+}

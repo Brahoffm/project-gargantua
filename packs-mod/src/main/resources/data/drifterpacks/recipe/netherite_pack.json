@@ -1,0 +1,27 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "ONO",
+  "BPB",
+  "ONO"
+ ],
+ "key": {
+  "O": {
+   "item": "minecraft:obsidian"
+  },
+  "N": {
+   "tag": "c:ingots/netherite"
+  },
+  "B": {
+   "item": "minecraft:blaze_rod"
+  },
+  "P": {
+   "item": "drifterpacks:diamond_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:netherite_pack",
+  "count": 1
+ }
+}

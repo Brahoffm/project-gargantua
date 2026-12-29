@@ -1,0 +1,21 @@
+{
+ "guide.book": "Drifter Packs",
+ "guide.tab.0": "The packs",
+ "guide.tab.1": "Plug-ins and singularities",
+ "guide.start": "Your first pack",
+ "guide.start.1": "A Drifter Pack is a bag of its own space. Use it to open it, or press *B* to open the one you wear.\n\nSneak and use it to put it on your back. With Curios it has its own place there. Without it, it takes the place of your chestplate.",
+ "guide.start.2": "There are ten, and each is made from the one before. Everything inside stays inside when you upgrade, name and plug-ins too.\n\nEach step adds *27 slots*. A pack never fits into another pack.",
+ "guide.start.3": "*Sort* tidies every pack. From the *Gold* pack on you can search. From the *Netherite* pack on, fire and lava don't hurt it.\n\nCareful: a weaker pack that burns spills all that was in it.",
+ "guide.ours": "The five star packs",
+ "guide.ours.1": "From *Nightsteel* on, a slot holds more than one stack: 2, 4, 8, 16 and in the end *64 stacks*.\n\nThey run on power. The ring of lights around the pack shows how much is left. Charge it like any other tool.",
+ "guide.ours.2": "*Nightsteel: Pull.* Loose items within 8 blocks fly in.\n\n*Tidesteel: Tanks.* Two tanks for any liquid. Click one with a bucket.\n\n*Beltium: Beam.* Sneak and use the pack on a chest to link it. Then one press sends your load there, from anywhere.",
+ "guide.ours.3": "*Faultsteel: Bound.* It stays with you when you die, with all that is in it.\n\n*Black Hole: Endless.* 270 slots of 64 stacks, everything the others do, and it never needs power.",
+ "guide.plugs": "Plug-ins",
+ "guide.plugs.1": "The rack on the right side of the window takes plug-ins. The first two packs have one socket, the last two have five. One of each kind fits.\n\n*Bigger Tanks* make each tank hold 64, 128, 256 or 512 buckets.",
+ "guide.plugs.2": "*XP Tank* keeps your levels safe. Save them before a dangerous trip and take them back later.\n\n*Auto Feed* eats from the pack when you are hungry. It leaves golden apples and bad food alone.",
+ "guide.plugs.3": "*Refill* tops up the stack in your hand.\n\n*Trash Filter* destroys what you don't want as you pick it up. Hold an item and right-click the filter to put it on the list, and again to take it off.",
+ "guide.cores": "Singularities",
+ "guide.cores.1": "The round socket on the star packs takes a singularity from Starwrought. The higher its step, the more it does.\n\n*Matter* adds up to 135 slots.\n\n*Light* makes power, and charges what you carry.",
+ "guide.cores.2": "*Tidal* gives three tanks: water that never runs out, lava, and one for anything else. Both hold up to 2,048 buckets.\n\n*Living* heals you and makes food last longer.\n\n*Soul* gives more experience.",
+ "guide.cores.3": "The *Black Hole Singularity* does all five. The *Cosmic Black Hole* does them twice as strong: 270 more slots and tanks of 4,096 buckets.\n\nTake a Matter singularity out and nothing is lost. What no longer fits can still be taken out."
+}

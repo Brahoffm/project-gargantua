@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IGI",
+  "GBG",
+  "IGI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:gems/diamond"
+  },
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "B": {
+   "item": "drifterpacks:tank_plug_2"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:tank_plug_3",
+  "count": 1
+ }
+}

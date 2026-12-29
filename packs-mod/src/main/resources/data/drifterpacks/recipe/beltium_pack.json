@@ -1,0 +1,27 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "BSB",
+  "BPB",
+  "BEB"
+ ],
+ "key": {
+  "B": {
+   "tag": "c:ingots/beltium"
+  },
+  "S": {
+   "item": "ironstar:star_shard"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  },
+  "P": {
+   "item": "drifterpacks:tidesteel_pack"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:beltium_pack",
+  "count": 1
+ }
+}

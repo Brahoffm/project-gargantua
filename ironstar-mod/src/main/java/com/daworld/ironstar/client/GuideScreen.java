@@ -47,7 +47,7 @@ public final class GuideScreen extends Screen {
     public static BiConsumer<ItemStack, Boolean> jei;
     static final int W = 352, H = 250, NAV = 116, ROW = 16, ROWS = 11, TOP = 42, CW = W - NAV - 18, ROOM = 186;
     /** whose chapters, in this order, and where they are written down */
-    private static final Map<String, ResourceLocation> BOOKS = new LinkedHashMap<>(); static { BOOKS.put(IronStar.MODID, IronStar.rl("guide.json")); BOOKS.put("stellarores", ResourceLocation.parse("stellarores:guide.json")); BOOKS.put("stellarmobs", ResourceLocation.parse("stellarmobs:guide.json")); BOOKS.put("starhold", ResourceLocation.parse("starhold:guide.json")); BOOKS.put("starwrought", IronStar.rl("guide_starwrought.json")); BOOKS.put("dwquests", IronStar.rl("guide_hollow.json")); BOOKS.put("startouched", ResourceLocation.parse("startouched:guide.json")); BOOKS.put("stararmory", ResourceLocation.parse("stararmory:guide.json")); }
+    private static final Map<String, ResourceLocation> BOOKS = new LinkedHashMap<>(); static { BOOKS.put(IronStar.MODID, IronStar.rl("guide.json")); BOOKS.put("stellarores", ResourceLocation.parse("stellarores:guide.json")); BOOKS.put("stellarmobs", ResourceLocation.parse("stellarmobs:guide.json")); BOOKS.put("starhold", ResourceLocation.parse("starhold:guide.json")); BOOKS.put("starwrought", IronStar.rl("guide_starwrought.json")); BOOKS.put("dwquests", IronStar.rl("guide_hollow.json")); BOOKS.put("startouched", ResourceLocation.parse("startouched:guide.json")); BOOKS.put("stararmory", ResourceLocation.parse("stararmory:guide.json")); BOOKS.put("drifterpacks", ResourceLocation.parse("drifterpacks:guide.json")); }
     private static int enchants = -1;                                    // a chapter about an enchantment is only there when the world has it
     private static List<Chapter> chapters; static final List<Book> books = new ArrayList<>(); private static final Map<String, Integer> BLOCKS = new HashMap<>();
     static int chapter, page, scroll;                            // the book opens where it was closed
@@ -145,7 +145,7 @@ public final class GuideScreen extends Screen {
     @Override public void render(GuiGraphics g, int mx, int my, float pt) {
         super.render(g, mx, my, pt); mouseX = mx; mouseY = my; spots.clear(); Component tip = null; Component head = title.copy().withColor(Ui.AMBER).append(Component.literal("  " + books.get(now().book).name.getString()).withColor(Ui.DIM)); g.drawString(font, head, x0 + 9, y0 + 5, Ui.AMBER, false); List<Tab> tabs = books.get(now().book).tabs;
         // the bookmarks, one for each mod
-        if (books.size() > 1) for (int n = 0; n < books.size(); n++) { int y = y0 + TOP + n * 25; boolean on = now().book == n, over = Ui.in(mx, my, x0 - 22, y, 24, 22); Ui.box(g, x0 - (on ? 24 : 20), y, on ? 26 : 21, 22, on ? 0xFF33291A : Ui.DARK, on ? Ui.AMBER : over ? 0xFFFFFFFF : 0xFF3E4A54); g.renderItem(books.get(n).icon, x0 - (on ? 20 : 18), y + 3); if (over) tip = books.get(n).name; }
+        if (books.size() > 1) for (int n = 0; n < books.size(); n++) { int y = y0 + TOP + n * 23; boolean on = now().book == n, over = Ui.in(mx, my, x0 - 22, y, 24, 22); Ui.box(g, x0 - (on ? 24 : 20), y, on ? 26 : 21, 22, on ? 0xFF33291A : Ui.DARK, on ? Ui.AMBER : over ? 0xFFFFFFFF : 0xFF3E4A54); g.renderItem(books.get(n).icon, x0 - (on ? 20 : 18), y + 3); if (over) tip = books.get(n).name; }
         // the tabs
         for (int n = 0; n < tabs.size(); n++) { int x = x0 + 8 + n * 21; boolean on = now().tab == n, over = Ui.in(mx, my, x, y0 + 19, 20, 19); Ui.box(g, x, y0 + 19, 20, 19, on ? 0xFF33291A : Ui.DARK, on ? Ui.AMBER : over ? 0xFFFFFFFF : 0xFF3E4A54); g.renderItem(tabs.get(n).icon, x + 2, y0 + 20); if (over) tip = tabs.get(n).name; }
         g.drawString(font, tabs.get(now().tab).name, x0 + 8 + tabs.size() * 21 + 6, y0 + 25, Ui.TEXT, false);
@@ -252,7 +252,7 @@ public final class GuideScreen extends Screen {
 
     // ---- hands
     @Override public boolean mouseClicked(double mx, double my, int b) {
-        if (books.size() > 1) for (int n = 0; n < books.size(); n++) if (Ui.in(mx, my, x0 - 22, y0 + TOP + n * 25, 22, 22)) { for (int c = 0; c < chapters().size(); c++) if (chapters().get(c).book == n) { search.setValue(""); go(c, 0, true); scroll = 0; return true; } }
+        if (books.size() > 1) for (int n = 0; n < books.size(); n++) if (Ui.in(mx, my, x0 - 22, y0 + TOP + n * 23, 22, 22)) { for (int c = 0; c < chapters().size(); c++) if (chapters().get(c).book == n) { search.setValue(""); go(c, 0, true); scroll = 0; return true; } }
         for (int n = 0, own = now().book; n < books.get(own).tabs.size(); n++) if (Ui.in(mx, my, x0 + 8 + n * 21, y0 + 19, 20, 19)) { for (int c = 0; c < chapters().size(); c++) if (chapters().get(c).tab == n && chapters().get(c).book == own) { search.setValue(""); go(c, 0, true); scroll = 0; return true; } }
         List<Integer> l = list(); for (int r = scroll; r < Math.min(l.size(), scroll + ROWS); r++) if (Ui.in(mx, my, x0 + 6, y0 + TOP + (r - scroll) * ROW, NAV - 9, ROW)) { go(l.get(r), 0, true); return true; }
         int x = x0 + NAV + 9, cy = y0 + H - 16; if (hit(mx, my, x + CW / 2 - 40, cy)) { turn(-1); return true; } if (hit(mx, my, x + CW / 2 + 30, cy)) { turn(1); return true; }

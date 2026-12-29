@@ -1,0 +1,24 @@
+{
+ "type": "drifterpacks:upgrade",
+ "category": "equipment",
+ "pattern": [
+  "GGG",
+  "GPG",
+  "GLG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "P": {
+   "item": "drifterpacks:iron_pack"
+  },
+  "L": {
+   "item": "minecraft:lantern"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:gold_pack",
+  "count": 1
+ }
+}

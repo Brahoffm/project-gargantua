@@ -1,0 +1,174 @@
+{
+ "name": "drifterpacks.guide.book",
+ "icon": "drifterpacks:black_hole_pack",
+ "tabs": [
+  {
+   "name": "drifterpacks.guide.tab.0",
+   "icon": "drifterpacks:leather_pack"
+  },
+  {
+   "name": "drifterpacks.guide.tab.1",
+   "icon": "drifterpacks:xp_plug_1"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "drifterpacks:start",
+   "name": "drifterpacks.guide.start",
+   "tab": 0,
+   "icon": "drifterpacks:leather_pack",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "drifterpacks.guide.start.1",
+     "items": [
+      "drifterpacks:leather_pack"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.start.2",
+     "items": [
+      "drifterpacks:leather_pack",
+      "drifterpacks:iron_pack",
+      "drifterpacks:gold_pack",
+      "drifterpacks:diamond_pack",
+      "drifterpacks:netherite_pack"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.start.3"
+    }
+   ],
+   "make": [
+    "drifterpacks:leather_pack",
+    "drifterpacks:iron_pack",
+    "drifterpacks:gold_pack",
+    "drifterpacks:diamond_pack",
+    "drifterpacks:netherite_pack"
+   ]
+  },
+  {
+   "id": "drifterpacks:ours",
+   "name": "drifterpacks.guide.ours",
+   "tab": 0,
+   "icon": "drifterpacks:nightsteel_pack",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "drifterpacks.guide.ours.1",
+     "items": [
+      "drifterpacks:nightsteel_pack",
+      "drifterpacks:tidesteel_pack",
+      "drifterpacks:beltium_pack",
+      "drifterpacks:faultsteel_pack",
+      "drifterpacks:black_hole_pack"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.ours.2",
+     "items": [
+      "drifterpacks:nightsteel_pack",
+      "drifterpacks:tidesteel_pack",
+      "drifterpacks:beltium_pack"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.ours.3",
+     "items": [
+      "drifterpacks:faultsteel_pack",
+      "drifterpacks:black_hole_pack"
+     ]
+    }
+   ],
+   "make": [
+    "drifterpacks:nightsteel_pack",
+    "drifterpacks:tidesteel_pack",
+    "drifterpacks:beltium_pack",
+    "drifterpacks:faultsteel_pack",
+    "drifterpacks:black_hole_pack"
+   ]
+  },
+  {
+   "id": "drifterpacks:plugs",
+   "name": "drifterpacks.guide.plugs",
+   "tab": 1,
+   "icon": "drifterpacks:tank_plug_1",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "drifterpacks.guide.plugs.1",
+     "items": [
+      "drifterpacks:tank_plug_1",
+      "drifterpacks:tank_plug_2",
+      "drifterpacks:tank_plug_3",
+      "drifterpacks:tank_plug_4"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.plugs.2",
+     "items": [
+      "drifterpacks:xp_plug_1",
+      "drifterpacks:xp_plug_2",
+      "drifterpacks:xp_plug_3",
+      "drifterpacks:feed_plug_1",
+      "drifterpacks:feed_plug_2",
+      "drifterpacks:feed_plug_3"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.plugs.3",
+     "items": [
+      "drifterpacks:refill_plug",
+      "drifterpacks:trash_plug"
+     ]
+    }
+   ],
+   "make": [
+    "drifterpacks:tank_plug_1",
+    "drifterpacks:tank_plug_2",
+    "drifterpacks:tank_plug_3",
+    "drifterpacks:tank_plug_4",
+    "drifterpacks:xp_plug_1",
+    "drifterpacks:xp_plug_2",
+    "drifterpacks:xp_plug_3",
+    "drifterpacks:feed_plug_1",
+    "drifterpacks:feed_plug_2",
+    "drifterpacks:feed_plug_3",
+    "drifterpacks:refill_plug",
+    "drifterpacks:trash_plug"
+   ]
+  },
+  {
+   "id": "drifterpacks:cores",
+   "name": "drifterpacks.guide.cores",
+   "tab": 1,
+   "icon": "starwrought:matter_singularity",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "drifterpacks.guide.cores.1",
+     "items": [
+      "starwrought:matter_singularity_5",
+      "starwrought:light_singularity_5"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.cores.2",
+     "items": [
+      "starwrought:tidal_singularity_5",
+      "starwrought:living_singularity_5",
+      "starwrought:soul_singularity_5"
+     ]
+    },
+    {
+     "text": "drifterpacks.guide.cores.3",
+     "items": [
+      "starwrought:black_hole_singularity",
+      "starwrought:cosmic_black_hole"
+     ]
+    }
+   ],
+   "make": []
+  }
+ ]
+}

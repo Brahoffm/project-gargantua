@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "ICI",
+  "CHC",
+  "ICI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:gems/diamond"
+  },
+  "C": {
+   "item": "minecraft:golden_apple"
+  },
+  "H": {
+   "item": "drifterpacks:feed_plug_2"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:feed_plug_3",
+  "count": 1
+ }
+}

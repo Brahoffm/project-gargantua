@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IRI",
+  "HDH",
+  "IRI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/iron"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  },
+  "H": {
+   "item": "minecraft:hopper"
+  },
+  "D": {
+   "item": "minecraft:dispenser"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:refill_plug",
+  "count": 1
+ }
+}

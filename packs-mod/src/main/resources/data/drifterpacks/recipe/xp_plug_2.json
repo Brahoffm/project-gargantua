@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IEI",
+  "EBE",
+  "IEI"
+ ],
+ "key": {
+  "I": {
+   "tag": "c:ingots/gold"
+  },
+  "E": {
+   "tag": "c:gems/emerald"
+  },
+  "B": {
+   "item": "drifterpacks:xp_plug_1"
+  }
+ },
+ "result": {
+  "id": "drifterpacks:xp_plug_2",
+  "count": 1
+ }
+}
