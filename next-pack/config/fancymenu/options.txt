@@ -1,0 +1,4 @@
+##[customization]
+
+B:modpack_mode = 'false';
+B:show_customization_overlay = 'false';

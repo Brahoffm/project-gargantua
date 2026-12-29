@@ -1,20 +1,24 @@
-# The modpack's CurseForge page (draft, not submitted)
+# The modpack's CurseForge page
 
-**Name:** Project Gargantua: The Sundered Belt
+Live since December 29, 2026: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+
+**Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
 **Avatar:** `avatar.png` (400 x 400)
 **Mod list:** [mods.md](mods.md)
 
-## Before it can be submitted
-- CurseForge has to approve the Project Gargantua mod first: every file in a pack must already be approved there.
-- Export it with the CurseForge app (Share Profile) from a profile with the approved mod in it. A manifest written by hand is rejected, and so are CurseForge jars placed in `overrides`.
+## For the next version
+- Every file in the pack must already be approved on CurseForge, our own mod included.
+- Export it with the CurseForge app (Share Profile). A manifest written by hand is rejected, and so are CurseForge jars placed in `overrides`.
 - Play the exported pack from a fresh install.
 
 ---
 
 ## Description
 
-Project Gargantua is a kitchen-sink pack with a goal: every road leads to the Sundered Belt, the Deep Fault below, and a black hole of your own.
+Project Gargantua is a big tech and magic pack with a goal: every road leads to the Sundered Belt, the Deep Fault below, and a black hole of your own.
+
+### What's in it
 
 - **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension and three weekly bosses.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
@@ -22,4 +26,16 @@ Project Gargantua is a kitchen-sink pack with a goal: every road leads to the Su
 - **Tech and magic side by side.** Create, Mekanism, Applied Energistics 2 and Oritech next to Ars Nouveau, Iron's Spells, Occultism and Mystical Agriculture.
 - **Skill trees and villager jobs** with perks and trades made for this pack.
 
-Minecraft 1.21.1, NeoForge. All other mods belong to their authors; the full list with links is in the Relations tab.
+### Start here
+
+Open the quest book and craft the Gargantua Guide from a book and an iron nugget. Its first chapter walks you through the first hour.
+
+### Good to know
+
+- Minecraft 1.21.1 with NeoForge, 487 mods. Give the game about 8 GB of memory.
+- The first start takes a few minutes.
+- All other mods belong to their authors. The full list with links is in the Relations tab.
+
+### Come say hi
+
+Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
