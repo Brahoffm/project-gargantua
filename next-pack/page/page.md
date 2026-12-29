@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.1.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.

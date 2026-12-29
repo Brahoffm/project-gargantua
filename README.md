@@ -4,7 +4,7 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Out now on CurseForge. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.1.0 is out now on CurseForge. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 
 **[Download the modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua)** · **[Join our Discord](https://discord.gg/qdQfjSpuCh)**
@@ -49,7 +49,7 @@ Throw 32 iron ingots at a catalyst, and what is left is an Iron Star. It circles
 
 ![Conjunction: 32 stars around a Galaxy Heart](images/star_farm.png)
 
-New in mod version 1.1.0. Source in `stars-mod/`.
+New in version 1.1.0, in both the mod and the modpack. Source in `stars-mod/`.
 
 ### Drifter Packs
 
@@ -62,7 +62,7 @@ Ten backpacks of our own, from leather to a black hole, each with its own window
 
 ![Drifter Packs: all ten, put down in the world](images/drifter_packs.png)
 
-New in mod version 1.1.0. Source in `packs-mod/`.
+New in version 1.1.0, in both the mod and the modpack. Source in `packs-mod/`.
 
 ### Stellar Ores
 
@@ -326,4 +326,4 @@ The guide book, the Star Forge, cosmic armor and the quests:
 
 ## Mod list
 
-The mods of the coming modpack are listed in [`next-pack/page/mods.md`](next-pack/page/mods.md). Mod `.jar` files are not stored here, because most mod licenses don't allow re-sharing them.
+The mods of the modpack are listed in [`next-pack/page/mods.md`](next-pack/page/mods.md). Mod `.jar` files are not stored here, because most mod licenses don't allow re-sharing them.

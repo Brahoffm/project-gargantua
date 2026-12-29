@@ -7,6 +7,8 @@ The server runs the **[Project Gargantua modpack](https://www.curseforge.com/min
 3. Give the game about 8 GB of memory.
 4. Press **Play**, open Multiplayer and join the server. The address is the same as before.
 
+The server runs version 1.1.0. Still on 1.0.0? Update Project Gargantua in the CurseForge app, or you can't join.
+
 Played with our older pack? That profile can't join any more. You can keep it or delete it; the new one doesn't need anything from it.
 
 Questions or a problem joining? [Ask on our Discord](https://discord.gg/qdQfjSpuCh).
