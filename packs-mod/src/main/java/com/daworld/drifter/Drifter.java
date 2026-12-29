@@ -16,6 +16,11 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.crafting.RecipeSerializer;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
@@ -25,6 +30,7 @@ import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.extensions.IMenuTypeExtension;
 import net.neoforged.neoforge.energy.ComponentEnergyStorage;
+import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -50,6 +56,8 @@ public final class Drifter {
     public static ResourceLocation rl(String path) { return ResourceLocation.fromNamespaceAndPath(MODID, path); }
 
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
+    public static final DeferredRegister<BlockEntityType<?>> BES = DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, MODID);
     public static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, MODID);
     public static final DeferredRegister<RecipeSerializer<?>> RECIPES = DeferredRegister.create(Registries.RECIPE_SERIALIZER, MODID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
@@ -78,6 +86,10 @@ public final class Drifter {
     public static PackItem pack(Tier t) { return PACKS.get(t.ordinal()).get(); }
     public static PlugItem plug(PlugItem.Kind k, int level) { return PLUGS.stream().map(DeferredItem::get).filter(p -> p.kind == k && p.level == level).findFirst().orElseThrow(); }
 
+    /** a pack that was put down. It has no item of its own: the pack is the item */
+    public static final DeferredBlock<PackBlock> PLACED = BLOCKS.registerBlock("placed_pack", PackBlock::new, BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).strength(.8f, 1200).sound(SoundType.WOOL).noOcclusion().forceSolidOn().noLootTable().pushReaction(PushReaction.BLOCK));
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PackBE>> PLACED_BE = BES.register("placed_pack", () -> BlockEntityType.Builder.of(PackBE::new, PLACED.get()).build(null));
+
     public static final DeferredHolder<MenuType<?>, MenuType<PackMenu>> MENU = MENUS.register("pack", () -> IMenuTypeExtension.create(PackMenu::new));
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<UpgradeRecipe>> UPGRADE = RECIPES.register("upgrade", UpgradeRecipe.Serializer::new);
     static { TABS.register("packs", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.drifterpacks")).icon(() -> pack(Tier.BELTIUM).getDefaultInstance()).displayItems((p, out) -> {
@@ -86,9 +98,10 @@ public final class Drifter {
     public static boolean curios() { return ModList.get().isLoaded("curios"); }
 
     public Drifter(IEventBus bus) {
-        ITEMS.register(bus); MENUS.register(bus); RECIPES.register(bus); TABS.register(bus); DATA.register(bus);
+        BLOCKS.register(bus); BES.register(bus); ITEMS.register(bus); MENUS.register(bus); RECIPES.register(bus); TABS.register(bus); DATA.register(bus);
         bus.addListener(Net::register);
-        bus.addListener((RegisterCapabilitiesEvent e) -> { for (var i : PACKS) if (i.get().tier.power > 0) e.registerItem(Capabilities.EnergyStorage.ITEM, (s, c) -> new ComponentEnergyStorage(s, POWER.get(), i.get().tier.power, i.get().tier.power, 0), i.get()); });
+        bus.addListener((RegisterCapabilitiesEvent e) -> { for (var i : PACKS) if (i.get().tier.power > 0) e.registerItem(Capabilities.EnergyStorage.ITEM, (s, c) -> new ComponentEnergyStorage(s, POWER.get(), i.get().tier.power, i.get().tier.power, 0), i.get());
+            e.registerBlockEntity(Capabilities.ItemHandler.BLOCK, PLACED_BE.get(), (b, side) -> b.items()); e.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, PLACED_BE.get(), (b, side) -> b.power()); });
         NeoForge.EVENT_BUS.register(Powers.class);
         if (FMLEnvironment.dist.isClient()) com.daworld.drifter.client.ClientSetup.init(bus);
     }

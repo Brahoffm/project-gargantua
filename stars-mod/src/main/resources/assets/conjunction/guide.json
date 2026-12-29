@@ -1,0 +1,167 @@
+{
+ "name": "conjunction.guide.book",
+ "icon": "conjunction:galaxy_heart",
+ "tabs": [
+  {
+   "name": "conjunction.guide.tab.0",
+   "icon": "conjunction:galaxy_heart"
+  },
+  {
+   "name": "conjunction.guide.tab.1",
+   "icon": "minecraft:nether_star"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "conjunction:start",
+   "name": "conjunction.guide.start",
+   "tab": 0,
+   "icon": "conjunction:collider",
+   "blocks": [
+    "conjunction:collider",
+    "conjunction:galaxy_heart",
+    "conjunction:star_tile"
+   ],
+   "pages": [
+    {
+     "text": "conjunction.guide.start.1",
+     "items": [
+      "conjunction:collider",
+      "conjunction:galaxy_heart"
+     ]
+    },
+    {
+     "text": "conjunction.guide.start.2",
+     "items": [
+      "conjunction:collider",
+      "conjunction:catalyst_1"
+     ]
+    },
+    {
+     "text": "conjunction.guide.start.3",
+     "items": [
+      "conjunction:galaxy_heart",
+      "conjunction:star_tile"
+     ]
+    }
+   ],
+   "make": [
+    "conjunction:collider",
+    "conjunction:galaxy_heart",
+    "conjunction:star_tile",
+    "conjunction:catalyst_1"
+   ]
+  },
+  {
+   "id": "conjunction:grow",
+   "name": "conjunction.guide.grow",
+   "tab": 0,
+   "icon": "conjunction:catalyst_3",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "conjunction.guide.grow.1"
+    },
+    {
+     "text": "conjunction.guide.grow.2"
+    },
+    {
+     "text": "conjunction.guide.grow.3"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "conjunction:orbits",
+   "name": "conjunction.guide.orbits",
+   "tab": 0,
+   "icon": "conjunction:orbit_2",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "conjunction.guide.orbits.1",
+     "items": [
+      "conjunction:orbit_2",
+      "conjunction:orbit_3"
+     ]
+    },
+    {
+     "text": "conjunction.guide.orbits.2"
+    }
+   ],
+   "make": [
+    "conjunction:orbit_2",
+    "conjunction:orbit_3"
+   ]
+  },
+  {
+   "id": "conjunction:catalysts",
+   "name": "conjunction.guide.catalysts",
+   "tab": 0,
+   "icon": "conjunction:catalyst_6",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "conjunction.guide.catalysts.1",
+     "items": [
+      "conjunction:catalyst_1",
+      "conjunction:catalyst_2",
+      "conjunction:catalyst_3",
+      "conjunction:catalyst_4",
+      "conjunction:catalyst_5",
+      "conjunction:catalyst_6"
+     ]
+    },
+    {
+     "text": "conjunction.guide.catalysts.2"
+    }
+   ],
+   "make": [
+    "conjunction:catalyst_1",
+    "conjunction:catalyst_2",
+    "conjunction:catalyst_3",
+    "conjunction:catalyst_4",
+    "conjunction:catalyst_5",
+    "conjunction:catalyst_6"
+   ]
+  },
+  {
+   "id": "conjunction:world",
+   "name": "conjunction.guide.world",
+   "tab": 1,
+   "icon": "minecraft:grass_block",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "conjunction.guide.world.1"
+    },
+    {
+     "text": "conjunction.guide.world.2"
+    },
+    {
+     "text": "conjunction.guide.world.3"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "conjunction:wonder",
+   "name": "conjunction.guide.wonder",
+   "tab": 1,
+   "icon": "minecraft:nether_star",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "conjunction.guide.wonder.1"
+    },
+    {
+     "text": "conjunction.guide.wonder.2"
+    },
+    {
+     "text": "conjunction.guide.wonder.3"
+    }
+   ],
+   "make": []
+  }
+ ]
+}

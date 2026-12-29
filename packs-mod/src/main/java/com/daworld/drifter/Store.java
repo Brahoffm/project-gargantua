@@ -1,5 +1,8 @@
 package com.daworld.drifter;
 
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.minecraft.core.component.DataComponents;
+import java.util.regex.Pattern;
 import net.minecraft.core.GlobalPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.Direction;
@@ -16,6 +19,7 @@ import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.saveddata.SavedData;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
+import net.neoforged.neoforge.items.IItemHandler;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -116,7 +120,17 @@ public final class Store extends SavedData implements Container {
     }
 
     // ---------- the slots
-    public static boolean fits(ItemStack s) { return !(s.getItem() instanceof PackItem); }
+    public static boolean fits(ItemStack s) { return !(s.getItem() instanceof PackItem) && !holdsPack(s); }
+    private static final Pattern NAMED = Pattern.compile("drifterpacks:[a-z_]+_pack");
+    /** a bag, a drawer or a storage cell with a pack in it stays out as well: that pack could be this one, and then both would be gone */
+    private static boolean holdsPack(ItemStack s) {
+        if (s.getComponentsPatch().isEmpty()) return false;
+        var in = s.get(DataComponents.CONTAINER); if (in != null && in.nonEmptyStream().anyMatch(i -> !fits(i))) return true;
+        var b = s.get(DataComponents.BUNDLE_CONTENTS); if (b != null) for (ItemStack i : b.items()) if (!fits(i)) return true;
+        for (var c : s.getComponentsPatch().entrySet()) if (c.getValue().isPresent() && NAMED.matcher(String.valueOf(c.getValue().get())).find()) return true;
+        var h = s.getCapability(Capabilities.ItemHandler.ITEM); if (h != null) for (int i = 0; i < h.getSlots(); i++) if (h.getStackInSlot(i).getItem() instanceof PackItem) return true;
+        return false;
+    }
     public int most(ItemStack s) { return s.getMaxStackSize() == 1 ? 1 : s.getMaxStackSize() * tier.stacks; }
     /** puts in what fits and gives back the rest; the stack that was given stays as it is */
     public ItemStack insert(ItemStack in) {
@@ -124,6 +138,20 @@ public final class Store extends SavedData implements Container {
         for (int i = 0; i < n && !s.isEmpty() && most > 1; i++) { ItemStack at = items.get(i); if (!at.isEmpty() && at.getCount() < most && ItemStack.isSameItemSameComponents(at, s)) { int k = Math.min(s.getCount(), most - at.getCount()); at.grow(k); s.shrink(k); } }
         for (int i = 0; i < n && !s.isEmpty(); i++) if (items.get(i).isEmpty()) items.set(i, s.split(most));
         if (s.getCount() != in.getCount()) setDirty(); return s;
+    }
+    /** the slots the way hoppers, pipes and networks see them: like a chest's, never more than one stack at once */
+    public IItemHandler slots() {
+        return new IItemHandler() {
+            @Override public int getSlots() { return reach(); }
+            @Override public ItemStack getStackInSlot(int i) { return getItem(i); }
+            @Override public int getSlotLimit(int i) { return 64 * tier.stacks; }
+            @Override public boolean isItemValid(int i, ItemStack s) { return i >= 0 && i < capacity() && fits(s); }
+            @Override public ItemStack insertItem(int i, ItemStack s, boolean sim) {
+                if (s.isEmpty() || !isItemValid(i, s)) return s; ItemStack in = getItem(i); if (!in.isEmpty() && !ItemStack.isSameItemSameComponents(in, s)) return s; int n = Math.min(s.getCount(), most(s) - in.getCount()); if (n <= 0) return s;
+                if (!sim) { if (in.isEmpty()) items.set(i, s.copyWithCount(n)); else in.grow(n); setDirty(); } return s.copyWithCount(s.getCount() - n);
+            }
+            @Override public ItemStack extractItem(int i, int n, boolean sim) { ItemStack in = getItem(i); if (in.isEmpty() || n <= 0) return ItemStack.EMPTY; n = Math.min(n, Math.min(in.getCount(), in.getMaxStackSize())); return sim ? in.copyWithCount(n) : removeItem(i, n); }
+        };
     }
     /** takes up to n of what is like this one */
     public int take(ItemStack like, int n) {

@@ -49,9 +49,11 @@ public final class StarCharts {
     /** the mods whose things a tab or reward table names and that are not here; such a tab could not be finished */
     static java.util.Set<String> missing(String file) {
         var out = new java.util.TreeSet<String>(); var m = THING.matcher(file);
-        while (m.find()) { String n = m.group(1); if (!FREE.contains(n) && !net.neoforged.fml.ModList.get().isLoaded(n)) out.add(n); }
+        while (m.find()) { String n = m.group(1); if (!FREE.contains(n) && !net.neoforged.fml.ModList.get().isLoaded(MOD_OF.getOrDefault(n, n))) out.add(n); }
         return out;
     }
+    /** things named after something other than the mod they come with */
+    private static final Map<String, String> MOD_OF = Map.of("towns_and_towers", "t_and_t");
     private static final java.util.Set<String> FREE = java.util.Set.of("c", "minecraft", "neoforge", "ftbquests");
     private static Map<String, String> usable(Map<String, String> all, String folder) throws IOException {
         Map<String, String> l = new LinkedHashMap<>(); java.util.Set<String> not = new java.util.TreeSet<>();

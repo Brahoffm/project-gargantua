@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GPG",
+  "SES",
+  "GPG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "P": {
+   "item": "minecraft:ender_pearl"
+  },
+  "S": {
+   "tag": "c:ingots/nightsteel"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_4",
+  "count": 1
+ }
+}

@@ -17,7 +17,7 @@ if (project.hasProperty('dwBuildDir')) layout.buildDirectory = file(project.dwBu
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 // Steady Star is not part of it
-def parts = ['mod', 'vault-mod', 'machines-mod', 'ironstar-mod', 'stellarores-mod', 'starhold-mod', 'startouched-mod', 'armory-mod', 'stellarmobs-mod', 'packs-mod', 'links-mod', 'charts-mod', 'netfix-mod']
+def parts = ['mod', 'vault-mod', 'machines-mod', 'ironstar-mod', 'stellarores-mod', 'starhold-mod', 'startouched-mod', 'armory-mod', 'stellarmobs-mod', 'packs-mod', 'stars-mod', 'links-mod', 'charts-mod', 'netfix-mod']
 def own = 'src/main/java', dev = project.hasProperty('dwDev')
 
 /** tags and data maps that two or more of the mods write are joined into one; two different files of any other kind with the same name stop the build */
@@ -95,7 +95,8 @@ neoForge {
         if (project.hasProperty('dwJar')) player { client(); sourceSet = sourceSets.player; loadedMods = [mods.horizontour]; gameDirectory = file('run-player'); if (project.hasProperty('dwLook')) systemProperty 'tour.look', 'true' }
         server { server(); programArgument '--nogui' }
         gameTestServer { type = 'gameTestServer'; if (project.hasProperty('dwTests')) systemProperty 'neoforge.enabledGameTestNamespaces', project.dwTests }
-        configureEach { if (!project.hasProperty('dwJar')) systemProperty 'dwquests.noVisits', 'true'; logLevel = org.slf4j.event.Level.INFO }
+        // -PdwGame=<folder>: any run in that game folder, for example one with the mods and settings of the whole pack
+        configureEach { if (project.hasProperty('dwGame')) { gameDirectory = file(project.dwGame); jvmArgument '-Xmx9G' }; if (!project.hasProperty('dwJar')) systemProperty 'dwquests.noVisits', 'true'; logLevel = org.slf4j.event.Level.INFO }
     }
 
 }

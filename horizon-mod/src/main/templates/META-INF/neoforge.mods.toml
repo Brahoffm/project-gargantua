@@ -128,6 +128,19 @@ authors="Project Gargantua"
 description='''Part of Project Gargantua. The creatures of the Sundered Belt and the Deep Fault.'''
 
 [[mods]]
+modId="conjunction"
+version="${v.conjunction}"
+displayName="Conjunction"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Tiny stars that circle a heart, grow, flare and shed whatever they were made of.'''
+[[dependencies.conjunction]]
+    modId="jei"
+    type="optional"
+    versionRange="[19,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[mods]]
 modId="drifterpacks"
 version="${v.drifterpacks}"
 displayName="Drifter Packs"

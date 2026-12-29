@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GTG",
+  "SDS",
+  "GTG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "T": {
+   "tag": "c:ingots/tidesteel"
+  },
+  "S": {
+   "item": "ironstar:star_shard"
+  },
+  "D": {
+   "item": "minecraft:dragon_breath"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_5",
+  "count": 1
+ }
+}

@@ -229,8 +229,8 @@ public final class LateTests {
     /** players near it are told what goes in, and none of that is saved */
     @GameTest(template = "arena") public static void pressShowsWhatGoesIn(GameTestHelper h) {
         var reg = h.getLevel().registryAccess(); PressBE m = built(h, Reg.PRESS.get(), Direction.NORTH); full(m); check(h, m.show().isEmpty(), "shows something before it has anything");
-        m.items.setStackInSlot(0, new ItemStack(Items.COBBLESTONE, 64)); m.items.setStackInSlot(1, new ItemStack(Items.IRON_BLOCK, 64)); m.items.setStackInSlot(2, new ItemStack(made(Kind.SOUL, 0), 2)); run(m, 3);
-        check(h, m.show().stream().anyMatch(s -> s.is(Items.COBBLESTONE)), "cobblestone isn't shown"); check(h, m.show().stream().noneMatch(s -> s.is(made(Kind.SOUL, 0))), "shows a singularity that only waits");
+        m.items.setStackInSlot(0, new ItemStack(Items.COBBLESTONE, 64)); m.items.setStackInSlot(1, new ItemStack(Items.IRON_BLOCK, 64)); m.items.setStackInSlot(2, new ItemStack(made(Kind.SOUL, 0), 2)); run(m, 2);
+        check(h, m.show().stream().anyMatch(s -> s.is(Items.COBBLESTONE)), "cobblestone isn't shown"); run(m, 1); check(h, m.show().stream().noneMatch(s -> s.is(made(Kind.SOUL, 0))), "shows a singularity that only waits");
         PressBE c = new PressBE(m.getBlockPos(), m.getBlockState()); c.loadWithComponents(m.getUpdateTag(reg), reg); eq(h, m.show().size(), c.show().size(), "things a player sees"); eq(h, m.points(), c.points(), "points a player sees"); check(h, c.most() == Kind.MATTER, "the kind a player sees");
         check(h, !m.saveWithFullMetadata(reg).contains("show"), "it is saved"); check(h, m.triggerEvent(1, 4 * 8 + 5 + 64) && m.getBlockState().triggerEvent(h.getLevel(), m.getBlockPos(), 1, 0), "a burst isn't passed on");
         h.succeed();

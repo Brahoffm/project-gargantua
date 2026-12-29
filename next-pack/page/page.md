@@ -1,6 +1,6 @@
 # The modpack's CurseForge page (draft, not submitted)
 
-**Name:** Project Gargantua: The Sundered Belt
+**Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
 **Avatar:** `avatar.png` (400 x 400)
 **Mod list:** [mods.md](mods.md)

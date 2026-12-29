@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GBG",
+  "BSB",
+  "GBG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "B": {
+   "item": "minecraft:blaze_powder"
+  },
+  "S": {
+   "tag": "c:gems/diamond"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_3",
+  "count": 1
+ }
+}

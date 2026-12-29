@@ -1,0 +1,2126 @@
+[
+ {
+  "id": "coal",
+  "type": "ore",
+  "color": "#6d7488",
+  "tier": 1,
+  "make": "minecraft:coal",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:coal",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "copper",
+  "type": "ore",
+  "color": "#f08a52",
+  "tier": 1,
+  "make": "minecraft:copper_ingot",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:copper_ingot",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "iron",
+  "type": "ore",
+  "color": "#d8c6b8",
+  "tier": 1,
+  "make": "minecraft:iron_ingot",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:iron_ingot",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "redstone",
+  "type": "ore",
+  "color": "#ff3a2a",
+  "tier": 2,
+  "make": "minecraft:redstone",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:redstone",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "lapis",
+  "type": "ore",
+  "color": "#3f6cff",
+  "tier": 2,
+  "make": "minecraft:lapis_lazuli",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:lapis_lazuli",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "quartz",
+  "type": "ore",
+  "color": "#fff0e6",
+  "tier": 2,
+  "make": "minecraft:quartz",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:quartz",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "gold",
+  "type": "ore",
+  "color": "#ffc93a",
+  "tier": 2,
+  "make": "minecraft:gold_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:gold_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "emerald",
+  "type": "ore",
+  "color": "#2fdc6c",
+  "tier": 3,
+  "make": "minecraft:emerald",
+  "count": 8,
+  "drops": [
+   [
+    "minecraft:emerald",
+    3.7
+   ]
+  ]
+ },
+ {
+  "id": "diamond",
+  "type": "ore",
+  "color": "#4fe3e0",
+  "tier": 3,
+  "make": "minecraft:diamond",
+  "count": 8,
+  "drops": [
+   [
+    "minecraft:diamond",
+    3.7
+   ]
+  ]
+ },
+ {
+  "id": "netherite",
+  "type": "ore",
+  "color": "#9a7f8a",
+  "tier": 4,
+  "make": "minecraft:netherite_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "minecraft:netherite_ingot",
+    4.2
+   ]
+  ]
+ },
+ {
+  "id": "tin",
+  "type": "ore",
+  "color": "#cfe0ea",
+  "tier": 1,
+  "make": "stellarores:tin_ingot",
+  "count": 32,
+  "drops": [
+   [
+    "stellarores:tin_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "zinc",
+  "type": "ore",
+  "color": "#b9d2c4",
+  "tier": 1,
+  "make": "stellarores:zinc_ingot",
+  "count": 32,
+  "drops": [
+   [
+    "stellarores:zinc_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "aluminum",
+  "type": "ore",
+  "color": "#e3e6ef",
+  "tier": 1,
+  "make": "stellarores:aluminum_ingot",
+  "count": 32,
+  "drops": [
+   [
+    "stellarores:aluminum_ingot",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "lead",
+  "type": "ore",
+  "color": "#7d86b8",
+  "tier": 2,
+  "make": "stellarores:lead_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:lead_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "silver",
+  "type": "ore",
+  "color": "#dcecff",
+  "tier": 2,
+  "make": "stellarores:silver_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:silver_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "nickel",
+  "type": "ore",
+  "color": "#d9d49a",
+  "tier": 2,
+  "make": "stellarores:nickel_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:nickel_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "osmium",
+  "type": "ore",
+  "color": "#9fc3dd",
+  "tier": 2,
+  "make": "stellarores:osmium_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:osmium_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "bronze",
+  "type": "ore",
+  "color": "#d98b4a",
+  "tier": 2,
+  "make": "stellarores:bronze_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:bronze_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "brass",
+  "type": "ore",
+  "color": "#e8c25a",
+  "tier": 2,
+  "make": "stellarores:brass_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:brass_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "steel",
+  "type": "ore",
+  "color": "#8f98a8",
+  "tier": 2,
+  "make": "stellarores:steel_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:steel_ingot",
+    12.5
+   ]
+  ]
+ },
+ {
+  "id": "constantan",
+  "type": "ore",
+  "color": "#d99a72",
+  "tier": 2,
+  "make": "stellarores:constantan_ingot",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:constantan_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "electrum",
+  "type": "ore",
+  "color": "#f3e07a",
+  "tier": 3,
+  "make": "stellarores:electrum_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:electrum_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "invar",
+  "type": "ore",
+  "color": "#b8c2b4",
+  "tier": 3,
+  "make": "stellarores:invar_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:invar_ingot",
+    16.7
+   ]
+  ]
+ },
+ {
+  "id": "uranium",
+  "type": "ore",
+  "color": "#a7ff3c",
+  "tier": 3,
+  "make": "stellarores:uranium_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:uranium_ingot",
+    8.3
+   ]
+  ]
+ },
+ {
+  "id": "platinum",
+  "type": "ore",
+  "color": "#a8e4f0",
+  "tier": 3,
+  "make": "stellarores:platinum_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:platinum_ingot",
+    8.3
+   ]
+  ]
+ },
+ {
+  "id": "iridium",
+  "type": "ore",
+  "color": "#e8dcff",
+  "tier": 4,
+  "make": "stellarores:iridium_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "stellarores:iridium_ingot",
+    8.3
+   ]
+  ]
+ },
+ {
+  "id": "signalum",
+  "type": "ore",
+  "color": "#ff6a3a",
+  "tier": 3,
+  "make": "stellarores:signalum_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:signalum_ingot",
+    8.3
+   ]
+  ]
+ },
+ {
+  "id": "lumium",
+  "type": "ore",
+  "color": "#fff08a",
+  "tier": 3,
+  "make": "stellarores:lumium_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:lumium_ingot",
+    8.3
+   ]
+  ]
+ },
+ {
+  "id": "enderium",
+  "type": "ore",
+  "color": "#2fa898",
+  "tier": 4,
+  "make": "stellarores:enderium_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "stellarores:enderium_ingot",
+    4.2
+   ]
+  ]
+ },
+ {
+  "id": "salt",
+  "type": "ore",
+  "color": "#f4eee6",
+  "tier": 1,
+  "make": "stellarores:salt",
+  "count": 32,
+  "drops": [
+   [
+    "stellarores:salt",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "sulfur",
+  "type": "ore",
+  "color": "#f4e23a",
+  "tier": 1,
+  "make": "stellarores:sulfur",
+  "count": 32,
+  "drops": [
+   [
+    "stellarores:sulfur",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "cinnabar",
+  "type": "ore",
+  "color": "#e0402f",
+  "tier": 2,
+  "make": "stellarores:cinnabar",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:cinnabar",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "fluorite",
+  "type": "ore",
+  "color": "#9affd0",
+  "tier": 2,
+  "make": "stellarores:fluorite",
+  "count": 16,
+  "drops": [
+   [
+    "stellarores:fluorite",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "peridot",
+  "type": "ore",
+  "color": "#9ed83c",
+  "tier": 3,
+  "make": "stellarores:peridot",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:peridot",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "ruby",
+  "type": "ore",
+  "color": "#ff3f6e",
+  "tier": 3,
+  "make": "stellarores:ruby",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:ruby",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "sapphire",
+  "type": "ore",
+  "color": "#3f7dff",
+  "tier": 3,
+  "make": "stellarores:sapphire",
+  "count": 8,
+  "drops": [
+   [
+    "stellarores:sapphire",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "seepcopper",
+  "type": "ore",
+  "color": "#e08f5f",
+  "tier": 3,
+  "make": "ironstar:seepcopper_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "ironstar:seepcopper_ingot",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "nightcopper",
+  "type": "ore",
+  "color": "#8a5fb0",
+  "tier": 3,
+  "make": "ironstar:nightcopper_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "ironstar:nightcopper_ingot",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "rigsteel",
+  "type": "ore",
+  "color": "#a7a08a",
+  "tier": 3,
+  "make": "ironstar:rigsteel_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "ironstar:rigsteel_ingot",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "pressteel",
+  "type": "ore",
+  "color": "#6fa0b8",
+  "tier": 3,
+  "make": "ironstar:pressteel_ingot",
+  "count": 8,
+  "drops": [
+   [
+    "ironstar:pressteel_ingot",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "saltsteel",
+  "type": "ore",
+  "color": "#d8e6e0",
+  "tier": 4,
+  "make": "ironstar:saltsteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:saltsteel_ingot",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "ferrotite",
+  "type": "ore",
+  "color": "#c05a44",
+  "tier": 4,
+  "make": "ironstar:ferrotite_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:ferrotite_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "shadesteel",
+  "type": "ore",
+  "color": "#5f5a86",
+  "tier": 4,
+  "make": "ironstar:shadesteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:shadesteel_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "pressium",
+  "type": "ore",
+  "color": "#58b8c8",
+  "tier": 4,
+  "make": "ironstar:pressium_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:pressium_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "bellsteel",
+  "type": "ore",
+  "color": "#c8b46a",
+  "tier": 4,
+  "make": "ironstar:bellsteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:bellsteel_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "cindersteel",
+  "type": "ore",
+  "color": "#ff7a3a",
+  "tier": 4,
+  "make": "ironstar:cindersteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:cindersteel_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "blackbrass",
+  "type": "ore",
+  "color": "#a88a4a",
+  "tier": 4,
+  "make": "ironstar:blackbrass_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:blackbrass_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "chimegold",
+  "type": "ore",
+  "color": "#ffd98a",
+  "tier": 4,
+  "make": "ironstar:chimegold_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:chimegold_ingot",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "skysteel",
+  "type": "ore",
+  "color": "#8fd0ff",
+  "tier": 4,
+  "make": "ironstar:skysteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:skysteel_ingot",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "nightsteel",
+  "type": "ore",
+  "color": "#7f8cc8",
+  "tier": 4,
+  "make": "ironstar:nightsteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:nightsteel_ingot",
+    4
+   ]
+  ]
+ },
+ {
+  "id": "tidesteel",
+  "type": "ore",
+  "color": "#35c4ff",
+  "tier": 5,
+  "make": "ironstar:tidesteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:tidesteel_ingot",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "umbrite",
+  "type": "ore",
+  "color": "#8b6fd0",
+  "tier": 5,
+  "make": "ironstar:umbrite_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:umbrite_ingot",
+    2.5
+   ]
+  ]
+ },
+ {
+  "id": "beltium",
+  "type": "ore",
+  "color": "#a678ff",
+  "tier": 5,
+  "make": "ironstar:beltium_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:beltium_ingot",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "faultsteel",
+  "type": "ore",
+  "color": "#3cf0a0",
+  "tier": 6,
+  "make": "ironstar:faultsteel_ingot",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:faultsteel_ingot",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "bogsalt",
+  "type": "ore",
+  "color": "#a8c08a",
+  "tier": 2,
+  "make": "ironstar:bogsalt",
+  "count": 16,
+  "drops": [
+   [
+    "ironstar:bogsalt",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "lithium_salt",
+  "type": "ore",
+  "color": "#ffc0d8",
+  "tier": 3,
+  "make": "ironstar:lithium_salt",
+  "count": 8,
+  "drops": [
+   [
+    "ironstar:lithium_salt",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "abyssite",
+  "type": "ore",
+  "color": "#2f6fd8",
+  "tier": 4,
+  "make": "ironstar:abyssite",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:abyssite",
+    4
+   ]
+  ]
+ },
+ {
+  "id": "coreglass",
+  "type": "ore",
+  "color": "#ffa04a",
+  "tier": 5,
+  "make": "ironstar:coreglass",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:coreglass",
+    2.5
+   ]
+  ]
+ },
+ {
+  "id": "star_shard",
+  "type": "ore",
+  "color": "#ffe9a0",
+  "tier": 5,
+  "make": "ironstar:star_shard",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:star_shard",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "fault_shard",
+  "type": "ore",
+  "color": "#58ffb8",
+  "tier": 6,
+  "make": "ironstar:fault_shard",
+  "count": 4,
+  "drops": [
+   [
+    "ironstar:fault_shard",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "stardust",
+  "type": "ore",
+  "color": "#ffb347",
+  "tier": 6,
+  "make": "starwrought:stardust",
+  "count": 4,
+  "drops": [
+   [
+    "starwrought:stardust",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "tide",
+  "type": "world",
+  "color": "#2f8dff",
+  "tier": 1,
+  "make": "minecraft:clay",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:water_bucket",
+    40
+   ],
+   [
+    "minecraft:clay_ball",
+    200
+   ],
+   [
+    "minecraft:mud",
+    80
+   ],
+   [
+    "minecraft:kelp",
+    90
+   ],
+   [
+    "minecraft:seagrass",
+    90
+   ],
+   [
+    "minecraft:lily_pad",
+    38
+   ],
+   [
+    "minecraft:sea_pickle",
+    20
+   ],
+   [
+    "minecraft:tube_coral",
+    40
+   ],
+   [
+    "minecraft:brain_coral",
+    40
+   ],
+   [
+    "minecraft:bubble_coral",
+    40
+   ],
+   [
+    "minecraft:fire_coral",
+    40
+   ],
+   [
+    "minecraft:horn_coral",
+    40
+   ],
+   [
+    "minecraft:tube_coral_block",
+    40
+   ],
+   [
+    "minecraft:brain_coral_block",
+    40
+   ],
+   [
+    "minecraft:bubble_coral_block",
+    40
+   ],
+   [
+    "minecraft:fire_coral_block",
+    40
+   ],
+   [
+    "minecraft:horn_coral_block",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "frost",
+  "type": "world",
+  "color": "#a9e4ff",
+  "tier": 1,
+  "make": "minecraft:packed_ice",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:ice",
+    100
+   ],
+   [
+    "minecraft:snow_block",
+    100
+   ],
+   [
+    "minecraft:snowball",
+    200
+   ],
+   [
+    "minecraft:packed_ice",
+    74
+   ],
+   [
+    "minecraft:blue_ice",
+    12
+   ],
+   [
+    "minecraft:powder_snow_bucket",
+    7
+   ]
+  ]
+ },
+ {
+  "id": "inferno",
+  "type": "world",
+  "color": "#ff5a1f",
+  "tier": 2,
+  "make": "minecraft:netherrack",
+  "count": 64,
+  "drops": [
+   [
+    "minecraft:lava_bucket",
+    20
+   ],
+   [
+    "minecraft:netherrack",
+    100
+   ],
+   [
+    "minecraft:basalt",
+    74
+   ],
+   [
+    "minecraft:smooth_basalt",
+    74
+   ],
+   [
+    "minecraft:blackstone",
+    89
+   ],
+   [
+    "minecraft:soul_sand",
+    60
+   ],
+   [
+    "minecraft:soul_soil",
+    60
+   ],
+   [
+    "minecraft:magma_block",
+    40
+   ],
+   [
+    "minecraft:nether_bricks",
+    66
+   ],
+   [
+    "minecraft:gilded_blackstone",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "terra",
+  "type": "world",
+  "color": "#a9764a",
+  "tier": 1,
+  "make": "minecraft:cobblestone",
+  "count": 64,
+  "drops": [
+   [
+    "minecraft:dirt",
+    100
+   ],
+   [
+    "minecraft:cobblestone",
+    100
+   ],
+   [
+    "minecraft:grass_block",
+    75
+   ],
+   [
+    "minecraft:coarse_dirt",
+    75
+   ],
+   [
+    "minecraft:rooted_dirt",
+    75
+   ],
+   [
+    "minecraft:podzol",
+    75
+   ],
+   [
+    "minecraft:sand",
+    133
+   ],
+   [
+    "minecraft:red_sand",
+    133
+   ],
+   [
+    "minecraft:gravel",
+    133
+   ],
+   [
+    "minecraft:stone",
+    74
+   ],
+   [
+    "minecraft:granite",
+    107
+   ],
+   [
+    "minecraft:diorite",
+    107
+   ],
+   [
+    "minecraft:andesite",
+    107
+   ],
+   [
+    "minecraft:tuff",
+    80
+   ],
+   [
+    "minecraft:flint",
+    67
+   ],
+   [
+    "minecraft:sandstone",
+    50
+   ],
+   [
+    "minecraft:red_sandstone",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "verdant",
+  "type": "world",
+  "color": "#58c43a",
+  "tier": 1,
+  "make": "minecraft:moss_block",
+  "count": 16,
+  "drops": [
+   [
+    "minecraft:oak_log",
+    178
+   ],
+   [
+    "minecraft:spruce_log",
+    178
+   ],
+   [
+    "minecraft:birch_log",
+    178
+   ],
+   [
+    "minecraft:jungle_log",
+    178
+   ],
+   [
+    "minecraft:acacia_log",
+    178
+   ],
+   [
+    "minecraft:dark_oak_log",
+    178
+   ],
+   [
+    "minecraft:cherry_log",
+    178
+   ],
+   [
+    "minecraft:mangrove_log",
+    178
+   ],
+   [
+    "minecraft:oak_sapling",
+    89
+   ],
+   [
+    "minecraft:spruce_sapling",
+    89
+   ],
+   [
+    "minecraft:birch_sapling",
+    89
+   ],
+   [
+    "minecraft:jungle_sapling",
+    89
+   ],
+   [
+    "minecraft:acacia_sapling",
+    89
+   ],
+   [
+    "minecraft:dark_oak_sapling",
+    89
+   ],
+   [
+    "minecraft:cherry_sapling",
+    89
+   ],
+   [
+    "minecraft:mangrove_propagule",
+    89
+   ],
+   [
+    "minecraft:oak_leaves",
+    89
+   ],
+   [
+    "minecraft:spruce_leaves",
+    89
+   ],
+   [
+    "minecraft:birch_leaves",
+    89
+   ],
+   [
+    "minecraft:jungle_leaves",
+    89
+   ],
+   [
+    "minecraft:acacia_leaves",
+    89
+   ],
+   [
+    "minecraft:dark_oak_leaves",
+    89
+   ],
+   [
+    "minecraft:cherry_leaves",
+    89
+   ],
+   [
+    "minecraft:mangrove_leaves",
+    89
+   ],
+   [
+    "minecraft:bamboo",
+    133
+   ],
+   [
+    "minecraft:vine",
+    133
+   ],
+   [
+    "minecraft:moss_block",
+    74
+   ],
+   [
+    "minecraft:azalea",
+    12
+   ],
+   [
+    "minecraft:flowering_azalea",
+    12
+   ],
+   [
+    "minecraft:spore_blossom",
+    12
+   ],
+   [
+    "minecraft:glow_lichen",
+    12
+   ],
+   [
+    "minecraft:dandelion",
+    60
+   ],
+   [
+    "minecraft:poppy",
+    60
+   ],
+   [
+    "minecraft:blue_orchid",
+    60
+   ],
+   [
+    "minecraft:allium",
+    60
+   ],
+   [
+    "minecraft:azure_bluet",
+    60
+   ],
+   [
+    "minecraft:red_tulip",
+    60
+   ],
+   [
+    "minecraft:orange_tulip",
+    60
+   ],
+   [
+    "minecraft:white_tulip",
+    60
+   ],
+   [
+    "minecraft:pink_tulip",
+    60
+   ],
+   [
+    "minecraft:oxeye_daisy",
+    60
+   ],
+   [
+    "minecraft:cornflower",
+    60
+   ],
+   [
+    "minecraft:lily_of_the_valley",
+    60
+   ],
+   [
+    "minecraft:sunflower",
+    60
+   ],
+   [
+    "minecraft:lilac",
+    60
+   ],
+   [
+    "minecraft:rose_bush",
+    60
+   ],
+   [
+    "minecraft:peony",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "harvest",
+  "type": "world",
+  "color": "#ff9a2e",
+  "tier": 1,
+  "make": "minecraft:hay_block",
+  "count": 8,
+  "drops": [
+   [
+    "minecraft:wheat",
+    89
+   ],
+   [
+    "minecraft:carrot",
+    89
+   ],
+   [
+    "minecraft:potato",
+    89
+   ],
+   [
+    "minecraft:beetroot",
+    89
+   ],
+   [
+    "minecraft:sugar_cane",
+    89
+   ],
+   [
+    "minecraft:cocoa_beans",
+    89
+   ],
+   [
+    "minecraft:apple",
+    89
+   ],
+   [
+    "minecraft:wheat_seeds",
+    100
+   ],
+   [
+    "minecraft:melon",
+    59
+   ],
+   [
+    "minecraft:pumpkin",
+    67
+   ],
+   [
+    "minecraft:cactus",
+    76
+   ],
+   [
+    "minecraft:sweet_berries",
+    89
+   ],
+   [
+    "minecraft:glow_berries",
+    89
+   ],
+   [
+    "minecraft:honeycomb",
+    60
+   ],
+   [
+    "minecraft:honey_bottle",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "spore",
+  "type": "world",
+  "color": "#e0433a",
+  "tier": 2,
+  "make": "minecraft:red_mushroom",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:red_mushroom",
+    89
+   ],
+   [
+    "minecraft:brown_mushroom",
+    89
+   ],
+   [
+    "minecraft:nether_wart",
+    89
+   ],
+   [
+    "minecraft:mycelium",
+    74
+   ],
+   [
+    "minecraft:crimson_nylium",
+    74
+   ],
+   [
+    "minecraft:warped_nylium",
+    74
+   ],
+   [
+    "minecraft:crimson_fungus",
+    44
+   ],
+   [
+    "minecraft:warped_fungus",
+    44
+   ],
+   [
+    "minecraft:crimson_stem",
+    133
+   ],
+   [
+    "minecraft:warped_stem",
+    133
+   ],
+   [
+    "minecraft:red_mushroom_block",
+    50
+   ],
+   [
+    "minecraft:brown_mushroom_block",
+    50
+   ],
+   [
+    "minecraft:mushroom_stem",
+    50
+   ],
+   [
+    "minecraft:shroomlight",
+    20
+   ],
+   [
+    "minecraft:crimson_roots",
+    80
+   ],
+   [
+    "minecraft:warped_roots",
+    80
+   ],
+   [
+    "minecraft:weeping_vines",
+    80
+   ],
+   [
+    "minecraft:twisting_vines",
+    80
+   ],
+   [
+    "minecraft:nether_wart_block",
+    40
+   ],
+   [
+    "minecraft:warped_wart_block",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "prism",
+  "type": "world",
+  "color": "#d9a0ff",
+  "tier": 2,
+  "make": "minecraft:glass",
+  "count": 64,
+  "drops": [
+   [
+    "minecraft:white_dye",
+    66
+   ],
+   [
+    "minecraft:light_gray_dye",
+    66
+   ],
+   [
+    "minecraft:gray_dye",
+    66
+   ],
+   [
+    "minecraft:black_dye",
+    66
+   ],
+   [
+    "minecraft:brown_dye",
+    66
+   ],
+   [
+    "minecraft:red_dye",
+    66
+   ],
+   [
+    "minecraft:orange_dye",
+    66
+   ],
+   [
+    "minecraft:yellow_dye",
+    66
+   ],
+   [
+    "minecraft:lime_dye",
+    66
+   ],
+   [
+    "minecraft:green_dye",
+    66
+   ],
+   [
+    "minecraft:cyan_dye",
+    66
+   ],
+   [
+    "minecraft:light_blue_dye",
+    66
+   ],
+   [
+    "minecraft:blue_dye",
+    66
+   ],
+   [
+    "minecraft:purple_dye",
+    66
+   ],
+   [
+    "minecraft:magenta_dye",
+    66
+   ],
+   [
+    "minecraft:pink_dye",
+    66
+   ],
+   [
+    "minecraft:glass",
+    66
+   ],
+   [
+    "minecraft:white_stained_glass",
+    66
+   ],
+   [
+    "minecraft:light_gray_stained_glass",
+    66
+   ],
+   [
+    "minecraft:gray_stained_glass",
+    66
+   ],
+   [
+    "minecraft:black_stained_glass",
+    66
+   ],
+   [
+    "minecraft:brown_stained_glass",
+    66
+   ],
+   [
+    "minecraft:red_stained_glass",
+    66
+   ],
+   [
+    "minecraft:orange_stained_glass",
+    66
+   ],
+   [
+    "minecraft:yellow_stained_glass",
+    66
+   ],
+   [
+    "minecraft:lime_stained_glass",
+    66
+   ],
+   [
+    "minecraft:green_stained_glass",
+    66
+   ],
+   [
+    "minecraft:cyan_stained_glass",
+    66
+   ],
+   [
+    "minecraft:light_blue_stained_glass",
+    66
+   ],
+   [
+    "minecraft:blue_stained_glass",
+    66
+   ],
+   [
+    "minecraft:purple_stained_glass",
+    66
+   ],
+   [
+    "minecraft:magenta_stained_glass",
+    66
+   ],
+   [
+    "minecraft:pink_stained_glass",
+    66
+   ],
+   [
+    "minecraft:white_concrete",
+    66
+   ],
+   [
+    "minecraft:light_gray_concrete",
+    66
+   ],
+   [
+    "minecraft:gray_concrete",
+    66
+   ],
+   [
+    "minecraft:black_concrete",
+    66
+   ],
+   [
+    "minecraft:brown_concrete",
+    66
+   ],
+   [
+    "minecraft:red_concrete",
+    66
+   ],
+   [
+    "minecraft:orange_concrete",
+    66
+   ],
+   [
+    "minecraft:yellow_concrete",
+    66
+   ],
+   [
+    "minecraft:lime_concrete",
+    66
+   ],
+   [
+    "minecraft:green_concrete",
+    66
+   ],
+   [
+    "minecraft:cyan_concrete",
+    66
+   ],
+   [
+    "minecraft:light_blue_concrete",
+    66
+   ],
+   [
+    "minecraft:blue_concrete",
+    66
+   ],
+   [
+    "minecraft:purple_concrete",
+    66
+   ],
+   [
+    "minecraft:magenta_concrete",
+    66
+   ],
+   [
+    "minecraft:pink_concrete",
+    66
+   ],
+   [
+    "minecraft:white_terracotta",
+    66
+   ],
+   [
+    "minecraft:light_gray_terracotta",
+    66
+   ],
+   [
+    "minecraft:gray_terracotta",
+    66
+   ],
+   [
+    "minecraft:black_terracotta",
+    66
+   ],
+   [
+    "minecraft:brown_terracotta",
+    66
+   ],
+   [
+    "minecraft:red_terracotta",
+    66
+   ],
+   [
+    "minecraft:orange_terracotta",
+    66
+   ],
+   [
+    "minecraft:yellow_terracotta",
+    66
+   ],
+   [
+    "minecraft:lime_terracotta",
+    66
+   ],
+   [
+    "minecraft:green_terracotta",
+    66
+   ],
+   [
+    "minecraft:cyan_terracotta",
+    66
+   ],
+   [
+    "minecraft:light_blue_terracotta",
+    66
+   ],
+   [
+    "minecraft:blue_terracotta",
+    66
+   ],
+   [
+    "minecraft:purple_terracotta",
+    66
+   ],
+   [
+    "minecraft:magenta_terracotta",
+    66
+   ],
+   [
+    "minecraft:pink_terracotta",
+    66
+   ]
+  ]
+ },
+ {
+  "id": "geode",
+  "type": "world",
+  "color": "#b57bff",
+  "tier": 2,
+  "make": "minecraft:amethyst_block",
+  "count": 8,
+  "drops": [
+   [
+    "minecraft:amethyst_shard",
+    83
+   ],
+   [
+    "minecraft:calcite",
+    74
+   ],
+   [
+    "minecraft:quartz",
+    50
+   ],
+   [
+    "minecraft:glowstone_dust",
+    50
+   ],
+   [
+    "minecraft:obsidian",
+    33
+   ],
+   [
+    "minecraft:crying_obsidian",
+    12
+   ],
+   [
+    "minecraft:dripstone_block",
+    80
+   ],
+   [
+    "minecraft:pointed_dripstone",
+    107
+   ]
+  ]
+ },
+ {
+  "id": "deep",
+  "type": "world",
+  "color": "#17d6d0",
+  "tier": 3,
+  "make": "minecraft:sculk",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:deepslate",
+    74
+   ],
+   [
+    "minecraft:cobbled_deepslate",
+    100
+   ],
+   [
+    "minecraft:sculk",
+    178
+   ],
+   [
+    "minecraft:sculk_vein",
+    133
+   ],
+   [
+    "minecraft:sculk_sensor",
+    9.5
+   ],
+   [
+    "minecraft:sculk_shrieker",
+    9.5
+   ],
+   [
+    "minecraft:sculk_catalyst",
+    12
+   ],
+   [
+    "minecraft:echo_shard",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "relic",
+  "type": "world",
+  "color": "#c9814e",
+  "tier": 4,
+  "make": "minecraft:decorated_pot",
+  "count": 1,
+  "drops": [
+   [
+    "minecraft:angler_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:archer_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:arms_up_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:blade_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:brewer_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:burn_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:danger_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:explorer_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:flow_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:friend_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:guster_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:heart_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:heartbreak_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:howl_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:miner_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:mourner_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:plenty_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:prize_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:scrape_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:sheaf_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:shelter_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:skull_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:snort_pottery_sherd",
+    1
+   ],
+   [
+    "minecraft:netherite_upgrade_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:coast_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:dune_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:eye_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:host_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:raiser_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:rib_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:sentry_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:shaper_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:silence_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:snout_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:spire_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:tide_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:vex_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:ward_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:wayfinder_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:wild_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:bolt_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:flow_armor_trim_smithing_template",
+    0.25
+   ],
+   [
+    "minecraft:torchflower_seeds",
+    4
+   ],
+   [
+    "minecraft:pitcher_pod",
+    4
+   ]
+  ]
+ },
+ {
+  "id": "ender",
+  "type": "world",
+  "color": "#e3e2a0",
+  "tier": 3,
+  "make": "minecraft:chorus_fruit",
+  "count": 32,
+  "drops": [
+   [
+    "minecraft:end_stone",
+    100
+   ],
+   [
+    "minecraft:chorus_fruit",
+    89
+   ],
+   [
+    "minecraft:purpur_block",
+    67
+   ],
+   [
+    "minecraft:chorus_flower",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "wanderer",
+  "type": "wonder",
+  "color": "#7fd8ff",
+  "tier": 3,
+  "make": "minecraft:compass",
+  "count": 4,
+  "drops": []
+ },
+ {
+  "id": "echo",
+  "type": "wonder",
+  "color": "#8f7bff",
+  "tier": 3,
+  "make": "minecraft:echo_shard",
+  "count": 4,
+  "drops": []
+ },
+ {
+  "id": "wishing",
+  "type": "wonder",
+  "color": "#ffe27a",
+  "tier": 4,
+  "make": "stellarores:star_heart",
+  "count": 1,
+  "drops": [
+   [
+    "minecraft:diamond_block",
+    0
+   ],
+   [
+    "minecraft:netherite_scrap",
+    0
+   ],
+   [
+    "minecraft:golden_apple",
+    0
+   ],
+   [
+    "minecraft:enchanted_golden_apple",
+    0
+   ],
+   [
+    "minecraft:heart_of_the_sea",
+    0
+   ],
+   [
+    "minecraft:budding_amethyst",
+    0
+   ],
+   [
+    "minecraft:ancient_debris",
+    0
+   ],
+   [
+    "minecraft:emerald_block",
+    0
+   ],
+   [
+    "ironstar:star_shard",
+    0
+   ],
+   [
+    "ironstar:beltium_ingot",
+    0
+   ],
+   [
+    "starwrought:stardust",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "eclipse",
+  "type": "wonder",
+  "color": "#c9b8ff",
+  "tier": 6,
+  "make": "starwrought:void_matter",
+  "count": 2,
+  "drops": [
+   [
+    "starwrought:void_matter",
+    0.5
+   ],
+   [
+    "ironstar:shadesteel_ingot",
+    12
+   ],
+   [
+    "ironstar:nightcopper_ingot",
+    20
+   ],
+   [
+    "ironstar:nightsteel_ingot",
+    8
+   ],
+   [
+    "ironstar:umbrite_ingot",
+    5
+   ],
+   [
+    "ironstar:abyssite",
+    8
+   ]
+  ]
+ }
+]

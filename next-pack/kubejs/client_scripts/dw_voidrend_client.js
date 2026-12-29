@@ -70,7 +70,7 @@
   var cache = { screen: 0, tick: -1, slots: [] }   // the window's number, not the window: that would keep its whole world in memory
   function slotsOf(screen) {                     // re-checked a few times a second, not every frame
     var t = Math.floor(Date.now() / 250)
-    var id = screen.hashCode()
+    var id = screen.getMenu().containerId
     if (cache.screen !== id || cache.tick !== t) { cache.screen = id; cache.tick = t; cache.slots = voidSlots(screen) }
     return cache.slots
   }

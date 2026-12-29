@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "G G",
+  "DAD",
+  "SSS"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "D": {
+   "tag": "c:gems/diamond"
+  },
+  "A": {
+   "item": "minecraft:amethyst_block"
+  },
+  "S": {
+   "item": "minecraft:polished_deepslate"
+  }
+ },
+ "result": {
+  "id": "conjunction:collider",
+  "count": 1
+ }
+}

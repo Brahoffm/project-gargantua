@@ -1,6 +1,8 @@
 package com.daworld.drifter.client;
 
 import com.daworld.drifter.Drifter;
+import com.daworld.drifter.PackBE;
+import com.daworld.drifter.PackBlock;
 import com.daworld.drifter.PackItem;
 import com.daworld.drifter.Tier;
 import com.daworld.drifter.compat.Curios;
@@ -19,6 +21,7 @@ import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.ShaderInstance;
+import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.entity.ItemRenderer;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
@@ -30,6 +33,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.phys.AABB;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
@@ -94,6 +98,15 @@ public final class PackArt {
         @Override public void renderByItem(ItemStack s, ItemDisplayContext c, PoseStack p, MultiBufferSource b, int light, int over) {
             if (!(s.getItem() instanceof PackItem i)) return; float k = i.tier == Tier.BLACK_HOLE || i.tier == Tier.BELTIUM ? .84f : .93f; p.pushPose(); p.translate(.5f, .5f, .5f); p.scale(k, k, k); p.translate(0, -.03f, 0); draw(i.tier, p, b, light, over, s.hasFoil()); p.popPose();
         }
+    }
+
+    /** standing on the ground, its window to whoever put it down */
+    static final class Placed implements BlockEntityRenderer<PackBE> {
+        @Override public void render(PackBE b, float pt, PoseStack p, MultiBufferSource s, int light, int over) {
+            if (!(b.pack().getItem() instanceof PackItem i)) return; float low = 0; for (Quad q : mesh(i.tier)) for (int k = 1; k < 12; k += 3) low = Math.min(low, q.p[k]); float k = i.tier == Tier.BLACK_HOLE || i.tier == Tier.BELTIUM ? .84f : 1;
+            p.pushPose(); p.translate(.5f, 0, .5f); p.mulPose(Axis.YP.rotationDegrees(-b.getBlockState().getValue(PackBlock.FACING).toYRot())); p.scale(k, k, k); p.translate(0, .01f - low / 16, 0); draw(i.tier, p, s, light, over, b.pack().hasFoil()); p.popPose();
+        }
+        @Override public AABB getRenderBoundingBox(PackBE b) { return new AABB(b.getBlockPos()).inflate(.5); }
     }
 
     static ItemStack worn(LivingEntity e) { if (Drifter.curios()) { ItemStack s = Curios.shown(e); if (!s.isEmpty()) return s; } ItemStack s = e.getItemBySlot(EquipmentSlot.CHEST); return s.getItem() instanceof PackItem ? s : ItemStack.EMPTY; }

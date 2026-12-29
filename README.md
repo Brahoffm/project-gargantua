@@ -32,6 +32,34 @@ The older names stay in this repository's history, releases and pages, so you ca
 
 ## New in Project Gargantua
 
+### Conjunction
+
+A farm of tiny stars, made for Project Gargantua.
+
+Throw 32 iron ingots at a catalyst, and what is left is an Iron Star. It circles a Galaxy Heart, grows, flares and sheds iron forever. It needs no power, no water and no replanting.
+
+- **Small:** the whole farm fits in 5 x 5 x 5 blocks and grows from 4 to 14 to 32 stars.
+- **Six ranks:** two of the same star make the next one, which gives twice as much. The last is the Quasar.
+- **77 kinds of star:** one for every ore, 12 World Stars for wood, stone, water, crops and dyes, and Wonder Stars that break the rules.
+- **Works with pipes, hoppers and storage networks.** Nothing that mobs drop comes out of it.
+
+![Conjunction: 32 stars around a Galaxy Heart](images/star_farm.png)
+
+New in mod version 1.1.0. Source in `stars-mod/`.
+
+### Drifter Packs
+
+Ten backpacks of our own, from leather to a black hole, each with its own window.
+
+- **27 to 270 slots**, and up to 64 stacks in one slot. An upgrade keeps everything inside.
+- **Wear it, or put it down like a chest.** Hoppers and pipes can use it there.
+- **Later packs** pull in loose items, hold tanks of liquid, beam their load to a linked chest or network, and stay with you when you die.
+- **Plug-ins** for bigger tanks, experience, eating, refilling and trash, and a socket for a singularity.
+
+![Drifter Packs: all ten, put down in the world](images/drifter_packs.png)
+
+New in mod version 1.1.0. Source in `packs-mod/`.
+
 ### Stellar Ores
 
 Our own ores and metals, made for Project Gargantua.

@@ -1,0 +1,1 @@
+# Star Charts reads and rewrites this file. With it here, its quests go into this book

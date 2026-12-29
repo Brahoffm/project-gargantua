@@ -57,11 +57,20 @@ public final class PackScreen extends AbstractContainerScreen<PackMenu> {
 
     public PackScreen(PackMenu m, Inventory inv, Component title) { super(m, inv, title); tier = m.tier; th = THEMES[tier.ordinal()]; last = tier == Tier.BLACK_HOLE; imageWidth = w = m.width; imageHeight = h = m.height; grid = tier.cols * 18; iy = h - 85; }
 
+    private final Fit fit = new Fit();
+    @Override public void removed() { super.removed(); fit.close(); }
     @Override protected void init() {
+        if (fit.open(w + 56, h + 8)) { width = minecraft.getWindow().getGuiScaledWidth(); height = minecraft.getWindow().getGuiScaledHeight(); }
         String was = search == null ? "" : search.getValue(); super.init(); search = new EditBox(font, leftPos + w - 101, topPos + 13, 84, 10, ui("search")); search.setBordered(false); search.setMaxLength(30); search.setHint(ui("search").withColor(mix(GRAY, th.bg, .25f) & 0xFFFFFF)); search.setTextColor(0xFFFFFF); search.setValue(was);
         if (tier.search()) addRenderableWidget(search); else search.visible = false; look(true);
     }
     private static net.minecraft.network.chat.MutableComponent ui(String s, Object... a) { return Component.translatable("drifterpacks.ui." + s, a); }
+    /** whether this was a key that Inventory Tweaks sorts a window with; over one's own slots it still sorts those */
+    boolean sorts(java.util.function.Predicate<net.minecraft.client.KeyMapping> pressed) {
+        if (search.isFocused() || !menu.getCarried().isEmpty()) return false; boolean own = hoveredSlot != null && hoveredSlot.index >= menu.own();
+        for (var k : minecraft.options.keyMappings) if ((k.getName().equals("key.invtweaks_sort_inventory.desc") || !own && k.getName().equals("key.invtweaks_sort_either.desc")) && pressed.test(k)) { click(); act("sort", 0); return true; }
+        return false;
+    }
     private void act(String what, int arg) { PacketDistributor.sendToServer(new Net.Act(menu.containerId, what, arg)); }
     private Core core() { return menu.store.boost(); }
 

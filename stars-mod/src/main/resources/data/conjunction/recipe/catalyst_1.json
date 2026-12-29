@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " G ",
+  "RCR",
+  " G "
+ ],
+ "key": {
+  "G": {
+   "tag": "c:nuggets/gold"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  },
+  "C": {
+   "item": "minecraft:coal"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_1",
+  "count": 1
+ }
+}

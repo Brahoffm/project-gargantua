@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BTB",
+  "TOT",
+  "BSB"
+ ],
+ "key": {
+  "B": {
+   "tag": "c:ingots/beltium"
+  },
+  "T": {
+   "tag": "c:ingots/tidesteel"
+  },
+  "O": {
+   "item": "conjunction:orbit_2"
+  },
+  "S": {
+   "item": "ironstar:star_shard"
+  }
+ },
+ "result": {
+  "id": "conjunction:orbit_3",
+  "count": 1
+ }
+}

@@ -1,5 +1,7 @@
 package com.daworld.drifter;
 
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.level.Level;
 import com.daworld.drifter.compat.Curios;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
@@ -55,7 +57,7 @@ public final class Powers {
         if (!(e.getEntity() instanceof ServerPlayer p) || !p.isAlive() || p.isSpectator()) return; ItemStack s = find(p, null); if (s.isEmpty()) { HELD.remove(p.getUUID()); return; } Tier tier = ((PackItem) s.getItem()).tier; if (!s.has(Drifter.ID.get()) && !tier.pull()) return;
         Store st = Store.of(p.server, s); Core c = st.boost(); int t = p.tickCount;
         if (c.light() && t % 20 == 0) charge(p, s, c.power()); if (c.living() && t % c.healing() == 0 && p.getHealth() < p.getMaxHealth()) p.heal(1);
-        int feed = st.plug(PlugItem.Kind.FEED); if (feed > 0 && t % (feed == 1 ? 160 : feed == 2 ? 60 : 20) == 0) feed(p, st, feed); refill(p, st); if (tier.pull() && st.pull && t % 2 == 0) pull(p, s, st);
+        int feed = st.plug(PlugItem.Kind.FEED); if (feed > 0 && t % (feed == 1 ? 160 : feed == 2 ? 60 : 20) == 0) feed(p, st, feed); refill(p, st); if (tier.pull() && st.pull && t % 2 == 0) pull(p.level(), p.getBoundingBox(), p.position().add(0, p.getBbHeight() * .6, 0), p, s, st);
     }
     @SubscribeEvent static void out(PlayerEvent.PlayerLoggedOutEvent e) { HELD.remove(e.getEntity().getUUID()); if (e.getEntity() instanceof ServerPlayer p && !find(p, null).isEmpty()) p.server.overworld().getDataStorage().save(); }   // the player is saved now, so what they carry has to be as well
 
@@ -63,7 +65,7 @@ public final class Powers {
     private static void charge(ServerPlayer p, ItemStack pack, int n) {
         n -= give(pack, n); var inv = p.getInventory(); for (int i = 0; i < inv.getContainerSize() && n > 0; i++) if (inv.getItem(i) != pack) n -= give(inv.getItem(i), n);
     }
-    private static int give(ItemStack s, int n) { var h = s.isEmpty() ? null : s.getCapability(Capabilities.EnergyStorage.ITEM); return h != null && h.canReceive() ? h.receiveEnergy(n, false) : 0; }
+    static int give(ItemStack s, int n) { var h = s.isEmpty() ? null : s.getCapability(Capabilities.EnergyStorage.ITEM); return h != null && h.canReceive() ? h.receiveEnergy(n, false) : 0; }
 
     /** 1: a quick bite when really hungry. 2: whatever fills best without waste. 3: the most nourishing there is, and keeps you full while you are hurt */
     static void feed(ServerPlayer p, Store st, int level) {
@@ -88,14 +90,14 @@ public final class Powers {
     @SubscribeEvent static void toss(ItemTossEvent e) { HELD.remove(e.getPlayer().getUUID()); }
 
     private static boolean trash(Store st, ItemStack s) { ItemStack f = st.plugged(PlugItem.Kind.TRASH); return !f.isEmpty() && s.getComponentsPatch().isEmpty() && PlugItem.filter(f).contains(BuiltInRegistries.ITEM.getKey(s.getItem())); }
-    /** loose things fly to whoever wears it, and into the pack */
-    private static void pull(ServerPlayer p, ItemStack pack, Store st) {
-        for (ItemEntity i : p.level().getEntitiesOfClass(ItemEntity.class, p.getBoundingBox().inflate(REACH), i -> i.isAlive() && !i.hasPickUpDelay() && Store.fits(i.getItem()) && !i.getPersistentData().getBoolean("PreventRemoteMovement"))) {
-            if (i.getTarget() != null && !i.getTarget().equals(p.getUUID())) continue; Vec3 d = p.position().add(0, p.getBbHeight() * .6, 0).subtract(i.position()); double far = d.length();
+    /** loose things fly to whoever wears it, or to where it stands (p is null then), and into the pack */
+    static void pull(Level l, AABB from, Vec3 to, ServerPlayer p, ItemStack pack, Store st) {
+        for (ItemEntity i : l.getEntitiesOfClass(ItemEntity.class, from.inflate(REACH), i -> i.isAlive() && !i.hasPickUpDelay() && Store.fits(i.getItem()) && !i.getPersistentData().getBoolean("PreventRemoteMovement"))) {
+            if (i.getTarget() != null && (p == null || !i.getTarget().equals(p.getUUID()))) continue; Vec3 d = to.subtract(i.position()); double far = d.length();
             if (far > 1.6) { if (!PackItem.spend(pack, 1)) return; Vec3 v = d.scale(Math.min(.9, .25 + 1.2 / far) / far); i.setDeltaMovement(v); i.hurtMarked = true; if (i.horizontalCollision && d.y > 0) i.setPos(i.getX(), i.getY() + .3, i.getZ()); continue; }
             if (trash(st, i.getItem())) { i.discard(); continue; } if (!PackItem.spend(pack, PULL)) return;
-            int n = i.getItem().getCount(); ItemStack left = st.insert(i.getItem()); if (left.getCount() == n) continue; p.take(i, n - left.getCount()); p.awardStat(net.minecraft.stats.Stats.ITEM_PICKED_UP.get(i.getItem().getItem()), n - left.getCount());
-            p.level().playSound(null, p.blockPosition(), SoundEvents.ITEM_PICKUP, SoundSource.PLAYERS, .15f, 1.6f); if (left.isEmpty()) i.discard(); else i.setItem(left);
+            int n = i.getItem().getCount(); ItemStack left = st.insert(i.getItem()); if (left.getCount() == n) continue; if (p != null) { p.take(i, n - left.getCount()); p.awardStat(net.minecraft.stats.Stats.ITEM_PICKED_UP.get(i.getItem().getItem()), n - left.getCount()); }
+            l.playSound(null, to.x, to.y, to.z, SoundEvents.ITEM_PICKUP, SoundSource.PLAYERS, .15f, 1.6f); if (left.isEmpty()) i.discard(); else i.setItem(left);
         }
     }
     @SubscribeEvent static void pickup(ItemEntityPickupEvent.Pre e) {
@@ -125,12 +127,13 @@ public final class Powers {
     // ---------- the linked chest
     /** sends all there is to the chest and says how it went; what Auto Feed eats stays */
     static String beam(ServerPlayer p, ItemStack pack, Store st) {
-        if (st.link == null) return "no_link"; ServerLevel l = p.server.getLevel(st.link.dimension()); if (l == null) return "link_gone"; l.getChunkAt(st.link.pos()); var h = l.getCapability(Capabilities.ItemHandler.BLOCK, st.link.pos(), st.side); if (h == null) return "link_gone";
+        if (st.link == null) return "no_link"; ServerLevel l = p.server.getLevel(st.link.dimension()); if (l == null) return "link_gone"; l.getChunkAt(st.link.pos()); var h = l.getCapability(Capabilities.ItemHandler.BLOCK, st.link.pos(), st.side); if (h == null || l.getBlockEntity(st.link.pos()) instanceof PackBE b && b.store() == st) return "link_gone";
         boolean food = st.plug(PlugItem.Kind.FEED) > 0, any = false, full = false;
         for (int i = 0; i < st.getContainerSize(); i++) {
             if (food && !st.getItem(i).isEmpty() && st.getItem(i).getFoodProperties(p) != null) continue;
-            while (!st.getItem(i).isEmpty()) {
-                if (!PackItem.spend(pack, BEAM)) return "no_power"; ItemStack s = st.getItem(i), one = s.copyWithCount(Math.min(s.getCount(), s.getMaxStackSize())); int left = ItemHandlerHelper.insertItemStacked(h, one, false).getCount(), n = one.getCount() - left;
+            // no more than was there at first: the chest may be tied to a pipe or a network that leads back into this pack
+            for (int todo = st.getItem(i).getCount(); todo > 0 && !st.getItem(i).isEmpty(); ) {
+                if (!PackItem.spend(pack, BEAM)) return "no_power"; ItemStack s = st.getItem(i), one = s.copyWithCount(Math.min(todo, Math.min(s.getCount(), s.getMaxStackSize()))); todo -= one.getCount(); int left = ItemHandlerHelper.insertItemStacked(h, one, false).getCount(), n = one.getCount() - left;
                 if (n > 0) { st.removeItem(i, n); any = true; } if (left > 0) { full = true; break; }
             }
         }

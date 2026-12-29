@@ -27,7 +27,7 @@ import java.util.function.Consumer;
 @Mod(value = "horizontour", dist = Dist.CLIENT)
 public final class Tour {
     private static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();
-    static final List<String> OURS = List.of("starwrought", "drifterpacks", "ironstar", "stellarores", "starhold", "startouched", "stararmory", "stellarmobs", "dwquests", "dwvault");
+    static final List<String> OURS = List.of("starwrought", "drifterpacks", "conjunction", "ironstar", "stellarores", "starhold", "startouched", "stararmory", "stellarmobs", "dwquests", "dwvault");
     private record Step(int after, Runnable job) { }
     private static final Deque<Step> STEPS = new ArrayDeque<>(); private static int wait, since, bad; private static boolean made, planned; private static volatile boolean busy; private static volatile Vec3 was = Vec3.ZERO;
     public Tour() {

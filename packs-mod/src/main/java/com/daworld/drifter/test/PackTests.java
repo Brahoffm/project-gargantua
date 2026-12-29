@@ -51,8 +51,14 @@ import java.util.Random;
 @GameTestHolder(Drifter.MODID)
 @PrefixGameTestTemplate(false)
 public final class PackTests {
+    /** the game's own stand-in for a player, but one that other mods may send anything to */
+    static ServerPlayer mock(GameTestHelper h) {
+        var k = net.minecraft.server.network.CommonListenerCookie.createInitial(new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(), "test-mock-player"), false);
+        ServerPlayer p = new ServerPlayer(h.getLevel().getServer(), h.getLevel(), k.gameProfile(), k.clientInformation()) { @Override public boolean isSpectator() { return false; } @Override public boolean isCreative() { return true; } };
+        var c = new net.minecraft.network.Connection(net.minecraft.network.protocol.PacketFlow.SERVERBOUND); new io.netty.channel.embedded.EmbeddedChannel(c); net.neoforged.neoforge.network.registration.NetworkRegistry.configureMockConnection(c); h.getLevel().getServer().getPlayerList().placeNewPlayer(c, p, k); return p;
+    }
     static ServerPlayer player(GameTestHelper h) {
-        ServerPlayer p = h.makeMockServerPlayerInLevel(); p.setGameMode(GameType.SURVIVAL); Vec3 at = h.absoluteVec(new Vec3(12.5, 2, 12.5)); p.moveTo(at.x, at.y, at.z, 0, 0); p.getInventory().clearContent(); return p;
+        ServerPlayer p = mock(h); p.setGameMode(GameType.SURVIVAL); Vec3 at = h.absoluteVec(new Vec3(12.5, 2, 12.5)); p.moveTo(at.x, at.y, at.z, 0, 0); p.getInventory().clearContent(); return p;
     }
     static ItemStack pack(Tier t) { return new ItemStack(Drifter.pack(t)); }
     static ItemStack plug(PlugItem.Kind k, int l) { return new ItemStack(Drifter.plug(k, l)); }
@@ -127,6 +133,54 @@ public final class PackTests {
         h.succeed();
     }
 
+    // ---------- put down in the world
+    private static final BlockPos DOWN = new BlockPos(6, 2, 6);
+    /** sneaks and uses what is in the hand on the top of the block below */
+    static void useOn(GameTestHelper h, ServerPlayer p, BlockPos under) {
+        BlockPos q = h.absolutePos(under); p.setShiftKeyDown(true); p.gameMode.useItemOn(p, p.level(), p.getMainHandItem(), net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.phys.BlockHitResult(Vec3.atCenterOf(q).add(0, .5, 0), Direction.UP, q, false)); p.setShiftKeyDown(false);
+    }
+    static void click(GameTestHelper h, ServerPlayer p, BlockPos at) { BlockPos q = h.absolutePos(at); p.gameMode.useItemOn(p, p.level(), p.getMainHandItem(), net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.phys.BlockHitResult(Vec3.atCenterOf(q), Direction.UP, q, false)); }
+    static com.daworld.drifter.PackBE down(GameTestHelper h, ServerPlayer p, ItemStack s) {
+        h.setBlock(DOWN, net.minecraft.world.level.block.Blocks.AIR); h.setBlock(DOWN.below(), net.minecraft.world.level.block.Blocks.STONE); Vec3 at = h.absoluteVec(new Vec3(6.5, 2, 8.5)); p.moveTo(at.x, at.y, at.z, 180, 0); p.getInventory().selected = 0; p.getInventory().setItem(0, s); useOn(h, p, DOWN.below());
+        check(h, p.getMainHandItem().isEmpty(), "still in the hand: " + p.getMainHandItem()); check(h, h.getLevel().getBlockEntity(h.absolutePos(DOWN)) instanceof com.daworld.drifter.PackBE, "nothing was put down"); return (com.daworld.drifter.PackBE) h.getLevel().getBlockEntity(h.absolutePos(DOWN));
+    }
+    private static List<ItemEntity> packsLying(GameTestHelper h) { return h.getLevel().getEntitiesOfClass(ItemEntity.class, new net.minecraft.world.phys.AABB(h.absolutePos(DOWN)).inflate(4), i -> i.getItem().getItem() instanceof PackItem); }
+
+    /** every tier: put down, used as a chest, saved, picked up, put down again and broken; it stays the same pack */
+    @GameTest(template = "arena", timeoutTicks = 60) public static void putDown(GameTestHelper h) {
+        for (Tier t : Tier.ALL) {
+            ServerPlayer p = player(h); ItemStack s = pack(t); s.set(DataComponents.CUSTOM_NAME, Component.literal("Mine")); if (t.power > 0) s.set(Drifter.POWER.get(), 777); store(p, s).setItem(2, new ItemStack(Items.DIAMOND, 7)); store(p, s).pull = false; var id = s.get(Drifter.ID.get()); var be = down(h, p, s);
+            click(h, p, DOWN); check(h, p.containerMenu instanceof PackMenu, t + ": didn't open"); PackMenu m = (PackMenu) p.containerMenu; eq(h, 7, in(m.store, Items.DIAMOND), t + ": diamonds in the window"); check(h, m.stillValid(p), t + ": the window closes at once");
+            m.setCarried(new ItemStack(Items.EMERALD, 5)); m.clicked(5, 0, ClickType.PICKUP, p); m.act("sort", 0); Vec3 at = p.position(); p.moveTo(at.x + 30, at.y, at.z); check(h, !m.stillValid(p), t + ": open from far away"); p.moveTo(at.x, at.y, at.z); p.closeContainer(); eq(h, 5, in(be.store(), Items.EMERALD), t + ": emeralds put in");
+            var reg = h.getLevel().registryAccess(); var again = new com.daworld.drifter.PackBE(be.getBlockPos(), be.getBlockState()); again.loadWithComponents(be.saveWithoutMetadata(reg), reg); check(h, ItemStack.matches(be.pack(), again.pack()), t + ": saved as " + again.pack());
+            click(h, p, DOWN); m = (PackMenu) p.containerMenu; p.setShiftKeyDown(true); click(h, p, DOWN); p.setShiftKeyDown(false); ItemStack back = p.getMainHandItem(); eq(h, id, back.get(Drifter.ID.get()), t + ": picked up"); check(h, h.getBlockState(DOWN).isAir(), t + ": still there"); check(h, !m.stillValid(p), t + ": the window outlives the block"); p.closeContainer(); check(h, packsLying(h).isEmpty(), t + ": picked up and dropped too");
+            eq(h, "Mine", back.getHoverName().getString(), t + ": name"); eq(h, t.power > 0 ? 777 : 0, PackItem.power(back), t + ": power"); eq(h, 2, back.get(Drifter.NOTE.get()).used(), t + ": slots in use on the tip");
+            down(h, p, back); p.gameMode.destroyBlock(h.absolutePos(DOWN)); var out = packsLying(h); eq(h, 1, out.size(), t + ": packs on the ground after breaking it"); eq(h, id, out.get(0).getItem().get(Drifter.ID.get()), t + ": the broken one"); eq(h, 7, in(store(p, out.get(0).getItem()), Items.DIAMOND), t + ": diamonds after all that"); out.forEach(net.minecraft.world.entity.Entity::discard);
+        }
+        h.succeed();
+    }
+    /** in creative the game gives back what was used, but a pack is there only once */
+    @GameTest(template = "arena", timeoutTicks = 60) public static void putDownInCreative(GameTestHelper h) {
+        ServerPlayer p = player(h); p.setGameMode(GameType.CREATIVE); ItemStack s = pack(Tier.IRON); h.setBlock(DOWN, net.minecraft.world.level.block.Blocks.AIR); h.setBlock(DOWN.below(), net.minecraft.world.level.block.Blocks.STONE); Vec3 at = h.absoluteVec(new Vec3(6.5, 2, 8.5)); p.moveTo(at.x, at.y, at.z, 180, 0); p.getInventory().selected = 0; p.getInventory().setItem(0, s); useOn(h, p, DOWN.below());
+        h.runAfterDelay(5, () -> { check(h, p.getMainHandItem().isEmpty(), "the same pack twice"); p.gameMode.destroyBlock(h.absolutePos(DOWN)); var out = packsLying(h); eq(h, 1, out.size(), "packs after breaking it in creative"); out.forEach(net.minecraft.world.entity.Entity::discard); h.succeed(); });
+    }
+    /** another mod says no (a claim): the pack is back in the hand and nowhere else */
+    @GameTest(template = "arena", timeoutTicks = 60) public static void putDownForbidden(GameTestHelper h) {
+        ServerPlayer p = player(h); ItemStack s = pack(Tier.IRON); store(p, s).setItem(0, new ItemStack(Items.DIAMOND, 3)); BlockPos q = h.absolutePos(DOWN); java.util.function.Consumer<net.neoforged.neoforge.event.level.BlockEvent.EntityPlaceEvent> no = e -> { if (e.getPos().equals(q)) e.setCanceled(true); }; NeoForge.EVENT_BUS.addListener(net.neoforged.neoforge.event.level.BlockEvent.EntityPlaceEvent.class, no);
+        try { h.setBlock(DOWN, net.minecraft.world.level.block.Blocks.AIR); h.setBlock(DOWN.below(), net.minecraft.world.level.block.Blocks.STONE); Vec3 at = h.absoluteVec(new Vec3(6.5, 2, 8.5)); p.moveTo(at.x, at.y, at.z, 180, 0); p.getInventory().selected = 0; p.getInventory().setItem(0, s); useOn(h, p, DOWN.below()); } finally { NeoForge.EVENT_BUS.unregister(no); }
+        check(h, h.getBlockState(DOWN).isAir(), "it was put down all the same"); check(h, p.getMainHandItem().getItem() instanceof PackItem, "the pack is gone"); check(h, packsLying(h).isEmpty(), "it lies on the ground too"); eq(h, 3, in(store(p, p.getMainHandItem()), Items.DIAMOND), "diamonds"); h.succeed();
+    }
+    /** a hopper above fills it and one below empties it; power goes in; what lies near flies in; Beam works, but never into itself */
+    @GameTest(template = "arena", timeoutTicks = 200) public static void standsAsAChest(GameTestHelper h) {
+        ServerPlayer p = player(h); ItemStack s = pack(Tier.BELTIUM); Store st = store(p, s); var be = down(h, p, s); var l = h.getLevel(); BlockPos q = h.absolutePos(DOWN); var i = l.getCapability(net.neoforged.neoforge.capabilities.Capabilities.ItemHandler.BLOCK, q, Direction.UP); check(h, i != null, "pipes don't see it");
+        check(h, i.insertItem(0, pack(Tier.LEATHER), false).getItem() instanceof PackItem, "a pipe put a pack in a pack"); eq(h, 88, i.insertItem(0, new ItemStack(Items.STONE, 600), false).getCount(), "left over from 600 into a slot of 8 stacks"); eq(h, 64, i.extractItem(0, 999, true).getCount(), "at once out of it"); eq(h, 512, in(st, Items.STONE), "stone after a dry run");
+        var e = l.getCapability(net.neoforged.neoforge.capabilities.Capabilities.EnergyStorage.BLOCK, q, Direction.NORTH); check(h, e != null && e.receiveEnergy(50_000, false) == 50_000, "a cable can't charge it"); eq(h, 50_000, PackItem.power(be.pack()), "power");
+        PackMenu m = new PackMenu(9, p.getInventory(), st, Tier.BELTIUM, be.pack().get(Drifter.ID.get()), p); click(h, p, DOWN); m = (PackMenu) p.containerMenu; st.link = GlobalPos.of(l.dimension(), q); m.act("beam", 0); eq(h, 512, in(st, Items.STONE), "beamed into itself"); BlockPos box = DOWN.east(3); h.setBlock(box, net.minecraft.world.level.block.Blocks.BARREL); st.link = GlobalPos.of(l.dimension(), h.absolutePos(box)); m.act("beam", 0); check(h, st.isEmpty(), "not everything was beamed"); eq(h, 512, l.getBlockEntity(h.absolutePos(box)) instanceof net.minecraft.world.Container c ? c.countItem(Items.STONE) : -1, "stone in the barrel"); check(h, PackItem.power(be.pack()) < 50_000, "beaming was free"); p.closeContainer(); p.moveTo(p.getX(), p.getY(), p.getZ() + 5);
+        h.setBlock(DOWN.above(), net.minecraft.world.level.block.Blocks.HOPPER); ((net.minecraft.world.Container) l.getBlockEntity(q.above())).setItem(0, new ItemStack(Items.GOLD_INGOT, 6)); ItemEntity loose = new ItemEntity(l, q.getX() - 2.5, q.getY() + .3, q.getZ() + .5, new ItemStack(Items.COAL, 9)); loose.setNoPickUpDelay(); l.addFreshEntity(loose);
+        h.runAfterDelay(80, () -> { eq(h, 6, in(st, Items.GOLD_INGOT), "gold from the hopper"); eq(h, 9, in(st, Items.COAL), "coal that lay near"); h.setBlock(DOWN.above(), net.minecraft.world.level.block.Blocks.AIR); h.setBlock(DOWN.below(), net.minecraft.world.level.block.Blocks.HOPPER); });
+        h.runAfterDelay(120, () -> { int out = ((net.minecraft.world.Container) l.getBlockEntity(q.below())).countItem(Items.GOLD_INGOT) + ((net.minecraft.world.Container) l.getBlockEntity(q.below())).countItem(Items.COAL); check(h, out > 0, "the hopper below took nothing"); eq(h, 15, out + in(st, Items.GOLD_INGOT) + in(st, Items.COAL), "all together"); h.succeed(); });
+    }
+
     @GameTest(template = "arena", timeoutTicks = 40) public static void noPackInAPack(GameTestHelper h) {
         ServerPlayer p = player(h); ItemStack s = pack(Tier.IRON), other = pack(Tier.LEATHER); PackMenu m = open(p, s); p.getInventory().setItem(0, other); m.clicked(m.own() + 27, 0, ClickType.QUICK_MOVE, p); m.clicked(0, 0, ClickType.SWAP, p); m.setCarried(pack(Tier.GOLD)); m.clicked(0, 0, ClickType.PICKUP, p); m.setCarried(ItemStack.EMPTY); check(h, m.store.isEmpty(), "a pack went into a pack");
         m.clicked(m.own() + 26, 0, ClickType.PICKUP, p); check(h, m.getCarried().isEmpty(), "the open pack was picked up"); m.clicked(0, 0, ClickType.THROW, p); check(h, !s.canFitInsideContainerItems(), "fits in a shulker box");
@@ -196,7 +250,7 @@ public final class PackTests {
 
     @GameTest(template = "arena", timeoutTicks = 60) public static void death(GameTestHelper h) {
         ServerPlayer p = player(h); ItemStack keep = pack(Tier.FAULTSTEEL), drop = pack(Tier.BELTIUM); store(p, keep).setItem(0, new ItemStack(Items.DIAMOND, 3)); store(p, drop); var id = keep.get(Drifter.ID.get()); p.getInventory().setItem(4, keep); p.getInventory().setItem(5, drop); p.getInventory().setItem(6, new ItemStack(Items.STICK)); p.hurt(p.damageSources().genericKill(), Float.MAX_VALUE); check(h, p.isDeadOrDying(), "alive");
-        var out = h.getLevel().getEntitiesOfClass(ItemEntity.class, p.getBoundingBox().inflate(6)); check(h, out.stream().noneMatch(i -> i.getItem().is(Drifter.pack(Tier.FAULTSTEEL))), "the bound pack was dropped"); check(h, out.stream().anyMatch(i -> i.getItem().is(Drifter.pack(Tier.BELTIUM))), "the eighth pack is gone"); check(h, out.stream().anyMatch(i -> i.getItem().is(Items.STICK)), "the stick is gone");
+        var out = h.getLevel().getEntitiesOfClass(ItemEntity.class, p.getBoundingBox().inflate(6)); check(h, out.stream().noneMatch(i -> i.getItem().is(Drifter.pack(Tier.FAULTSTEEL))), "the bound pack was dropped"); if (!net.neoforged.fml.ModList.get().isLoaded("tombstone")) { check(h, out.stream().anyMatch(i -> i.getItem().is(Drifter.pack(Tier.BELTIUM))), "the eighth pack is gone"); check(h, out.stream().anyMatch(i -> i.getItem().is(Items.STICK)), "the stick is gone"); }
         ServerPlayer q = p.server.getPlayerList().respawn(p, false, Entity.RemovalReason.KILLED); int n = 0; for (int i = 0; i < 41; i++) if (q.getInventory().getItem(i).getItem() instanceof PackItem k) { n++; eq(h, id, q.getInventory().getItem(i).get(Drifter.ID.get()), "which pack"); } if (Drifter.curios() && n == 0) n = com.daworld.drifter.compat.Curios.find(q, s -> id.equals(s.get(Drifter.ID.get()))).isEmpty() ? 0 : 1; eq(h, 1, n, "packs after coming back"); eq(h, 3, in(store(q, Powers.find(q, id)), Items.DIAMOND), "diamonds in it"); out.forEach(Entity::discard); h.succeed();
     }
 
@@ -221,7 +275,7 @@ public final class PackTests {
     }
 
     /** all words that are shown are written down */
-    @GameTest(template = "arena", timeoutTicks = 40) public static void words(GameTestHelper h) throws Exception {
+    @GameTest(template = "arena", timeoutTicks = 40) public static void words(GameTestHelper h) throws Exception { if (net.neoforged.fml.ModList.get().isLoaded("nitrogen_internals")) { h.succeed(); return; }   // it asks for client things when a tooltip is made on a server
         try (var in = new InputStreamReader(Objects.requireNonNull(PackTests.class.getResourceAsStream("/assets/drifterpacks/lang/en_us.json")), java.nio.charset.StandardCharsets.UTF_8)) {
             var l = JsonParser.parseReader(in).getAsJsonObject(); List<Item> all = new ArrayList<>(); Drifter.PACKS.forEach(i -> all.add(i.get())); Drifter.PLUGS.forEach(i -> all.add(i.get()));
             for (Item i : all) { check(h, l.has(i.getDescriptionId()), "no name for " + i); ItemStack s = i.getDefaultInstance(); s.set(Drifter.NOTE.get(), new Drifter.Note(1, 2, ResourceLocation.parse("minecraft:air"))); for (Component c : s.getTooltipLines(Item.TooltipContext.EMPTY, null, net.minecraft.world.item.TooltipFlag.NORMAL)) if (c.getContents() instanceof net.minecraft.network.chat.contents.TranslatableContents t && t.getKey().startsWith("drifterpacks")) check(h, l.has(t.getKey()), "no words for " + t.getKey()); }

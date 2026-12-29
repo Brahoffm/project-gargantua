@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "NGN",
+  "GPG",
+  "NGN"
+ ],
+ "key": {
+  "N": {
+   "tag": "c:gems/diamond"
+  },
+  "G": {
+   "tag": "c:storage_blocks/gold"
+  },
+  "P": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "conjunction:orbit_2",
+  "count": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GFG",
+  "VBV",
+  "GFG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:ingots/gold"
+  },
+  "F": {
+   "item": "ironstar:fault_shard"
+  },
+  "V": {
+   "item": "starwrought:void_matter"
+  },
+  "B": {
+   "tag": "c:ingots/beltium"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_6",
+  "count": 1
+ }
+}

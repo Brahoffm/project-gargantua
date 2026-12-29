@@ -1,5 +1,10 @@
 package com.daworld.drifter;
 
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.phys.shapes.CollisionContext;
 import com.daworld.drifter.compat.Curios;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.GlobalPos;
@@ -28,14 +33,16 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 
 import java.util.List;
 
-/** A pack. It works from anywhere on you: on the back (a Curios slot), in the place of a chestplate, or in the inventory. */
+/** A pack. It works from anywhere on you: on the back (a Curios slot), in the place of a chestplate, or in the inventory. It can be put down like a chest as well. */
 public final class PackItem extends Item {
     public final Tier tier;
     public PackItem(Properties p, Tier tier) { super(p); this.tier = tier; }
 
-    public static void open(ServerPlayer p, ItemStack s) {
+    public static void open(ServerPlayer p, ItemStack s) { open(p, s, null); }
+    /** at is where it stands, or null when it is on the player */
+    static void open(ServerPlayer p, ItemStack s, BlockPos at) {
         Store st = Store.of(p.server, s); Tier t = ((PackItem) s.getItem()).tier; var id = s.get(Drifter.ID.get());
-        p.openMenu(new SimpleMenuProvider((w, inv, q) -> new PackMenu(w, inv, st, t, id, p), s.getHoverName()), b -> { b.writeEnum(t); b.writeUUID(id); });
+        p.openMenu(new SimpleMenuProvider((w, inv, q) -> new PackMenu(w, inv, st, t, id, p).at(at), s.getHoverName()), b -> { b.writeEnum(t); b.writeUUID(id); });
         if (p.containerMenu instanceof PackMenu m) m.sync(""); p.level().playSound(null, p.blockPosition(), SoundEvents.ARMOR_EQUIP_LEATHER.value(), SoundSource.PLAYERS, .6f, 1.1f);
     }
     @Override public InteractionResultHolder<ItemStack> use(Level l, Player p, InteractionHand h) {
@@ -45,13 +52,23 @@ public final class PackItem extends Item {
         if (!on) { sp.displayClientMessage(Component.translatable("drifterpacks.say.back_full"), true); return InteractionResultHolder.fail(s); }
         p.setItemInHand(h, ItemStack.EMPTY); l.playSound(null, p.blockPosition(), SoundEvents.ARMOR_EQUIP_LEATHER.value(), SoundSource.PLAYERS, 1, .9f); return InteractionResultHolder.consume(ItemStack.EMPTY);
     }
-    /** sneaking and clicking a chest links the two */
+    /** sneaking and clicking a chest links the two; anywhere else it is put down */
     @Override public InteractionResult useOn(UseOnContext c) {
-        Player p = c.getPlayer(); if (p == null || !p.isSecondaryUseActive() || !tier.beam()) return InteractionResult.PASS; var at = c.getClickedPos();
-        if (c.getLevel().getCapability(Capabilities.ItemHandler.BLOCK, at, c.getClickedFace()) == null) return InteractionResult.PASS; if (!(c.getLevel() instanceof ServerLevel l)) return InteractionResult.SUCCESS;
+        Player p = c.getPlayer(); if (p == null || !p.isSecondaryUseActive()) return InteractionResult.PASS; var at = c.getClickedPos();
+        if (!tier.beam() || c.getLevel().getCapability(Capabilities.ItemHandler.BLOCK, at, c.getClickedFace()) == null && !(c.getLevel().getBlockEntity(at) instanceof PackBE)) return down(c, p); if (!(c.getLevel() instanceof ServerLevel l)) return InteractionResult.SUCCESS;
         if (l.getBlockEntity(at) instanceof BaseContainerBlockEntity b && !b.canOpen(p)) return InteractionResult.FAIL;
         Store s = Store.of(l.getServer(), c.getItemInHand()); s.link = GlobalPos.of(l.dimension(), at.immutable()); s.side = c.getClickedFace(); s.setDirty();
         p.displayClientMessage(Component.translatable("drifterpacks.say.linked", l.getBlockState(at).getBlock().getName()), true); l.playSound(null, at, SoundEvents.LODESTONE_COMPASS_LOCK, SoundSource.PLAYERS, 1, 1); return InteractionResult.SUCCESS;
+    }
+
+    private static InteractionResult down(UseOnContext on, Player p) {
+        var c = new BlockPlaceContext(on); Level l = on.getLevel(); BlockPos at = c.getClickedPos(); InteractionHand hand = on.getHand(); ItemStack s = on.getItemInHand(); if (!c.canPlace() || !p.mayUseItemAt(at, c.getClickedFace(), s)) return InteractionResult.FAIL;
+        BlockState b = Drifter.PLACED.get().getStateForPlacement(c); if (!l.isUnobstructed(b, at, CollisionContext.of(p)) || !l.setBlock(at, b, 11)) return InteractionResult.FAIL;
+        if (l instanceof ServerLevel w && l.getBlockEntity(at) instanceof PackBE e) {
+            Store.of(w.getServer(), s); e.put(s.copyWithCount(1)); l.playSound(null, at, SoundEvents.ARMOR_EQUIP_LEATHER.value(), SoundSource.BLOCKS, 1, .8f); l.gameEvent(p, GameEvent.BLOCK_PLACE, at);
+            e.by(p);
+        }
+        s.shrink(1); return InteractionResult.sidedSuccess(l.isClientSide);
     }
 
     // ---------- power

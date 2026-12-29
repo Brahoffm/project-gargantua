@@ -41,6 +41,17 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - **The Hollow:** an arena in the void with a different boss each week: the Unmade, the Devourer or the Echo.
 - The Hollow Merchant visits the world's spawn every other day and trades for the item he is looking for. This can be turned off in the config.
 
+### Star farm
+- **Tiny stars that make materials:** put 32 iron ingots and a catalyst in the Star Collider and out comes an Iron Star. It sheds iron forever, without power, water or replanting.
+- The whole farm fits in 5 x 5 x 5 blocks around a Galaxy Heart and holds up to 32 stars. Two of the same star make the next of six ranks, up to the Quasar.
+- **World Stars** give what isn't ore: wood, stone, water, crops, dyes. **Wonder Stars** break the rules.
+- Nothing that mobs drop, no power and no experience comes out of it.
+
+### Backpacks
+- **Ten Drifter Packs**, from leather to a black hole, with 27 to 270 slots. An upgrade keeps everything inside.
+- Wear one on your back, or put it down like a chest. Hoppers and pipes can use it there.
+- Later packs pull in loose items, hold tanks of liquid, beam their load to a linked chest or network, and stay with you when you die. The last five take a singularity.
+
 ### Storage
 - Drums, silos, conveyors with sorters and splitters, pipes, and docks that send shuttles.
 - **Nyx**, a banker you hire with a contract, keeps a personal vault for each player. With FTB Teams installed, **Orion** keeps one for each team.
@@ -56,6 +67,18 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Credits
 Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.1.0
+
+Two new parts, and fixes.
+
+- New: **Conjunction**, a farm of tiny stars. Collide a material with a catalyst, let the star circle a Galaxy Heart, and collect what it sheds
+- New: **Drifter Packs**, ten backpacks with plug-ins, tanks and a socket for singularities. They can be worn, or put down like a chest. The key to open one is Shift + B and can be changed in the controls
+- New: chapters for both in the Gargantua Guide
+- Changed: pieces of the older suits turn into the matching pieces of the Goliath Suit
+- Fixed: a quest chapter for Towns and Towers was left out although the mod was installed
 
 ---
 

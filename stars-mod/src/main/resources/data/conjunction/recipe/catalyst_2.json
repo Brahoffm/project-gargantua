@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GQG",
+  "LAL",
+  "GQG"
+ ],
+ "key": {
+  "G": {
+   "tag": "c:nuggets/gold"
+  },
+  "Q": {
+   "tag": "c:gems/quartz"
+  },
+  "L": {
+   "tag": "c:gems/lapis"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  }
+ },
+ "result": {
+  "id": "conjunction:catalyst_2",
+  "count": 1
+ }
+}
