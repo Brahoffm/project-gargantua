@@ -96,7 +96,7 @@ LAND = ('lands', '&aLands', 'naturescompass:naturescompass', 'naturescompass:nat
         land mc:stony_peaks @calcite =Stony Peaks | Bands of white, and no snow.
         land mc:jagged_peaks,mc:frozen_peaks @goat_horn !big =The roof of the world | As high as the land goes. Goats push.
         land mc:snowy_slopes @snow =Snowy Slopes | The way up, or the quick way down.
-        land ru:highland_fields,ru:mauve_hills @ru:mauve_sapling =Highlands | Purple hills under a wide sky.
+        land ru:highland_fields,ru:mauve_hills @ru:lavender_wisteria_sapling =Highlands | Purple hills under a wide sky.
         land ru:chalk_cliffs @ru:chalk =Chalk Cliffs | White walls above the sea.
         land ru:towering_cliffs,ru:spires @pointed_dripstone =Towers of stone | Bring a way to fly, or a lot of ladders.
         land ru:rocky_meadow,ru:mountains @andesite =Mountains | Rock with a little grass on it.
@@ -271,7 +271,7 @@ NETH = ('nether', '&cThe Nether', 'minecraft:netherrack', 'world minecraft:the_n
         land ru:blackstone_basin @blackstone =Blackstone Basin | Dark, flat and wide.
         land ru:glistering_meadow @glowstone =Glistering Meadow | A meadow that shines.
         land ru:infernal_holt @ru:brimwood_sapling =Infernal Holt | A forest that is always about to burn.
-        land ru:mycotoxic_undergrowth @ru:mycotoxic_moss =Mycotoxic Undergrowth | Do not breathe too deeply.
+        land ru:mycotoxic_undergrowth @ru:mycotoxic_nylium =Mycotoxic Undergrowth | Do not breathe too deeply.
         land ru:redstone_abyss @redstone_block =Redstone Abyss | All that redstone, and lava below it."""),
     ('right', None, 100, [('minecraft:blaze_rod', 8)], """
         find mc:fortress,betterfortresses:fortress,rs:fortress_* @nether_bricks =&cStrongholds | Blazes for rods, wither skeletons for skulls. You need both.

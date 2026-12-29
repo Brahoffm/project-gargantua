@@ -611,7 +611,7 @@ TIP = ('building', '&aBuilding tips', 'minecraft:bricks', 'tip @minecraft:bricks
     ('right', 'tip_color', 50, [('minecraft:bone_meal', 32)], """
         naturescompass:naturescompass =&aNew woods | Looks for the biome you want. Many biomes, many trees.
         any biomeswevegone:{ebony,fir,cika,palm,maple,aspen,baobab,pine,holly}_log @biomeswevegone:maple_log x8 !big =Woods from far away | Oh The Biomes We've Gone: from nearly white to nearly black.
-        any regions_unexplored:{palm,pine,larch,maple,mauve,kapok,alpha,baobab,joshua}_log @regions_unexplored:mauve_log x8 =Stranger woods | Regions Unexplored. Some of them are blue.
+        any regions_unexplored:{palm,pine,larch,maple,wisteria,kapok,alpha,baobab,joshua}_log @regions_unexplored:wisteria_log x8 =Stranger woods | Regions Unexplored. Some of them are blue.
         any ars_nouveau:{blue,red,purple,green}_archwood_log @ars_nouveau:purple_archwood_log x8 =Archwood | Ars Nouveau's trees come in four colors.
         any biomeswevegone:dacite regions_unexplored:argillite regions_unexplored:chalk @biomeswevegone:dacite x8 <^ =New stones | Whole cliffs of them, and all take a chisel."""),
     ('left', 'tip_before_you_start', 100, [('buildinggadgets2:construction_paste', 32)], """

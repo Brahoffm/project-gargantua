@@ -74,7 +74,6 @@ def hand(R):
     # --- stone
     F['ars_additions:crafting/buttons/polished_sourcestone_button']=cut('ars_nouveau:smooth_sourcestone','ars_additions:polished_sourcestone_button')
     F['regions_unexplored:mossy_stone']=mix('minecraft:stone minecraft:moss_carpet','regions_unexplored:mossy_stone')
-    F['regions_unexplored:blackstone_cluster']=cut('minecraft:blackstone','regions_unexplored:blackstone_cluster')
     F['securitycraft:reinforced_deepslate_tiles']=shaped('bb|bb','securitycraft:reinforced_deepslate_tiles',4,b='securitycraft:reinforced_deepslate_bricks')
     F['envirocore:items/obsidian_plate']=shaped('o o|   |o o','envirocore:obsidian_plate',8,o='#c:obsidians')
     # --- lights that gave the white kind where the coloured one was meant

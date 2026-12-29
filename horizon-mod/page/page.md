@@ -70,6 +70,16 @@ Made by the Project Gargantua team: code, models, textures and texts. Animations
 
 ---
 
+## Changelog for 1.1.1
+
+A small release that keeps up with new versions of other mods.
+
+- Changed: quests and recipes that used Regions Unexplored's mauve wood now use its new wisteria wood
+- Fixed: the sawing recipes for magnolia wood work with the newest Regions Unexplored
+- Removed: two recipes for blocks that Regions Unexplored no longer has
+
+---
+
 ## Changelog for 1.1.0
 
 Two new parts, and fixes.

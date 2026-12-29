@@ -135,7 +135,7 @@
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
-			icon: { id: "regions_unexplored:mycotoxic_moss" }
+			icon: { id: "regions_unexplored:mycotoxic_nylium" }
 			id: "1876C2D1BA5CF143"
 			rewards: [
 				{ id: "15E077C719407CF0", type: "xp", xp: 50 }

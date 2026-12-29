@@ -1176,7 +1176,7 @@
 		}
 		{
 			dependencies: ["1374E6A819518977"]
-			icon: { id: "regions_unexplored:mauve_sapling" }
+			icon: { id: "regions_unexplored:lavender_wisteria_sapling" }
 			id: "1DE0E3675BEF7EA9"
 			rewards: [
 				{ id: "3F40DD6400711731", type: "xp", xp: 50 }

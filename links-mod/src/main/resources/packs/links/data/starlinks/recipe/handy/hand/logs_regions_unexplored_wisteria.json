@@ -13,7 +13,7 @@
  "category": "misc",
  "ingredients": [
   {
-   "item": "regions_unexplored:mauve_sapling"
+   "item": "regions_unexplored:lavender_wisteria_sapling"
   },
   {
    "item": "mysticalagriculture:wood_essence"
@@ -23,7 +23,7 @@
   }
  ],
  "result": {
-  "id": "regions_unexplored:mauve_log",
+  "id": "regions_unexplored:wisteria_log",
   "count": 8
  }
 }

@@ -42,6 +42,25 @@ Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQ
 
 ---
 
+## Changelog for 1.2.0
+
+82 mods updated to their newest versions, together with Project Gargantua (our mod) 1.1.1.
+
+**Back up your world before you update.** Two mods removed things:
+
+- Ice and Fire no longer has the Dread Land dimension
+- Regions Unexplored no longer has mauve wood and some other blocks. Placed ones disappear
+
+What else is new:
+
+- New: wisteria wood and seven biomes from Regions Unexplored, in land you have not explored yet
+- New: frosted fir and palisade wood from Oh The Biomes We've Gone
+- Updated: Mekanism, Refined Storage, Integrated Dynamics, Supplementaries, Sodium, MineColonies, Silent Gear and many more
+- Changed: quests and recipes that used mauve wood now use wisteria
+- Servers and players need the same version
+
+---
+
 ## Changelog for 1.1.0
 
 Brings Project Gargantua (our mod) to 1.1.0.

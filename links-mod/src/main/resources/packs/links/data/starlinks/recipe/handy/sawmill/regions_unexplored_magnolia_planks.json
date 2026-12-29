@@ -11,7 +11,7 @@
  ],
  "type": "productivetrees:sawmill",
  "input": {
-  "tag": "regions_unexplored:magnolia_logs_item"
+  "tag": "regions_unexplored:magnolia_logs"
  },
  "output": {
   "id": "regions_unexplored:magnolia_planks",

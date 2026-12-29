@@ -11,10 +11,10 @@
  ],
  "type": "productivetrees:sawmill",
  "input": {
-  "tag": "regions_unexplored:mauve_logs"
+  "tag": "regions_unexplored:wisteria_logs"
  },
  "output": {
-  "id": "regions_unexplored:mauve_planks",
+  "id": "regions_unexplored:wisteria_planks",
   "count": 6
  },
  "secondary": {
