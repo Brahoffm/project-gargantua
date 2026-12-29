@@ -20,7 +20,7 @@ Project Gargantua is a big tech and magic pack with a goal: every road leads to 
 
 ### What's in it
 
-- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension and three weekly bosses.
+- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars and ten backpacks.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
 - **A quest book that teaches.** 101 chapters, for our own mod and the big mods around it.
 - **Tech and magic side by side.** Create, Mekanism, Applied Energistics 2 and Oritech next to Ars Nouveau, Iron's Spells, Occultism and Mystical Agriculture.
@@ -39,3 +39,17 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.1.0
+
+Brings Project Gargantua (our mod) to 1.1.0.
+
+- New: Conjunction, a farm of tiny stars that shed materials
+- New: Drifter Packs, ten backpacks you can wear or put down like a chest. Shift + B opens the one you wear
+- New: chapters for both in the Gargantua Guide
+- Fixed: the quest chapter for Towns and Towers was missing
+- Fixed: the slots of the Voidrend are looked up again when another window opens
+- Fixed: the menu editor's bar no longer shows on the title screen
+- Worlds from 1.0.0 keep working. Servers and players need the same version
