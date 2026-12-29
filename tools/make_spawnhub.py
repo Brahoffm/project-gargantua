@@ -595,7 +595,7 @@ print("stages:", len(parts), "head:", len(head))
 # ---------------- runtime functions (unchanged behaviour) ----------------
 C = "@e[type=marker,tag=spawnhub_center,limit=1]"
 W = EXT + 16
-load = ["scoreboard objectives add spawnhub.tries dummy"]
+load = ["scoreboard objectives add spawnhub.tries dummy", "scoreboard objectives add spawnhub.deaths deathCount"]
 tick = [
     f"execute at {C} align xyz positioned ~0.5 ~2.5 ~{pz}.5 run particle minecraft:portal ~ ~ ~ 0.8 1.3 0.1 0.4 10",
     f"execute at {C} align xyz positioned ~0.5 ~2.5 ~{pz}.5 run particle minecraft:reverse_portal ~ ~ ~ 0.8 1.3 0.1 0.01 3",
@@ -603,7 +603,12 @@ tick = [
     f"execute at {C} align xyz positioned ~-1 ~ ~{pz} as @a[gamemode=!spectator,dx=2,dy=4,dz=0] run function spawnhub:enter",
     f"execute at {C} align xyz positioned ~-{W} ~-34 ~-{W} as @a[dx={2*W},dy=29,dz={2*W}] run effect give @s slow_falling 3 0 true",
     f"execute at {C} align xyz positioned ~-{W} ~-70 ~-{W} as @a[dx={2*W},dy=35,dz={2*W}] at {C} run tp @s ~ ~ ~",
+    "# the game puts new players on the dome's roof: bring them inside, on their first join and after a death without a bed",
+    "execute as @e[type=player,tag=!spawnhub_seen] at @s run function spawnhub:inside",
+    "execute as @e[type=player,scores={spawnhub.deaths=1..}] at @s run function spawnhub:inside",
 ]
+inside = [f"execute if entity @e[type=marker,tag=spawnhub_center,distance=..35] at {C} run tp @s ~ ~ ~ 180 0",
+          f"execute if entity {C} run tag @s add spawnhub_seen", "scoreboard players set @s spawnhub.deaths 0"]
 enter = ["scoreboard players set @s spawnhub.tries 0", "function spawnhub:rtp", "effect give @s resistance 5 4 true",
          "effect give @s slow_falling 3 0 true", "playsound minecraft:entity.enderman.teleport player @s ~ ~ ~ 1 1",
          "title @s title {\"text\":\"Into the wild!\",\"color\":\"light_purple\"}"]
@@ -614,7 +619,7 @@ remove = [f"execute at {C} run forceload remove ~ ~"] + [f"execute at {C} run fo
     "kill @e[type=marker,tag=spawnhub]", "tellraw @s {\"text\":\"SpawnHub portal disabled (blocks left in place).\",\"color\":\"yellow\"}"]
 
 mcmeta = {"pack": {"description": "SpawnHub v2: domed hub spawn + random teleport portal", "pack_format": 48}}
-funcs = {"build": build, "load": load, "tick": tick, "enter": enter, "rtp": rtp, "remove": remove}
+funcs = {"build": build, "load": load, "tick": tick, "inside": inside, "enter": enter, "rtp": rtp, "remove": remove}
 funcs.update(STAGES)
 here = os.path.dirname(os.path.abspath(__file__))
 out = os.path.join(here, "SpawnHub_v3.zip")

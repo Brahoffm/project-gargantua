@@ -1,6 +1,6 @@
-# Settings for the next pack
+# Settings of the Project Gargantua modpack
 
-Put together by Project Gargantua for the coming pack in which [Stellar Ores](../stellarores-mod) is the shared source of metals and gems. **Not for the current server.**
+The pack is on [CurseForge](https://www.curseforge.com/minecraft/modpacks/project-gargantua). These are its settings, in which [Stellar Ores](../stellarores-mod) is the shared source of metals and gems.
 
 - `kubejs/data/*/neoforge/biome_modifier`: other mods' copies of the same ores no longer generate.
 - `kubejs/data/*/recipe`: recipes of other mods that insisted on their own version of a metal. They belong to those mods; we only changed which version they give or take.

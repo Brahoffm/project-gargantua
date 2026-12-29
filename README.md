@@ -4,10 +4,14 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **The mod:** all of our mods in one file. Submitted to CurseForge and waiting for review. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
-- **The modpack:** our own pack built around it, with one shared set of metals across every mod. Still being tested. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Out now on CurseForge. Settings in [`next-pack/`](next-pack).
+- **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 
-**Playing on the Da World server?** Everything you need is on [the downloads page](MODS.md). The server runs Project Gargantua now, so older packs can't join any more.
+**[Download the modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua)** · **[Join our Discord](https://discord.gg/qdQfjSpuCh)**
+
+To play, open the CurseForge app, search for **Project Gargantua** and press Install. Give the game about 8 GB of memory.
+
+**Playing on the Da World server?** It runs this modpack now, in a new world. Install the pack from CurseForge and join; there is nothing else to download. [How to switch over](MODS.md).
 
 | | |
 | --- | --- |
@@ -24,7 +28,7 @@ The older names stay in this repository's history, releases and pages, so you ca
 
 | Name | What it was |
 | --- | --- |
-| **Da World Inc.** | Where it began: a server for friends with a few scripts, then mods of our own. The server still runs, with its own downloads. |
+| **Da World Inc.** | Where it began: a server for friends with a few scripts, then mods of our own. The server still runs, now on this modpack. |
 | **Starwrought, IronStar Industries, Starhold, Star Touched, Stellar Ores, Stellar Mobs, Star Armory, Star Charts, Star Links, Hollow Void, The Vault** | Our mods, one by one. They are now the parts of Project Gargantua, and each still has its folder here. |
 | **Event Horizon** | The first name of our own pack. |
 | **The Shattered Belt** | Now **The Sundered Belt**. |
