@@ -12,7 +12,7 @@
 
 ## Description
 
-Project Gargantua is one long tech and magic progression, from a handful of stardust to gear made of a black hole. It adds about 1,250 blocks and items, two dimensions to work in, an arena with three bosses, and an in-game guide that explains all of it.
+Project Gargantua is one long tech and magic progression, from a handful of stardust to gear made of a black hole. It adds about 1,290 blocks and items, two dimensions to work in, an arena with three bosses, and an in-game guide that explains all of it.
 
 **Start here:** craft the Gargantua Guide from a book and an iron nugget. Its first chapter walks you through the first hour.
 
@@ -57,12 +57,12 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - **Nyx**, a banker you hire with a contract, keeps a personal vault for each player. With FTB Teams installed, **Orion** keeps one for each team.
 
 ### Good to know
-- **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Stellar Ores and so on). They always come together.
+- **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Conjunction, Drifter Packs and so on). They always come together.
 - **FTB Quests:** if it is installed and your quest book is empty, the mod fills it with its own quests. A book that already has quests is left alone.
 - **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
 - **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
 - **Large packs:** the mod also splits very big recipe and tag packets when a player joins, so that they get through.
-- **Commands for server operators:** `/hollow admin` and `/hollowrift` manage the Merchant and the weekly boss, `/dwbank` places the bankers.
+- **Commands for server operators:** `/hollow admin` and `/hollowrift` manage the Merchant and the weekly boss, `/dwbank` places the bankers. `/dw` opens a menu in worlds that have our spawn island; elsewhere it does nothing.
 - The mod makes no internet connections and collects no data.
 
 ### Credits
