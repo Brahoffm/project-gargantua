@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.2.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.2.1: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -39,6 +39,18 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.2.1
+
+A small update for the menus and startup. The mods are the same as in 1.2.0.
+
+- The main menu and the pause menu now show in our own style, and they fit any window size
+- The loading bar is no longer squashed in small windows
+- New button on the main menu: Join Da World. It takes you straight to our server and shows whether it is online, how many players are on and the ping
+- The gold Gargantua Menu button in the pause menu is back in its place
+- Fixed a crash that could now and then stop the game while loading
 
 ---
 

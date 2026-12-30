@@ -4,7 +4,7 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.2.0 is out now on CurseForge. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.2.1 is out now on CurseForge. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 
 **[Download the modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua)** · **[Join our Discord](https://discord.gg/qdQfjSpuCh)**
