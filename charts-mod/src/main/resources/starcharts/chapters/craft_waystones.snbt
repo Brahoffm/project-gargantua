@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_waystones"
-	group: "31EF7579F31D7E1F"
+	group: "1A31A68342376934"
 	icon: { id: "waystones:warp_stone" }
 	id: "7D865F0551543B2B"
-	order_index: 55
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

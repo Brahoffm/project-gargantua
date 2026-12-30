@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_xycraft_machines"
-	group: "31EF7579F31D7E1F"
+	group: "77784ED5E07714B9"
 	icon: { id: "xycraft_machines:fabricator" }
 	id: "5BC940AF22C2A805"
-	order_index: 36
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{

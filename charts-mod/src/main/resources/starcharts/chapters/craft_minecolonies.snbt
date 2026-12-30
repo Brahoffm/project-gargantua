@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_minecolonies"
-	group: "31EF7579F31D7E1F"
+	group: "1A31A68342376934"
 	icon: { id: "minecolonies:blockhuttownhall" }
 	id: "39B68FFCDBF0AC73"
-	order_index: 51
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

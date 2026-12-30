@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_farmersdelight"
-	group: "31EF7579F31D7E1F"
+	group: "1D3B51E0C0F93158"
 	icon: { id: "farmersdelight:cooking_pot" }
 	id: "1A2E5871F249D3C3"
-	order_index: 50
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

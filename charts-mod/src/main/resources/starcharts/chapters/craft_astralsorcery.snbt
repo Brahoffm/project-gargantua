@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_astralsorcery"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "astralsorcery:altar_radiance" }
 	id: "184CCF51EC51A203"
-	order_index: 60
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,6 +1,6 @@
 # Mods in the Project Gargantua modpack
 
-Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForge. The numbers are CurseForge's project and file. This is the list for version 1.2.1, the same mods as in 1.2.0.
+Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForge. The numbers are CurseForge's project and file. This is the list for version 1.2.2. Only our own mod changed since 1.2.1.
 
 | Mod | Project | File |
 | --- | --- | --- |

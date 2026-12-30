@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_modularrouters"
-	group: "31EF7579F31D7E1F"
+	group: "384B5A5873057F20"
 	icon: { id: "modularrouters:modular_router" }
 	id: "5E06596C36B436E1"
-	order_index: 49
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

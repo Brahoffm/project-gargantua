@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_powah"
-	group: "31EF7579F31D7E1F"
+	group: "3C42C3880F3AE4EB"
 	icon: { id: "powah:energizing_orb" }
 	id: "1577CD13612D4D46"
-	order_index: 4
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

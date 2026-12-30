@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_ars_elemental"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "ars_elemental:fire_focus" }
 	id: "19D7A620111C00D1"
-	order_index: 62
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

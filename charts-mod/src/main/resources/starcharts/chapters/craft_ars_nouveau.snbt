@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_ars_nouveau"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "ars_nouveau:archmage_spell_book" }
 	id: "5C2DCC05163E924D"
-	order_index: 11
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

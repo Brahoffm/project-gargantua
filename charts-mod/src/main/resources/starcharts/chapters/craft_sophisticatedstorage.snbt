@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_sophisticatedstorage"
-	group: "31EF7579F31D7E1F"
+	group: "384B5A5873057F20"
 	icon: { id: "sophisticatedstorage:diamond_barrel" }
 	id: "34BF6FF260C7A812"
-	order_index: 47
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

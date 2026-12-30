@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_computercraft"
-	group: "31EF7579F31D7E1F"
+	group: "3C8A87CDD4B78339"
 	icon: { id: "computercraft:computer_advanced" }
 	id: "548BC5260DBB767A"
-	order_index: 40
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

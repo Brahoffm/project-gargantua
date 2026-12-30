@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_mob_grinding_utils"
-	group: "31EF7579F31D7E1F"
+	group: "1D3B51E0C0F93158"
 	icon: { id: "mob_grinding_utils:saw" }
 	id: "30FD59FBA0BA86ED"
-	order_index: 54
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

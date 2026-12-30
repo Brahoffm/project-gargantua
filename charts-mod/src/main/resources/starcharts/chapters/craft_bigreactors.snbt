@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_bigreactors"
-	group: "31EF7579F31D7E1F"
+	group: "3C42C3880F3AE4EB"
 	icon: { id: "bigreactors:reinforced_reactorcontroller" }
 	id: "57DEC45095916E9D"
-	order_index: 34
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

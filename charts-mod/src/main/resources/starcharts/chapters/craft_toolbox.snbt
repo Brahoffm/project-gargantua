@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_toolbox"
-	group: "31EF7579F31D7E1F"
+	group: "38AAF8C35D93687D"
 	icon: { id: "minecraft:diamond_pickaxe" }
 	id: "561EB7EE79B7762B"
-	order_index: 71
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

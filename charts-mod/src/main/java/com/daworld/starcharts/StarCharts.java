@@ -27,6 +27,9 @@ public final class StarCharts {
     @SuppressWarnings("unused") private static final String MARK = "Made for Project Gargantua and exclusive to it. (c) 2026 Project Gargantua. All rights reserved: not to be copied, reuploaded or put in other packs.";
     public static final String MODID = "starcharts";
     private static final String TABLE = "reward_tables/";     // how a table is told from a tab in starcharts.txt
+    private static final String GROUPS = "groups";             // and the order of the sections
+    /** sections of ours from older versions: 1.1.1 and before had every mod in one */
+    private static final List<String> OLD = List.of("31EF7579F31D7E1F");
     private static final Logger LOG = LogUtils.getLogger();
 
     public StarCharts() {
@@ -85,28 +88,42 @@ public final class StarCharts {
         }
         CompoundTag names = parse(bytes("lang/reward_tables.snbt"));
         for (String key : names.getAllKeys()) if ((titles || !lang.contains(key)) && !names.get(key).equals(lang.get(key))) { texts++; lang.put(key, names.get(key)); }
+        String order = had.remove(GROUPS), place = Integer.toHexString(String.join("\n", lines("groups.txt")).hashCode());
         int gone = 0; for (String name : had.keySet()) {
             boolean table = name.startsWith(TABLE); String file = table ? name.substring(TABLE.length()) : name;
             if (!(table ? loot : ours).containsKey(file) && Files.deleteIfExists((table ? tables : chapters).resolve(file + ".snbt"))) gone++;
         }
-        CompoundTag groups = Files.exists(groupFile) ? read(groupFile) : new CompoundTag(); boolean moved = groups(groups, lang, ours.keySet());
+        CompoundTag groups = Files.exists(groupFile) ? read(groupFile) : new CompoundTag(); boolean moved = groups(groups, lang, ours.keySet(), chapters, !place.equals(order));
         if (texts > 0 || moved) write(langFile, lang);
         if (moved) write(groupFile, groups);
-        List<String> now = new ArrayList<>(); ours.forEach((k, v) -> now.add(k + " " + v)); loot.forEach((k, v) -> now.add(TABLE + k + " " + v)); Files.write(note, now);
+        List<String> now = new ArrayList<>(); ours.forEach((k, v) -> now.add(k + " " + v)); loot.forEach((k, v) -> now.add(TABLE + k + " " + v)); now.add(GROUPS + " " + place); Files.write(note, now);
         return ours.size() + " tabs, " + loot.size() + " reward tables, " + written + " written, " + gone + " taken away, " + texts + " texts changed";
     }
 
-    /** groups.txt: "id place title". Adds ours where they are missing; the order that is there stays */
-    private static boolean groups(CompoundTag file, CompoundTag lang, java.util.Set<String> tabs) throws IOException {
+    /**
+     * groups.txt: "id place title". Adds ours where they are missing. When this mod brings a new order, ours go to the top in that order with their new names,
+     * and sections of anyone else follow as they were. Between such changes the order and names that are there stay.
+     */
+    private static boolean groups(CompoundTag file, CompoundTag lang, java.util.Set<String> tabs, Path chapters, boolean fresh) throws IOException {
         StringBuilder used = new StringBuilder(); for (String t : tabs) used.append(new String(bytes("chapters/" + t + ".snbt"), StandardCharsets.UTF_8));
-        ListTag list = file.getList("chapter_groups", Tag.TAG_COMPOUND); boolean changed = false;
-        for (String l : lines("groups.txt")) {
-            String[] p = l.split(" ", 3); if (used.indexOf("group: \"" + p[0] + "\"") < 0) continue; boolean there = false; for (int i = 0; i < list.size(); i++) there |= list.getCompound(i).getString("id").equals(p[0]);
-            if (!there) { CompoundTag g = new CompoundTag(); g.putString("id", p[0]); list.add(Math.min(Integer.parseInt(p[1]), list.size()), g); changed = true; }
-            String key = "chapter_group." + p[0] + ".title"; if (!lang.contains(key)) { lang.putString(key, p[2]); changed = true; }
+        List<String[]> ours = new ArrayList<>(); for (String l : lines("groups.txt")) { String[] p = l.split(" ", 3); if (used.indexOf("group: \"" + p[0] + "\"") >= 0) ours.add(p); }
+        List<CompoundTag> list = new ArrayList<>(); for (Tag t : file.getList("chapter_groups", Tag.TAG_COMPOUND)) list.add((CompoundTag) t);
+        boolean changed = false; int at = 0;
+        if (fresh) for (String id : OLD) if (list.stream().anyMatch(g -> g.getString("id").equals(id)) && !inUse(id, chapters)) { list.removeIf(g -> g.getString("id").equals(id)); lang.remove("chapter_group." + id + ".title"); changed = true; }
+        for (String[] p : ours) {
+            CompoundTag g = list.stream().filter(x -> x.getString("id").equals(p[0])).findFirst().orElse(null); String key = "chapter_group." + p[0] + ".title";
+            if (g == null || fresh) { if (g == null) { g = new CompoundTag(); g.putString("id", p[0]); } else list.remove(g); list.add(Math.min(fresh ? at : Integer.parseInt(p[1]), list.size()), g); changed = true; }
+            if (fresh || !lang.contains(key)) { lang.putString(key, p[2]); changed = true; }
+            at++;
         }
-        if (changed) file.put("chapter_groups", list);
+        if (changed) { ListTag all = new ListTag(); all.addAll(list); file.put("chapter_groups", all); }
         return changed;
+    }
+    /** whether any tab, ours or not, still stands in that section */
+    private static boolean inUse(String group, Path chapters) throws IOException {
+        List<Path> all; try (var l = Files.list(chapters)) { all = l.filter(f -> f.toString().endsWith(".snbt")).toList(); }
+        for (Path f : all) if (Files.readString(f).contains("\"" + group + "\"")) return true;
+        return false;
     }
 
     private static byte[] bytes(String name) throws IOException { try (InputStream in = StarCharts.class.getResourceAsStream("/starcharts/" + name)) { if (in == null) throw new IOException("missing in the mod: " + name); return in.readAllBytes(); } }

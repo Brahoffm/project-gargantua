@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_integrateddynamics"
-	group: "31EF7579F31D7E1F"
+	group: "3C8A87CDD4B78339"
 	icon: { id: "integrateddynamics:logic_programmer" }
 	id: "5F5EED7F587C09D8"
-	order_index: 38
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

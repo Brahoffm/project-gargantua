@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_stevescarts"
-	group: "31EF7579F31D7E1F"
+	group: "3C8A87CDD4B78339"
 	icon: { id: "stevescarts:blockcartassembler" }
 	id: "546E44C691893365"
-	order_index: 53
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

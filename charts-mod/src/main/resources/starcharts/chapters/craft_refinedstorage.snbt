@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_refinedstorage"
-	group: "31EF7579F31D7E1F"
+	group: "384B5A5873057F20"
 	icon: { id: "refinedstorage:controller" }
 	id: "56B61D08DAB8D68C"
-	order_index: 8
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

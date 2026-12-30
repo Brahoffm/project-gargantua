@@ -4,7 +4,17 @@ our_quests.py writes them. A chapter is a list of parts. A part: 'left' or 'righ
 A quest hangs on the one it is made from (tools/quest_flow.py), else on the last !big one of its part, or on OTHER ('<^' is the part's first line). 'any a b #tag' takes one of several, and needs '@icon' and a title; {a,b}_x stands for a_x b_x. 'set a b @icon' wants all of them, 'kill who @icon xCOUNT' is a hunt, 'land|find|world <where> @icon' is a place to stand in (crafts_places.py), 'tip @icon' only a tick, 'bee <kind>' the comb of that bee; +item*COUNT is a gift of that one quest. An id is the item's own name, so never change one once it is live."""
 import re
 import crafts_places, quest_flow
-GROUP_NAME = '&eProject Gargantua: every craft'
+# the sections for the other mods, in the order of the book: what it is called, and its tabs in their order
+TYPES = [(k, name, tabs.split()) for k, name, tabs in (
+    ('tech', '&6Tech', 'create createaddition immersiveengineering mekanism mekmm industrialforegoing enderio pneumaticcraft oritech modern_industrialization justdirethings actuallyadditions rftoolsbase xycraft_machines productivemetalworks hostilenetworks draconicevolution'),
+    ('power', '&ePower', 'powah bigreactors fluxnetworks envirocore'),
+    ('storage', '&bStorage and pipes', 'sophisticatedstorage functionalstorage modularrouters ae2 megacells refinedstorage extradisks'),
+    ('redstone', '&cRedstone, computers and rails', 'redstonepen integrateddynamics computercraft securitycraft railcraft stevescarts'),
+    ('magic', '&dMagic', 'ars_nouveau ars_elemental irons_spellbooks occultism forbidden_arcanus theurgy naturesaura rootsclassic evilcraft neovitae mahoutsukai astralsorcery apotheosis'),
+    ('farming', '&aFarming', 'farmersdelight mysticalagriculture mysticalagradditions productivebees productivetrees mob_grinding_utils'),
+    ('worlds', '&2Worlds and bosses', 'twilightforest aether undergarden deeperdarker eternal_starlight the_bumblezone cataclysm iceandfire ad_astra auroral bounties'),
+    ('gear', '&7Gear', 'toolbox silentgear armor weapons artifacts'),
+    ('building', '&3Building and getting around', 'building buildinggadgets2 supplementaries handcrafted waystones minecolonies'))]
 
 def lay(mod, start, parts):
     """a tab from plain lines: the first quest, then its parts; quest_flow says what hangs on what and where it stands"""
@@ -378,12 +388,14 @@ def every():
     import crafts_tech, crafts_magic, crafts_worlds, crafts_rest, crafts_lists, crafts_more, crafts_first
     tab = lambda every: [(f'craft_{m}', title, icon, lambda m=m, start=start, parts=parts: lay(m, start, crafts_more.grow(m, parts))) for m, title, icon, start, parts in every]
     return CHAPTERS + tab(crafts_tech.ALL + crafts_magic.ALL + crafts_worlds.ALL + crafts_rest.ALL + crafts_lists.ALL)
-PLACES = '&aProject Gargantua: every place'
+PLACES = '&aPlaces to find'
 def places(write, group):
-    return [write(f'explore_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{PLACES}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_places.ALL)]
-FIRST = '&bProject Gargantua: first steps'
+    return [write(f'explore_{m}', title, icon, lay(m, start, parts), n, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_places.ALL)]
+FIRST = '&fFirst Steps'
 def firsts(write, group):
     import crafts_first
-    return [write(f'start_{m}', title, icon, lay(m, start, parts), n, {f'chapter_group.{group}.title': f'"{FIRST}"'} if not n else None, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_first.ALL)]
-def chapters(write, group):
-    return [write(f, title, icon, make(), n, {f'chapter_group.{group}.title': f'"{GROUP_NAME}"'} if not n else None, group=group, base='starwrought') for n, (f, title, icon, make) in enumerate(every())]
+    return [write(f'start_{m}', title, icon, lay(m, start, parts), n, group=group, base='starwrought') for n, (m, title, icon, start, parts) in enumerate(crafts_first.ALL)]
+def chapters(write, uid):
+    tabs = {f.removeprefix('craft_'): (f, title, icon, make) for f, title, icon, make in every()}; listed = [t for _, _, l in TYPES for t in l]
+    assert sorted(listed) == sorted(tabs), set(listed) ^ set(tabs)
+    return [write(f, title, icon, make(), n, group=uid('daworld/group/' + k), base='starwrought') for k, _, l in TYPES for n, (f, title, icon, make) in enumerate(tabs[t] for t in l)]

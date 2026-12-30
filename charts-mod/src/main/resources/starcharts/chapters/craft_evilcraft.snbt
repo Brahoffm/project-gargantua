@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_evilcraft"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "evilcraft:dark_power_gem" }
 	id: "17DD2EECCBE43605"
-	order_index: 16
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{

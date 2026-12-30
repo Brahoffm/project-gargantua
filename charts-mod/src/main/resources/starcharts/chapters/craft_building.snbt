@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_building"
-	group: "31EF7579F31D7E1F"
+	group: "1A31A68342376934"
 	icon: { id: "minecraft:bricks" }
 	id: "59BCFF4FCD1EAFDE"
-	order_index: 74
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{

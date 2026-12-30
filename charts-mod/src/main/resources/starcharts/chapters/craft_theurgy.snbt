@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_theurgy"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "theurgy:mercury_crystal" }
 	id: "1E95941459AD0867"
-	order_index: 17
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{

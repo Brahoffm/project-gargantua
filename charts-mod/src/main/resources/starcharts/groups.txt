@@ -1,5 +1,13 @@
-538559BEC52CED6F 0 &bProject Gargantua: first steps
-34E6D11269B5C1E2 1 &bProject Gargantua
-2084F3F6FB861C5B 2 Main Questline
-31EF7579F31D7E1F 3 &eProject Gargantua: every craft
-1D4B5A6E983D3482 4 &aProject Gargantua: every place
+2084F3F6FB861C5B 0 &dMain Story
+538559BEC52CED6F 1 &fFirst Steps
+34E6D11269B5C1E2 2 &bProject Gargantua
+77784ED5E07714B9 3 &6Tech
+3C42C3880F3AE4EB 4 &ePower
+384B5A5873057F20 5 &bStorage and pipes
+3C8A87CDD4B78339 6 &cRedstone, computers and rails
+357BB426A4371FCE 7 &dMagic
+1D3B51E0C0F93158 8 &aFarming
+119CCB87A5BD723B 9 &2Worlds and bosses
+38AAF8C35D93687D 10 &7Gear
+1A31A68342376934 11 &3Building and getting around
+1D4B5A6E983D3482 12 &aPlaces to find

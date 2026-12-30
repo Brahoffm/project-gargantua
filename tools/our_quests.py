@@ -2,12 +2,12 @@
 Chapters 3 and 4 of the main questline are in main_quests.py.
 Run from the repo root. Writes them into the Star Charts mod (charts-mod).
 The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
-import glob, hashlib, json, os
+import glob, hashlib, json, os, re
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
 KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'), ('stellarmobs', 'stellarmobs-mod'))}
 SHARED = json.load(open('tools/merged_items.json', encoding='utf-8')); SWAPPED = []      # see merged_items.py
-WAS = (('sundered_belt', 'shattered_belt'), ('gargantua_guide', 'event_horizon_guide'), ('Sundered Belt', 'Shattered Belt'), ('Gargantua Guide', 'Event Horizon Guide'), ('Project Gargantua', 'Event Horizon'))   # ids come from the first names, so that a new name never costs anyone a quest
+WAS = (('sundered_belt', 'shattered_belt'), ('gargantua_guide', 'event_horizon_guide'), ('Sundered Belt', 'Shattered Belt'), ('Gargantua Guide', 'Event Horizon Guide'), ('Project Gargantua', 'Event Horizon'), ('wisteria_log', 'mauve_log'))   # ids come from the first names, so that a new name never costs anyone a quest
 def uid(s):
     for new, old in WAS: s = s.replace(new, old)
     return f'{int(hashlib.sha256(s.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF | 0x1000000000000000:016X}'
@@ -237,6 +237,8 @@ def write_tables():
     open(OUT + 'tables.txt', 'w', encoding='utf-8', newline='\n').write('\n'.join(index) + '\n')
     print('reward tables:', len(used), 'of', len(TABLES), {k: sum(v for (a, _), v in GIVEN.items() if a == k) for k in ('random', 'loot', 'choice')}, 'unused:', [t for t in TABLES if t not in used])
 
+def plain(t): return re.sub(r'(?<!\\)&(?![0-9a-fk-or#])', r'\\\\&', t)      # a loose & would be read as a color, and the book shows an error in its place
+
 def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images=()):
     base = base or mod; ids = set(); P = mod + '/'
     def item(i):
@@ -246,7 +248,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
         return f'{{ count: 1, id: "{item(i)}" }}'
     def new(s): u = uid(P + s); assert u not in ids, s; ids.add(u); return u
     c = ['{', *(['\tprogression_mode: "flexible"'] if mod.startswith(('explore_', 'start_')) else []), f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{new("chapter")}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
-    L = {f'chapter.{uid(P + "chapter")}.title': f'"{title}"', **(extra or {})}; spots = set()
+    L = {f'chapter.{uid(P + "chapter")}.title': f'"{plain(title)}"', **(extra or {})}; spots = set()
     for k, q in Q.items():
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
         # parts that several mods share: any of them will do, since every recipe gives the one shared version
@@ -287,8 +289,8 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
                     c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {{ components: {{ "ftbfiltersystem:filter": "{f}" }}, count: 1, id: "ftbfiltersystem:smart_filter" }}, type: "item" }}'); continue
                 c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, {"match_components: " + chr(34) + "fuzzy" + chr(34) + ", " if i.startswith("comb ") else ""}type: "item" }}')
         c.append('\t\t\t]'); c.append(f'\t\t\tx: {float(x)}d'); c.append(f'\t\t\ty: {float(y)}d'); c.append('\t\t}')
-        L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + t.replace("\\'", "'").replace('"', '\\"') + '"' for t in text.split('\\n')) + ']'
-        if name: L[f'quest.{u}.title'] = '"' + name.replace('"', '\\"') + '"'
+        L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + plain(t.replace("\\'", "'").replace('"', '\\"')) + '"' for t in text.split('\\n')) + ']'
+        if name: L[f'quest.{u}.title'] = '"' + plain(name.replace('"', '\\"')) + '"'
     c += ['\t]', '}']
     for p, t in {f'chapters/{mod}.snbt': c, f'lang/{mod}.snbt': ['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']}.items():
         os.makedirs(os.path.dirname(OUT + p), exist_ok=True); open(OUT + p, 'w', encoding='utf-8', newline='\n').write('\n'.join(t) + '\n')
@@ -334,8 +336,8 @@ MOBS = {
 
 def main():
     import main_quests, mod_quests
-    crafts = uid('daworld/group/crafts'); places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0, {f'chapter_group.{GROUP}.title': '"&bProject Gargantua"'}), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), write('stellarmobs', 'Stellar Mobs', 'drift_whale_spawn_egg', MOBS, 7), *main_quests.chapters(write), *mod_quests.chapters(write, crafts), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
+    places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
+    all = [write('ironstar', 'IronStar Industries', 'rig_hammer', ironstar(), 0), write('starhold', 'Starhold', 'silo_controller', STARHOLD, 1), write('starwrought', 'Starwrought', 'star_sieve', STARWROUGHT, 2), write('dwquests', 'Hollow Void', 'void_ingot', HOLLOW, 3), write('startouched', 'Star Touched', 'rift_forge', TOUCHED, 4), write('stararmory', 'Star Armory', 'fault_helmet', ARMORY, 5), write('stellarores', 'Stellar Ores', 'end_iridium_ore', STELLAR, 6), write('stellarmobs', 'Stellar Mobs', 'drift_whale_spawn_egg', MOBS, 7), *main_quests.chapters(write), *mod_quests.chapters(write, uid), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     print('quests that take any version of a shared part:', len(SWAPPED))
     assert len(set().union(*all)) == sum(map(len, all)); write_tables()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
@@ -343,7 +345,8 @@ def main():
     names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'
     stamp = lambda n: hashlib.sha1(b''.join(open(f'{OUT}{d}/{n}.snbt', 'rb').read() for d in ('chapters', 'lang'))).hexdigest()[:12]
     open(OUT + 'index.txt', 'w', encoding='utf-8', newline='\n').write(''.join(f'{n} {stamp(n)}\n' for n in names))
-    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(f'{firsts} 0 {mod_quests.FIRST}\n{GROUP} 1 &bProject Gargantua\n{PACK_GROUPS[0]} 2 Main Questline\n{crafts} 3 {mod_quests.GROUP_NAME}\n{places} 4 {mod_quests.PLACES}\n')
+    groups = [(PACK_GROUPS[0], '&dMain Story'), (firsts, mod_quests.FIRST), (GROUP, '&bProject Gargantua'), *((uid('daworld/group/' + k), name) for k, name, _ in mod_quests.TYPES), (places, mod_quests.PLACES)]
+    open(OUT + 'groups.txt', 'w', encoding='utf-8', newline='\n').write(''.join(f'{g} {n} {name}\n' for n, (g, name) in enumerate(groups)))
     # several places in one quest: a tag each. A mod that is not there does no harm
     import shutil, crafts_places
     T = 'charts-mod/src/main/resources/data/starcharts/tags/worldgen/'; shutil.rmtree(T, ignore_errors=True)

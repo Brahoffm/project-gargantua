@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_buildinggadgets2"
-	group: "31EF7579F31D7E1F"
+	group: "1A31A68342376934"
 	icon: { id: "buildinggadgets2:gadget_building" }
 	id: "147837971BA345E7"
-	order_index: 56
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,6 +1,5 @@
 {
 	chapter.5006A7F68887F4B6.title: "&bWelcome"
-	chapter_group.538559BEC52CED6F.title: "&bProject Gargantua: first steps"
 	quest.1034440EFAAAD163.quest_desc: ["Open the big map with M, choose claims, and draw over the squares of land you live on. Then nobody else can break what stands there."]
 	quest.1034440EFAAAD163.title: "Claim it"
 	quest.10491F8E4396BA75.quest_desc: ["Building tips has a tab of its own. So do furniture and color."]
@@ -29,7 +28,7 @@
 	quest.399C2864F5AD048A.title: "Starwrought"
 	quest.3BDD3B2724CFD2F6.quest_desc: ["A party shares its quests: what one finishes is done for all. The party button is at the top left of your inventory."]
 	quest.3BDD3B2724CFD2F6.title: "Play together"
-	quest.3C43B61671B82DF2.quest_desc: ["Four chapters, one road. The Main Questline in the list on the left has them all."]
+	quest.3C43B61671B82DF2.quest_desc: ["Four chapters, one road. The Main Story, at the top of the list on the left, has them all."]
 	quest.3C43B61671B82DF2.title: "&bWhere it all leads"
 	quest.3C788D8273B48893.quest_desc: ["One book for all of them. A book and an iron nugget make it."]
 	quest.3C788D8273B48893.title: "The Gargantua Guide"

@@ -17,7 +17,7 @@ WEL = ('welcome', '&bWelcome', 'minecraft:compass', 'tip @minecraft:compass =&bW
         tip @minecraft:oak_door <tip_sleep =Settle down | Find a flat place with room to grow. Machines take more of it than houses do.
         tip @minecraft:filled_map <tip_settle_down !big =Claim it | Open the big map with M, choose claims, and draw over the squares of land you live on. Then nobody else can break what stands there."""),
     ('right', 'tip_this_book', 25, [('minecraft:experience_bottle', 4)], """
-        tip @minecraft:nether_star !big =&bWhere it all leads | Four chapters, one road. The Main Questline in the list on the left has them all.
+        tip @minecraft:nether_star !big =&bWhere it all leads | Four chapters, one road. The Main Story, at the top of the list on the left, has them all.
         tip @minecraft:diamond_pickaxe =Chapter 1 | From wood to diamonds, and through the first gate.
         tip @minecraft:netherite_ingot =Chapter 2 | Real power, real storage, and the End.
         tip @starwrought:black_hole_singularity !big =Chapter 3 | Our own road through the stars. At its end is a Cosmic Black Hole, and nothing in this world is harder to make.

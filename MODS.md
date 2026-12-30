@@ -7,7 +7,7 @@ The server runs the **[Project Gargantua modpack](https://www.curseforge.com/min
 3. Give the game about 8 GB of memory.
 4. Press **Play**, then the gold **Join Da World** button on the main menu.
 
-The server runs version 1.2.1. Update Project Gargantua in the CurseForge app to get the new menu and the join button. Version 1.2.0 has the same mods and still works; with anything older you can't join.
+The server runs version 1.2.2. Update Project Gargantua in the CurseForge app to stay on the same version. With anything older than 1.2.0 you can't join.
 
 Played with our older pack? That profile can't join any more. You can keep it or delete it; the new one doesn't need anything from it.
 

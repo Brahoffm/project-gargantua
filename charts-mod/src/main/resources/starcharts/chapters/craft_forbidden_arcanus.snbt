@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_forbidden_arcanus"
-	group: "31EF7579F31D7E1F"
+	group: "357BB426A4371FCE"
 	icon: { id: "forbidden_arcanus:eternal_stella" }
 	id: "556E4F990BA25AE9"
-	order_index: 15
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

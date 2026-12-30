@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_megacells"
-	group: "31EF7579F31D7E1F"
+	group: "384B5A5873057F20"
 	icon: { id: "megacells:cell_component_256m" }
 	id: "1DB34F1360AD6C75"
-	order_index: 64
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_productivetrees"
-	group: "31EF7579F31D7E1F"
+	group: "1D3B51E0C0F93158"
 	icon: { id: "productivetrees:time_traveller_display" }
 	id: "1000867597218D8F"
-	order_index: 44
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

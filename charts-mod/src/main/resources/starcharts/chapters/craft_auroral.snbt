@@ -3,10 +3,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "craft_auroral"
-	group: "31EF7579F31D7E1F"
+	group: "119CCB87A5BD723B"
 	icon: { id: "auroral:aurora_shard" }
 	id: "1A4AECBE879F8870"
-	order_index: 30
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{

@@ -70,6 +70,17 @@ Made by the Project Gargantua team: code, models, textures and texts. Animations
 
 ---
 
+## Changelog for 1.1.2
+
+The quest book is easier to find your way in.
+
+- Changed: the main story, Chapters 1 to 4, is now at the very top of the quest book
+- Changed: chapters about other mods are sorted by type: tech, power, storage, redstone, magic, farming, worlds and bosses, gear, and building
+- Fixed: the chapter for Forbidden & Arcanus, and three quests, showed an error instead of their name
+- Your quest progress stays as it is
+
+---
+
 ## Changelog for 1.1.1
 
 A small release that keeps up with new versions of other mods.
