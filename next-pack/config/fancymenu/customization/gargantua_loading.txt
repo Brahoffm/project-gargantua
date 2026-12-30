@@ -12,6 +12,17 @@ layout-meta {
   [loading_requirement_container_meta:9e9c83dd-ea98-4018-9c41-1edb312639b0-1766200000000] = [groups:][instances:]
 }
 
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
 menu_background {
   image_path = [source:local]/config/fancymenu/assets/gargantua/sky_loading.png
   slide = false
