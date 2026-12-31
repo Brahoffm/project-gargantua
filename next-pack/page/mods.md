@@ -1,6 +1,6 @@
 # Mods in the Project Gargantua modpack
 
-Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForge. The numbers are CurseForge's project and file. This is the list for version 1.2.2. Only our own mod changed since 1.2.1.
+Our own mod, Project Gargantua, and 488 mods by other people, all from CurseForge except CC: Tweaked, which comes inside the pack. The numbers are CurseForge's project and file. This is the list for version 1.3.0. Create Aeronautics and Sable are new since 1.2.2.
 
 | Mod | Project | File |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForg
 | [Caelus API](https://www.curseforge.com/minecraft/mc-mods/caelus) | 308989 | 5694215 |
 | [Camol](https://www.curseforge.com/minecraft/mc-mods/camol) | 1214396 | 9019881 |
 | [Cat Jammies](https://www.curseforge.com/minecraft/mc-mods/cat-jammies) | 430906 | 5806687 |
-| [CC Tweakd (Unoffcial Port)](https://www.curseforge.com/minecraft/mc-mods/cc-tweakd-inoffcial-port) | 1247497 | 10508606 |
+| [CC: Tweaked](https://tweaked.cc) by SquidDev, 1.120.2 | in the pack | in the pack |
 | [Charging Gadgets](https://www.curseforge.com/minecraft/mc-mods/charging-gadgets) | 399757 | 5615790 |
 | [Chipped](https://www.curseforge.com/minecraft/mc-mods/chipped) | 456956 | 5813117 |
 | [Chisel Reborn [Forge/Fabric/NeoForge]](https://www.curseforge.com/minecraft/mc-mods/chisel-reborn) | 551763 | 10606265 |
@@ -107,6 +107,7 @@ Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForg
 | [Crash Assistant](https://www.curseforge.com/minecraft/mc-mods/crash-assistant) | 1154099 | 8636685 |
 | [Crash Utilities](https://www.curseforge.com/minecraft/mc-mods/crash-utilities) | 371813 | 5993450 |
 | [Create](https://www.curseforge.com/minecraft/mc-mods/create) | 328085 | 7963363 |
+| [Create Aeronautics](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics) | 676721 | 9711672 |
 | [Create Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition) | 439890 | 9029800 |
 | [Create Slice & Dice](https://www.curseforge.com/minecraft/mc-mods/slice-and-dice) | 659674 | 8929365 |
 | [Create: Aquatic Ambitions](https://www.curseforge.com/minecraft/mc-mods/create-aquatic-ambitions) | 1005676 | 8466444 |
@@ -393,6 +394,7 @@ Our own mod, Project Gargantua, and 486 mods by other people, all from CurseForg
 | [RFTools Utility](https://www.curseforge.com/minecraft/mc-mods/rftools-utility) | 342466 | 10644773 |
 | [Rhino](https://www.curseforge.com/minecraft/mc-mods/rhino) | 416294 | 8463898 |
 | [Roots Classic](https://www.curseforge.com/minecraft/mc-mods/roots-classic) | 295780 | 8860609 |
+| [Sable](https://www.curseforge.com/minecraft/mc-mods/sable) | 1312371 | 10459668 |
 | [Sawmill](https://www.curseforge.com/minecraft/mc-mods/sawmill) | 964817 | 9782035 |
 | [Scalable Cat's Force](https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force) | 320926 | 6737240 |
 | [Searchables](https://www.curseforge.com/minecraft/mc-mods/searchables) | 858542 | 5831692 |

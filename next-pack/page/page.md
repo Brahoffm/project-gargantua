@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.2.1: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.3.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -10,6 +10,7 @@ Live since December 29, 2026, now in version 1.2.1: [Project Gargantua](https://
 ## For the next version
 - Every file in the pack must already be approved on CurseForge, our own mod included.
 - Export it with the CurseForge app (Share Profile). A manifest written by hand is rejected, and so are CurseForge jars placed in `overrides`.
+- A mod that is not on CurseForge may only be in `overrides` if it is on their list of approved non-CurseForge mods, and the description must name it and its author. CC: Tweaked is on that list.
 - Play the exported pack from a fresh install.
 
 ---
@@ -32,13 +33,26 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 
 ### Good to know
 
-- Minecraft 1.21.1 with NeoForge, 487 mods. Give the game about 8 GB of memory.
+- Minecraft 1.21.1 with NeoForge, 489 mods. Give the game about 8 GB of memory.
 - The first start takes a few minutes.
 - All other mods belong to their authors. The full list with links is in the Relations tab.
+- One mod is not hosted on CurseForge and comes inside the pack: [CC: Tweaked](https://tweaked.cc) by SquidDev, based on ComputerCraft by Daniel Ratcliffe. It is the unchanged official file.
 
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.3.0
+
+Build it, then fly it. This version adds Create Aeronautics, so you can make airships, planes, cars and anything else that moves.
+
+- Added: Create Aeronautics 1.3.3
+- Added: Sable 2.0.7, the physics that Create Aeronautics needs
+- Changed: CC: Tweaked now comes inside the pack, because its CurseForge page is gone. It is the same file as before
+- All other mods stay the same, and so do your world and quest progress
+- Good to know: with a shader pack turned on, moving builds can look wrong. This is a known issue in Create Aeronautics. Turn shaders off if you see it.
 
 ---
 
