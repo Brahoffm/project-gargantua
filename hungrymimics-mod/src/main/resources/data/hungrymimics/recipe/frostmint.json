@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:ingredient/basil"
+  },
+  {
+   "item": "minecraft:packed_ice"
+  },
+  {
+   "item": "minecraft:packed_ice"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:frostmint",
+  "count": 1
+ }
+}

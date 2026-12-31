@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:brick"
+  }
+ },
+ "result": {
+  "id": "hungrymimics:plate",
+  "count": 6
+ }
+}

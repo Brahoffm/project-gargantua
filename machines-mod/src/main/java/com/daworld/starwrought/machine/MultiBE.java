@@ -80,7 +80,7 @@ public abstract class MultiBE extends MachineBE {
     @Override protected void saveAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.saveAdditional(t, r); t.putLong("worked", worked); }
     @Override protected void loadAdditional(net.minecraft.nbt.CompoundTag t, net.minecraft.core.HolderLookup.Provider r) { super.loadAdditional(t, r); worked = t.getLong("worked"); }
 
-    @Override protected boolean built() { return formed; }
+    @Override public boolean built() { return formed; }
     @Override protected void everyTick() { if ((level.getGameTime() + worldPosition.asLong()) % 20 == 0) { look(); if (formed) relicDue(); } }
     @Override public void onLoad() { super.onLoad(); if (level != null && level.isClientSide) formed = true; }
     /** checks the shape again; parts in chunks that aren't loaded count as they were */

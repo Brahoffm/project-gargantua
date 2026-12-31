@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:oil_seeds"
+  },
+  {
+   "tag": "hungrymimics:oil_seeds"
+  },
+  {
+   "tag": "hungrymimics:oil_seeds"
+  },
+  {
+   "tag": "hungrymimics:oil_seeds"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:oil",
+  "count": 2
+ }
+}

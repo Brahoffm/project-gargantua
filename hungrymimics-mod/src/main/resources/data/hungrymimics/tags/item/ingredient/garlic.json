@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:garlic",
+  {
+   "id": "#c:crops/garlic",
+   "required": false
+  },
+  {
+   "id": "#c:crops/garlics",
+   "required": false
+  },
+  {
+   "id": "#c:foods/garlic",
+   "required": false
+  },
+  {
+   "id": "#c:foods/garlics",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/garlic",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/garlics",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/garlic",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/garlics",
+   "required": false
+  }
+ ]
+}

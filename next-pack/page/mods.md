@@ -1,6 +1,6 @@
 # Mods in the Project Gargantua modpack
 
-Our own mod, Project Gargantua, and 488 mods by other people, all from CurseForge except CC: Tweaked, which comes inside the pack. The numbers are CurseForge's project and file. This is the list for version 1.3.0. Create Aeronautics and Sable are new since 1.2.2.
+Our own mods (Project Gargantua, Hungry Mimics and Woodworker's Haven) and 488 mods by other people, all from CurseForge except CC: Tweaked, which comes inside the pack. The numbers are CurseForge's project and file. This is the list for version 1.4.0. Hungry Mimics and Woodworker's Haven are new since 1.3.0.
 
 | Mod | Project | File |
 | --- | --- | --- |
@@ -205,6 +205,7 @@ Our own mod, Project Gargantua, and 488 mods by other people, all from CurseForg
 | [Hardened Armadillos](https://www.curseforge.com/minecraft/mc-mods/hardened-armadillos) | 1001266 | 5939448 |
 | [Hey Berry! SHUT UP](https://www.curseforge.com/minecraft/mc-mods/heyberryshutup) | 634227 | 5517177 |
 | [Hostile Neural Networks](https://www.curseforge.com/minecraft/mc-mods/hostile-neural-networks) | 552574 | 9712530 |
+| [Hungry Mimics](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics) | 1921875 | 10755466 |
 | [I'm Fast](https://www.curseforge.com/minecraft/mc-mods/im-fast) | 1111501 | 8747159 |
 | [IceAndFire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce) | 1040076 | 10680262 |
 | [Iceberg [Neo/Forge]](https://www.curseforge.com/minecraft/mc-mods/iceberg) | 520110 | 10170717 |
@@ -472,6 +473,7 @@ Our own mod, Project Gargantua, and 488 mods by other people, all from CurseForg
 | [Wireless Chargers](https://www.curseforge.com/minecraft/mc-mods/wireless-chargers) | 510656 | 10513028 |
 | [Wither Skeleton Tweaks](https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) | 255902 | 6751432 |
 | [WITS (What Is This Structure?)](https://www.curseforge.com/minecraft/mc-mods/wits) | 909375 | 8412915 |
+| [Woodworker's Haven](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven) | 1921129 | 10749822 |
 | [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | 260912 | 10644711 |
 | [Xtones Reworked](https://www.curseforge.com/minecraft/mc-mods/xtones-reworked) | 694231 | 7032490 |
 | [XyCraft](https://www.curseforge.com/minecraft/mc-mods/xycraft) | 653786 | 6872525 |

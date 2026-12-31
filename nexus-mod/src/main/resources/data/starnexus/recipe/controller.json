@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GEG",
+  "CSC",
+  "PMP"
+ ],
+ "key": {
+  "G": {
+   "item": "ironstar:pressure_gauge"
+  },
+  "E": {
+   "item": "minecraft:ender_eye"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "S": {
+   "item": "starhold:silo_controller"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "M": {
+   "item": "ironstar:machine_casing"
+  }
+ },
+ "result": {
+  "id": "starnexus:controller",
+  "count": 1
+ }
+}

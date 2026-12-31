@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:polished_andesite"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:top",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "top:stone"
+   ]
+  }
+ }
+}

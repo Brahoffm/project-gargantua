@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:basil",
+  {
+   "id": "#c:crops/basil",
+   "required": false
+  },
+  {
+   "id": "#c:crops/basils",
+   "required": false
+  },
+  {
+   "id": "#c:foods/basil",
+   "required": false
+  },
+  {
+   "id": "#c:foods/basils",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/basil",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/basils",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/basil",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/basils",
+   "required": false
+  }
+ ]
+}

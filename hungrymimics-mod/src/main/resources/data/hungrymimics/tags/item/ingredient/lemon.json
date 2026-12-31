@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:lemon",
+  {
+   "id": "#c:crops/lemon",
+   "required": false
+  },
+  {
+   "id": "#c:crops/lemons",
+   "required": false
+  },
+  {
+   "id": "#c:foods/lemon",
+   "required": false
+  },
+  {
+   "id": "#c:foods/lemons",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/lemon",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/lemons",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/lemon",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/lemons",
+   "required": false
+  }
+ ]
+}

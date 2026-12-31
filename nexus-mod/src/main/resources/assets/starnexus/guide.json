@@ -1,0 +1,85 @@
+{
+ "name": "starnexus.guide.book",
+ "icon": "starnexus:controller",
+ "tabs": [
+  {
+   "name": "starnexus.guide.tab.0",
+   "icon": "starnexus:controller"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "starnexus:start",
+   "name": "starnexus.guide.start",
+   "tab": 0,
+   "icon": "starnexus:controller",
+   "blocks": [
+    "starnexus:controller"
+   ],
+   "pages": [
+    {
+     "text": "starnexus.guide.start.1"
+    },
+    {
+     "text": "starnexus.guide.start.2"
+    },
+    {
+     "text": "starnexus.guide.start.3"
+    },
+    {
+     "text": "starnexus.guide.start.4"
+    }
+   ],
+   "make": [
+    "starnexus:controller"
+   ]
+  },
+  {
+   "id": "starnexus:store",
+   "name": "starnexus.guide.store",
+   "tab": 0,
+   "icon": "starnexus:dock",
+   "blocks": [
+    "starnexus:dock"
+   ],
+   "pages": [
+    {
+     "text": "starnexus.guide.store.1"
+    },
+    {
+     "text": "starnexus.guide.store.2"
+    },
+    {
+     "text": "starnexus.guide.store.3"
+    },
+    {
+     "text": "starnexus.guide.store.4"
+    }
+   ],
+   "make": [
+    "starnexus:dock"
+   ]
+  },
+  {
+   "id": "starnexus:drones",
+   "name": "starnexus.guide.drones",
+   "tab": 0,
+   "icon": "starnexus:scanner",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "starnexus.guide.drones.1"
+    },
+    {
+     "text": "starnexus.guide.drones.2"
+    },
+    {
+     "text": "starnexus.guide.drones.3"
+    }
+   ],
+   "make": [
+    "starnexus:scanner"
+   ]
+  }
+ ]
+}

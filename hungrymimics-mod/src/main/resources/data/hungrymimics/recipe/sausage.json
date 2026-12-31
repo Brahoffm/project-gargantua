@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:porkchop"
+  },
+  {
+   "tag": "hungrymimics:ingredient/black_pepper"
+  },
+  {
+   "item": "hungrymimics:kitchen_knife"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:sausage",
+  "count": 3
+ }
+}

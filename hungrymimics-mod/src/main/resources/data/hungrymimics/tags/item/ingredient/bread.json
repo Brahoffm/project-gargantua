@@ -1,0 +1,37 @@
+{
+ "values": [
+  "minecraft:bread",
+  {
+   "id": "#c:crops/bread",
+   "required": false
+  },
+  {
+   "id": "#c:crops/breads",
+   "required": false
+  },
+  {
+   "id": "#c:foods/bread",
+   "required": false
+  },
+  {
+   "id": "#c:foods/breads",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/bread",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/breads",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/bread",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/breads",
+   "required": false
+  }
+ ]
+}

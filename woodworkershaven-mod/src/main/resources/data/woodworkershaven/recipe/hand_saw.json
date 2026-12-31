@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "IIT",
+  "  T"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "T": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:hand_saw",
+  "count": 1
+ }
+}

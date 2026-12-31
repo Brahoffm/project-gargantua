@@ -199,6 +199,19 @@ description='''Part of Project Gargantua. Settles crafting clashes in the Projec
     side="BOTH"
 
 [[mods]]
+modId="starnexus"
+version="${v.starnexus}"
+displayName="The Nexus"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. One tower that every storage is linked to, with drones that carry, scout and build.'''
+[[dependencies.starnexus]]
+    modId="ae2"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mods]]
 modId="starcharts"
 version="${v.starcharts}"
 displayName="Star Charts"

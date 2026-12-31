@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:soybean",
+  {
+   "id": "#c:crops/soybean",
+   "required": false
+  },
+  {
+   "id": "#c:crops/soybeans",
+   "required": false
+  },
+  {
+   "id": "#c:foods/soybean",
+   "required": false
+  },
+  {
+   "id": "#c:foods/soybeans",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/soybean",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/soybeans",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/soybean",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/soybeans",
+   "required": false
+  }
+ ]
+}

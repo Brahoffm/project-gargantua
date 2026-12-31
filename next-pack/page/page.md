@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.3.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.4.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -21,7 +21,9 @@ Project Gargantua is a big tech and magic pack with a goal: every road leads to 
 
 ### What's in it
 
-- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars and ten backpacks.
+- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars, ten backpacks, and the Nexus: one tower for all your storage, with drones that carry, scout and build.
+- **Hungry Mimics.** Living pots, a potion brewer and a spellbook that eat what you feed them and give you meals, potions and enchantments.
+- **Woodworker's Haven.** 142 pieces of furniture that you saw, shape and put together by hand.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
 - **A quest book that teaches.** 101 chapters, for our own mod and the big mods around it.
 - **Tech and magic side by side.** Create, Mekanism, Applied Energistics 2 and Oritech next to Ars Nouveau, Iron's Spells, Occultism and Mystical Agriculture.
@@ -33,7 +35,7 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 
 ### Good to know
 
-- Minecraft 1.21.1 with NeoForge, 489 mods. Give the game about 8 GB of memory.
+- Minecraft 1.21.1 with NeoForge, 491 mods. Give the game about 8 GB of memory.
 - The first start takes a few minutes.
 - All other mods belong to their authors. The full list with links is in the Relations tab.
 - One mod is not hosted on CurseForge and comes inside the pack: [CC: Tweaked](https://tweaked.cc) by SquidDev, based on ComputerCraft by Daniel Ratcliffe. It is the unchanged official file.
@@ -41,6 +43,18 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.4.0
+
+Three big additions, all made by us.
+
+- Added: Hungry Mimics 1.0.0. Feed a living cooking pot, a Blaze Brewer for potions and a Spellbook for enchantments
+- Added: Woodworker's Haven 1.0.0. 142 pieces of furniture, made by hand from planks
+- Updated: Project Gargantua (our mod) 1.2.0 with the Nexus, a tower that all your storage is linked to. It holds billions of items, makes what you order, keeps machines supplied, and sends out scouts and builders
+- The Nexus has its own chapter in the Gargantua Guide
+- All other mods stay the same, and so do your world and quest progress
 
 ---
 

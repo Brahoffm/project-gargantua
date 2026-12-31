@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:peach",
+  {
+   "id": "#c:crops/peach",
+   "required": false
+  },
+  {
+   "id": "#c:crops/peachs",
+   "required": false
+  },
+  {
+   "id": "#c:foods/peach",
+   "required": false
+  },
+  {
+   "id": "#c:foods/peachs",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/peach",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/peachs",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/peach",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/peachs",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CDC",
+  "DQD",
+  "CDC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:calcite"
+  },
+  "Q": {
+   "item": "minecraft:quartz"
+  },
+  "D": {
+   "tag": "c:dyes/pink"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:top",
+  "count": 8,
+  "components": {
+   "woodworkershaven:finish": [
+    "top:pinkmarble"
+   ]
+  }
+ }
+}

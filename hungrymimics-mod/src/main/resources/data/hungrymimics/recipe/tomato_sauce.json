@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:ingredient/tomato"
+  },
+  {
+   "tag": "hungrymimics:ingredient/tomato"
+  },
+  {
+   "tag": "hungrymimics:ingredient/tomato"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:tomato_sauce",
+  "count": 2
+ }
+}

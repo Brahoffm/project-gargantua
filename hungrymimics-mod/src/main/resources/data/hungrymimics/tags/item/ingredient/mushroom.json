@@ -1,0 +1,38 @@
+{
+ "values": [
+  "minecraft:brown_mushroom",
+  "minecraft:red_mushroom",
+  {
+   "id": "#c:crops/mushroom",
+   "required": false
+  },
+  {
+   "id": "#c:crops/mushrooms",
+   "required": false
+  },
+  {
+   "id": "#c:foods/mushroom",
+   "required": false
+  },
+  {
+   "id": "#c:foods/mushrooms",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/mushroom",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/mushrooms",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/mushroom",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/mushrooms",
+   "required": false
+  }
+ ]
+}

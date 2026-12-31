@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "tag": "c:dyes/yellow"
+  },
+  {
+   "tag": "c:dyes/orange"
+  }
+ ],
+ "result": {
+  "id": "woodworkershaven:enamel",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "enamel:gold"
+   ]
+  }
+ }
+}

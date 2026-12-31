@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CQC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:calcite"
+  },
+  "Q": {
+   "item": "minecraft:quartz"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:top",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "top:marble"
+   ]
+  }
+ }
+}

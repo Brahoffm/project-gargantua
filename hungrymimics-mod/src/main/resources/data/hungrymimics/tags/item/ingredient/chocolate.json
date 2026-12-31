@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:chocolate",
+  {
+   "id": "#c:crops/chocolate",
+   "required": false
+  },
+  {
+   "id": "#c:crops/chocolates",
+   "required": false
+  },
+  {
+   "id": "#c:foods/chocolate",
+   "required": false
+  },
+  {
+   "id": "#c:foods/chocolates",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/chocolate",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/chocolates",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/chocolate",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/chocolates",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "item": "woodworkershaven:enamel"
+  },
+  {
+   "tag": "c:dyes/white"
+  },
+  {
+   "tag": "c:dyes/brown"
+  }
+ ],
+ "result": {
+  "id": "woodworkershaven:enamel",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "enamel:beige"
+   ]
+  }
+ }
+}

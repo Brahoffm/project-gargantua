@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:ingredient/flour"
+  },
+  {
+   "tag": "hungrymimics:ingredient/flour"
+  },
+  {
+   "tag": "hungrymimics:ingredient/egg"
+  },
+  {
+   "item": "hungrymimics:kitchen_knife"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:pasta",
+  "count": 4
+ }
+}

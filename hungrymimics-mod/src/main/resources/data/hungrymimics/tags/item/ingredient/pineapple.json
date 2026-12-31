@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:pineapple",
+  {
+   "id": "#c:crops/pineapple",
+   "required": false
+  },
+  {
+   "id": "#c:crops/pineapples",
+   "required": false
+  },
+  {
+   "id": "#c:foods/pineapple",
+   "required": false
+  },
+  {
+   "id": "#c:foods/pineapples",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/pineapple",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/pineapples",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/pineapple",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/pineapples",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:tea_leaves",
+  {
+   "id": "#c:crops/tea_leaves",
+   "required": false
+  },
+  {
+   "id": "#c:crops/tea_leavess",
+   "required": false
+  },
+  {
+   "id": "#c:foods/tea_leaves",
+   "required": false
+  },
+  {
+   "id": "#c:foods/tea_leavess",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/tea_leaves",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/tea_leavess",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/tea_leaves",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/tea_leavess",
+   "required": false
+  }
+ ]
+}

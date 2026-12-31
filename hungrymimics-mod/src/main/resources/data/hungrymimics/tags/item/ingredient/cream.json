@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:cream",
+  {
+   "id": "#c:crops/cream",
+   "required": false
+  },
+  {
+   "id": "#c:crops/creams",
+   "required": false
+  },
+  {
+   "id": "#c:foods/cream",
+   "required": false
+  },
+  {
+   "id": "#c:foods/creams",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/cream",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/creams",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/cream",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/creams",
+   "required": false
+  }
+ ]
+}

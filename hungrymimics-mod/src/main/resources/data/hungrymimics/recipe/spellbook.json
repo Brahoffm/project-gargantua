@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "LBL",
+  "ETE",
+  " G "
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:lapis_block"
+  },
+  "B": {
+   "item": "minecraft:bone"
+  },
+  "E": {
+   "item": "minecraft:leather"
+  },
+  "T": {
+   "item": "minecraft:enchanting_table"
+  },
+  "G": {
+   "item": "minecraft:slime_ball"
+  }
+ },
+ "result": {
+  "id": "hungrymimics:spellbook",
+  "count": 1
+ }
+}

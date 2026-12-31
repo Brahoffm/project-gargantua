@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:milk_bucket"
+  },
+  {
+   "item": "minecraft:sugar"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:cream",
+  "count": 2
+ }
+}

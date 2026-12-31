@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "starnexus:block/controller"
+  },
+  "facing=east": {
+   "model": "starnexus:block/controller",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "starnexus:block/controller",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "starnexus:block/controller",
+   "y": 270
+  }
+ }
+}

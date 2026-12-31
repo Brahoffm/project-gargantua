@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:blueberry",
+  {
+   "id": "#c:crops/blueberry",
+   "required": false
+  },
+  {
+   "id": "#c:crops/blueberrys",
+   "required": false
+  },
+  {
+   "id": "#c:foods/blueberry",
+   "required": false
+  },
+  {
+   "id": "#c:foods/blueberrys",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/blueberry",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/blueberrys",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/blueberry",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/blueberrys",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:zucchini",
+  {
+   "id": "#c:crops/zucchini",
+   "required": false
+  },
+  {
+   "id": "#c:crops/zucchinis",
+   "required": false
+  },
+  {
+   "id": "#c:foods/zucchini",
+   "required": false
+  },
+  {
+   "id": "#c:foods/zucchinis",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/zucchini",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/zucchinis",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/zucchini",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/zucchinis",
+   "required": false
+  }
+ ]
+}

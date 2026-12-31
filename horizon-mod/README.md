@@ -2,7 +2,7 @@
 
 **All of our mods in one jar, for CurseForge.** An original mod of the Project Gargantua pack. All rights reserved.
 
-Nothing is copied into this folder. The build takes the code and files from the folders of the fourteen mods next door, so a change there is in the next build. Every part keeps its own id, so worlds made with the separate jars keep working. Never put this jar next to the separate ones.
+Nothing is copied into this folder. The build takes the code and files from the folders of the fifteen mods next door, so a change there is in the next build. Every part keeps its own id, so worlds made with the separate jars keep working. Never put this jar next to the separate ones.
 
 | | |
 |---|---|

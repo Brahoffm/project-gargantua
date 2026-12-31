@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RPR",
+  "BSB",
+  " G "
+ ],
+ "key": {
+  "R": {
+   "item": "minecraft:blaze_rod"
+  },
+  "P": {
+   "item": "minecraft:blaze_powder"
+  },
+  "B": {
+   "item": "minecraft:bone"
+  },
+  "S": {
+   "item": "minecraft:brewing_stand"
+  },
+  "G": {
+   "item": "minecraft:slime_ball"
+  }
+ },
+ "result": {
+  "id": "hungrymimics:blaze_brewer",
+  "count": 1
+ }
+}

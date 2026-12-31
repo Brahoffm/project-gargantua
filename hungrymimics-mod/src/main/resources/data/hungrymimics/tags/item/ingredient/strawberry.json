@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:strawberry",
+  {
+   "id": "#c:crops/strawberry",
+   "required": false
+  },
+  {
+   "id": "#c:crops/strawberrys",
+   "required": false
+  },
+  {
+   "id": "#c:foods/strawberry",
+   "required": false
+  },
+  {
+   "id": "#c:foods/strawberrys",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/strawberry",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/strawberrys",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/strawberry",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/strawberrys",
+   "required": false
+  }
+ ]
+}

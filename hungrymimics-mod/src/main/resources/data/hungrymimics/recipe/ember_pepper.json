@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:ingredient/chili_pepper"
+  },
+  {
+   "item": "minecraft:blaze_powder"
+  },
+  {
+   "item": "minecraft:blaze_powder"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:ember_pepper",
+  "count": 1
+ }
+}

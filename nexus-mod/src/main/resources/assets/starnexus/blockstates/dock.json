@@ -1,0 +1,108 @@
+{
+ "variants": {
+  "facing=down,mode=0": {
+   "model": "starnexus:block/dock_0"
+  },
+  "facing=down,mode=1": {
+   "model": "starnexus:block/dock_1"
+  },
+  "facing=down,mode=2": {
+   "model": "starnexus:block/dock_2"
+  },
+  "facing=down,mode=3": {
+   "model": "starnexus:block/dock_3"
+  },
+  "facing=up,mode=0": {
+   "model": "starnexus:block/dock_0",
+   "x": 180
+  },
+  "facing=up,mode=1": {
+   "model": "starnexus:block/dock_1",
+   "x": 180
+  },
+  "facing=up,mode=2": {
+   "model": "starnexus:block/dock_2",
+   "x": 180
+  },
+  "facing=up,mode=3": {
+   "model": "starnexus:block/dock_3",
+   "x": 180
+  },
+  "facing=south,mode=0": {
+   "model": "starnexus:block/dock_0",
+   "x": 90
+  },
+  "facing=south,mode=1": {
+   "model": "starnexus:block/dock_1",
+   "x": 90
+  },
+  "facing=south,mode=2": {
+   "model": "starnexus:block/dock_2",
+   "x": 90
+  },
+  "facing=south,mode=3": {
+   "model": "starnexus:block/dock_3",
+   "x": 90
+  },
+  "facing=north,mode=0": {
+   "model": "starnexus:block/dock_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=north,mode=1": {
+   "model": "starnexus:block/dock_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=north,mode=2": {
+   "model": "starnexus:block/dock_2",
+   "x": 90,
+   "y": 180
+  },
+  "facing=north,mode=3": {
+   "model": "starnexus:block/dock_3",
+   "x": 90,
+   "y": 180
+  },
+  "facing=east,mode=0": {
+   "model": "starnexus:block/dock_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east,mode=1": {
+   "model": "starnexus:block/dock_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east,mode=2": {
+   "model": "starnexus:block/dock_2",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east,mode=3": {
+   "model": "starnexus:block/dock_3",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,mode=0": {
+   "model": "starnexus:block/dock_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west,mode=1": {
+   "model": "starnexus:block/dock_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west,mode=2": {
+   "model": "starnexus:block/dock_2",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west,mode=3": {
+   "model": "starnexus:block/dock_3",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

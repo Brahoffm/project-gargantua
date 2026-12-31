@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:tortilla",
+  {
+   "id": "#c:crops/tortilla",
+   "required": false
+  },
+  {
+   "id": "#c:crops/tortillas",
+   "required": false
+  },
+  {
+   "id": "#c:foods/tortilla",
+   "required": false
+  },
+  {
+   "id": "#c:foods/tortillas",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/tortilla",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/tortillas",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/tortilla",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/tortillas",
+   "required": false
+  }
+ ]
+}

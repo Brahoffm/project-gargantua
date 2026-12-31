@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "hungrymimics:ingredient/corn"
+  },
+  {
+   "tag": "hungrymimics:ingredient/corn"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:tortilla",
+  "count": 3
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:bone"
+  },
+  {
+   "item": "minecraft:bone"
+  },
+  {
+   "tag": "hungrymimics:ingredient/carrot"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:broth",
+  "count": 4
+ }
+}

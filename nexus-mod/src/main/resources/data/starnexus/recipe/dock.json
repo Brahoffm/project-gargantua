@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C",
+  "E",
+  "P"
+ ],
+ "key": {
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "E": {
+   "item": "minecraft:ender_pearl"
+  }
+ },
+ "result": {
+  "id": "starnexus:dock",
+  "count": 4
+ }
+}

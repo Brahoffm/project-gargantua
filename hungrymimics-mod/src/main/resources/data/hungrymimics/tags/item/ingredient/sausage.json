@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:sausage",
+  {
+   "id": "#c:crops/sausage",
+   "required": false
+  },
+  {
+   "id": "#c:crops/sausages",
+   "required": false
+  },
+  {
+   "id": "#c:foods/sausage",
+   "required": false
+  },
+  {
+   "id": "#c:foods/sausages",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/sausage",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/sausages",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/sausage",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/sausages",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "leaves": "hungrymimics:block/peach_tree_leaves",
+  "particle": "hungrymimics:block/peach_tree_leaves"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0,
+    0.5
+   ],
+   "to": [
+    15.5,
+    13,
+    15.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#leaves"
+    },
+    "east": {
+     "texture": "#leaves"
+    },
+    "south": {
+     "texture": "#leaves"
+    },
+    "west": {
+     "texture": "#leaves"
+    },
+    "up": {
+     "texture": "#leaves"
+    },
+    "down": {
+     "texture": "#leaves"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    13,
+    3
+   ],
+   "to": [
+    13,
+    16,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#leaves"
+    },
+    "east": {
+     "texture": "#leaves"
+    },
+    "south": {
+     "texture": "#leaves"
+    },
+    "west": {
+     "texture": "#leaves"
+    },
+    "up": {
+     "texture": "#leaves"
+    }
+   }
+  }
+ ]
+}

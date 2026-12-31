@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "N N",
+  " C "
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:gold_nugget"
+  },
+  "C": {
+   "item": "minecraft:copper_ingot"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:fitting",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "metal:rose"
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:coconut",
+  {
+   "id": "#c:crops/coconut",
+   "required": false
+  },
+  {
+   "id": "#c:crops/coconuts",
+   "required": false
+  },
+  {
+   "id": "#c:foods/coconut",
+   "required": false
+  },
+  {
+   "id": "#c:foods/coconuts",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/coconut",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/coconuts",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/coconut",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/coconuts",
+   "required": false
+  }
+ ]
+}

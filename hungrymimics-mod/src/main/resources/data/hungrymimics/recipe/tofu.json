@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "hungrymimics:soybean"
+  },
+  {
+   "item": "hungrymimics:soybean"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  },
+  {
+   "item": "hungrymimics:mixing_bowl"
+  }
+ ],
+ "result": {
+  "id": "hungrymimics:tofu",
+  "count": 2
+ }
+}

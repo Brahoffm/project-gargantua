@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GC",
+  "PP"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:spyglass"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  }
+ },
+ "result": {
+  "id": "starnexus:scanner",
+  "count": 1
+ }
+}

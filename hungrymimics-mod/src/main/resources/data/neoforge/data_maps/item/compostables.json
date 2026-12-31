@@ -1,0 +1,142 @@
+{
+ "values": {
+  "hungrymimics:tomato": {
+   "chance": 0.65
+  },
+  "hungrymimics:bell_pepper": {
+   "chance": 0.65
+  },
+  "hungrymimics:chili_pepper": {
+   "chance": 0.65
+  },
+  "hungrymimics:peas": {
+   "chance": 0.65
+  },
+  "hungrymimics:cucumber": {
+   "chance": 0.65
+  },
+  "hungrymimics:zucchini": {
+   "chance": 0.65
+  },
+  "hungrymimics:eggplant": {
+   "chance": 0.65
+  },
+  "hungrymimics:black_beans": {
+   "chance": 0.65
+  },
+  "hungrymimics:soybean": {
+   "chance": 0.65
+  },
+  "hungrymimics:strawberry": {
+   "chance": 0.65
+  },
+  "hungrymimics:raspberry": {
+   "chance": 0.65
+  },
+  "hungrymimics:blueberry": {
+   "chance": 0.65
+  },
+  "hungrymimics:grapes": {
+   "chance": 0.65
+  },
+  "hungrymimics:black_pepper": {
+   "chance": 0.65
+  },
+  "hungrymimics:vanilla": {
+   "chance": 0.65
+  },
+  "hungrymimics:coffee_beans": {
+   "chance": 0.65
+  },
+  "hungrymimics:ember_pepper": {
+   "chance": 0.65
+  },
+  "hungrymimics:moonmelon": {
+   "chance": 0.65
+  },
+  "hungrymimics:honeybell": {
+   "chance": 0.65
+  },
+  "hungrymimics:onion": {
+   "chance": 0.65
+  },
+  "hungrymimics:garlic": {
+   "chance": 0.65
+  },
+  "hungrymimics:sweet_potato": {
+   "chance": 0.65
+  },
+  "hungrymimics:peanut": {
+   "chance": 0.65
+  },
+  "hungrymimics:ginger": {
+   "chance": 0.65
+  },
+  "hungrymimics:leek": {
+   "chance": 0.65
+  },
+  "hungrymimics:celery": {
+   "chance": 0.65
+  },
+  "hungrymimics:spinach": {
+   "chance": 0.65
+  },
+  "hungrymimics:lettuce": {
+   "chance": 0.65
+  },
+  "hungrymimics:cabbage": {
+   "chance": 0.65
+  },
+  "hungrymimics:broccoli": {
+   "chance": 0.65
+  },
+  "hungrymimics:pineapple": {
+   "chance": 0.65
+  },
+  "hungrymimics:cloudcap": {
+   "chance": 0.65
+  },
+  "hungrymimics:corn": {
+   "chance": 0.65
+  },
+  "hungrymimics:rice": {
+   "chance": 0.65
+  },
+  "hungrymimics:oats": {
+   "chance": 0.65
+  },
+  "hungrymimics:basil": {
+   "chance": 0.65
+  },
+  "hungrymimics:tea_leaves": {
+   "chance": 0.65
+  },
+  "hungrymimics:frostmint": {
+   "chance": 0.65
+  },
+  "hungrymimics:banana": {
+   "chance": 0.65
+  },
+  "hungrymimics:orange": {
+   "chance": 0.65
+  },
+  "hungrymimics:lemon": {
+   "chance": 0.65
+  },
+  "hungrymimics:peach": {
+   "chance": 0.65
+  },
+  "hungrymimics:mango": {
+   "chance": 0.65
+  },
+  "hungrymimics:avocado": {
+   "chance": 0.65
+  },
+  "hungrymimics:coconut": {
+   "chance": 0.65
+  },
+  "hungrymimics:cinnamon": {
+   "chance": 0.65
+  }
+ }
+}

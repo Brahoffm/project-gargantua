@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "N N",
+  " C "
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:iron_nugget"
+  },
+  "C": {
+   "tag": "c:dyes/white"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:fitting",
+  "count": 2,
+  "components": {
+   "woodworkershaven:finish": [
+    "metal:white"
+   ]
+  }
+ }
+}

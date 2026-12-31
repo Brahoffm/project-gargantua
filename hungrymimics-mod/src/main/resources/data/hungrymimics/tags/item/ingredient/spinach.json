@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:spinach",
+  {
+   "id": "#c:crops/spinach",
+   "required": false
+  },
+  {
+   "id": "#c:crops/spinachs",
+   "required": false
+  },
+  {
+   "id": "#c:foods/spinach",
+   "required": false
+  },
+  {
+   "id": "#c:foods/spinachs",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/spinach",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/spinachs",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/spinach",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/spinachs",
+   "required": false
+  }
+ ]
+}

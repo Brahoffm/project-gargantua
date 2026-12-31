@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:chili_pepper",
+  {
+   "id": "#c:crops/chili_pepper",
+   "required": false
+  },
+  {
+   "id": "#c:crops/chili_peppers",
+   "required": false
+  },
+  {
+   "id": "#c:foods/chili_pepper",
+   "required": false
+  },
+  {
+   "id": "#c:foods/chili_peppers",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/chili_pepper",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/chili_peppers",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/chili_pepper",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/chili_peppers",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "hungrymimics:item/big_flask_fluid",
+  "layer1": "hungrymimics:item/big_flask"
+ }
+}

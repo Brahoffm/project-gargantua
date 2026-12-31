@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:broccoli",
+  {
+   "id": "#c:crops/broccoli",
+   "required": false
+  },
+  {
+   "id": "#c:crops/broccolis",
+   "required": false
+  },
+  {
+   "id": "#c:foods/broccoli",
+   "required": false
+  },
+  {
+   "id": "#c:foods/broccolis",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/broccoli",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/broccolis",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/broccoli",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/broccolis",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:mango",
+  {
+   "id": "#c:crops/mango",
+   "required": false
+  },
+  {
+   "id": "#c:crops/mangos",
+   "required": false
+  },
+  {
+   "id": "#c:foods/mango",
+   "required": false
+  },
+  {
+   "id": "#c:foods/mangos",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/mango",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/mangos",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/mango",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/mangos",
+   "required": false
+  }
+ ]
+}

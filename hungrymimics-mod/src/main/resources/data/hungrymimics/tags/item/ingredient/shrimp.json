@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:shrimp",
+  {
+   "id": "#c:crops/shrimp",
+   "required": false
+  },
+  {
+   "id": "#c:crops/shrimps",
+   "required": false
+  },
+  {
+   "id": "#c:foods/shrimp",
+   "required": false
+  },
+  {
+   "id": "#c:foods/shrimps",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/shrimp",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/shrimps",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/shrimp",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/shrimps",
+   "required": false
+  }
+ ]
+}

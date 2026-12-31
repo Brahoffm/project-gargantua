@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "LLL",
+  " T ",
+  " T "
+ ],
+ "key": {
+  "L": {
+   "tag": "minecraft:logs"
+  },
+  "T": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "woodworkershaven:mallet",
+  "count": 1
+ }
+}

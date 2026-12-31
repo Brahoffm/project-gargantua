@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "hungrymimics:item/pasta_with_sauce_and_meatballs"
+ }
+}

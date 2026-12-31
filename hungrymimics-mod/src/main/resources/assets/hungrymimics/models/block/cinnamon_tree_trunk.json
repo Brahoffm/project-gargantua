@@ -1,0 +1,60 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "trunk": "hungrymimics:block/tree_trunk",
+  "particle": "hungrymimics:block/tree_trunk"
+ },
+ "elements": [
+  {
+   "from": [
+    6.5,
+    0,
+    6.5
+   ],
+   "to": [
+    9.5,
+    16,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#trunk",
+     "uv": [
+      6,
+      0,
+      9,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#trunk",
+     "uv": [
+      6,
+      0,
+      9,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#trunk",
+     "uv": [
+      6,
+      0,
+      9,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#trunk",
+     "uv": [
+      6,
+      0,
+      9,
+      16
+     ]
+    }
+   }
+  }
+ ]
+}

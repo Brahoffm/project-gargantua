@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "S",
+  "B"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:stick"
+  },
+  "B": {
+   "item": "minecraft:bowl"
+  }
+ },
+ "result": {
+  "id": "hungrymimics:mixing_bowl",
+  "count": 1
+ }
+}

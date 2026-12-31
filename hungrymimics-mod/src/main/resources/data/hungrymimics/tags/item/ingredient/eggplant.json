@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:eggplant",
+  {
+   "id": "#c:crops/eggplant",
+   "required": false
+  },
+  {
+   "id": "#c:crops/eggplants",
+   "required": false
+  },
+  {
+   "id": "#c:foods/eggplant",
+   "required": false
+  },
+  {
+   "id": "#c:foods/eggplants",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/eggplant",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/eggplants",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/eggplant",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/eggplants",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:cabbage",
+  {
+   "id": "#c:crops/cabbage",
+   "required": false
+  },
+  {
+   "id": "#c:crops/cabbages",
+   "required": false
+  },
+  {
+   "id": "#c:foods/cabbage",
+   "required": false
+  },
+  {
+   "id": "#c:foods/cabbages",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/cabbage",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/cabbages",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/cabbage",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/cabbages",
+   "required": false
+  }
+ ]
+}

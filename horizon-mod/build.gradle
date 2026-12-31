@@ -17,7 +17,7 @@ if (project.hasProperty('dwBuildDir')) layout.buildDirectory = file(project.dwBu
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 // Steady Star is not part of it
-def parts = ['mod', 'vault-mod', 'machines-mod', 'ironstar-mod', 'stellarores-mod', 'starhold-mod', 'startouched-mod', 'armory-mod', 'stellarmobs-mod', 'packs-mod', 'stars-mod', 'links-mod', 'charts-mod', 'netfix-mod']
+def parts = ['mod', 'vault-mod', 'machines-mod', 'ironstar-mod', 'stellarores-mod', 'starhold-mod', 'startouched-mod', 'armory-mod', 'stellarmobs-mod', 'packs-mod', 'stars-mod', 'nexus-mod', 'links-mod', 'charts-mod', 'netfix-mod']
 def own = 'src/main/java', dev = project.hasProperty('dwDev')
 
 /** tags and data maps that two or more of the mods write are joined into one; two different files of any other kind with the same name stop the build */
@@ -110,7 +110,7 @@ dependencies {
     if (project.hasProperty('dwJar')) { playerImplementation files(project.dwJar); playerImplementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}" }
     if (project.hasProperty('dwWith')) localRuntime files(project.dwWith.split(';'))
     // the spell gear works with these when they are there
-    compileOnly fileTree(dir: project.hasProperty('dwPack') ? project.dwPack : '../armory-mod/libs', includes: ['irons_spellbooks-*.jar', 'ars_nouveau-*.jar', 'curios-neoforge-*.jar'])
+    compileOnly fileTree(dir: project.hasProperty('dwPack') ? project.dwPack : '../armory-mod/libs', includes: ['irons_spellbooks-*.jar', 'ars_nouveau-*.jar', 'curios-neoforge-*.jar', 'appliedenergistics2-*.jar'])
 }
 
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

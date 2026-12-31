@@ -5,7 +5,7 @@
 **Category:** Technology (main), Ores and Resources, Armor Tools and Weapons, Dimensions, Mobs, Storage
 **License:** All Rights Reserved
 **Environment:** client and server, NeoForge, 1.21.1, Java 21
-**Required:** GeckoLib. **Optional:** JEI, Curios, Iron's Spells 'n Spellbooks, Ars Nouveau, FTB Teams, FTB Quests, Compact Machines
+**Required:** GeckoLib. **Optional:** JEI, Curios, Iron's Spells 'n Spellbooks, Ars Nouveau, FTB Teams, FTB Quests, Compact Machines, Applied Energistics 2
 **Avatar:** `avatar.png` (400 x 400). **Gallery:** `pictures/`, all taken in the game and not edited, only cropped
 
 ---
@@ -47,6 +47,15 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - **World Stars** give what isn't ore: wood, stone, water, crops, dyes. **Wonder Stars** break the rules.
 - Nothing that mobs drop, no power and no experience comes out of it.
 
+### The Nexus
+- **One tower for all your storage:** link chests, drums, silos and machines to it and search, take and order everything at one desk. Three tiers, growing from 100 thousand to 100 billion items.
+- **Orders:** ask for something you don't have, and the Nexus makes it from what you own, step by step.
+- **The Nexus Dock:** one plate that fits on any side of any block. It sees what it sits on and shows it in the menu. A dock can store, empty a farm, or keep a machine supplied, such as ores for a furnace or the Star Orrery.
+- **Scouts** draw a map around you and find the nearest building or biome you pick. Two small portals on the tower's corners send them to the Nether and the End.
+- **Builders** put up what you scanned, block by block, from what the Nexus holds.
+- Four tower styles in each tier, four drone hulls, and your own colors, trails and names.
+- Works as storage for Applied Energistics 2 through a Storage Bus.
+
 ### Backpacks
 - **Ten Drifter Packs**, from leather to a black hole, with 27 to 270 slots. An upgrade keeps everything inside.
 - Wear one on your back, or put it down like a chest. Hoppers and pipes can use it there.
@@ -57,7 +66,7 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - **Nyx**, a banker you hire with a contract, keeps a personal vault for each player. With FTB Teams installed, **Orion** keeps one for each team.
 
 ### Good to know
-- **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Conjunction, Drifter Packs and so on). They always come together.
+- **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Conjunction, Drifter Packs, The Nexus and so on). They always come together.
 - **FTB Quests:** if it is installed and your quest book is empty, the mod fills it with its own quests. A book that already has quests is left alone.
 - **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
 - **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
@@ -67,6 +76,23 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Credits
 Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.2.0
+
+One big new part: **the Nexus**.
+
+- New: the Nexus, a tower that all your storage is linked to, in three tiers with room for up to 100 billion items and 20,000 different kinds. It needs power
+- New: order what you need, and it is made from what you own
+- New: the Nexus Dock, one plate for any side of any block. Use it for storage, to empty a farm, or to keep a machine supplied
+- New: scouts that map the land and find the building or biome you pick, and small portals that send them to the Nether and the End
+- New: builders that put up what you scanned with the Nexus Scanner
+- New: four tower styles in each tier, four drone hulls, colors, trails and names
+- New: a chapter about it in the Gargantua Guide
+- Works as storage for Applied Energistics 2 if that mod is installed
+- Good to know: supply runs carry items, not liquids
+- Your worlds stay as they are
 
 ---
 

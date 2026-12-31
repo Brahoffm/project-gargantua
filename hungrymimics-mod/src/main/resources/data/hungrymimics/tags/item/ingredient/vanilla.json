@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:vanilla",
+  {
+   "id": "#c:crops/vanilla",
+   "required": false
+  },
+  {
+   "id": "#c:crops/vanillas",
+   "required": false
+  },
+  {
+   "id": "#c:foods/vanilla",
+   "required": false
+  },
+  {
+   "id": "#c:foods/vanillas",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/vanilla",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/vanillas",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/vanilla",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/vanillas",
+   "required": false
+  }
+ ]
+}

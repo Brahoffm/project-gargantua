@@ -4,8 +4,9 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.3.0 is out now on CurseForge, with airships and other moving builds from Create Aeronautics. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.4.0 is out now on CurseForge, with the Nexus, Hungry Mimics and Woodworker's Haven. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
+- **Two more mods of our own**, each in its own file and part of the modpack: [Hungry Mimics](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics) and [Woodworker's Haven](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven).
 
 **[Download the modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua)** · **[Join our Discord](https://discord.gg/qdQfjSpuCh)**
 
@@ -35,6 +36,45 @@ The older names stay in this repository's history, releases and pages, so you ca
 | **Project Gargantua** | All of it together, since December 2026. |
 
 ## New in Project Gargantua
+
+### The Nexus
+
+One tower that all your storage is linked to.
+
+- **One desk for everything:** link chests, drums, silos and machines, then search, take and order from one place. Three tiers, growing from 100 thousand to 100 billion items.
+- **Orders:** ask for something you don't have, and the Nexus makes it from what you own, step by step.
+- **The Nexus Dock** fits on any side of any block. It can store, empty a farm, or keep a machine supplied.
+- **Scouts** draw a map around you and find the building or biome you pick. Two small portals on the tower send them to the Nether and the End.
+- **Builders** put up what you scanned, block by block.
+- **Four tower styles in each tier**, four drone hulls, and your own colors, trails and names.
+
+![The Nexus: its towers](horizon-mod/page/pictures/18_nexus_towers.png)
+
+New in version 1.2.0 of the mod and 1.4.0 of the modpack. Source in `nexus-mod/`.
+
+### Hungry Mimics
+
+Living blocks that eat what you feed them. A mod of its own, [on CurseForge](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics).
+
+- **Six cooking pots:** 75 meals in five qualities. The better you follow the recipe, the better the meal.
+- **The Blaze Brewer:** 20 potions, and eight special mixtures.
+- **The Spellbook:** eats enchanted gear, keeps the enchantments as pages, and fuses equal ones up to level XII.
+
+![Hungry Mimics: the six pots](hungrymimics-mod/page/pictures/01-six-pots.png)
+
+New in version 1.4.0 of the modpack. Source in `hungrymimics-mod/`.
+
+### Woodworker's Haven
+
+142 pieces of furniture that you build by hand. A mod of its own, [on CurseForge](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven).
+
+- **Saw, shape, assemble:** logs become planks, planks become parts, and the parts fit together where the piece will stand.
+- **Any wood, any color:** parts take the look of the wood you used, with 16 colors, 5 metals and 4 stone tops.
+- **It does something:** seats, beds, storage, lamps, doors and sinks all work.
+
+![Woodworker's Haven: a bedroom](woodworkershaven-mod/page/pictures/01-bedroom.png)
+
+New in version 1.4.0 of the modpack. Source in `woodworkershaven-mod/`.
 
 ### Conjunction
 

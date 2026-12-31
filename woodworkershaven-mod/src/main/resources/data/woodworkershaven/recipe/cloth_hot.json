@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "woodworkershaven:cloth"
+  },
+  {
+   "item": "woodworkershaven:cloth"
+  },
+  {
+   "item": "woodworkershaven:cloth"
+  },
+  {
+   "item": "woodworkershaven:cloth"
+  },
+  {
+   "tag": "c:dyes/magenta"
+  }
+ ],
+ "result": {
+  "id": "woodworkershaven:cloth",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "cloth:hot"
+   ]
+  }
+ }
+}

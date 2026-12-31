@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:corn",
+  {
+   "id": "#c:crops/corn",
+   "required": false
+  },
+  {
+   "id": "#c:crops/corns",
+   "required": false
+  },
+  {
+   "id": "#c:foods/corn",
+   "required": false
+  },
+  {
+   "id": "#c:foods/corns",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/corn",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/corns",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/corn",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/corns",
+   "required": false
+  }
+ ]
+}

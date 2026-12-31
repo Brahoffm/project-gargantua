@@ -1,0 +1,21 @@
+{
+ "textures": {
+  "particle": "woodworkershaven:block/paint",
+  "paint": "woodworkershaven:block/paint",
+  "plank": "woodworkershaven:block/plank",
+  "cloth": "woodworkershaven:block/cloth",
+  "plain": "woodworkershaven:block/plain",
+  "metal": "woodworkershaven:block/metal",
+  "marble": "woodworkershaven:block/marble",
+  "black_marble": "woodworkershaven:block/black_marble",
+  "pink_marble": "woodworkershaven:block/pink_marble",
+  "stone": "woodworkershaven:block/stone",
+  "glass": "woodworkershaven:block/glass",
+  "mirror": "woodworkershaven:block/mirror",
+  "glow": "woodworkershaven:block/glow",
+  "screen": "woodworkershaven:block/screen",
+  "water": "woodworkershaven:block/water",
+  "fire": "woodworkershaven:block/fire",
+  "ghost": "woodworkershaven:block/ghost"
+ }
+}

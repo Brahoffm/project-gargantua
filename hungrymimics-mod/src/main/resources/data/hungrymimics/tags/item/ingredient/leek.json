@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:leek",
+  {
+   "id": "#c:crops/leek",
+   "required": false
+  },
+  {
+   "id": "#c:crops/leeks",
+   "required": false
+  },
+  {
+   "id": "#c:foods/leek",
+   "required": false
+  },
+  {
+   "id": "#c:foods/leeks",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/leek",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/leeks",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/leek",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/leeks",
+   "required": false
+  }
+ ]
+}

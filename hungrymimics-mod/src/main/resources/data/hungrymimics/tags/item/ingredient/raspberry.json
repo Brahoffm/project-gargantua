@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:raspberry",
+  {
+   "id": "#c:crops/raspberry",
+   "required": false
+  },
+  {
+   "id": "#c:crops/raspberrys",
+   "required": false
+  },
+  {
+   "id": "#c:foods/raspberry",
+   "required": false
+  },
+  {
+   "id": "#c:foods/raspberrys",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/raspberry",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/raspberrys",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/raspberry",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/raspberrys",
+   "required": false
+  }
+ ]
+}

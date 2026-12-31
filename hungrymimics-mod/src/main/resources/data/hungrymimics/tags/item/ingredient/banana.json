@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:banana",
+  {
+   "id": "#c:crops/banana",
+   "required": false
+  },
+  {
+   "id": "#c:crops/bananas",
+   "required": false
+  },
+  {
+   "id": "#c:foods/banana",
+   "required": false
+  },
+  {
+   "id": "#c:foods/bananas",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/banana",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/bananas",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/banana",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/bananas",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:clay_ball"
+  },
+  {
+   "item": "minecraft:clay_ball"
+  }
+ ],
+ "result": {
+  "id": "woodworkershaven:enamel",
+  "count": 4,
+  "components": {
+   "woodworkershaven:finish": [
+    "enamel:white"
+   ]
+  }
+ }
+}

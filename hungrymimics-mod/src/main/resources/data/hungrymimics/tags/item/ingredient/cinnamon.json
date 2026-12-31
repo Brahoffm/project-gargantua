@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:cinnamon",
+  {
+   "id": "#c:crops/cinnamon",
+   "required": false
+  },
+  {
+   "id": "#c:crops/cinnamons",
+   "required": false
+  },
+  {
+   "id": "#c:foods/cinnamon",
+   "required": false
+  },
+  {
+   "id": "#c:foods/cinnamons",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/cinnamon",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/cinnamons",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/cinnamon",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/cinnamons",
+   "required": false
+  }
+ ]
+}

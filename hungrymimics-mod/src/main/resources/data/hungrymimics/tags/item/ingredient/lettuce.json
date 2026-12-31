@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:lettuce",
+  {
+   "id": "#c:crops/lettuce",
+   "required": false
+  },
+  {
+   "id": "#c:crops/lettuces",
+   "required": false
+  },
+  {
+   "id": "#c:foods/lettuce",
+   "required": false
+  },
+  {
+   "id": "#c:foods/lettuces",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/lettuce",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/lettuces",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/lettuce",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/lettuces",
+   "required": false
+  }
+ ]
+}

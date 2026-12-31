@@ -1,0 +1,37 @@
+{
+ "values": [
+  "hungrymimics:coffee_beans",
+  {
+   "id": "#c:crops/coffee_beans",
+   "required": false
+  },
+  {
+   "id": "#c:crops/coffee_beanss",
+   "required": false
+  },
+  {
+   "id": "#c:foods/coffee_beans",
+   "required": false
+  },
+  {
+   "id": "#c:foods/coffee_beanss",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/coffee_beans",
+   "required": false
+  },
+  {
+   "id": "#c:fruits/coffee_beanss",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/coffee_beans",
+   "required": false
+  },
+  {
+   "id": "#c:vegetables/coffee_beanss",
+   "required": false
+  }
+ ]
+}

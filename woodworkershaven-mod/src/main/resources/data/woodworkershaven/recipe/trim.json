@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:paper"
+  },
+  {
+   "item": "minecraft:string"
+  },
+  {
+   "tag": "minecraft:small_flowers"
+  }
+ ],
+ "result": {
+  "id": "woodworkershaven:trim",
+  "count": 4
+ }
+}
