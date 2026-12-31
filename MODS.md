@@ -7,7 +7,7 @@ The server runs the **[Project Gargantua modpack](https://www.curseforge.com/min
 3. Give the game about 8 GB of memory.
 4. Press **Play**, then the gold **Join Da World** button on the main menu.
 
-**The server is still on version 1.3.0.** Version 1.4.0 is out, but it adds new mods, so you can't join with it yet. To play on the server, stay on 1.3.0 until it has moved. We'll say so on Discord.
+The server runs version 1.4.0, which adds the Nexus, Hungry Mimics and Woodworker's Haven. Update Project Gargantua in the CurseForge app to the same version. With an older version you can't join.
 
 Played with our older pack? That profile can't join any more. You can keep it or delete it; the new one doesn't need anything from it.
 
