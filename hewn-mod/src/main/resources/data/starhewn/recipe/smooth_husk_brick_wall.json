@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:smooth_husk_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:smooth_husk_brick_wall",
+  "count": 6
+ }
+}

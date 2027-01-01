@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_twinstone"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_twinstone_slab",
+  "count": 6
+ }
+}

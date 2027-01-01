@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "starhewn:block/polished_meteorite",
+  "top": "starhewn:block/polished_meteorite",
+  "side": "starhewn:block/polished_meteorite"
+ }
+}

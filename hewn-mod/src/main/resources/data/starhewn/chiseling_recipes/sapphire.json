@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:sapphire_block"
+  },
+  {
+   "block": "starhewn:sapphire_bricks"
+  },
+  {
+   "block": "starhewn:smooth_sapphire_bricks"
+  },
+  {
+   "block": "starhewn:sapphire_tiles"
+  },
+  {
+   "block": "starhewn:sapphire_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_sapphire"
+  }
+ ]
+}

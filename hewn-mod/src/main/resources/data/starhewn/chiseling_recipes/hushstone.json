@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:hushstone",
+   "slab": "ironstar:hushstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:hushstone_stairs"
+  },
+  {
+   "block": "ironstar:polished_hushstone",
+   "slab": "starhewn:polished_hushstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_hushstone_stairs"
+  },
+  {
+   "block": "starhewn:hushstone_bricks",
+   "slab": "starhewn:hushstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:hushstone_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_hushstone_bricks",
+   "slab": "starhewn:smooth_hushstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_hushstone_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_hushstone"
+  },
+  {
+   "block": "starhewn:hushstone_tiles"
+  },
+  {
+   "block": "starhewn:hushstone_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_hushstone"
+  },
+  {
+   "block": "starhewn:starlit_hushstone_bricks"
+  }
+ ]
+}

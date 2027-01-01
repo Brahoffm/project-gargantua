@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:tin_block"
+  },
+  {
+   "block": "starhewn:tin_bricks"
+  },
+  {
+   "block": "starhewn:smooth_tin_bricks"
+  },
+  {
+   "block": "starhewn:tin_tiles"
+  },
+  {
+   "block": "starhewn:tin_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_tin"
+  }
+ ]
+}

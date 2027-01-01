@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:lumium_block"
+  },
+  {
+   "item": "starhewn:lumium_bricks"
+  },
+  {
+   "item": "starhewn:smooth_lumium_bricks"
+  },
+  {
+   "item": "starhewn:lumium_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_lumium"
+  }
+ ],
+ "result": {
+  "id": "starhewn:lumium_tiles",
+  "count": 1
+ }
+}

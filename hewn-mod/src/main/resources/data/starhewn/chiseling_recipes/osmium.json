@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:osmium_block"
+  },
+  {
+   "block": "starhewn:osmium_bricks"
+  },
+  {
+   "block": "starhewn:smooth_osmium_bricks"
+  },
+  {
+   "block": "starhewn:osmium_tiles"
+  },
+  {
+   "block": "starhewn:osmium_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_osmium"
+  }
+ ]
+}

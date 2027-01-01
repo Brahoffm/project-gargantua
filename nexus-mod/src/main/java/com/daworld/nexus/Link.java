@@ -31,7 +31,8 @@ public final class Link {
 
     ServerLevel level(MinecraftServer s) { ServerLevel l = s.getLevel(at.dimension()); return l != null && l.isLoaded(at.pos()) ? l : null; }
     IItemHandler items(MinecraftServer s) { ServerLevel l = level(s); if (l == null) return null; IItemHandler h = l.getCapability(Capabilities.ItemHandler.BLOCK, at.pos(), side); return h != null ? h : Supply.big(l.getBlockEntity(at.pos())); }
-    IFluidHandler liquids(MinecraftServer s) { ServerLevel l = level(s); return l == null ? null : l.getCapability(Capabilities.FluidHandler.BLOCK, at.pos(), side); }
+    IFluidHandler liquids(MinecraftServer s) { ServerLevel l = level(s); return l == null ? null : liquids(l, at.pos(), side); }
+    /** a tank for liquids, or one for gases */ static IFluidHandler liquids(net.minecraft.world.level.Level l, BlockPos p, Direction d) { IFluidHandler h = l.getCapability(Capabilities.FluidHandler.BLOCK, p, d); return h != null || !Nexus.GASES ? h : com.daworld.nexus.compat.Chemicals.tank(l, p, d); }
 
     /** looks at up to this many slots and says how many it was */
     public int look(Hub hub, MinecraftServer s, int budget) {

@@ -11,6 +11,22 @@ w('','''itemGroup.starnexus = The Nexus
 block.starnexus.controller = Nexus Controller
 block.starnexus.tower = Nexus Tower
 block.starnexus.dock = Nexus Dock
+block.starnexus.hall = Assembly Hall
+block.starnexus.hall_part = Assembly Hall
+item.starnexus.pattern = Blank Pattern
+item.starnexus.pattern.of = Pattern: %s
+item.starnexus.blank_chip = Blank Chip
+item.starnexus.blank_rune = Blank Rune
+item.starnexus.rune_source = Rune Circuit: Source
+item.starnexus.rune_blood = Rune Circuit: Blood
+item.starnexus.rune_starlight = Rune Circuit: Starlight
+item.starnexus.rune_aura = Rune Circuit: Aura
+item.starnexus.rune_spirit = Rune Circuit: Spirit
+item.starnexus.rune_alchemy = Rune Circuit: Alchemy
+item.starnexus.flask = Flask
+starnexus.gas = Gas
+item.starnexus.chip = Machine Chip
+item.starnexus.chip.of = Chip: %s
 item.starnexus.scanner = Nexus Scanner''')
 w('starnexus.','''name.0 = Nexus
 name.1 = Nexus I
@@ -68,6 +84,7 @@ order.missing = Not enough: %s %s is missing.
 order.changed = Someone took %s just now. Try again.
 order.done = %s %s made.
 order.begun = %s %s is being made.
+order.spread = %s %s is being made on %s pads at once.
 scouts.off = The scouts are switched off in Master Control.
 scouts.unknown = Nobody knows what that is.
 scouts.busy = All scouts are looking for something already.
@@ -111,6 +128,10 @@ stored = %s stored
 make_it = Not in store. Click to order it
 take = Take %s
 make = Make
+make.time = %s
+spread = Spread
+spread.tip = Shares an order out over all free pads of the Assembly Hall. It is done sooner, but no pad is left for other orders
+spread.saves = Shares it out over %s free pads: %s instead of %s. No pad is left for other orders meanwhile
 order = Order
 order.tip = Makes it from what is in the Nexus. Shift: put it in your inventory too.
 uses = Uses
@@ -321,6 +342,151 @@ allow.tip = The player must be online''')
 P=['white','orange','yellow','lime','green','cyan','sky blue','blue','purple','magenta','pink','red','brown','black','gray','silver']
 for i,n in enumerate(P): L[f'starnexus.gui.paint.{i}']=n.capitalize()
 for i,n in enumerate(['Amber','Cyan','Violet','Lime','Red','White','Pink','Gold']): L[f'starnexus.gui.light.{i}']=n
+w('starnexus.hall.','''name.0 = Assembly Hall
+name.1 = Assembly Hall I
+name.2 = Assembly Hall II
+name.3 = Assembly Hall III
+tip = Drones put together what you order in your Nexus.
+tip2 = Place it near your Nexus. The hall goes up behind it.
+stands = Your Assembly Hall already stands at %s. There is one for each Nexus.
+room = %s blocks are in the way, the first is %s at %s. This hall needs %s blocks across, %s deep and %s high.
+first = Build the hall first. Hand in its parts on the Grow page.
+unknown = The hall has no use for %s.
+twice = One of each is enough.
+full = Every place in the rack is taken.
+chip_first = Make a chip of the %s first. Click the machine with a blank pattern.
+learned = The hall can build a %s chip now.
+begun = Begun: %s %s
+chip_begun = The drones build a chip: %s
+placed = The chip is in the rack now.
+no_nexus = The Nexus Controller has to stand first.
+fits = There is enough room.
+nexus = Needs %s first.''')
+w('starnexus.','''pattern.tip = Click a machine or a finished multiblock to learn how it is built.
+pattern.tip2 = Put it into an Assembly Hall. A chip needs a blank chip and:
+chip.tip = For the rack of an Assembly Hall. It then crafts what this machine can.
+chip.unknown = There are no recipes for %s that the hall could follow.
+chip.open = %s isn't finished yet. Complete the multiblock first.
+chip.near = %s needs %s more parts around it before it works. There are %s.
+chip.learned = Pattern made: %s''')
+w('starnexus.','''rune.tip = For the Rune Pod of an Assembly Hall. It runs on magic instead of power.
+rune.does.source = Does the rituals of Ars Nouveau
+rune.does.blood = Does the rituals of Neo Vitae
+rune.does.starlight = Does the rituals of Astral Sorcery
+rune.does.aura = Does the rituals of Nature's Aura and Roots Classic
+rune.does.spirit = Does the rituals of Occultism
+rune.does.alchemy = Does the alchemy of Theurgy
+rune.fuel.source = Filled with Source Gems
+rune.fuel.blood = Filled with Essentia Vitae
+rune.fuel.starlight = Filled with Liquid Starlight
+rune.fuel.aura = Filled with flowers or Gold Leaves
+rune.fuel.spirit = Filled with Demon's Dream, Otherworld or Afrit Essence
+rune.fuel.alchemy = Filled with Mercury Shards or Crystals
+pod.name.1 = Rune Pod I
+pod.name.2 = Rune Pod II
+pod.name.3 = Rune Pod III
+pod.room = %s blocks are in the way, the first is %s at %s. The Rune Pod needs 5 by 5 blocks, 6 high, at the right side of the hall.
+pod.only = Only rune circuits go in here.
+pod.first = Build the Rune Pod first.
+pod.full = Every place for runes is taken.
+pod.placed = The rune is in the pod now.''')
+w('starnexus.gui.hall.','''tab.runes = Rune Pod
+rite.short = Ritual %s
+rite = Ritual %s
+rite.free = Waiting for an order that needs magic
+plan.both = %s of %s pads, %s of %s rituals at work
+charge = %s: the magic this takes
+charge.tip = Takes %s. The rune holds %s, and the rest is filled up out of your Nexus
+pod.none = The Rune Pod does the rituals of magic mods. It joins the right side of this hall and takes no more room than one pad. Its steps stand in the same plan.
+pod.can = Runes: %s of %s. Rituals at once: %s, each makes %s
+pod.next = %s: runes %s, rituals at once %s
+pod.top = This is the biggest Rune Pod.
+pod.slot = Click with a rune circuit to put it here
+pod.later = A bigger pod has room for this one
+pod.charge = Magic: %s of %s
+pod.build = Build the pod
+pod.text = A rune fills up by itself with its own magic out of your Nexus once it is half empty.
+tab.chips = Machine chips
+patterns = Patterns: %s
+patterns.none = The hall knows no patterns yet. Click a machine or a finished multiblock with a Blank Pattern, then put the pattern in here. Drones build its chip out of the real parts.
+chip.0 = No chip in the rack yet
+chip.1 = The drones are building it
+chip.2 = Its chip is in the rack
+chip.for = Chip: %s
+chip.need = Needs %s. Your Nexus has %s
+chip.build = Build the chip
+chip.making = Being built
+chip.build.tip = Takes the parts out of your Nexus. What can be crafted is crafted on the way
+chip.ready = All parts are there
+chip.short = Some parts are missing
+tab.work = Plan and build
+tab.rack = Chips in the rack
+plan = Plan
+plan.of = %s %s, steps: %s
+plan.pads = %s of %s pads at work
+now = now
+pad.short = Pad %s
+pad.busy = Free again in %s
+done = done
+leg.done = %s of them, done
+leg.now = %s of them, done in %s
+leg.soon = %s of them, takes %s
+takes = Taken from your Nexus
+lacks = Your Nexus lacks
+no_way = There is no way to make this with what you have
+too_hard = Too many ways to look through. Order one of its parts first
+more = %s of %s, scroll for more
+of = %s of %s
+hint = Choose what to build. Everything that is needed on the way is made too.
+choose = Choose an item
+choose.tip = Search for what the drones should build
+find = Search
+find.hint = Type a name, or a mod with @
+find.none = Nothing the hall could make is called that
+find.has = Your Nexus has %s
+at_once = ready at once
+ready = ready in %s
+lack = %s more
+lack.tip = %s more are needed. Your Nexus has %s
+ready.wait = waits, then %s
+all_pads = All free pads
+all_pads.tip = Shares the steps out over all free pads. It is done sooner, but no pad is left for other orders
+all_pads.saves = Uses %s free pads: %s instead of %s. No pad is left for other orders meanwhile
+build = Build
+build.cant = This can't be built yet
+rack.text = The hall can do what the machines on these chips do. The page Machine chips shows how to get more. What it builds is chosen on the first page or in your Nexus.
+tab.known = Machines it can use
+tab.grow = Build and grow
+first = Build the hall first. Hand in its parts on the Grow page. The blue outline shows where it will stand.
+free = free
+free.tip = Waiting for an order
+pad = Build pad %s
+busy = %s of them, %s%% done, %s left
+machines = Chips: %s of %s
+slot.tip = Click with a machine chip to put it here. One of each kind is enough
+take.tip = Click to take it back. Shift: into your inventory
+order = Order...
+order.tip = Opens your Nexus, where you choose what is made
+batch = %s at a time
+batch.tip = So many of a thing are made at once on every pad
+wait = %s waiting
+wait.tip = Orders that wait for a free pad
+use = Uses %s FE/t
+use.tip = Every pad at work uses %s FE each tick, and big recipes their own power too. Your Nexus has %s of %s FE.
+shift = Or shift-click
+known = There are recipes for these %s machines. Yours are green. Our own machines may also just lie in the Nexus.
+recipes = %s recipes
+same = or %s others that do the same work
+has = You have this one
+hasnt = Not there yet
+topmost = This is the biggest hall.
+can = Pads: %s, each makes %s at a time. Places for chips: %s
+size = It is %s blocks wide, %s deep and %s high.
+raise = Build the hall
+outline = Show the room
+outline.tip = Shows where it will stand, and in red what is in the way
+stay = Your chips and orders stay as they are.
+grow.text = Shift-click parts to hand them in. The hall stands behind this desk and grows to the right.''')
 G=[('start','Your Nexus','controller',['starnexus:controller'],[
  'A *Nexus* is one tower that all your storages are linked to. It holds billions of pieces, makes what you order at once, and sends out drones.\n\nPlace the controller. The tower goes up *behind* it, so leave room there.',
  'Hand in the parts on the *Grow* page, then raise the tower. It needs power. Without power everything stays safe and you can still take things by hand, but orders, farms and drones stop.',
@@ -331,6 +497,15 @@ G=[('start','Your Nexus','controller',['starnexus:controller'],[
  '*Supply* is for machines, such as a furnace or the Star Orrery. Those are on Supply as soon as they have a dock; for others click the button on the *Master Control* page. Press *Set up* and add what it should always have, and how many.\n\nWith *Whole group* one line gives it every raw ore you own. Fuel and Stardust are added the same way. What it makes is brought back.',
  'Click something to take it or to order more. What is missing is made too, step by step. From *Nexus II* on it also follows machine recipes, if it holds at least one of that machine.',
  '*Keep* makes more whenever there are too few. *At most* stops farms from bringing too much.\n\nShuttle Docks and pipes can end at any part of the tower. So can a Storage Bus from Applied Energistics 2.']),
+ ('hall','The Assembly Hall','hall',['starnexus:hall','starnexus:pattern','starnexus:blank_chip','starnexus:blank_rune'],[
+ 'In the *Assembly Hall* drones put together what you order. Place its desk near your Nexus. A blue outline shows where the hall will stand. Then hand in the parts on the *Build and grow* page.',
+ 'Choose what to build on the first page of the desk, or order in your Nexus as always. The plan shows every step, on which pad it is made and when it is done.\n\n*Carriers* bring the parts, *placers* set them in, *welders* and *torches* join them, and the thing slowly takes shape on a pad. What is missing on the way is made too.\n\nThings from the crafting table are still ready at once.',
+ 'With *machine chips* the hall crafts what the machines of other mods can. Click a machine or a finished multiblock with a *Blank Pattern*, put the pattern into the hall and let the drones build its chip.\\n\\nA chip uses up the real parts of the machine and a *Blank Chip*, so every machine still has to be earned.',
+ 'The chip goes into the rack by itself. One of each is enough. The page *Machines it can use* lists every machine there are recipes for.\\n\\nMachines of our own mods work without a chip when they lie in your Nexus.',
+ 'Things that a machine only makes by chance are not counted on. A recipe that needs heat, power or a tool still needs it: keep the tool and the liquids in your Nexus.',
+ 'The *Rune Pod* does the rituals of magic mods. Build it on the *Rune Pod* page of the desk. It joins the right side of the hall and is as big as one pad.\n\nPut in a *rune circuit* for each kind of magic: Source, Blood, Starlight, Aura, Spirit or Alchemy. Then order as always. Rituals and machine steps stand in one plan.',
+  'Runes need no power. Each runs on its own magic and fills up out of your Nexus: *Source Gems*, *Essentia Vitae*, *Liquid Starlight*, *flowers* or *Gold Leaves*, spirit *essences* and *Mercury*.\n\nA blood orb, altar or catalyst that a ritual asks for has to lie in the Nexus, but isn\'t used up. A bigger pod needs a bigger hall.',
+  '*Hall I* has one pad and makes 64 at a time. *Hall II* has three pads with 1,024 each, *Hall III* eight pads with 32,768 each. Each needs a Nexus of the same size.\n\nAn order takes one pad. Press *All free pads*, or tick *Spread* in your Nexus, and its steps are shared out over all free pads and done sooner. When the hall grows, your chips and orders stay.\n\n*Keep* in your Nexus works with the hall too.']),
  ('drones','Scouts and builders','scanner',[],[
  'From *Nexus II* on, scouts draw a map around you. They read the land without loading it. Pick a building or a biome on the list and send one to find the nearest. Under the map you can build two small portals onto the corners of the tower. Only scouts fit through, and they map the *Nether* and the *End* for you.',
  'Take a *Scanner*, click two corners of a building, then sneak and click to save it. Press *Place* and click where it should stand.\n\nThe builders use blocks from the Nexus and order what is missing. They never build over anything.',
@@ -350,11 +525,19 @@ out(A+'models/block/controller.json',{'parent':'block/block','render_type':'cuto
 out(A+'blockstates/controller.json',{'variants':{f'facing={f}':dict({'model':'starnexus:block/controller'},**({'y':y} if y else {})) for f,y in(('north',0),('east',90),('south',180),('west',270))}})
 out(A+'models/block/tower.json',{'parent':'block/block','textures':{'particle':S+'nightsteel_drum_side'},'elements':[]}); out(A+'blockstates/tower.json',{'variants':{'':{'model':'starnexus:block/tower'}}}); out(A+'models/item/controller.json',{'parent':'starnexus:block/controller'})
 for i in('scanner',): out(A+f'models/item/{i}.json',{'parent':'item/handheld' if i=='scanner' else 'item/generated','textures':{'layer0':'starnexus:item/'+i}})
-out(R+'data/minecraft/tags/block/mineable/pickaxe.json',{'values':['starnexus:controller','starnexus:dock']}); out(R+'data/c/tags/block/relocation_not_supported.json',{'values':['starnexus:controller','starnexus:tower','starnexus:dock']})
-for t in('wither_immune','dragon_immune'): out(R+f'data/minecraft/tags/block/{t}.json',{'values':['starnexus:controller','starnexus:tower']})
+out(R+'data/minecraft/tags/block/mineable/pickaxe.json',{'values':['starnexus:controller','starnexus:dock','starnexus:hall']}); out(R+'data/c/tags/block/relocation_not_supported.json',{'values':['starnexus:controller','starnexus:tower','starnexus:dock','starnexus:hall','starnexus:hall_part']})
+for t in('wither_immune','dragon_immune'): out(R+f'data/minecraft/tags/block/{t}.json',{'values':['starnexus:controller','starnexus:tower','starnexus:hall','starnexus:hall_part']})
 def shaped(n,pat,key,r,c=1): out(D+f'recipe/{n}.json',{'type':'minecraft:crafting_shaped','category':'misc','pattern':pat,'key':{k:{'item':v} for k,v in key.items()},'result':{'id':r,'count':c}})
 shaped('controller',['GEG','CSC','PMP'],{'G':'ironstar:pressure_gauge','E':'minecraft:ender_eye','C':'ironstar:pressure_circuit','S':'starhold:silo_controller','P':'ironstar:pressteel_plate','M':'ironstar:machine_casing'},'starnexus:controller')
 shaped('dock',['C','E','P'],{'C':'ironstar:pressure_circuit','P':'ironstar:pressteel_plate','E':'minecraft:ender_pearl'},'starnexus:dock',4); shaped('scanner',['GC','PP'],{'G':'minecraft:spyglass','C':'ironstar:pressure_circuit','P':'ironstar:pressteel_plate'},'starnexus:scanner')
+# the desk of the Assembly Hall, with a little drone over its table
+B='starnexus:block/'; d8=[cube([1,0,1],[15,2,15],'dark'),cube([2,2,2],[14,12,14],'side'),cube([1.5,2,1.5],[3,12,3],'frame'),cube([13,2,1.5],[14.5,12,3],'frame'),cube([1.5,2,13],[3,12,14.5],'frame'),cube([13,2,13],[14.5,12,14.5],'frame'),cube([0,12,0],[16,14,16],'trim','dark'),cube([4,14,4],[12,14.4,12],'dark'),cube([4,5,1.8],[12,10,2.2],'lamp',shade=False),
+ cube([3.4,14,3.4],[12.6,14.2,3.8],'lamp',shade=False),cube([3.4,14,12.2],[12.6,14.2,12.6],'lamp',shade=False),cube([6,18,6.5],[10,20,9.5],'trim'),cube([6.8,20,7],[9.2,20.8,9],'grey'),cube([6.8,18.6,6.2],[9.2,19.4,6.5],'lamp',shade=False),*[cube([x,19,z],[x+2.4,19.7,z+2.4],'dark') for x in(3.2,10.4) for z in(4.4,9.2)],cube([5.2,19.1,7.4],[10.8,19.6,8.6],'grey'),cube([7.4,16.4,7.4],[8.6,18,8.6],'grey'),cube([7.2,15.8,7.2],[8.8,16.4,8.8],'lamp',shade=False)]
+out(A+'models/block/hall.json',{'parent':'block/block','render_type':'cutout','textures':{'particle':B+'hall_steel','side':B+'hall_steel','frame':B+'hall_frame_1','dark':B+'hall_dark','trim':B+'hall_trim_1','grey':B+'hall_grey','lamp':B+'hall_cyan'},'elements':d8,'display':{'gui':{'rotation':[30,225,0],'translation':[0,-2,0],'scale':[.52,.52,.52]},'ground':{'translation':[0,3,0],'scale':[.25,.25,.25]},'fixed':{'scale':[.5,.5,.5]},'thirdperson_righthand':{'rotation':[75,45,0],'translation':[0,2.5,0],'scale':[.375,.375,.375]},'firstperson_righthand':{'rotation':[0,45,0],'scale':[.4,.4,.4]}}})
+out(A+'blockstates/hall.json',{'variants':{f'facing={f}':dict({'model':'starnexus:block/hall'},**({'y':y} if y else {})) for f,y in(('north',0),('east',90),('south',180),('west',270))}}); out(A+'models/item/hall.json',{'parent':'starnexus:block/hall'})
+out(A+'models/block/hall_part.json',{'parent':'block/block','textures':{'particle':B+'hall_steel'},'elements':[]}); out(A+'blockstates/hall_part.json',{'variants':{'':{'model':'starnexus:block/hall_part'}}}); out(D+'loot_table/blocks/hall.json',{'type':'minecraft:block','pools':[{'rolls':1,'entries':[{'type':'minecraft:item','name':'starnexus:hall'}]}]})
+shaped('pattern',['PPP','PCP','PPP'],{'P':'minecraft:paper','C':'ironstar:pressure_circuit'},'starnexus:pattern',8); shaped('blank_chip',['GCG','RPR','GCG'],{'G':'minecraft:gold_ingot','C':'ironstar:pressure_circuit','R':'minecraft:redstone','P':'ironstar:pressteel_plate'},'starnexus:blank_chip')
+shaped('hall',['DCD','PBP','PMP'],{'D':'starnexus:dock','C':'ironstar:pressure_circuit','P':'ironstar:pressteel_plate','B':'minecraft:crafting_table','M':'ironstar:machine_casing'},'starnexus:hall')
 # the dock, lying on the block below it
 for m,lamp in enumerate(['black','amber','cyan','violet']):
     ring=[cube([5,2,5],[11,3,6],'trim'),cube([5,2,10],[11,3,11],'trim'),cube([5,2,6],[6,3,10],'trim'),cube([10,2,6],[11,3,10],'trim')]
@@ -371,6 +554,34 @@ def pic(p,rows,pal):
     os.makedirs(os.path.dirname(p),exist_ok=True); Image.fromarray(a).save(p)
 pal={'k':(24,28,34),'d':(52,62,72),'s':(98,114,127),'l':(150,166,178),'o':(226,122,34),'O':(255,176,72),'c':(60,170,220),'C':(150,232,255),'w':(240,250,255),'g':(124,224,138)}
 pic(A+'textures/item/scanner.png',['................','.kkkkkkkkkkk....','.kooooooooook...','.kokkkkkkkkok...','.kokcCcccCkokk..','.kokccgccckoOk..','.kokcgggcckoOk..','.kokccgcCckokk..','.kokkkkkkkkok...','.kolsllslldok...','.kkkkssskkkk....','.....kssk.......','.....kldk.......','.....kldk.......','.....kldk.......','......kk........'],pal)
+# the pattern, and the chips: a green board with gold teeth
+pal.update(p=(226,216,190),q=(196,182,150),b=(70,120,170),B=(118,176,220),t=(34,98,66),T=(48,130,86),u=(22,66,46),y=(226,178,72),Y=(255,220,120))
+pic(A+'textures/item/pattern.png',['................','..kkkkkkkkkkkk..','.kppppppppppppk.','.kpBBBBBBBBBBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBppppppppBpk.','.kpBBBBBBBBBBpk.','.kqqqqqqqqqqqqk.','..kkkkkkkkkkkk..','................'],pal)
+top=['uuuuuuuuuuuuuuuu','uTTTTTTTTTTTTTTu','uTttttttttttttTu','uTtyyyyyyyyyytTu','uTtykkkkkkkkytTu','uTtykddddddkytTu','uTtykddddddkytTu','uTtykddddddkytTu','uTtykddddddkytTu','uTtykddddddkytTu','uTtykddddddkytTu','uTtykkkkkkkkytTu','uTtyyyyyyyyyytTu','uTttttttttttttTu','uTTTTTTTTTTTTTTu','uuuuuuuuuuuuuuuu']; pic(A+'textures/block/chip_top.png',top,pal); pic(A+'textures/block/chip_side.png',['tTtttTtttTtttTtt']*16,pal); pic(A+'textures/block/chip_gold.png',['yYyyyYyyyYyyyYyy']*16,pal)
+C='starnexus:block/'; teeth=[cube([x,.2,z],[x+1.2,1,z+1.4],'gold') for x in(2.2,4.7,7.4,10.1,12.6) for z in(.1,14.5)]; flat={'rotation':[90,0,0],'scale':[1,1,1]}
+def board(n,extra): out(A+f'models/item/{n}.json',{'textures':{'particle':C+'chip_top','top':C+'chip_top','side':C+'chip_side','gold':C+'chip_gold','dark':C+'hall_dark','lamp':C+'hall_cyan'},'elements':[cube([1,0,1.5],[15,1.2,14.5],'side','top')]+teeth+extra,'gui_light':'front','display':{'gui':flat,'fixed':{'rotation':[-90,0,0]},'ground':{'translation':[0,3,0],'scale':[.5,.5,.5]},'thirdperson_righthand':{'rotation':[75,45,0],'translation':[0,2.5,0],'scale':[.5,.5,.5]},'firstperson_righthand':{'rotation':[60,0,0],'translation':[0,3,0],'scale':[.6,.6,.6]}}})
+board('chip',[cube([3.6,1.2,3.6],[12.4,2,12.4],'dark')]); board('blank_chip',[])
+out(A+'models/item/pattern.json',{'parent':'item/generated','textures':{'layer0':'starnexus:item/pattern'}})
+# the runes: a dark stone tablet with a gold rim and one sign, each in the colour of its magic
+rim=['....kkkkkkkk....','..kkyYYYYYYykk..','.kyyddddddddyyk.','.kyddddddddddyk.','kyddddddddddddyk','kYddddddddddddYk','kYddddddddddddYk','kYddddddddddddYk','kYddddddddddddYk','kYddddddddddddYk','kYddddddddddddYk','kyddddddddddddyk','.kyddddddddddyk.','.kyyddddddddyyk.','..kkyYYYYYYykk..','....kkkkkkkk....']
+SIGN={'source':['...cc...','..cCCc..','.cCwwCc.','cCwwwwCc','cCwwwwCc','.cCwwCc.','..cCCc..','...cc...'],'blood':['...cc...','...cc...','..cCCc..','.cCCCCc.','cCwCCCCc','cCwCCCCc','.cCCCCc.','..cccc..'],'starlight':['...cc...','...CC...','..cwwc..','cCwwwwCc','cCwwwwCc','..cwwc..','...CC...','...cc...'],'aura':['.....ccc','...cCCCc','..cCwCCc','.cCwCCc.','.cwCCCc.','.cCCcc..','.cc.....','c.......'],'spirit':['.cccccc.','cC....Cc','c.cwwc.c','c.wCCw.c','c.wCCw.c','c.cwwc.c','cC....Cc','.cccccc.'],'alchemy':['...cc...','..cCCc..','..c..c..','.cC..Cc.','.c.ww.c.','cC.ww.Cc','cCCCCCCc','cccccccc']}
+for n,c in(('source',0xB884FF),('blood',0xE0524E),('starlight',0x8CD4FF),('aura',0x86DC7C),('spirit',0xD8A6E8),('alchemy',0xF2C45A)):
+    q=[list(r) for r in rim]
+    for yy,r in enumerate(SIGN[n]):
+        for xx,ch_ in enumerate(r):
+            if ch_!='.': q[yy+4][xx+4]=ch_
+    rgb=(c>>16,c>>8&255,c&255); pic(A+f'textures/item/rune_{n}.png',[''.join(r) for r in q],{**pal,'d':(58,52,80),'c':tuple(int(v*.72) for v in rgb),'C':rgb,'w':tuple(int(v+(255-v)*.7) for v in rgb)}); out(A+f'models/item/rune_{n}.json',{'parent':'item/generated','textures':{'layer0':f'starnexus:item/rune_{n}'}})
+pic(A+'textures/item/blank_rune.png',rim,{**pal,'d':(58,52,80)}); out(A+'models/item/blank_rune.json',{'parent':'item/generated','textures':{'layer0':'starnexus:item/blank_rune'}})
+shaped('blank_rune',['GAG','LCL','GAG'],{'G':'minecraft:gold_ingot','A':'minecraft:amethyst_shard','L':'minecraft:lapis_lazuli','C':'ironstar:pressure_circuit'},'starnexus:blank_rune')
+for n,mod,top,a,b in(('source','ars_nouveau','ars_nouveau:enchanting_apparatus','ars_nouveau:source_gem_block','ars_nouveau:arcane_pedestal'),('blood','neovitae','neovitae:ara_vitae','neovitae:tabula_robur','neovitae:hellfire_forge'),('starlight','astralsorcery','astralsorcery:altar_illumination','astralsorcery:starmetal_ingot','astralsorcery:resonating_gem'),('aura','naturesaura','naturesaura:nature_altar','naturesaura:infused_iron','naturesaura:wood_stand'),('spirit','occultism','occultism:golden_sacrificial_bowl','occultism:spirit_attuned_gem','occultism:otherworld_essence'),('alchemy','theurgy','theurgy:calcination_oven','theurgy:mercury_crystal','theurgy:liquefaction_cauldron')):
+    shaped('rune_'+n,['BMB','ARA','BAB'],{'M':top,'A':a,'B':b,'R':'starnexus:blank_rune'},'starnexus:rune_'+n); p=D+f'recipe/rune_{n}.json'; o=json.load(open(p,encoding='utf-8')); out(p,{'neoforge:conditions':[{'type':'neoforge:mod_loaded','modid':mod}],**o})
+# the Aura rune for those who only have Roots Classic
+shaped('rune_aura_roots',['BMB','ARA','BAB'],{'M':'rootsclassic:altar','A':'rootsclassic:runic_tablet','B':'rootsclassic:mundane_standing_stone','R':'starnexus:blank_rune'},'starnexus:rune_aura'); p=D+'recipe/rune_aura_roots.json'; o=json.load(open(p,encoding='utf-8')); out(p,{'neoforge:conditions':[{'type':'neoforge:mod_loaded','modid':'rootsclassic'},{'type':'neoforge:not','value':{'type':'neoforge:mod_loaded','modid':'naturesaura'}}],**o})
+# a flask, and what is in it; the game colours that by the gas
+pic(A+'textures/item/flask.png',['................','......kkkk......','......kssk......','.......kk.......','......klsk......','......klsk......','.....kl..sk.....','....kl....sk....','...kl......sk...','...kl......sk...','..kl........sk..','..kl........sk..','..kl........sk..','..kll......ssk..','...kkkkkkkkkk...','................'],pal)
+pic(A+'textures/item/flask_fill.png',['................']*8+['.....wwwwww.....','.....wwwwww.....','....wwwwwwww....','....wwwwwwww....','....wwwwwwww....','.....wwwwww.....','................','................'],pal)
+out(A+'models/item/flask.json',{'parent':'item/generated','textures':{'layer0':'starnexus:item/flask','layer1':'starnexus:item/flask_fill'}})
+for w in ('gas_separator','field_still','duskium_separator','arc_kiln','melt_forge','rod_assembler'): out(A+f'models/item/{w}.json',{'parent':'ironstar:item/works_controller'})
 y,x=np.mgrid[0:64,0:64]; r=np.hypot(x-31.5,y-31.5)/31.5; v=np.clip(1-r,0,1)**2.2
 def fx(n,v): v=(np.clip(v,0,1)*255).astype('u1'); os.makedirs(A+'textures/fx',exist_ok=True); Image.fromarray(np.dstack([v,v,v,np.full_like(v,255)])).save(A+f'textures/fx/{n}.png')
 fx('glow',v); dx,dy=abs(x-31.5)/31.5,abs(y-31.5)/31.5; fx('star',np.clip(.06/(dx+.02)*(1-dy)**3*(1-dx)**6+.06/(dy+.02)*(1-dx)**3*(1-dy)**6,0,1.2)+v*.25)

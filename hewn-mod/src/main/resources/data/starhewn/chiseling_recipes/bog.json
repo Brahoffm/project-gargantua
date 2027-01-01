@@ -1,0 +1,39 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:bog_bricks",
+   "slab": "ironstar:bog_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:bog_brick_stairs"
+  },
+  {
+   "block": "ironstar:polished_bog_brick",
+   "slab": "starhewn:polished_bog_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_bog_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_bog_bricks",
+   "slab": "starhewn:smooth_bog_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_bog_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_bog_brick"
+  },
+  {
+   "block": "starhewn:bog_tiles"
+  },
+  {
+   "block": "starhewn:bog_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_bog_bricks"
+  },
+  {
+   "block": "starhewn:starlit_bog_bricks"
+  }
+ ]
+}

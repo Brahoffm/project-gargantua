@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:silicon_bricks"
+  },
+  {
+   "item": "starhewn:smooth_silicon_bricks"
+  },
+  {
+   "item": "starhewn:silicon_tiles"
+  },
+  {
+   "item": "starhewn:silicon_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_silicon"
+  }
+ ],
+ "result": {
+  "id": "starlinks:silicon_block",
+  "count": 1
+ }
+}

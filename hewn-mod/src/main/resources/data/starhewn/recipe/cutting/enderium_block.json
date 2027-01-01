@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:enderium_bricks"
+  },
+  {
+   "item": "starhewn:smooth_enderium_bricks"
+  },
+  {
+   "item": "starhewn:enderium_tiles"
+  },
+  {
+   "item": "starhewn:enderium_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_enderium"
+  }
+ ],
+ "result": {
+  "id": "stellarores:enderium_block",
+  "count": 1
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:tarstone"
+  },
+  {
+   "item": "ironstar:polished_tarstone"
+  },
+  {
+   "item": "starhewn:tarstone_bricks"
+  },
+  {
+   "item": "starhewn:smooth_tarstone_bricks"
+  },
+  {
+   "item": "ironstar:cracked_tarstone"
+  },
+  {
+   "item": "starhewn:tarstone_tiles"
+  },
+  {
+   "item": "starhewn:tarstone_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_tarstone"
+  },
+  {
+   "item": "starhewn:starlit_tarstone_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:polished_tarstone_slab",
+  "count": 2
+ }
+}

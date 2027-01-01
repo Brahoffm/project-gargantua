@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "starhewn:block/fluorite_pillar_top",
+  "side": "starhewn:block/fluorite_pillar"
+ }
+}

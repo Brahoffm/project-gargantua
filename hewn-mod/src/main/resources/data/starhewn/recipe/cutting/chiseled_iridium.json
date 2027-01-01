@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:iridium_block"
+  },
+  {
+   "item": "starhewn:iridium_bricks"
+  },
+  {
+   "item": "starhewn:smooth_iridium_bricks"
+  },
+  {
+   "item": "starhewn:iridium_tiles"
+  },
+  {
+   "item": "starhewn:iridium_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_iridium",
+  "count": 1
+ }
+}

@@ -61,6 +61,47 @@
    ]
   },
   {
+   "id": "starnexus:hall",
+   "name": "starnexus.guide.hall",
+   "tab": 0,
+   "icon": "starnexus:hall",
+   "blocks": [
+    "starnexus:hall",
+    "starnexus:pattern",
+    "starnexus:blank_chip",
+    "starnexus:blank_rune"
+   ],
+   "pages": [
+    {
+     "text": "starnexus.guide.hall.1"
+    },
+    {
+     "text": "starnexus.guide.hall.2"
+    },
+    {
+     "text": "starnexus.guide.hall.3"
+    },
+    {
+     "text": "starnexus.guide.hall.4"
+    },
+    {
+     "text": "starnexus.guide.hall.5"
+    },
+    {
+     "text": "starnexus.guide.hall.6"
+    },
+    {
+     "text": "starnexus.guide.hall.7"
+    },
+    {
+     "text": "starnexus.guide.hall.8"
+    }
+   ],
+   "make": [
+    "starnexus:hall"
+   ]
+  },
+  {
    "id": "starnexus:drones",
    "name": "starnexus.guide.drones",
    "tab": 0,

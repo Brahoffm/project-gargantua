@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_hushstone"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_hushstone_slab",
+  "count": 6
+ }
+}

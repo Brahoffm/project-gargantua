@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/template_wall_side",
+ "textures": {
+  "wall": "starhewn:block/beltrock_bricks"
+ }
+}

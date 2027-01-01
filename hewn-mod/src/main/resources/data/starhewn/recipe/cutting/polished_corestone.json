@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:corestone_bricks"
+  },
+  {
+   "item": "starhewn:smooth_corestone_bricks"
+  },
+  {
+   "item": "ironstar:cracked_corestone"
+  },
+  {
+   "item": "starhewn:corestone_tiles"
+  },
+  {
+   "item": "starhewn:corestone_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_corestone"
+  },
+  {
+   "item": "starhewn:starlit_corestone_bricks"
+  }
+ ],
+ "result": {
+  "id": "ironstar:polished_corestone",
+  "count": 1
+ }
+}

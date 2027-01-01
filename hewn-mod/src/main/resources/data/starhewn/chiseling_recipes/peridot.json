@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:peridot_block"
+  },
+  {
+   "block": "starhewn:peridot_bricks"
+  },
+  {
+   "block": "starhewn:smooth_peridot_bricks"
+  },
+  {
+   "block": "starhewn:peridot_tiles"
+  },
+  {
+   "block": "starhewn:peridot_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_peridot"
+  }
+ ]
+}

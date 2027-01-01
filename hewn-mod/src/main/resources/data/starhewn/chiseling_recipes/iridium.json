@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:iridium_block"
+  },
+  {
+   "block": "starhewn:iridium_bricks"
+  },
+  {
+   "block": "starhewn:smooth_iridium_bricks"
+  },
+  {
+   "block": "starhewn:iridium_tiles"
+  },
+  {
+   "block": "starhewn:iridium_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_iridium"
+  }
+ ]
+}

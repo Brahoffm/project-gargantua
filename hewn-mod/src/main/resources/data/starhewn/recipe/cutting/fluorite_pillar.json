@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:fluorite_block"
+  },
+  {
+   "item": "starhewn:fluorite_bricks"
+  },
+  {
+   "item": "starhewn:smooth_fluorite_bricks"
+  },
+  {
+   "item": "starhewn:fluorite_tiles"
+  },
+  {
+   "item": "starhewn:chiseled_fluorite"
+  }
+ ],
+ "result": {
+  "id": "starhewn:fluorite_pillar",
+  "count": 1
+ }
+}

@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.4.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.5.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -21,7 +21,7 @@ Project Gargantua is a big tech and magic pack with a goal: every road leads to 
 
 ### What's in it
 
-- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars, ten backpacks, and the Nexus: one tower for all your storage, with drones that carry, scout and build.
+- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars, ten backpacks, and the Nexus: one tower for all your storage, with drones that carry, scout and build. Its Assembly Hall crafts for you: drones put your order together while you watch.
 - **Hungry Mimics.** Living pots, a potion brewer and a spellbook that eat what you feed them and give you meals, potions and enchantments.
 - **Woodworker's Haven.** 142 pieces of furniture that you saw, shape and put together by hand.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
@@ -43,6 +43,22 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.5.0
+
+The Nexus gets a factory, and our stones and metals become blocks to build with. Comes with Project Gargantua (our mod) 1.4.0.
+
+- New: the Assembly Hall in three sizes. Drones put your order together on up to 8 build pads, with every part it needs on the way
+- New: machine chips. Draw a pattern of a machine, build its chip from that machine's materials, and the hall can do its recipes
+- New: the Nexus stores liquids and gases, and the hall uses them
+- New: the Rune Pod, a small spire at the side of the hall that does rituals of the magic mods, with six rune circuits that run on their own magic
+- New: 312 building blocks made of our stones, metals and gems, Meteorite among them: bricks, smooth bricks, tiles, pillars, chiseled and star-lit blocks. Made in the Stonecutter or with Rechiseled's chisel
+- Fixed: the game no longer stands still for a few seconds when the Nexus reads the recipes again
+- The Gargantua Guide has pages about all of it
+- All other mods stay the same, and so do your world and quest progress
+- Servers and players need the same version
 
 ---
 

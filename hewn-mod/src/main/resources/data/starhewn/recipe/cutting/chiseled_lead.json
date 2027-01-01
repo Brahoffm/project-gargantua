@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:lead_block"
+  },
+  {
+   "item": "starhewn:lead_bricks"
+  },
+  {
+   "item": "starhewn:smooth_lead_bricks"
+  },
+  {
+   "item": "starhewn:lead_tiles"
+  },
+  {
+   "item": "starhewn:lead_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_lead",
+  "count": 1
+ }
+}

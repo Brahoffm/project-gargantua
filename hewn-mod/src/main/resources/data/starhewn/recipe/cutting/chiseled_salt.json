@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:salt_block"
+  },
+  {
+   "item": "starhewn:salt_bricks"
+  },
+  {
+   "item": "starhewn:smooth_salt_bricks"
+  },
+  {
+   "item": "starhewn:salt_tiles"
+  },
+  {
+   "item": "starhewn:salt_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_salt",
+  "count": 1
+ }
+}

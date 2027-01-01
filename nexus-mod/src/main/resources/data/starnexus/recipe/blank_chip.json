@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GCG",
+  "RPR",
+  "GCG"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  }
+ },
+ "result": {
+  "id": "starnexus:blank_chip",
+  "count": 1
+ }
+}

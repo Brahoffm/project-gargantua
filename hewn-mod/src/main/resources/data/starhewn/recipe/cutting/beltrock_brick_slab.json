@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:beltrock"
+  },
+  {
+   "item": "ironstar:polished_beltrock"
+  },
+  {
+   "item": "starhewn:beltrock_bricks"
+  },
+  {
+   "item": "starhewn:smooth_beltrock_bricks"
+  },
+  {
+   "item": "ironstar:cracked_beltrock"
+  },
+  {
+   "item": "starhewn:beltrock_tiles"
+  },
+  {
+   "item": "starhewn:beltrock_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_beltrock"
+  },
+  {
+   "item": "starhewn:starlit_beltrock_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:beltrock_brick_slab",
+  "count": 2
+ }
+}

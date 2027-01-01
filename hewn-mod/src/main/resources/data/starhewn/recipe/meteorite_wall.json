@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "stellarores:meteorite"
+  }
+ },
+ "result": {
+  "id": "starhewn:meteorite_wall",
+  "count": 6
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:meteorite",
+   "slab": "starhewn:meteorite_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:meteorite_stairs"
+  },
+  {
+   "block": "starhewn:polished_meteorite",
+   "slab": "starhewn:polished_meteorite_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_meteorite_stairs"
+  },
+  {
+   "block": "starhewn:meteorite_bricks",
+   "slab": "starhewn:meteorite_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:meteorite_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_meteorite_bricks",
+   "slab": "starhewn:smooth_meteorite_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_meteorite_brick_stairs"
+  },
+  {
+   "block": "starhewn:meteorite_tiles"
+  },
+  {
+   "block": "starhewn:meteorite_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_meteorite"
+  },
+  {
+   "block": "starhewn:starlit_meteorite_bricks"
+  }
+ ]
+}

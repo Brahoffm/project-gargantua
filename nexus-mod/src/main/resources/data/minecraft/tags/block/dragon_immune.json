@@ -1,6 +1,8 @@
 {
  "values": [
   "starnexus:controller",
-  "starnexus:tower"
+  "starnexus:tower",
+  "starnexus:hall",
+  "starnexus:hall_part"
  ]
 }

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:platinum_bricks"
+  },
+  {
+   "item": "starhewn:smooth_platinum_bricks"
+  },
+  {
+   "item": "starhewn:platinum_tiles"
+  },
+  {
+   "item": "starhewn:platinum_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_platinum"
+  }
+ ],
+ "result": {
+  "id": "stellarores:platinum_block",
+  "count": 1
+ }
+}

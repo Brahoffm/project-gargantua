@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/outer_stairs",
+ "textures": {
+  "bottom": "starhewn:block/husk_concrete_bricks",
+  "top": "starhewn:block/husk_concrete_bricks",
+  "side": "starhewn:block/husk_concrete_bricks"
+ }
+}

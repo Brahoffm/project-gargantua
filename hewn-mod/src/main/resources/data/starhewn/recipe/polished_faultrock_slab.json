@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_faultrock"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_faultrock_slab",
+  "count": 6
+ }
+}

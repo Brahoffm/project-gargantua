@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:nickel_block"
+  },
+  {
+   "block": "starhewn:nickel_bricks"
+  },
+  {
+   "block": "starhewn:smooth_nickel_bricks"
+  },
+  {
+   "block": "starhewn:nickel_tiles"
+  },
+  {
+   "block": "starhewn:nickel_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_nickel"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:brass_block"
+  },
+  {
+   "item": "starhewn:brass_bricks"
+  },
+  {
+   "item": "starhewn:brass_tiles"
+  },
+  {
+   "item": "starhewn:brass_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_brass"
+  }
+ ],
+ "result": {
+  "id": "starhewn:smooth_brass_bricks",
+  "count": 1
+ }
+}

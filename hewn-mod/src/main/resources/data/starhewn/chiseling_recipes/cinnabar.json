@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:cinnabar_block"
+  },
+  {
+   "block": "starhewn:cinnabar_bricks"
+  },
+  {
+   "block": "starhewn:smooth_cinnabar_bricks"
+  },
+  {
+   "block": "starhewn:cinnabar_tiles"
+  },
+  {
+   "block": "starhewn:cinnabar_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_cinnabar"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "starhewn:block/polished_faultrock_slab"
+  },
+  "type=top": {
+   "model": "starhewn:block/polished_faultrock_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/polished_faultrock"
+  }
+ }
+}

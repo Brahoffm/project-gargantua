@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_tarstone"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_tarstone_wall",
+  "count": 6
+ }
+}

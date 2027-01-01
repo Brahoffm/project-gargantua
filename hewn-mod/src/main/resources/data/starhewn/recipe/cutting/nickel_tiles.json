@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:nickel_block"
+  },
+  {
+   "item": "starhewn:nickel_bricks"
+  },
+  {
+   "item": "starhewn:smooth_nickel_bricks"
+  },
+  {
+   "item": "starhewn:nickel_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_nickel"
+  }
+ ],
+ "result": {
+  "id": "starhewn:nickel_tiles",
+  "count": 1
+ }
+}

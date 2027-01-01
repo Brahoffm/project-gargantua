@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:sulfur_block"
+  },
+  {
+   "item": "starhewn:sulfur_bricks"
+  },
+  {
+   "item": "starhewn:sulfur_tiles"
+  },
+  {
+   "item": "starhewn:sulfur_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_sulfur"
+  }
+ ],
+ "result": {
+  "id": "starhewn:smooth_sulfur_bricks",
+  "count": 1
+ }
+}

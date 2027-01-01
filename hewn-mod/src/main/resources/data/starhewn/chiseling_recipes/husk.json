@@ -1,0 +1,39 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:husk_bricks",
+   "slab": "ironstar:husk_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:husk_brick_stairs"
+  },
+  {
+   "block": "ironstar:polished_husk_brick",
+   "slab": "starhewn:polished_husk_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_husk_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_husk_bricks",
+   "slab": "starhewn:smooth_husk_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_husk_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_husk_brick"
+  },
+  {
+   "block": "starhewn:husk_tiles"
+  },
+  {
+   "block": "starhewn:husk_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_husk_bricks"
+  },
+  {
+   "block": "starhewn:starlit_husk_bricks"
+  }
+ ]
+}

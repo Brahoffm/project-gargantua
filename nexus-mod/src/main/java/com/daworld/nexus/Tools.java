@@ -39,7 +39,7 @@ public final class Tools {
         // machines that aren't finished yet may be docked to as well: the dock sees when they are
         return holds(l, p, null) || holds(l, p, side) || Supply.machine(l, p) ? null : Nexus.tr("link.empty");
     }
-    private static boolean holds(ServerLevel l, BlockPos p, Direction d) { return l.getCapability(Capabilities.ItemHandler.BLOCK, p, d) != null || l.getCapability(Capabilities.FluidHandler.BLOCK, p, d) != null; }
+    private static boolean holds(ServerLevel l, BlockPos p, Direction d) { return l.getCapability(Capabilities.ItemHandler.BLOCK, p, d) != null || Link.liquids(l, p, d) != null; }
     private static BlockPos other(ServerLevel l, BlockPos p) { var st = l.getBlockState(p); return st.getBlock() instanceof net.minecraft.world.level.block.ChestBlock && st.getValue(net.minecraft.world.level.block.ChestBlock.TYPE) != net.minecraft.world.level.block.state.properties.ChestType.SINGLE ? p.relative(net.minecraft.world.level.block.ChestBlock.getConnectedDirection(st)) : p; }
     /** what it is called: the name of the block, and a number when there are more of them */
     static String label(Hub h, net.minecraft.world.level.block.Block b, Link not) { String n = b.getName().getString(); for (int k = 1; ; k++) { String t = k == 1 ? n : n + " " + k; if (h.links.stream().noneMatch(q -> q != not && q.name.equals(t))) return t; } }

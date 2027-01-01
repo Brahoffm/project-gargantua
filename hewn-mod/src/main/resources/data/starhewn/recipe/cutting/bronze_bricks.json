@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:bronze_block"
+  },
+  {
+   "item": "starhewn:smooth_bronze_bricks"
+  },
+  {
+   "item": "starhewn:bronze_tiles"
+  },
+  {
+   "item": "starhewn:bronze_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_bronze"
+  }
+ ],
+ "result": {
+  "id": "starhewn:bronze_bricks",
+  "count": 1
+ }
+}

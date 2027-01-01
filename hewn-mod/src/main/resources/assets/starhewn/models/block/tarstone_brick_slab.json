@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/slab",
+ "textures": {
+  "bottom": "starhewn:block/tarstone_bricks",
+  "top": "starhewn:block/tarstone_bricks",
+  "side": "starhewn:block/tarstone_bricks"
+ }
+}

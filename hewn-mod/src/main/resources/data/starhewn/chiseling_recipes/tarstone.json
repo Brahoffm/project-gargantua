@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:tarstone",
+   "slab": "ironstar:tarstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:tarstone_stairs"
+  },
+  {
+   "block": "ironstar:polished_tarstone",
+   "slab": "starhewn:polished_tarstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_tarstone_stairs"
+  },
+  {
+   "block": "starhewn:tarstone_bricks",
+   "slab": "starhewn:tarstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:tarstone_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_tarstone_bricks",
+   "slab": "starhewn:smooth_tarstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_tarstone_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_tarstone"
+  },
+  {
+   "block": "starhewn:tarstone_tiles"
+  },
+  {
+   "block": "starhewn:tarstone_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_tarstone"
+  },
+  {
+   "block": "starhewn:starlit_tarstone_bricks"
+  }
+ ]
+}

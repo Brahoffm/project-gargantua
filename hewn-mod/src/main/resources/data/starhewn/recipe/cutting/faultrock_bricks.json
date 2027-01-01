@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:faultrock"
+  },
+  {
+   "item": "ironstar:polished_faultrock"
+  },
+  {
+   "item": "starhewn:smooth_faultrock_bricks"
+  },
+  {
+   "item": "ironstar:cracked_faultrock"
+  },
+  {
+   "item": "starhewn:faultrock_tiles"
+  },
+  {
+   "item": "starhewn:faultrock_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_faultrock"
+  },
+  {
+   "item": "starhewn:starlit_faultrock_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:faultrock_bricks",
+  "count": 1
+ }
+}

@@ -21,9 +21,16 @@ public final class PackRun {
     @SubscribeEvent static void on(RegisterCommandsEvent e) {
         if (!Boolean.getBoolean("starnexus.checks")) return;
         e.getDispatcher().register(Commands.literal("nexuschecks").requires(s -> s.hasPermission(2)).executes(c -> {
-            ServerLevel l = c.getSource().getLevel(); GameTestRegistry.register(NexusTests.class); told = false; all = GameTestRegistry.getAllTestFunctions().stream().filter(f -> f.structureName().startsWith("starnexus")).map(f -> new GameTestInfo(f, Rotation.NONE, l, RetryOptions.noRetries())).toList();
+            ServerLevel l = c.getSource().getLevel(); GameTestRegistry.register(NexusTests.class); GameTestRegistry.register(HallTests.class); told = false; all = GameTestRegistry.getAllTestFunctions().stream().filter(f -> f.structureName().startsWith("starnexus")).map(f -> new GameTestInfo(f, Rotation.NONE, l, RetryOptions.noRetries())).toList();
             if (Boolean.getBoolean("starnexus.scouts")) { told = true; return 1; } GameTestRunner r = GameTestRunner.Builder.fromInfo(all, l).newStructureSpawner(new StructureGridSpawner(new BlockPos(3000, 230, 3000), 4, false)).build(); r.start(); Nexus.LOG.info("CHECKS begun: {}", all.size()); return all.size();
         }));
+    }
+    /** every tick that takes long, and what the server was busy with in it */
+    private static volatile long began; private static Thread watch;
+    @SubscribeEvent(priority = net.neoforged.bus.api.EventPriority.HIGHEST) static void began(ServerTickEvent.Pre e) {
+        began = System.nanoTime(); if (watch != null || !Boolean.getBoolean("starnexus.checks")) return; Thread main = Thread.currentThread(); watch = new Thread(() -> { long of = 0; int n = 0; Map<String, Integer> in = new HashMap<>();
+            while (true) { try { Thread.sleep(20); } catch (InterruptedException x) { return; } long b = began; if (b != of) { if (n >= 15) Nexus.LOG.info("STALL {} ms and more: {}", n * 20, in.entrySet().stream().sorted((x, y) -> y.getValue() - x.getValue()).limit(14).map(x -> x.getValue() * 100 / Math.max(1, in.getOrDefault("", 1)) + "% " + x.getKey()).toList()); of = b; n = 0; in.clear(); }
+                if (System.nanoTime() - b < 60_000_000) continue; n++; in.merge("", 1, Integer::sum); Set<String> had = new HashSet<>(); for (var f : main.getStackTrace()) { String c = f.getClassName(); if (!c.startsWith("java") && !c.startsWith("jdk") && !c.startsWith("net.minecraft.server.MinecraftServer") && had.add(c + "." + f.getMethodName())) in.merge(c + "." + f.getMethodName(), 1, Integer::sum); } } }, "stall watch"); watch.setDaemon(true); watch.start();
     }
     /** what scouts find beside what the game's own search finds */
     private static final String[] LOOK = {"minecraft:village_plains", "minecraft:pillager_outpost", "minecraft:ancient_city", "minecraft:desert_pyramid", "minecraft:trial_chambers", "~minecraft:desert", "~minecraft:deep_dark", "~minecraft:mushroom_fields", "1|minecraft:fortress", "1|minecraft:bastion_remnant", "1|~minecraft:warped_forest", "2|minecraft:end_city", "2|~minecraft:end_highlands"}; private static final Map<String, Double> NEAR = new HashMap<>(); private static int look = -1; private static com.daworld.nexus.Hub scout; private static long since;

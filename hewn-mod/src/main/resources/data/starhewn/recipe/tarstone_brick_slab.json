@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:tarstone_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:tarstone_brick_slab",
+  "count": 6
+ }
+}

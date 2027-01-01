@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:faultrock",
+   "slab": "ironstar:faultrock_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:faultrock_stairs"
+  },
+  {
+   "block": "ironstar:polished_faultrock",
+   "slab": "starhewn:polished_faultrock_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_faultrock_stairs"
+  },
+  {
+   "block": "starhewn:faultrock_bricks",
+   "slab": "starhewn:faultrock_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:faultrock_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_faultrock_bricks",
+   "slab": "starhewn:smooth_faultrock_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_faultrock_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_faultrock"
+  },
+  {
+   "block": "starhewn:faultrock_tiles"
+  },
+  {
+   "block": "starhewn:faultrock_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_faultrock"
+  },
+  {
+   "block": "starhewn:starlit_faultrock_bricks"
+  }
+ ]
+}

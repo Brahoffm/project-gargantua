@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:smooth_bog_bricks"
+  },
+  {
+   "item": "ironstar:cracked_bog_brick"
+  },
+  {
+   "item": "starhewn:bog_tiles"
+  },
+  {
+   "item": "starhewn:bog_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_bog_bricks"
+  },
+  {
+   "item": "starhewn:starlit_bog_bricks"
+  }
+ ],
+ "result": {
+  "id": "ironstar:polished_bog_brick",
+  "count": 1
+ }
+}

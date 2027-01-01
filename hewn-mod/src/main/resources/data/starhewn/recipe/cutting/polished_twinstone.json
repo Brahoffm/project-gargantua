@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:twinstone_bricks"
+  },
+  {
+   "item": "starhewn:smooth_twinstone_bricks"
+  },
+  {
+   "item": "ironstar:cracked_twinstone"
+  },
+  {
+   "item": "starhewn:twinstone_tiles"
+  },
+  {
+   "item": "starhewn:twinstone_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_twinstone"
+  },
+  {
+   "item": "starhewn:starlit_twinstone_bricks"
+  }
+ ],
+ "result": {
+  "id": "ironstar:polished_twinstone",
+  "count": 1
+ }
+}

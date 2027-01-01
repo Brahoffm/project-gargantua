@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:invar_block"
+  },
+  {
+   "item": "starhewn:invar_bricks"
+  },
+  {
+   "item": "starhewn:invar_tiles"
+  },
+  {
+   "item": "starhewn:invar_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_invar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:smooth_invar_bricks",
+  "count": 1
+ }
+}

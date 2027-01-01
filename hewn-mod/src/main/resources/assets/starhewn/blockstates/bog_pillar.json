@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "starhewn:block/bog_pillar_horizontal",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "starhewn:block/bog_pillar"
+  },
+  "axis=z": {
+   "model": "starhewn:block/bog_pillar_horizontal",
+   "x": 90
+  }
+ }
+}

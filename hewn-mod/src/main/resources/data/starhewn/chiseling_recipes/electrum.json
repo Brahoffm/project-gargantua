@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:electrum_block"
+  },
+  {
+   "block": "starhewn:electrum_bricks"
+  },
+  {
+   "block": "starhewn:smooth_electrum_bricks"
+  },
+  {
+   "block": "starhewn:electrum_tiles"
+  },
+  {
+   "block": "starhewn:electrum_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_electrum"
+  }
+ ]
+}

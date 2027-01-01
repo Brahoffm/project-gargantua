@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:polished_meteorite"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_meteorite_slab",
+  "count": 6
+ }
+}

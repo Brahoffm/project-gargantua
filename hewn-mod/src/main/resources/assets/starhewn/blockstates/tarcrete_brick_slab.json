@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "starhewn:block/tarcrete_brick_slab"
+  },
+  "type=top": {
+   "model": "starhewn:block/tarcrete_brick_slab_top"
+  },
+  "type=double": {
+   "model": "starhewn:block/tarcrete_bricks"
+  }
+ }
+}

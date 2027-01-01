@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "starnexus:block/hall"
+  },
+  "facing=east": {
+   "model": "starnexus:block/hall",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "starnexus:block/hall",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "starnexus:block/hall",
+   "y": 270
+  }
+ }
+}

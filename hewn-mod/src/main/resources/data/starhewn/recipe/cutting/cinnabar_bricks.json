@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:cinnabar_block"
+  },
+  {
+   "item": "starhewn:smooth_cinnabar_bricks"
+  },
+  {
+   "item": "starhewn:cinnabar_tiles"
+  },
+  {
+   "item": "starhewn:cinnabar_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_cinnabar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:cinnabar_bricks",
+  "count": 1
+ }
+}

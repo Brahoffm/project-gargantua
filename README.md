@@ -4,7 +4,7 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.4.0 is out now on CurseForge, with the Nexus, Hungry Mimics and Woodworker's Haven. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.5.0 is out now on CurseForge, with the Assembly Hall and 312 building blocks. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 - **Two more mods of our own**, each in its own file and part of the modpack: [Hungry Mimics](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics) and [Woodworker's Haven](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven).
 
@@ -51,6 +51,31 @@ One tower that all your storage is linked to.
 ![The Nexus: its towers](horizon-mod/page/pictures/18_nexus_towers.png)
 
 New in version 1.2.0 of the mod and 1.4.0 of the modpack. Source in `nexus-mod/`.
+
+### The Assembly Hall
+
+The Nexus gets a factory, in three sizes.
+
+- **Automatic crafting you can watch:** drones fly in, place, weld and torch, and your order takes shape on up to 8 build pads.
+- **Machine chips:** draw a pattern of a machine, build its chip from that machine's own materials, and the hall can do its recipes.
+- **Liquids and gases:** the Nexus stores them and the hall uses them.
+- **The Rune Pod:** a small spire at the side of the hall that does rituals of the magic mods, with six rune circuits that run on their own magic. Its drones wear wizard and witch hats.
+
+![The Assembly Hall](horizon-mod/page/pictures/21_assembly_hall.png)
+
+New in version 1.3.0 of the mod and 1.5.0 of the modpack. Source in `nexus-mod/`.
+
+### Building blocks
+
+312 blocks made of our own stones, metals and gems.
+
+- **Twelve stones, Meteorite among them:** polished, bricks and smooth bricks with stairs, slabs and walls, plus tiles, pillars, chiseled and star-lit blocks.
+- **28 metals and gems:** bricks, smooth bricks, tiles, pillars and chiseled blocks.
+- **Easy to make:** in the Stonecutter, or with Rechiseled's chisel.
+
+![A hall built of Meteorite blocks](horizon-mod/page/pictures/24_building_blocks.png)
+
+New in version 1.4.0 of the mod and 1.5.0 of the modpack. Source in `hewn-mod/`.
 
 ### Hungry Mimics
 

@@ -5,14 +5,14 @@
 **Category:** Technology (main), Ores and Resources, Armor Tools and Weapons, Dimensions, Mobs, Storage
 **License:** All Rights Reserved
 **Environment:** client and server, NeoForge, 1.21.1, Java 21
-**Required:** GeckoLib. **Optional:** JEI, Curios, Iron's Spells 'n Spellbooks, Ars Nouveau, FTB Teams, FTB Quests, Compact Machines, Applied Energistics 2
+**Required:** GeckoLib. **Optional:** JEI, Curios, Iron's Spells 'n Spellbooks, FTB Teams, FTB Quests, Compact Machines, Applied Energistics 2, Mekanism, Applied Mekanistics, Ars Nouveau, Neo Vitae, Astral Sorcery, Nature's Aura, Occultism, Theurgy
 **Avatar:** `avatar.png` (400 x 400). **Gallery:** `pictures/`, all taken in the game and not edited, only cropped
 
 ---
 
 ## Description
 
-Project Gargantua is one long tech and magic progression, from a handful of stardust to gear made of a black hole. It adds about 1,290 blocks and items, two dimensions to work in, an arena with three bosses, and an in-game guide that explains all of it.
+Project Gargantua is one long tech and magic progression, from a handful of stardust to gear made of a black hole. It adds about 1,600 blocks and items, two dimensions to work in, an arena with three bosses, and an in-game guide that explains all of it.
 
 **Start here:** craft the Gargantua Guide from a book and an iron nugget. Its first chapter walks you through the first hour.
 
@@ -56,10 +56,22 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 - Four tower styles in each tier, four drone hulls, and your own colors, trails and names.
 - Works as storage for Applied Energistics 2 through a Storage Bus.
 
+### The Assembly Hall
+- **Automatic crafting you can watch:** a hall in three sizes that belongs to your Nexus. Drones fly in, place, weld and torch, and the item slowly takes shape on its pad.
+- **Whole chains in one order:** choose what you want, and everything needed on the way is made too. The time plan shows each step before you begin, and a big order can be spread over all free pads.
+- **Machine chips:** draw a pattern of a machine or multiblock, build its chip out of that machine's own materials, and the hall can do what the machine does. This works with the recipes of many tech mods.
+- **Liquids and gases:** the Nexus stores them and the hall uses them, including Mekanism's chemicals.
+- **The Rune Pod:** a small spire at the side of the hall that does the rituals of magic mods. Six rune circuits run on their own magic instead of power, and its drones wear wizard and witch hats.
+
 ### Backpacks
 - **Ten Drifter Packs**, from leather to a black hole, with 27 to 270 slots. An upgrade keeps everything inside.
 - Wear one on your back, or put it down like a chest. Hoppers and pipes can use it there.
 - Later packs pull in loose items, hold tanks of liquid, beam their load to a linked chest or network, and stay with you when you die. The last five take a singularity.
+
+### Building
+- **312 blocks to build with**, cut from our stones, metals and gems, Meteorite among them: bricks, smooth bricks, tiles, pillars and chiseled blocks.
+- The stones also come polished, as star-lit bricks with softly glowing joints, and as stairs, slabs and walls.
+- Make them in the Stonecutter, and cut full blocks back whenever you like. With Rechiseled, its chisel works on them too.
 
 ### Storage
 - Drums, silos, conveyors with sorters and splitters, pipes, and docks that send shuttles.
@@ -76,6 +88,37 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Credits
 Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.4.0
+
+Blocks to build with, and no more freezes from the Nexus.
+
+- New: 312 building blocks made of our 12 stones, such as Meteorite, Beltrock and Hushstone, and 28 metals and gems
+- New: bricks, smooth bricks, tiles, pillars and chiseled blocks for all of them. The stones also come polished and as star-lit bricks with glowing joints
+- New: stairs, slabs and walls for the polished stones, bricks and smooth bricks
+- New: make them in the Stonecutter, one block for one block, and cut full blocks back into the plain block. With Rechiseled, its chisel works too, except for walls
+- New: a chapter about it in the Gargantua Guide
+- Fixed: in big packs the game stood still for a few seconds when the Nexus read all recipes again. It now reads only what is new, a little at a time
+- Your worlds and your Nexus stay as they are
+
+---
+
+## Changelog for 1.3.0
+
+The Nexus gets a factory: **the Assembly Hall**.
+
+- New: the Assembly Hall in three sizes, with 1, 3 or 8 build pads. Drones put your order together, and it takes shape while you watch
+- New: order something complicated, and every part it needs on the way is made too
+- New: a time plan that shows each step on each pad, and the option to spread an order over all free pads
+- New: machine chips. Draw a pattern of a machine, build the chip from that machine's materials, and the hall can do its recipes
+- New: the Nexus stores liquids and gases, and the hall uses them. Gases need Mekanism
+- New: the Rune Pod, a small spire at the side of the hall for the rituals of Ars Nouveau, Neo Vitae, Astral Sorcery, Nature's Aura, Roots Classic, Occultism and Theurgy. It needs at least one of these mods
+- New: six rune circuits. Each runs on its own magic instead of power and fills up out of your Nexus
+- New: pages about all of it in the Gargantua Guide
+- Good to know: rituals that only summon something or have an effect can't be ordered
+- Your worlds and your Nexus stay as they are
 
 ---
 

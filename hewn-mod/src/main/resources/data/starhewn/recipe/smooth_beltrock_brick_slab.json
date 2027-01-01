@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:smooth_beltrock_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:smooth_beltrock_brick_slab",
+  "count": 6
+ }
+}

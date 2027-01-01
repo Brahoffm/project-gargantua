@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:faultrock_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:faultrock_brick_slab",
+  "count": 6
+ }
+}

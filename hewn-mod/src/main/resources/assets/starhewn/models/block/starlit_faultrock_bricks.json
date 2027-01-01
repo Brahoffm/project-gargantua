@@ -1,0 +1,91 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "starhewn:block/starlit_faultrock_bricks",
+  "a": "starhewn:block/starlit_faultrock_bricks",
+  "g": "starhewn:block/starlit_faultrock_bricks_glow"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#a",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#a",
+     "cullface": "south"
+    },
+    "east": {
+     "texture": "#a",
+     "cullface": "east"
+    },
+    "west": {
+     "texture": "#a",
+     "cullface": "west"
+    },
+    "up": {
+     "texture": "#a",
+     "cullface": "up"
+    },
+    "down": {
+     "texture": "#a",
+     "cullface": "down"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "neoforge_data": {
+    "block_light": 12,
+    "sky_light": 12
+   },
+   "faces": {
+    "north": {
+     "texture": "#g",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#g",
+     "cullface": "south"
+    },
+    "east": {
+     "texture": "#g",
+     "cullface": "east"
+    },
+    "west": {
+     "texture": "#g",
+     "cullface": "west"
+    },
+    "up": {
+     "texture": "#g",
+     "cullface": "up"
+    },
+    "down": {
+     "texture": "#g",
+     "cullface": "down"
+    }
+   }
+  }
+ ]
+}

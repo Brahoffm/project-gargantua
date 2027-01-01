@@ -12,7 +12,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.*;
 
 /** A block of a tower: it can't be broken, only taken down with its Nexus. Pipes may end at any of them. */
-public final class ShellBlock extends Block {
+public class ShellBlock extends Block {
     public static final IntegerProperty HIGH = IntegerProperty.create("high", 0, 4); public static final BooleanProperty GLOW = BooleanProperty.create("glow"); private static final VoxelShape[] SHAPE = {Shapes.empty(), box(0, 0, 0, 16, 4, 16), box(0, 0, 0, 16, 8, 16), box(0, 0, 0, 16, 12, 16), Shapes.block()};
     public ShellBlock(Properties p) { super(p); registerDefaultState(stateDefinition.any().setValue(HIGH, 4).setValue(GLOW, false)); }
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(HIGH, GLOW); }

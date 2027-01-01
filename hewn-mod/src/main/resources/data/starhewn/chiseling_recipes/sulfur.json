@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:sulfur_block"
+  },
+  {
+   "block": "starhewn:sulfur_bricks"
+  },
+  {
+   "block": "starhewn:smooth_sulfur_bricks"
+  },
+  {
+   "block": "starhewn:sulfur_tiles"
+  },
+  {
+   "block": "starhewn:sulfur_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_sulfur"
+  }
+ ]
+}

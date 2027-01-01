@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "neovitae"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BMB",
+  "ARA",
+  "BAB"
+ ],
+ "key": {
+  "M": {
+   "item": "neovitae:ara_vitae"
+  },
+  "A": {
+   "item": "neovitae:tabula_robur"
+  },
+  "B": {
+   "item": "neovitae:hellfire_forge"
+  },
+  "R": {
+   "item": "starnexus:blank_rune"
+  }
+ },
+ "result": {
+  "id": "starnexus:rune_blood",
+  "count": 1
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "name": "starhewn.guide.book",
+ "icon": "starhewn:chiseled_meteorite",
+ "tabs": [
+  {
+   "name": "starhewn.guide.tab.0",
+   "icon": "starhewn:smooth_meteorite_bricks"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "starhewn:stone",
+   "name": "starhewn.guide.stone",
+   "tab": 0,
+   "icon": "starhewn:smooth_meteorite_bricks",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "starhewn.guide.stone.1",
+     "items": [
+      "stellarores:meteorite",
+      "starhewn:polished_meteorite",
+      "starhewn:meteorite_bricks",
+      "starhewn:smooth_meteorite_bricks"
+     ]
+    },
+    {
+     "text": "starhewn.guide.stone.2",
+     "items": [
+      "starhewn:meteorite_tiles",
+      "starhewn:meteorite_pillar",
+      "starhewn:chiseled_meteorite",
+      "starhewn:starlit_meteorite_bricks"
+     ]
+    },
+    {
+     "text": "starhewn.guide.stone.3",
+     "items": [
+      "starhewn:smooth_beltrock_bricks",
+      "starhewn:smooth_hushstone_bricks",
+      "starhewn:smooth_corestone_bricks",
+      "starhewn:smooth_twinstone_bricks"
+     ]
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "starhewn:metal",
+   "name": "starhewn.guide.metal",
+   "tab": 0,
+   "icon": "starhewn:steel_tiles",
+   "blocks": [],
+   "pages": [
+    {
+     "text": "starhewn.guide.metal.1",
+     "items": [
+      "starhewn:steel_bricks",
+      "starhewn:smooth_brass_bricks",
+      "starhewn:silver_tiles",
+      "starhewn:electrum_pillar",
+      "starhewn:chiseled_ruby"
+     ]
+    }
+   ],
+   "make": []
+  }
+ ]
+}

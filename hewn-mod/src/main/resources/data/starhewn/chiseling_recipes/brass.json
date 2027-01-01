@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:brass_block"
+  },
+  {
+   "block": "starhewn:brass_bricks"
+  },
+  {
+   "block": "starhewn:smooth_brass_bricks"
+  },
+  {
+   "block": "starhewn:brass_tiles"
+  },
+  {
+   "block": "starhewn:brass_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_brass"
+  }
+ ]
+}

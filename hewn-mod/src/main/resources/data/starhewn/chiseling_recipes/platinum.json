@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:platinum_block"
+  },
+  {
+   "block": "starhewn:platinum_bricks"
+  },
+  {
+   "block": "starhewn:smooth_platinum_bricks"
+  },
+  {
+   "block": "starhewn:platinum_tiles"
+  },
+  {
+   "block": "starhewn:platinum_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_platinum"
+  }
+ ]
+}

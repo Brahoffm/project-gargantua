@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:fluorite_block"
+  },
+  {
+   "block": "starhewn:fluorite_bricks"
+  },
+  {
+   "block": "starhewn:smooth_fluorite_bricks"
+  },
+  {
+   "block": "starhewn:fluorite_tiles"
+  },
+  {
+   "block": "starhewn:fluorite_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_fluorite"
+  }
+ ]
+}

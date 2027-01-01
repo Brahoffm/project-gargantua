@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "occultism"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BMB",
+  "ARA",
+  "BAB"
+ ],
+ "key": {
+  "M": {
+   "item": "occultism:golden_sacrificial_bowl"
+  },
+  "A": {
+   "item": "occultism:spirit_attuned_gem"
+  },
+  "B": {
+   "item": "occultism:otherworld_essence"
+  },
+  "R": {
+   "item": "starnexus:blank_rune"
+  }
+ },
+ "result": {
+  "id": "starnexus:rune_spirit",
+  "count": 1
+ }
+}

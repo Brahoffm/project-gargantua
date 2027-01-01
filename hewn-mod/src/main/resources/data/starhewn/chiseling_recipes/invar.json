@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:invar_block"
+  },
+  {
+   "block": "starhewn:invar_bricks"
+  },
+  {
+   "block": "starhewn:smooth_invar_bricks"
+  },
+  {
+   "block": "starhewn:invar_tiles"
+  },
+  {
+   "block": "starhewn:invar_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_invar"
+  }
+ ]
+}

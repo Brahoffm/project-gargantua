@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:sapphire_block"
+  },
+  {
+   "item": "starhewn:sapphire_bricks"
+  },
+  {
+   "item": "starhewn:smooth_sapphire_bricks"
+  },
+  {
+   "item": "starhewn:sapphire_tiles"
+  },
+  {
+   "item": "starhewn:sapphire_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_sapphire",
+  "count": 1
+ }
+}

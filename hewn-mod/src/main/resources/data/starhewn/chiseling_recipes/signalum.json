@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:signalum_block"
+  },
+  {
+   "block": "starhewn:signalum_bricks"
+  },
+  {
+   "block": "starhewn:smooth_signalum_bricks"
+  },
+  {
+   "block": "starhewn:signalum_tiles"
+  },
+  {
+   "block": "starhewn:signalum_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_signalum"
+  }
+ ]
+}

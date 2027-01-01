@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:meteorite"
+  },
+  {
+   "item": "starhewn:polished_meteorite"
+  },
+  {
+   "item": "starhewn:meteorite_bricks"
+  },
+  {
+   "item": "starhewn:smooth_meteorite_bricks"
+  },
+  {
+   "item": "starhewn:meteorite_tiles"
+  },
+  {
+   "item": "starhewn:meteorite_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_meteorite"
+  },
+  {
+   "item": "starhewn:starlit_meteorite_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:polished_meteorite_slab",
+  "count": 2
+ }
+}

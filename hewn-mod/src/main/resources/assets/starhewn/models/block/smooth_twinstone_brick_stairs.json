@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "starhewn:block/smooth_twinstone_bricks",
+  "top": "starhewn:block/smooth_twinstone_bricks",
+  "side": "starhewn:block/smooth_twinstone_bricks"
+ }
+}

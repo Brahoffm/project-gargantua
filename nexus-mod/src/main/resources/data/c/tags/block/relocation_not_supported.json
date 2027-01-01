@@ -2,6 +2,8 @@
  "values": [
   "starnexus:controller",
   "starnexus:tower",
-  "starnexus:dock"
+  "starnexus:dock",
+  "starnexus:hall",
+  "starnexus:hall_part"
  ]
 }

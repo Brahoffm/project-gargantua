@@ -33,8 +33,11 @@ public final class Key {
     /** worn, enchanted or named things that don't stack have room of their own, so that they never use up the kinds */
     public boolean gear() { return isItem() && !data.isEmpty() && stackSize() == 1; }
     public ResourceLocation id() { return isItem() ? BuiltInRegistries.ITEM.getKey(item) : BuiltInRegistries.FLUID.getKey(fluid); }
+    /** the mod it is from */ public String from() { ResourceLocation g = Gas.id(this); return (g == null ? id() : g).getNamespace(); }
+    /** what to draw for it: a liquid is its bucket, and a gas a flask of it */
+    private ItemStack look; public ItemStack look() { if (look == null) look = isItem() ? one() : fluid.getBucket() == Items.AIR ? Gas.flask(fluid(1)) : new ItemStack(fluid.getBucket()); return look; }
     /** the name in small letters, with the name of its mod behind an @, for the search */
-    public String name() { if (name == null) name = ((isItem() ? one().getHoverName() : fluid(1).getHoverName()).getString() + " @" + id().getNamespace()).toLowerCase(java.util.Locale.ROOT); return name; }
+    public String name() { if (name == null) name = ((isItem() ? one().getHoverName() : fluid(1).getHoverName()).getString() + " @" + from()).toLowerCase(java.util.Locale.ROOT); return name; }
     @Override public int hashCode() { return hash; }
     @Override public boolean equals(Object o) { return o == this || o instanceof Key k && k.hash == hash && k.item == item && k.fluid == fluid && k.data.equals(data); }
     @Override public String toString() { return id() + (data.isEmpty() ? "" : "+" + data.size()); }

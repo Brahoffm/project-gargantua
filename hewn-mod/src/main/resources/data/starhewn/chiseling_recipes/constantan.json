@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:constantan_block"
+  },
+  {
+   "block": "starhewn:constantan_bricks"
+  },
+  {
+   "block": "starhewn:smooth_constantan_bricks"
+  },
+  {
+   "block": "starhewn:constantan_tiles"
+  },
+  {
+   "block": "starhewn:constantan_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_constantan"
+  }
+ ]
+}

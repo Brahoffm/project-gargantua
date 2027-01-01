@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "starhewn:block/meteorite_slab"
+  },
+  "type=top": {
+   "model": "starhewn:block/meteorite_slab_top"
+  },
+  "type=double": {
+   "model": "stellarores:block/meteorite"
+  }
+ }
+}

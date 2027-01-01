@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:silver_block"
+  },
+  {
+   "block": "starhewn:silver_bricks"
+  },
+  {
+   "block": "starhewn:smooth_silver_bricks"
+  },
+  {
+   "block": "starhewn:silver_tiles"
+  },
+  {
+   "block": "starhewn:silver_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_silver"
+  }
+ ]
+}

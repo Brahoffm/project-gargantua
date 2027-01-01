@@ -212,6 +212,13 @@ description='''Part of Project Gargantua. One tower that every storage is linked
     side="BOTH"
 
 [[mods]]
+modId="starhewn"
+version="${v.starhewn}"
+displayName="Starhewn"
+authors="Project Gargantua"
+description='''Part of Project Gargantua. Our stones, metals and gems as blocks to build with.'''
+
+[[mods]]
 modId="starcharts"
 version="${v.starcharts}"
 displayName="Star Charts"

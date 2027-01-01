@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:ruby_block"
+  },
+  {
+   "block": "starhewn:ruby_bricks"
+  },
+  {
+   "block": "starhewn:smooth_ruby_bricks"
+  },
+  {
+   "block": "starhewn:ruby_tiles"
+  },
+  {
+   "block": "starhewn:ruby_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_ruby"
+  }
+ ]
+}

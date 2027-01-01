@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:husk_concrete"
+  },
+  {
+   "item": "ironstar:polished_husk_concrete"
+  },
+  {
+   "item": "starhewn:husk_concrete_bricks"
+  },
+  {
+   "item": "starhewn:smooth_husk_concrete_bricks"
+  },
+  {
+   "item": "ironstar:cracked_husk_concrete"
+  },
+  {
+   "item": "starhewn:husk_concrete_tiles"
+  },
+  {
+   "item": "starhewn:husk_concrete_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_husk_concrete"
+  },
+  {
+   "item": "starhewn:starlit_husk_concrete_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:husk_concrete_brick_wall",
+  "count": 1
+ }
+}

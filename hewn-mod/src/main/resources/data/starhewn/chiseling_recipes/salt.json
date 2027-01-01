@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:salt_block"
+  },
+  {
+   "block": "starhewn:salt_bricks"
+  },
+  {
+   "block": "starhewn:smooth_salt_bricks"
+  },
+  {
+   "block": "starhewn:salt_tiles"
+  },
+  {
+   "block": "starhewn:salt_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_salt"
+  }
+ ]
+}

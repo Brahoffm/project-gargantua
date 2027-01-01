@@ -1,0 +1,7 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "starnexus:item/flask",
+  "layer1": "starnexus:item/flask_fill"
+ }
+}

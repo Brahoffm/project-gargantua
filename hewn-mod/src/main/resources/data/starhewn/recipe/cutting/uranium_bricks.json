@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:uranium_block"
+  },
+  {
+   "item": "starhewn:smooth_uranium_bricks"
+  },
+  {
+   "item": "starhewn:uranium_tiles"
+  },
+  {
+   "item": "starhewn:uranium_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_uranium"
+  }
+ ],
+ "result": {
+  "id": "starhewn:uranium_bricks",
+  "count": 1
+ }
+}

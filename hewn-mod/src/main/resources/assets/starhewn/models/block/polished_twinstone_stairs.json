@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "ironstar:block/polished_twinstone",
+  "top": "ironstar:block/polished_twinstone",
+  "side": "ironstar:block/polished_twinstone"
+ }
+}

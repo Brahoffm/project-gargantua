@@ -26,7 +26,7 @@ import java.util.concurrent.ConcurrentHashMap;
 final class Mesh {
     /** paint: -1 none, 0 body, 1 trim, 2 lights */
     record Face(TextureAtlasSprite tex, int paint, boolean glow, int cx, int cy, int cz, float[] v, float nx, float ny, float nz) { }
-    final List<Face> faces = new ArrayList<>(); private static final Map<String, Mesh> ALL = new ConcurrentHashMap<>(); private static final Map<Integer, Map<Long, List<BakedQuad>>> BAKED = new ConcurrentHashMap<>();
+    final List<Face> faces = new ArrayList<>(); private static final Map<String, Mesh> ALL = new ConcurrentHashMap<>(); private static final Map<String, Map<Long, List<BakedQuad>>> BAKED = new ConcurrentHashMap<>();
     static void forget() { ALL.clear(); BAKED.clear(); }
     static Mesh of(String name) { return ALL.computeIfAbsent(name, Mesh::new); }
     private Mesh(String name) {
@@ -50,11 +50,11 @@ final class Mesh {
     }
     static void drone(PoseStack p, VertexConsumer b, Look l, int job, int light) { of("drone_" + Look.HULLS[l.hull()] + "_" + Look.JOBS[job]).draw(p, b, light, Look.PAINT[l.body()], Look.PAINT[l.trim()], Look.LIGHT[l.lights()], 1); }
 
-    /** the faces of a tower, given to the blocks they lie in, turned the way the tower looks */
-    static Map<Long, List<BakedQuad>> tower(int level, int style, Direction f) {
-        return BAKED.computeIfAbsent(((level - 1) * 4 + style) * 4 + f.get2DDataValue(), k -> {
+    /** the faces of a tower or a hall, given to the blocks they lie in, turned the way it looks */
+    static Map<Long, List<BakedQuad>> parts(String name, Direction f) {
+        return BAKED.computeIfAbsent(name + "/" + f.get2DDataValue(), k -> {
             Map<Long, List<BakedQuad>> m = new HashMap<>(); float[] sx = turn(1, 0, f), sz = turn(0, 1, f);
-            for (Face q : of("tower_" + level + "_" + style).faces) {
+            for (Face q : of(name).faces) {
                 Vec3i c = Towers.turn(q.cx, q.cy, q.cz, f); float nx = q.nx * sx[0] + q.nz * sz[0], nz = q.nx * sx[1] + q.nz * sz[1]; var b = new QuadBakingVertexConsumer(); b.setSprite(q.tex); b.setDirection(Direction.getNearest(nx, q.ny, nz)); b.setTintIndex(q.paint); b.setShade(!q.glow); b.setHasAmbientOcclusion(false);
                 for (int i = 0; i < 20; i += 5) { float x = q.v[i], z = q.v[i + 2]; b.addVertex(x * sx[0] + z * sz[0] - c.getX() + .5f, q.v[i + 1] - c.getY(), x * sx[1] + z * sz[1] - c.getZ() + .5f).setColor(-1).setUv(q.tex.getU(q.v[i + 3]), q.tex.getV(q.v[i + 4])).setLight(q.glow ? LightTexture.FULL_BRIGHT : 0).setNormal(nx, q.ny, nz); }
                 m.computeIfAbsent(net.minecraft.core.BlockPos.asLong(c.getX(), c.getY(), c.getZ()), z -> new ArrayList<>()).add(b.bakeQuad());

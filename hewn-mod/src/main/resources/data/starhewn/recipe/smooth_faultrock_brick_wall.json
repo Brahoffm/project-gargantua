@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:smooth_faultrock_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:smooth_faultrock_brick_wall",
+  "count": 6
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_beltrock"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_beltrock_wall",
+  "count": 6
+ }
+}

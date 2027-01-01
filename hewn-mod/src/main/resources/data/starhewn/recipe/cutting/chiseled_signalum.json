@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:signalum_block"
+  },
+  {
+   "item": "starhewn:signalum_bricks"
+  },
+  {
+   "item": "starhewn:smooth_signalum_bricks"
+  },
+  {
+   "item": "starhewn:signalum_tiles"
+  },
+  {
+   "item": "starhewn:signalum_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_signalum",
+  "count": 1
+ }
+}

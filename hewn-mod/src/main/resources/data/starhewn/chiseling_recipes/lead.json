@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:lead_block"
+  },
+  {
+   "block": "starhewn:lead_bricks"
+  },
+  {
+   "block": "starhewn:smooth_lead_bricks"
+  },
+  {
+   "block": "starhewn:lead_tiles"
+  },
+  {
+   "block": "starhewn:lead_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_lead"
+  }
+ ]
+}

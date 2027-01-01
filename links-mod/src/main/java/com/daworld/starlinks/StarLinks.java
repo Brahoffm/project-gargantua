@@ -30,7 +30,7 @@ public final class StarLinks {
 
     public StarLinks(IEventBus bus, net.neoforged.fml.ModContainer me) { me.registerConfig(net.neoforged.fml.config.ModConfig.Type.STARTUP, SPEC, "starlinks.toml"); Parts.init(bus); bus.addListener(StarLinks::packs); }
     /** read once at the start: a startup setting is there before anything is registered */
-    static boolean on() { return ON.get(); }
+    public static boolean on() { return ON.get(); }
 
     private static void packs(AddPackFindersEvent e) {
         if (e.getPackType() != PackType.SERVER_DATA) return;

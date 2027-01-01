@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:peridot_block"
+  },
+  {
+   "item": "starhewn:smooth_peridot_bricks"
+  },
+  {
+   "item": "starhewn:peridot_tiles"
+  },
+  {
+   "item": "starhewn:peridot_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_peridot"
+  }
+ ],
+ "result": {
+  "id": "starhewn:peridot_bricks",
+  "count": 1
+ }
+}

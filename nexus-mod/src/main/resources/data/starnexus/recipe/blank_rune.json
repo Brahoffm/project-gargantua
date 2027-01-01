@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GAG",
+  "LCL",
+  "GAG"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "L": {
+   "item": "minecraft:lapis_lazuli"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  }
+ },
+ "result": {
+  "id": "starnexus:blank_rune",
+  "count": 1
+ }
+}

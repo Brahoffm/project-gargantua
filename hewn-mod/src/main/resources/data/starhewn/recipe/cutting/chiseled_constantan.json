@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:constantan_block"
+  },
+  {
+   "item": "starhewn:constantan_bricks"
+  },
+  {
+   "item": "starhewn:smooth_constantan_bricks"
+  },
+  {
+   "item": "starhewn:constantan_tiles"
+  },
+  {
+   "item": "starhewn:constantan_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_constantan",
+  "count": 1
+ }
+}

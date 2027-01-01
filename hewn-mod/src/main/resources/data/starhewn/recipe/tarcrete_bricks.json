@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_tarcrete"
+  }
+ },
+ "result": {
+  "id": "starhewn:tarcrete_bricks",
+  "count": 4
+ }
+}

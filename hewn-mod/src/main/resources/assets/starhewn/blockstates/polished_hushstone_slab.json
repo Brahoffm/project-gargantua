@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "starhewn:block/polished_hushstone_slab"
+  },
+  "type=top": {
+   "model": "starhewn:block/polished_hushstone_slab_top"
+  },
+  "type=double": {
+   "model": "ironstar:block/polished_hushstone"
+  }
+ }
+}

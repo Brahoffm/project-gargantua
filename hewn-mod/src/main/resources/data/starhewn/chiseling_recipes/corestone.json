@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:corestone",
+   "slab": "ironstar:corestone_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:corestone_stairs"
+  },
+  {
+   "block": "ironstar:polished_corestone",
+   "slab": "starhewn:polished_corestone_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_corestone_stairs"
+  },
+  {
+   "block": "starhewn:corestone_bricks",
+   "slab": "starhewn:corestone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:corestone_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_corestone_bricks",
+   "slab": "starhewn:smooth_corestone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_corestone_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_corestone"
+  },
+  {
+   "block": "starhewn:corestone_tiles"
+  },
+  {
+   "block": "starhewn:corestone_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_corestone"
+  },
+  {
+   "block": "starhewn:starlit_corestone_bricks"
+  }
+ ]
+}

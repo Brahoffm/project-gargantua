@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "starlinks:silicon_block"
+  },
+  {
+   "block": "starhewn:silicon_bricks"
+  },
+  {
+   "block": "starhewn:smooth_silicon_bricks"
+  },
+  {
+   "block": "starhewn:silicon_tiles"
+  },
+  {
+   "block": "starhewn:silicon_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_silicon"
+  }
+ ]
+}

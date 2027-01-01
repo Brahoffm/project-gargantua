@@ -27,7 +27,7 @@ import java.util.function.Consumer;
 @Mod(value = "horizontour", dist = Dist.CLIENT)
 public final class Tour {
     private static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();
-    static final List<String> OURS = List.of("starwrought", "drifterpacks", "conjunction", "starnexus", "ironstar", "stellarores", "starhold", "startouched", "stararmory", "stellarmobs", "dwquests", "dwvault");
+    static final List<String> OURS = List.of("starwrought", "drifterpacks", "conjunction", "starnexus", "ironstar", "stellarores", "starhewn", "starhold", "startouched", "stararmory", "stellarmobs", "dwquests", "dwvault");
     private record Step(int after, Runnable job) { }
     private static final Deque<Step> STEPS = new ArrayDeque<>(); private static int wait, since, bad; private static boolean made, planned; private static volatile boolean busy; private static volatile Vec3 was = Vec3.ZERO;
     public Tour() {
@@ -83,11 +83,16 @@ public final class Tour {
         at(120, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); h.energy = h.maxEnergy(); use(p, "starnexus:dock", nexus.offset(6, 0, 3), net.minecraft.core.Direction.UP); ok(h.links.size() == 1, "the dock found its Nexus"); }));
         at(60, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); ok(h.count(com.daworld.nexus.Key.of(item("minecraft:oak_log"))) == 64, "it sees the logs in the chest"); var no = h.order(com.daworld.nexus.Key.of(item("minecraft:chest")), 2); ok(no == null, "an order for chests: " + (no == null ? "taken" : no.getString())); com.daworld.nexus.NexusMenu.open(p, h); }));
         at(80, () -> { ok(mc.screen instanceof com.daworld.nexus.client.NexusScreen, "its desk is open"); shot("nexus_desk"); }); at(5, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); long n = h.count(com.daworld.nexus.Key.of(item("minecraft:chest"))); ok(n == 2, "the ordered chests are there: " + n); p.closeContainer(); p.teleportTo(p.serverLevel(), nexus.getX() + 12, 232, nexus.getZ() + 26, 155, 14); }));
+        // the Assembly Hall and its Rune Pod
+        at(5, () -> server(p -> { var l = p.serverLevel(); var h = com.daworld.nexus.Hubs.at(l, nexus); desk = nexus.offset(0, 0, 40); h.energy = h.maxEnergy(); for (int x = -2; x <= 2; x++) l.setBlockAndUpdate(desk.offset(x, -1, 0), net.minecraft.world.level.block.Blocks.SMOOTH_STONE.defaultBlockState()); p.teleportTo(l, desk.getX() + .5, 220, desk.getZ() + 3.5, 180, 0); }));
+        at(20, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); use(p, "starnexus:hall", desk.below(), net.minecraft.core.Direction.UP); ok(com.daworld.nexus.Hall.at(p.serverLevel(), desk) == h, "the hall's desk found its Nexus"); var no = com.daworld.nexus.HallBE.change(p.serverLevel(), h, 2); ok(no == null, "the hall goes up " + (no == null ? "" : no.getString())); no = com.daworld.nexus.HallBE.pod(p.serverLevel(), h, 1); ok(no == null, "its Rune Pod too " + (no == null ? "" : no.getString())); h.hall.machines.add(item("minecraft:furnace")); h.hall.changed(); h.vault.insert(com.daworld.nexus.Key.of(item("minecraft:raw_iron")), 64, false); }));
+        at(120, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); h.energy = h.maxEnergy(); var no = h.order(com.daworld.nexus.Key.of(item("minecraft:iron_block")), 2); ok(no == null && h.jobs.size() == 1, "an order for the hall " + (no == null ? "" : no.getString())); com.daworld.nexus.HallMenu.open(p, h); }));
+        at(20, () -> { ok(mc.screen instanceof com.daworld.nexus.client.HallScreen, "the hall's window is open"); shot("hall_window"); }); at(5, () -> { mc.setScreen(null); mc.options.hideGui = true; server(p -> p.teleportTo(p.serverLevel(), desk.getX() + 18, 226, desk.getZ() + 12, 140, 15)); }); at(40, () -> shot("hall")); at(400, () -> server(p -> { var h = com.daworld.nexus.Hubs.at(p.serverLevel(), nexus); long n = h.count(com.daworld.nexus.Key.of(item("minecraft:iron_block"))); ok(n == 2, "raw iron became blocks in the hall: " + n); p.teleportTo(p.serverLevel(), nexus.getX() + 12, 232, nexus.getZ() + 26, 155, 14); }));
         at(60, () -> { mc.options.hideGui = true; }); at(5, () -> shot("nexus")); at(5, () -> { mc.options.hideGui = false; com.daworld.ironstar.client.GuideScreen.openBook("starnexus"); }); at(20, () -> { shot("guide_nexus"); mc.setScreen(null); });
         at(5, () -> server(Tour::loose));
         at(10, () -> mc.setScreen(new net.neoforged.neoforge.client.gui.ModListScreen(mc.screen))); at(30, () -> { shot("mods"); log("DONE, {} wrong", bad); }); at(20, mc::stop);
     }
-    private static BlockPos nexus = BlockPos.ZERO;
+    private static BlockPos nexus = BlockPos.ZERO, desk = BlockPos.ZERO;
     private static void use(ServerPlayer p, String id, BlockPos on, net.minecraft.core.Direction side) { ItemStack s = new ItemStack(item(id)); p.setItemInHand(InteractionHand.MAIN_HAND, s); p.gameMode.useItemOn(p, p.serverLevel(), s, InteractionHand.MAIN_HAND, new BlockHitResult(Vec3.atCenterOf(on).add(Vec3.atLowerCornerOf(side.getNormal()).scale(.5)), side, on, false)); }
     /** what of ours no recipe makes, no loot table names, and is in a creative tab all the same */
     private static void loose(ServerPlayer p) {

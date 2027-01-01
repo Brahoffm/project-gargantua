@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "naturesaura"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BMB",
+  "ARA",
+  "BAB"
+ ],
+ "key": {
+  "M": {
+   "item": "naturesaura:nature_altar"
+  },
+  "A": {
+   "item": "naturesaura:infused_iron"
+  },
+  "B": {
+   "item": "naturesaura:wood_stand"
+  },
+  "R": {
+   "item": "starnexus:blank_rune"
+  }
+ },
+ "result": {
+  "id": "starnexus:rune_aura",
+  "count": 1
+ }
+}

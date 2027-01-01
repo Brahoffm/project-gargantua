@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:hushstone"
+  },
+  {
+   "item": "ironstar:polished_hushstone"
+  },
+  {
+   "item": "starhewn:hushstone_bricks"
+  },
+  {
+   "item": "starhewn:smooth_hushstone_bricks"
+  },
+  {
+   "item": "ironstar:cracked_hushstone"
+  },
+  {
+   "item": "starhewn:hushstone_tiles"
+  },
+  {
+   "item": "starhewn:chiseled_hushstone"
+  },
+  {
+   "item": "starhewn:starlit_hushstone_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:hushstone_pillar",
+  "count": 1
+ }
+}

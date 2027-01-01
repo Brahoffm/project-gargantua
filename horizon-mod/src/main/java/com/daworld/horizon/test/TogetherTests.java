@@ -102,7 +102,7 @@ public final class TogetherTests {
     }
     /** whether everything we make still has a recipe of its own among all those of the pack */
     @GameTest(template = "arena", timeoutTicks = 400) public static void noRecipeIsShared(GameTestHelper h) {
-        var m = h.getLevel().getRecipeManager(); var reg = h.getLevel().registryAccess(); int n = 0; List<String> bad = new ArrayList<>(); Set<String> ours = Set.of("conjunction", "drifterpacks");
+        var m = h.getLevel().getRecipeManager(); var reg = h.getLevel().registryAccess(); int n = 0; List<String> bad = new ArrayList<>(); Set<String> ours = Set.of("conjunction", "drifterpacks", "starhewn");
         for (var r : m.getAllRecipesFor(RecipeType.CRAFTING)) { if (!ours.contains(r.id().getNamespace())) continue; n++; CraftingInput in;
             List<ItemStack> l = new ArrayList<>(); for (Ingredient i : r.value().getIngredients()) l.add(i.isEmpty() ? ItemStack.EMPTY : i.getItems().length == 0 ? new ItemStack(Items.BARRIER) : i.getItems()[0].copyWithCount(1));
             if (r.value() instanceof ShapedRecipe s) in = CraftingInput.of(s.getWidth(), s.getHeight(), l); else { while (l.size() < 9) l.add(ItemStack.EMPTY); in = CraftingInput.of(3, 3, l); }

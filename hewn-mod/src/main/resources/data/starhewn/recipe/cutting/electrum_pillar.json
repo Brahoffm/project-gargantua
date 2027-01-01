@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:electrum_block"
+  },
+  {
+   "item": "starhewn:electrum_bricks"
+  },
+  {
+   "item": "starhewn:smooth_electrum_bricks"
+  },
+  {
+   "item": "starhewn:electrum_tiles"
+  },
+  {
+   "item": "starhewn:chiseled_electrum"
+  }
+ ],
+ "result": {
+  "id": "starhewn:electrum_pillar",
+  "count": 1
+ }
+}

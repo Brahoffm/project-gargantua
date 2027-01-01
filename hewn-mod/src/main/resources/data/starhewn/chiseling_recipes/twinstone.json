@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:twinstone",
+   "slab": "ironstar:twinstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:twinstone_stairs"
+  },
+  {
+   "block": "ironstar:polished_twinstone",
+   "slab": "starhewn:polished_twinstone_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_twinstone_stairs"
+  },
+  {
+   "block": "starhewn:twinstone_bricks",
+   "slab": "starhewn:twinstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:twinstone_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_twinstone_bricks",
+   "slab": "starhewn:smooth_twinstone_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_twinstone_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_twinstone"
+  },
+  {
+   "block": "starhewn:twinstone_tiles"
+  },
+  {
+   "block": "starhewn:twinstone_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_twinstone"
+  },
+  {
+   "block": "starhewn:starlit_twinstone_bricks"
+  }
+ ]
+}

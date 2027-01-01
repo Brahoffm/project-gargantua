@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starlinks:charcoal_block"
+  },
+  {
+   "item": "starhewn:smooth_charcoal_bricks"
+  },
+  {
+   "item": "starhewn:charcoal_tiles"
+  },
+  {
+   "item": "starhewn:charcoal_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_charcoal"
+  }
+ ],
+ "result": {
+  "id": "starhewn:charcoal_bricks",
+  "count": 1
+ }
+}

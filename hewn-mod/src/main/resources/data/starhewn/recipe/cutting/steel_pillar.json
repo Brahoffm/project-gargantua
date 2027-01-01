@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:steel_block"
+  },
+  {
+   "item": "starhewn:steel_bricks"
+  },
+  {
+   "item": "starhewn:smooth_steel_bricks"
+  },
+  {
+   "item": "starhewn:steel_tiles"
+  },
+  {
+   "item": "starhewn:chiseled_steel"
+  }
+ ],
+ "result": {
+  "id": "starhewn:steel_pillar",
+  "count": 1
+ }
+}

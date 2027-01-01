@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "starlinks:charcoal_block"
+  },
+  {
+   "block": "starhewn:charcoal_bricks"
+  },
+  {
+   "block": "starhewn:smooth_charcoal_bricks"
+  },
+  {
+   "block": "starhewn:charcoal_tiles"
+  },
+  {
+   "block": "starhewn:charcoal_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_charcoal"
+  }
+ ]
+}

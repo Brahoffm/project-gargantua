@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:zinc_block"
+  },
+  {
+   "item": "starhewn:zinc_bricks"
+  },
+  {
+   "item": "starhewn:smooth_zinc_bricks"
+  },
+  {
+   "item": "starhewn:zinc_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_zinc"
+  }
+ ],
+ "result": {
+  "id": "starhewn:zinc_tiles",
+  "count": 1
+ }
+}

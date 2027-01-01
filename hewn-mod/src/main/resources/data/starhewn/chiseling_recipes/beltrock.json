@@ -1,0 +1,45 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:beltrock",
+   "slab": "ironstar:beltrock_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:beltrock_stairs"
+  },
+  {
+   "block": "ironstar:polished_beltrock",
+   "slab": "starhewn:polished_beltrock_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_beltrock_stairs"
+  },
+  {
+   "block": "starhewn:beltrock_bricks",
+   "slab": "starhewn:beltrock_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:beltrock_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_beltrock_bricks",
+   "slab": "starhewn:smooth_beltrock_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_beltrock_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_beltrock"
+  },
+  {
+   "block": "starhewn:beltrock_tiles"
+  },
+  {
+   "block": "starhewn:beltrock_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_beltrock"
+  },
+  {
+   "block": "starhewn:starlit_beltrock_bricks"
+  }
+ ]
+}

@@ -52,9 +52,9 @@ public final class Net {
 
     static void register(RegisterPayloadHandlersEvent e) {
         var r = e.registrar("1");
-        r.playToServer(Do.TYPE, Do.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof NexusMenu n && n.containerId == m.window && n.stillValid(p) && !p.isSpectator()) n.act(p, m.what, m.t); }));
+        r.playToServer(Do.TYPE, Do.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof Desk n && p.containerMenu.containerId == m.window && p.containerMenu.stillValid(p) && !p.isSpectator()) n.act(p, m.what, m.t); }));
         r.playToServer(Want.TYPE, Want.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player() instanceof ServerPlayer p) plan(p, m.nexus, m.plan); }));
-        r.playToClient(Show.TYPE, Show.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player().containerMenu instanceof NexusMenu n && n.containerId == m.window) n.shown(m.what, m.t); }));
+        r.playToClient(Show.TYPE, Show.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player().containerMenu instanceof Desk n && c.player().containerMenu.containerId == m.window) n.shown(m.what, m.t); }));
         r.playToClient(Page.TYPE, Page.CODEC, (m, c) -> c.enqueueWork(() -> { if (c.player().containerMenu instanceof NexusMenu n && n.containerId == m.window) n.page = m; }));
         r.playToClient(Fly.TYPE, Fly.CODEC, (m, c) -> c.enqueueWork(() -> fly.accept(m))); r.playToClient(World.TYPE, World.CODEC, (m, c) -> c.enqueueWork(() -> world.accept(m)));
     }

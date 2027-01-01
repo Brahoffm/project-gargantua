@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "ironstar:polished_husk_concrete"
+  }
+ },
+ "result": {
+  "id": "starhewn:polished_husk_concrete_wall",
+  "count": 6
+ }
+}

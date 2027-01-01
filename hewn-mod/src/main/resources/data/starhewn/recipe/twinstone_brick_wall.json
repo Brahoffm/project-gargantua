@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "starhewn:twinstone_bricks"
+  }
+ },
+ "result": {
+  "id": "starhewn:twinstone_brick_wall",
+  "count": 6
+ }
+}

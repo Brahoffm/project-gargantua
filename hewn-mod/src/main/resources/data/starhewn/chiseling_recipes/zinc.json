@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:zinc_block"
+  },
+  {
+   "block": "starhewn:zinc_bricks"
+  },
+  {
+   "block": "starhewn:smooth_zinc_bricks"
+  },
+  {
+   "block": "starhewn:zinc_tiles"
+  },
+  {
+   "block": "starhewn:zinc_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_zinc"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "ironstar:cinder_bricks",
+   "slab": "ironstar:cinder_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "ironstar:cinder_brick_stairs"
+  },
+  {
+   "block": "ironstar:polished_cinder_brick",
+   "slab": "starhewn:polished_cinder_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:polished_cinder_brick_stairs"
+  },
+  {
+   "block": "starhewn:smooth_cinder_bricks",
+   "slab": "starhewn:smooth_cinder_brick_slab",
+   "slab_worth": 0.5,
+   "stairs": "starhewn:smooth_cinder_brick_stairs"
+  },
+  {
+   "block": "ironstar:cracked_cinder_brick"
+  },
+  {
+   "block": "starhewn:cinder_tiles"
+  },
+  {
+   "block": "starhewn:cinder_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_cinder_bricks"
+  },
+  {
+   "block": "starhewn:starlit_cinder_bricks"
+  }
+ ]
+}

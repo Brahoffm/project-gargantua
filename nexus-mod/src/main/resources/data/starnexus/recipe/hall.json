@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DCD",
+  "PBP",
+  "PMP"
+ ],
+ "key": {
+  "D": {
+   "item": "starnexus:dock"
+  },
+  "C": {
+   "item": "ironstar:pressure_circuit"
+  },
+  "P": {
+   "item": "ironstar:pressteel_plate"
+  },
+  "B": {
+   "item": "minecraft:crafting_table"
+  },
+  "M": {
+   "item": "ironstar:machine_casing"
+  }
+ },
+ "result": {
+  "id": "starnexus:hall",
+  "count": 1
+ }
+}

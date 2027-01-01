@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:tarcrete"
+  },
+  {
+   "item": "ironstar:polished_tarcrete"
+  },
+  {
+   "item": "starhewn:tarcrete_bricks"
+  },
+  {
+   "item": "starhewn:smooth_tarcrete_bricks"
+  },
+  {
+   "item": "ironstar:cracked_tarcrete"
+  },
+  {
+   "item": "starhewn:tarcrete_tiles"
+  },
+  {
+   "item": "starhewn:tarcrete_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_tarcrete"
+  },
+  {
+   "item": "starhewn:starlit_tarcrete_bricks"
+  }
+ ],
+ "result": {
+  "id": "starhewn:smooth_tarcrete_brick_slab",
+  "count": 2
+ }
+}

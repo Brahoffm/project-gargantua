@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:ruby_bricks"
+  },
+  {
+   "item": "starhewn:smooth_ruby_bricks"
+  },
+  {
+   "item": "starhewn:ruby_tiles"
+  },
+  {
+   "item": "starhewn:ruby_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_ruby"
+  }
+ ],
+ "result": {
+  "id": "stellarores:ruby_block",
+  "count": 1
+ }
+}

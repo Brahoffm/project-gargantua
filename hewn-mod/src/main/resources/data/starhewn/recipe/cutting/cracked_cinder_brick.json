@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "ironstar:cinder_bricks"
+  },
+  {
+   "item": "ironstar:polished_cinder_brick"
+  },
+  {
+   "item": "starhewn:smooth_cinder_bricks"
+  },
+  {
+   "item": "starhewn:cinder_tiles"
+  },
+  {
+   "item": "starhewn:cinder_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_cinder_bricks"
+  },
+  {
+   "item": "starhewn:starlit_cinder_bricks"
+  }
+ ],
+ "result": {
+  "id": "ironstar:cracked_cinder_brick",
+  "count": 1
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "theurgy"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BMB",
+  "ARA",
+  "BAB"
+ ],
+ "key": {
+  "M": {
+   "item": "theurgy:calcination_oven"
+  },
+  "A": {
+   "item": "theurgy:mercury_crystal"
+  },
+  "B": {
+   "item": "theurgy:liquefaction_cauldron"
+  },
+  "R": {
+   "item": "starnexus:blank_rune"
+  }
+ },
+ "result": {
+  "id": "starnexus:rune_alchemy",
+  "count": 1
+ }
+}

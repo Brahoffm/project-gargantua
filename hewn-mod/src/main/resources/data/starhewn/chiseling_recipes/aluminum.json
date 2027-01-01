@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:aluminum_block"
+  },
+  {
+   "block": "starhewn:aluminum_bricks"
+  },
+  {
+   "block": "starhewn:smooth_aluminum_bricks"
+  },
+  {
+   "block": "starhewn:aluminum_tiles"
+  },
+  {
+   "block": "starhewn:aluminum_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_aluminum"
+  }
+ ]
+}

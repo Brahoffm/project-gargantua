@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "stellarores:tin_block"
+  },
+  {
+   "item": "starhewn:tin_bricks"
+  },
+  {
+   "item": "starhewn:smooth_tin_bricks"
+  },
+  {
+   "item": "starhewn:tin_tiles"
+  },
+  {
+   "item": "starhewn:tin_pillar"
+  }
+ ],
+ "result": {
+  "id": "starhewn:chiseled_tin",
+  "count": 1
+ }
+}

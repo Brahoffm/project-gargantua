@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:enderium_block"
+  },
+  {
+   "block": "starhewn:enderium_bricks"
+  },
+  {
+   "block": "starhewn:smooth_enderium_bricks"
+  },
+  {
+   "block": "starhewn:enderium_tiles"
+  },
+  {
+   "block": "starhewn:enderium_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_enderium"
+  }
+ ]
+}

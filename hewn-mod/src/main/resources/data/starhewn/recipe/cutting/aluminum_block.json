@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": [
+  {
+   "item": "starhewn:aluminum_bricks"
+  },
+  {
+   "item": "starhewn:smooth_aluminum_bricks"
+  },
+  {
+   "item": "starhewn:aluminum_tiles"
+  },
+  {
+   "item": "starhewn:aluminum_pillar"
+  },
+  {
+   "item": "starhewn:chiseled_aluminum"
+  }
+ ],
+ "result": {
+  "id": "stellarores:aluminum_block",
+  "count": 1
+ }
+}

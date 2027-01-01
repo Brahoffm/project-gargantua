@@ -1,6 +1,7 @@
 {
  "values": [
   "starnexus:controller",
-  "starnexus:dock"
+  "starnexus:dock",
+  "starnexus:hall"
  ]
 }

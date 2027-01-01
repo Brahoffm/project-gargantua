@@ -1,0 +1,24 @@
+{
+ "type": "rechiseled:chiseling",
+ "overwrite": false,
+ "entries": [
+  {
+   "block": "stellarores:uranium_block"
+  },
+  {
+   "block": "starhewn:uranium_bricks"
+  },
+  {
+   "block": "starhewn:smooth_uranium_bricks"
+  },
+  {
+   "block": "starhewn:uranium_tiles"
+  },
+  {
+   "block": "starhewn:uranium_pillar"
+  },
+  {
+   "block": "starhewn:chiseled_uranium"
+  }
+ ]
+}
