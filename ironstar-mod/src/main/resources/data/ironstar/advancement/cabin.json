@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ship_bunks"
+  },
+  "title": {
+   "translate": "advancement.ironstar.cabin"
+  },
+  "description": {
+   "translate": "advancement.ironstar.cabin.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:aboard"
+}

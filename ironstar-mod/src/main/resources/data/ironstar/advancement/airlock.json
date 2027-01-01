@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_door"
+  },
+  "title": {
+   "translate": "advancement.ironstar.airlock"
+  },
+  "description": {
+   "translate": "advancement.ironstar.airlock.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:airtight"
+}

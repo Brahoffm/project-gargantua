@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/chimegold",
+   "count": 12
+  },
+  {
+   "tag": "c:plates/beltium",
+   "count": 6
+  },
+  {
+   "item": "minecraft:glowstone",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:moon_prow",
+  "count": 1
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/chimegold",
+   "count": 24
+  },
+  {
+   "tag": "c:plates/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:sky_rings",
+  "count": 1
+ }
+}

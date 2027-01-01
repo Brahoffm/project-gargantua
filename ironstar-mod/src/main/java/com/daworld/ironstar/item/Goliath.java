@@ -99,6 +99,8 @@ public final class Goliath extends ArmorItem {
         if (!airless(p) || !on(p)) return false; breathed(c, Math.min(tank(c), used(c) + 20)); int left = oxygen(c);
         if (left == 0) say(p, Component.translatable("ironstar.oxygen.out"), 0xFF7460, .6f); else if (left < 600 || left < 2400 && p.tickCount % 200 == 0) say(p, Component.translatable("ironstar.oxygen.low", time(left)), left < 600 ? 0xFF7460 : 0xF2A33A, left < 600 ? 1.6f : 1.2f); return left < 600;
     }
+    /** cracks in the visor let out as much again as the wearer breathes */
+    public static void leak(ServerPlayer p) { ItemStack c = core(p); if (!p.hasInfiniteMaterials() && !endless(c)) breathed(c, Math.min(tank(c), used(c) + 20)); }
     public static boolean has(LivingEntity e, Tier t) { Tier w = whole(e); return w != null && w.compareTo(t) >= 0 && powered(e); }
     public static boolean set(ItemStack core, Switch s) { return (core.getOrDefault(Reg8.SWITCHES.get(), 0) >> s.ordinal() & 1) == 0 == s.first; }
     public static boolean uses(LivingEntity e, Switch s) { return has(e, s.from) && set(core(e), s); }
@@ -199,6 +201,7 @@ public final class Goliath extends ArmorItem {
         if (type == Type.CHESTPLATE) out.add(tier == Tier.HOLE ? Component.translatable("ironstar.suit.endless").withColor(tier.color) : Component.translatable("ironstar.energy", String.format("%,d", charge(s)), String.format("%,d", tier.room)).withColor(0xF2A33A));
         if (type == Type.CHESTPLATE) out.add((tier == Tier.HOLE ? Component.translatable("ironstar.oxygen.endless") : Component.translatable("ironstar.oxygen.tank", time(oxygen(s)), time(tier.tank))).withColor(0x7FD8FF));
         if (s.getOrDefault(com.daworld.ironstar.Reg9.PLATED.get(), false)) out.add(Component.translatable("ironstar.suit.plated").withColor(0xB98CFF));
+        if (type == Type.CHESTPLATE) { boolean more = s.getOrDefault(com.daworld.ironstar.Reg10.BRACED.get(), false); int n = com.daworld.ironstar.world.Weight.bears(tier); out.add((tier == Tier.HOLE ? Component.translatable("ironstar.press.endless") : Component.translatable(more ? "ironstar.press.braced" : "ironstar.press.bears", more ? n + com.daworld.ironstar.world.Weight.CORE : n)).withColor(0xC8D0D8)); }
         out.add(Component.translatable("ironstar.suit.whole").withColor(tier.color)); for (Tier t : Tier.values()) if (t.compareTo(tier) <= 0) out.add(Component.translatable("ironstar.suit.gives." + t.name().toLowerCase(Locale.ROOT)).withColor(0x9AA0BC));
     }
 }

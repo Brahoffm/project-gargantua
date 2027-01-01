@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_3",
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_chest"
+  },
+  "title": {
+   "translate": "advancement.starnexus.billion"
+  },
+  "description": {
+   "translate": "advancement.starnexus.billion.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

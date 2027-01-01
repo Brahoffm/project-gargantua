@@ -16,8 +16,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.world.entity.ai.attributes.AttributeModifier;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -57,6 +55,9 @@ public final class Belt {
     public static boolean suited(Player p) { return Suits.airtight(p); }
     /** air from something near, whatever is worn */
     public static boolean aired(Player p) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) return true; return false; }
+    /** whether a machine fills this place with air */
+    public static boolean airAt(Level l, Vec3 v) { return airAt(l, v, null); }
+    public static boolean airAt(Level l, Vec3 v, Air but) { for (Air a : AIR.getOrDefault(l, Set.of())) if (a != but && a.covers(v.x, v.y, v.z)) return true; return false; }
     public static boolean breathes(Player p) { return suited(p) || aired(p); }
     /** once a second: whatever gives this player air also charges a Goliath Suit. "to" says how much of an offer it took */
     public static void feed(Player p, java.util.function.IntUnaryOperator to) { for (Air a : AIR.getOrDefault(p.level(), Set.of())) if (a.covers(p.getX(), p.getEyeY(), p.getZ())) a.spend(to.applyAsInt(a.spare())); }
@@ -67,13 +68,10 @@ public final class Belt {
         if (p.level().isClientSide) { e.setRefillAirAmount(0); return; }                                                         // the server tells the player's own game how much air is left
         if (!breathes(p)) { e.setCanBreathe(false); e.setConsumeAirAmount(1); }
     }
-    private static final ResourceLocation LIGHT = IronStar.rl("belt");
     /** a third of the weight, and falls that hurt far less */
-    public static void lighten(Player p, boolean on) {
-        for (var a : List.of(Attributes.GRAVITY, Attributes.FALL_DAMAGE_MULTIPLIER)) { var i = p.getAttribute(a); if (i == null) continue; if (on && !i.hasModifier(LIGHT)) i.addTransientModifier(new AttributeModifier(LIGHT, a == Attributes.GRAVITY ? -.66 : -.75, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)); else if (!on && i.hasModifier(LIGHT)) i.removeModifier(LIGHT); }
-    }
+    public static void lighten(Player p, boolean on) { Weight.set(p, on ? Weight.BELT : 1); }
     private static void tick(PlayerTickEvent.Post e) {
-        Player q = e.getEntity(); if (!(q instanceof ServerPlayer p)) return; boolean here = here(p.level()); if (here || p.tickCount % 20 == 0) lighten(p, here && !weighs(p)); if (!here || p.isSpectator()) return;
+        Player q = e.getEntity(); if (!(q instanceof ServerPlayer p)) return; if (!here(p.level()) || p.isSpectator()) return;
         if (p.getY() < p.level().getMinBuildHeight() - 6) caught(p);
         if (p.tickCount % 40 == 0 && !p.getAbilities().invulnerable && !breathes(p) && !com.daworld.ironstar.item.Goliath.on(p)) p.displayClientMessage(Component.translatable("ironstar.belt.no_air").withColor(0xFF7460), true);
     }
@@ -85,7 +83,7 @@ public final class Belt {
         static Pads of(ServerLevel l) { return l.getDataStorage().computeIfAbsent(new Factory<>(Pads::new, (t, r) -> { Pads p = new Pads(); for (String k : t.getAllKeys()) p.all.put(k, BlockPos.of(t.getLong(k))); return p; }), IronStar.MODID + "_pads"); }
         @Override public CompoundTag save(CompoundTag t, HolderLookup.Provider r) { all.forEach((k, p) -> t.putLong(k, p.asLong())); return t; }
     }
-    static CompoundTag kept(Player p) { CompoundTag all = p.getPersistentData(); if (!all.contains(Player.PERSISTED_NBT_TAG)) all.put(Player.PERSISTED_NBT_TAG, new CompoundTag()); return all.getCompound(Player.PERSISTED_NBT_TAG); }
+    public static CompoundTag kept(Player p) { CompoundTag all = p.getPersistentData(); if (!all.contains(Player.PERSISTED_NBT_TAG)) all.put(Player.PERSISTED_NBT_TAG, new CompoundTag()); return all.getCompound(Player.PERSISTED_NBT_TAG); }
     /** through an open gate. False when there is nowhere to go */
     public static boolean go(ServerPlayer p, GateBE gate) {
         if (here(p.level())) { home(p); return true; } ServerLevel l = p.server.getLevel(KEY); if (l == null) return false;
@@ -126,6 +124,6 @@ public final class Belt {
         BlockState deck = Reg5.block("deck_plating").defaultBlockState(), rim = Reg5.block("hazard_hull").defaultBlockState(), light = Reg5.block("deck_light").defaultBlockState();
         for (BlockPos q : BlockPos.betweenClosed(p.offset(-4, 0, -4), p.offset(4, 4, 4))) { int d = Math.max(Math.abs(q.getX() - p.getX()), Math.abs(q.getZ() - p.getZ())), c = Math.abs(q.getX() - p.getX()) + Math.abs(q.getZ() - p.getZ()); if (q.getY() > p.getY()) { if (!l.getBlockState(q).isAir()) l.setBlock(q, Blocks.AIR.defaultBlockState(), 2); } else { l.setBlock(q, d == 0 ? Reg6.RETURN_PAD.get().defaultBlockState() : c == 6 && d == 3 ? light : d == 4 ? rim : deck, 3); BlockPos u = q.below(); if (l.getBlockState(u).canBeReplaced()) l.setBlock(u, rim, 3); } }
     }
-    public static void init() { NeoForge.EVENT_BUS.addListener(Belt::breathe); NeoForge.EVENT_BUS.addListener(Belt::tick); }
-    public static void clear() { AIR.clear(); }
+    public static void init() { NeoForge.EVENT_BUS.addListener(Belt::breathe); NeoForge.EVENT_BUS.addListener(Belt::tick); Weight.init(); }
+    public static void clear() { AIR.clear(); Weight.clear(); }
 }

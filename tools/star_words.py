@@ -74,4 +74,11 @@ for i, name, tab, icon, make, pages in G:
     for n, p in enumerate(pages):
         p = (p, []) if isinstance(p, str) else p; key = "conjunction.guide.%s.%d" % (i, n + 1); L[key] = p[0]; ps.append({"text": key, **({"items": [Q(x) for x in p[1]]} if p[1] else {})})
     book["chapters"].append({"id": Q(i), "name": "conjunction.guide." + i, "tab": tab, "icon": icon, "blocks": [Q(x) for x in ("collider", "galaxy_heart", "star_tile")] if i == "start" else [], "pages": ps, "make": [Q(x) for x in make]})
+# what has been reached; Deeds.java gives them. id: (after, icon, frame, name, text)
+V = {"galaxy": (None, Q("galaxy_heart"), "goal", "A Small Galaxy", "Put a star into a finished Galaxy Heart"), "sun": ("galaxy", M("sunflower"), "task", "Sun", "Own a star of the second rank"), "giant": ("sun", M("glowstone"), "goal", "Giant", "Own a star of the fourth rank"),
+     "quasar": ("giant", M("respawn_anchor"), "challenge", "Quasar", "Own a star of the sixth and last rank"), "nova": ("quasar", M("fire_charge"), "goal", "Supernova", "Blow up a Quasar"), "full": ("galaxy", Q("orbit_3"), "challenge", "Every Place Taken", "Have 32 stars in one galaxy"),
+     "world": ("galaxy", M("grass_block"), "task", "A World Star", "Own a World Star"), "binary": ("galaxy", M("amethyst_cluster"), "goal", "Two in One", "Own a Binary Star"), "wonder": ("galaxy", M("nether_star"), "goal", "A Wonder Star", "Own a Wonder Star")}
+for k, (up, icon, frame, name, text) in V.items():
+    L["advancement.conjunction." + k] = name; L["advancement.conjunction." + k + ".text"] = text
+    put(DA + "/advancement/%s.json" % k, {**({"parent": Q(up)} if up else {}), "display": {"icon": {"id": icon}, "title": {"translate": "advancement.conjunction." + k}, "description": {"translate": "advancement.conjunction." + k + ".text"}, "frame": frame, **({} if up else {"background": "minecraft:textures/block/deepslate_tiles.png"})}, "criteria": {"opened": {"trigger": "minecraft:impossible"}}})
 put(A + "/guide.json", book); put(A + "/lang/en_us.json", L); print(len(K), "stars,", sum(len(k["drops"]) for k in K), "things,", len(L), "words")

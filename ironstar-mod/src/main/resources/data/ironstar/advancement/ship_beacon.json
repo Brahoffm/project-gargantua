@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ship_beacon"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ship_beacon"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ship_beacon.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "ship_beacon": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ship_beacon"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:aboard"
+}

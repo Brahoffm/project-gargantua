@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:pod_3",
+ "display": {
+  "icon": {
+   "id": "starnexus:rune_alchemy"
+  },
+  "title": {
+   "translate": "advancement.starnexus.runes"
+  },
+  "description": {
+   "translate": "advancement.starnexus.runes.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

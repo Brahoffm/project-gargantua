@@ -21,8 +21,8 @@
 			tasks: [
 				{ count: 8L, id: "7730B7ECEDEBC6DB", item: { components: { "ftbfiltersystem:filter": "or(item(compactmachines:wall)item(minecraft:polished_deepslate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.02d
-			y: 1.23d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5723EB5B196F834A"]
@@ -35,8 +35,8 @@
 			tasks: [
 				{ id: "70C83F37C46B5611", item: { count: 1, id: "compactmachines:shrinking_module" }, type: "item" }
 			]
-			x: -2.02d
-			y: 1.23d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5EA82DFDE86F54E9"]
@@ -47,8 +47,8 @@
 			tasks: [
 				{ id: "119A48E8A4C3FCE0", item: { count: 1, id: "compactmachines:enlarging_module" }, type: "item" }
 			]
-			x: -0.42d
-			y: 1.98d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5EA82DFDE86F54E9"]
@@ -62,8 +62,8 @@
 			tasks: [
 				{ id: "580FF7B03F05BD75", item: { count: 1, id: "compactmachines:personal_shrinking_device" }, type: "item" }
 			]
-			x: -0.42d
-			y: 0.48d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7DB783C8C5DC0DC2"]
@@ -79,8 +79,8 @@
 			tasks: [
 				{ id: "7C5235B097AAA4AF", item: { count: 1, id: "compactmachines:new_machine" }, type: "item" }
 			]
-			x: 1.18d
-			y: 1.98d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5197CF29C5CA5399"]
@@ -94,8 +94,8 @@
 			tasks: [
 				{ id: "54015F905E38A46D", type: "checkmark" }
 			]
-			x: 1.93d
-			y: -0.27d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -107,8 +107,8 @@
 			tasks: [
 				{ id: "557C9486D3574103", type: "checkmark" }
 			]
-			x: -0.32d
-			y: -1.88d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -120,8 +120,8 @@
 			tasks: [
 				{ id: "58DA7688B461EE13", type: "checkmark" }
 			]
-			x: 1.18d
-			y: -1.88d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -133,8 +133,8 @@
 			tasks: [
 				{ id: "190767D33FABB508", type: "checkmark" }
 			]
-			x: 2.68d
-			y: -1.88d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -146,8 +146,8 @@
 			tasks: [
 				{ id: "3A15E2B77401CA7E", type: "checkmark" }
 			]
-			x: -1.07d
-			y: -3.18d
+			x: 10.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -159,8 +159,8 @@
 			tasks: [
 				{ id: "78340E8A58BCF417", type: "checkmark" }
 			]
-			x: 0.43d
-			y: -3.18d
+			x: 10.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -174,8 +174,8 @@
 			tasks: [
 				{ id: "36A2FBFD444BFE54", type: "checkmark" }
 			]
-			x: 1.93d
-			y: -3.18d
+			x: 10.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -187,8 +187,8 @@
 			tasks: [
 				{ id: "5CFB35876C0FE06C", type: "checkmark" }
 			]
-			x: 4.92d
-			y: -1.88d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1952B5C1E1D631A2"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ id: "57EE14BE12E03D13", type: "checkmark" }
 			]
-			x: 4.92d
-			y: -3.48d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1CEF08B3A4BCD6D7"]
@@ -216,8 +216,8 @@
 			tasks: [
 				{ id: "3BA7BADEC6FBCC0F", type: "checkmark" }
 			]
-			x: 3.42d
-			y: -3.18d
+			x: 10.5d
+			y: 13.2d
 		}
 		{
 			dependencies: ["5197CF29C5CA5399"]
@@ -231,8 +231,8 @@
 			tasks: [
 				{ id: "51E118A0B3F4D80C", type: "checkmark" }
 			]
-			x: 3.42d
-			y: 1.98d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7F17B73F3F65F65C"]
@@ -244,8 +244,8 @@
 			tasks: [
 				{ id: "31B7931E6CE01FD6", type: "checkmark" }
 			]
-			x: 5.02d
-			y: 0.48d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7F17B73F3F65F65C"]
@@ -257,8 +257,8 @@
 			tasks: [
 				{ id: "31E307AD53B3EA10", type: "checkmark" }
 			]
-			x: 5.02d
-			y: 1.98d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7F17B73F3F65F65C"]
@@ -271,8 +271,8 @@
 			tasks: [
 				{ id: "1E19358A092F7FF0", type: "checkmark" }
 			]
-			x: 5.02d
-			y: 3.48d
+			x: 15.75d
+			y: 3.3d
 		}
 	]
 }

@@ -1,0 +1,10 @@
+{
+ "type": "ironstar:ruin",
+ "biomes": "#ironstar:belt",
+ "spawn_overrides": {},
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "template": "ironstar:ruins/broken_ring",
+ "spot": "drift",
+ "ground": 13
+}

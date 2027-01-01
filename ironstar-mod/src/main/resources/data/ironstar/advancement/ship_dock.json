@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:ship_dock"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ship_dock"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ship_dock.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "ship_dock": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:ship_dock"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:aboard"
+}

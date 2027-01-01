@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:motor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.radio_all"
+  },
+  "description": {
+   "translate": "advancement.ironstar.radio_all.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:radio"
+}

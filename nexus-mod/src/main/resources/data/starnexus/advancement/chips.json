@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:chip",
+ "display": {
+  "icon": {
+   "id": "starnexus:blank_chip"
+  },
+  "title": {
+   "translate": "advancement.starnexus.chips"
+  },
+  "description": {
+   "translate": "advancement.starnexus.chips.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:quasar",
+ "display": {
+  "icon": {
+   "id": "minecraft:fire_charge"
+  },
+  "title": {
+   "translate": "advancement.conjunction.nova"
+  },
+  "description": {
+   "translate": "advancement.conjunction.nova.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

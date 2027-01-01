@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "facing=north,lit=true": {
+   "model": "ironstar:block/gravity_anchor_on"
+  },
+  "facing=north,lit=false": {
+   "model": "ironstar:block/gravity_anchor"
+  },
+  "facing=south,lit=true": {
+   "model": "ironstar:block/gravity_anchor_on"
+  },
+  "facing=south,lit=false": {
+   "model": "ironstar:block/gravity_anchor"
+  },
+  "facing=east,lit=true": {
+   "model": "ironstar:block/gravity_anchor_on"
+  },
+  "facing=east,lit=false": {
+   "model": "ironstar:block/gravity_anchor"
+  },
+  "facing=west,lit=true": {
+   "model": "ironstar:block/gravity_anchor_on"
+  },
+  "facing=west,lit=false": {
+   "model": "ironstar:block/gravity_anchor"
+  }
+ }
+}

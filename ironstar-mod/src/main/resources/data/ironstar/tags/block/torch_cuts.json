@@ -245,6 +245,13 @@
   "ironstar:relief_valve",
   "ironstar:faultglow_lamp",
   "ironstar:oxygen_station",
-  "ironstar:descent_capsule"
+  "ironstar:descent_capsule",
+  "ironstar:gravity_anchor",
+  "ironstar:pressure_pump",
+  "ironstar:gravity_core",
+  "ironstar:bulkhead_door",
+  "ironstar:star_door",
+  "ironstar:great_star_door",
+  "ironstar:ship_dock"
  ]
 }

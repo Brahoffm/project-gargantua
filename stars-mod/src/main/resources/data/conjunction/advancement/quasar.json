@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:giant",
+ "display": {
+  "icon": {
+   "id": "minecraft:respawn_anchor"
+  },
+  "title": {
+   "translate": "advancement.conjunction.quasar"
+  },
+  "description": {
+   "translate": "advancement.conjunction.quasar.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -93,7 +93,7 @@ neoForge {
             }
         }
         if (project.hasProperty('dwJar')) player { client(); sourceSet = sourceSets.player; loadedMods = [mods.horizontour]; gameDirectory = file('run-player'); if (project.hasProperty('dwLook')) systemProperty 'tour.look', 'true' }
-        server { server(); programArgument '--nogui' }
+        server { server(); programArgument '--nogui'; if (project.hasProperty('dwRuins')) systemProperty 'ironstar.ruins', 'true' }
         gameTestServer { type = 'gameTestServer'; if (project.hasProperty('dwTests')) systemProperty 'neoforge.enabledGameTestNamespaces', project.dwTests }
         // -PdwGame=<folder>: any run in that game folder, for example one with the mods and settings of the whole pack
         configureEach { if (project.hasProperty('dwGame')) { gameDirectory = file(project.dwGame); jvmArgument '-Xmx9G' }; if (!project.hasProperty('dwJar')) systemProperty 'dwquests.noVisits', 'true'; logLevel = org.slf4j.event.Level.INFO }

@@ -21,8 +21,8 @@
 			tasks: [
 				{ dimension: "minecraft:the_nether", id: "7F85711999DBF979", type: "dimension" }
 			]
-			x: -0.38d
-			y: -1.6d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["179B7AB1E012B847"]
@@ -36,8 +36,8 @@
 			tasks: [
 				{ biome: "minecraft:nether_wastes", id: "1A0B1610F0625426", type: "biome" }
 			]
-			x: -3.38d
-			y: -3.1d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["53B3376FCEA75478"]
@@ -49,8 +49,8 @@
 			tasks: [
 				{ biome: "minecraft:crimson_forest", id: "148F49D7ED536269", type: "biome" }
 			]
-			x: -6.38d
-			y: -4.7d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["53B3376FCEA75478"]
@@ -62,8 +62,8 @@
 			tasks: [
 				{ biome: "minecraft:warped_forest", id: "35D2B3F3653BB07C", type: "biome" }
 			]
-			x: -4.88d
-			y: -4.7d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["53B3376FCEA75478"]
@@ -78,8 +78,8 @@
 			tasks: [
 				{ biome: "minecraft:soul_sand_valley", id: "13BACF10A06B330E", type: "biome" }
 			]
-			x: -1.88d
-			y: -4.7d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -91,8 +91,8 @@
 			tasks: [
 				{ biome: "minecraft:basalt_deltas", id: "712A36857C6EC89D", type: "biome" }
 			]
-			x: -3.38d
-			y: -6.3d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -104,8 +104,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:blackstone_basin", id: "5CFFE6BA1AF6438D", type: "biome" }
 			]
-			x: -1.88d
-			y: -6.3d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -117,8 +117,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:glistering_meadow", id: "5D23469E1AECA759", type: "biome" }
 			]
-			x: -0.38d
-			y: -6.3d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -130,8 +130,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:infernal_holt", id: "332E985109A8768D", type: "biome" }
 			]
-			x: -3.38d
-			y: -7.6d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -143,8 +143,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:mycotoxic_undergrowth", id: "50174865942E685E", type: "biome" }
 			]
-			x: -1.88d
-			y: -7.6d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5B8C60FBC92BF418"]
@@ -158,8 +158,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:redstone_abyss", id: "3893B37742287BA7", type: "biome" }
 			]
-			x: -0.38d
-			y: -7.6d
+			x: 7.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["179B7AB1E012B847"]
@@ -173,8 +173,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_strongholds", id: "5F1CE3CF12281B30", type: "structure" }
 			]
-			x: 1.12d
-			y: -4.6d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5C414376D3CE77AF"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ structure: "minecraft:bastion_remnant", id: "14CC1B3FC5A63524", type: "structure" }
 			]
-			x: 2.73d
-			y: -7.6d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C414376D3CE77AF"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ structure: "mns:mega_fortress", id: "1BD633771838D036", type: "structure" }
 			]
-			x: 2.73d
-			y: -3.85d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -215,8 +215,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_crimson_halls", id: "566B084EFA7AB9F3", type: "structure" }
 			]
-			x: 4.33d
-			y: -6.1d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -228,8 +228,8 @@
 			tasks: [
 				{ structure: "mns:crimson_library", id: "3E47E9954B03FE33", type: "structure" }
 			]
-			x: 4.33d
-			y: -4.6d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -241,8 +241,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_warped_halls", id: "31179E324F2F4B4B", type: "structure" }
 			]
-			x: 4.33d
-			y: -3.1d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -254,8 +254,8 @@
 			tasks: [
 				{ structure: "formationsnether:blackstone_castle", id: "775272C25441AECE", type: "structure" }
 			]
-			x: 5.62d
-			y: -5.35d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -267,8 +267,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:stronghold_nether", id: "3BD34E45A92C852D", type: "structure" }
 			]
-			x: 5.62d
-			y: -3.85d
+			x: 12.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["52327EDE4B3F6E44"]
@@ -283,8 +283,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:city_nether", id: "30E4625F506820DC", type: "structure" }
 			]
-			x: 4.33d
-			y: -1.6d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["777AC97B5571D9EF"]
@@ -298,8 +298,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_piglins_at_home", id: "5609747F1927FEF2", type: "structure" }
 			]
-			x: 5.93d
-			y: -1.6d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["179B7AB1E012B847"]
@@ -313,8 +313,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_bones_and_stones", id: "54630A070C6FF4F4", type: "structure" }
 			]
-			x: 2.62d
-			y: -0.1d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1DF8B9AA8FC7C2B0"]
@@ -326,8 +326,8 @@
 			tasks: [
 				{ structure: "mns:giant_ribcage", id: "186E07984A13714E", type: "structure" }
 			]
-			x: -1.12d
-			y: 1.5d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1DF8B9AA8FC7C2B0"]
@@ -339,8 +339,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_giant_skull", id: "1EE51C8BD3E8A4A0", type: "structure" }
 			]
-			x: 0.38d
-			y: 1.5d
+			x: 17.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1DF8B9AA8FC7C2B0"]
@@ -352,8 +352,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_spikes", id: "3636B818A4517EC4", type: "structure" }
 			]
-			x: 1.88d
-			y: 1.5d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1DF8B9AA8FC7C2B0"]
@@ -365,8 +365,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_the_other_side", id: "5E07CBC29275DBBE", type: "structure" }
 			]
-			x: 0.38d
-			y: 2.8d
+			x: 17.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1DF8B9AA8FC7C2B0"]
@@ -381,8 +381,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_bridge", id: "5D2CC8CBD3E428FF", type: "structure" }
 			]
-			x: 4.88d
-			y: 1.5d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B4091A86DF8DA22"]
@@ -394,8 +394,8 @@
 			tasks: [
 				{ structure: "mns:grave_yard", id: "5299B18043C1D190", type: "structure" }
 			]
-			x: 3.38d
-			y: 3.1d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B4091A86DF8DA22"]
@@ -407,8 +407,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_shrine", id: "72B17A2D44165B10", type: "structure" }
 			]
-			x: 4.88d
-			y: 3.1d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1B4091A86DF8DA22"]
@@ -420,8 +420,8 @@
 			tasks: [
 				{ structure: "formationsnether:respawn_anchor_altar", id: "74A76F8B12C3DEC3", type: "structure" }
 			]
-			x: 6.38d
-			y: 3.1d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1B4091A86DF8DA22"]
@@ -433,8 +433,8 @@
 			tasks: [
 				{ structure: "mns:sword", id: "59C42C4D8554775F", type: "structure" }
 			]
-			x: 4.12d
-			y: 4.4d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1B4091A86DF8DA22"]
@@ -448,8 +448,8 @@
 			tasks: [
 				{ structure: "mns:train", id: "39798818C7FA91A2", type: "structure" }
 			]
-			x: 5.62d
-			y: 4.4d
+			x: 19.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["179B7AB1E012B847"]
@@ -463,8 +463,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_old_powers", id: "7EF507B801305ED1", type: "structure" }
 			]
-			x: -3.38d
-			y: 0.65d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -476,8 +476,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:pyramid_nether", id: "7A8A3103D4CA67DD", type: "structure" }
 			]
-			x: -4.97d
-			y: -0.85d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -489,8 +489,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_shipwreck", id: "3709054F51CF102E", type: "structure" }
 			]
-			x: -4.97d
-			y: 0.65d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -502,8 +502,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:ruins_nether", id: "7DFA4E36A32B7A07", type: "structure" }
 			]
-			x: -4.97d
-			y: 2.15d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -515,8 +515,8 @@
 			tasks: [
 				{ structure: "formationsnether:checkerboard_temple", id: "7360ADEE2EB0A27C", type: "structure" }
 			]
-			x: -6.28d
-			y: -1.6d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -528,8 +528,8 @@
 			tasks: [
 				{ structure: "betterdungeons:small_nether_dungeon", id: "77763572327CF8DE", type: "structure" }
 			]
-			x: -6.28d
-			y: -0.1d
+			x: 22.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -541,8 +541,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_outpost", id: "38D45D6F049111F8", type: "structure" }
 			]
-			x: -6.28d
-			y: 1.4d
+			x: 22.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["10A3019ACC7E3B63"]
@@ -556,11 +556,12 @@
 			tasks: [
 				{ structure: "#starcharts:find_nether_towers", id: "1E139985412596B2", type: "structure" }
 			]
-			x: -6.28d
-			y: 2.9d
+			x: 22.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["179B7AB1E012B847"]
+			hide_dependency_lines: true
 			icon: { id: "irons_spellbooks:arcane_essence" }
 			id: "38B8C600794668B8"
 			rewards: [
@@ -571,8 +572,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:ancient_battleground", id: "34FADBCB84AD8C7D", type: "structure" }
 			]
-			x: -4.12d
-			y: 4.4d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["38B8C600794668B8"]
@@ -584,8 +585,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:citadel", id: "10D65FF94740D555", type: "structure" }
 			]
-			x: -6.38d
-			y: 6.0d
+			x: 22.75d
+			y: 13.2d
 		}
 		{
 			dependencies: ["38B8C600794668B8"]
@@ -597,8 +598,8 @@
 			tasks: [
 				{ structure: "hellish_trials:nether_trial", id: "7E5FECEE261AFD17", type: "structure" }
 			]
-			x: -4.88d
-			y: 6.0d
+			x: 22.75d
+			y: 14.85d
 		}
 		{
 			dependencies: ["38B8C600794668B8"]
@@ -610,8 +611,8 @@
 			tasks: [
 				{ structure: "cataclysm:soul_black_smith", id: "30E9F49B770805D6", type: "structure" }
 			]
-			x: -3.38d
-			y: 6.0d
+			x: 22.75d
+			y: 16.5d
 		}
 		{
 			dependencies: ["38B8C600794668B8"]
@@ -626,8 +627,8 @@
 			tasks: [
 				{ structure: "cataclysm:burning_arena", id: "7850FAD0B49892D0", type: "structure" }
 			]
-			x: -1.88d
-			y: 6.0d
+			x: 22.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["10252D7A0B3072A1"]
@@ -641,8 +642,8 @@
 			tasks: [
 				{ structure: "explorify:black_spiral", id: "32679C9912837ED0", type: "structure" }
 			]
-			x: -1.88d
-			y: 7.6d
+			x: 24.5d
+			y: 11.549999999999999d
 		}
 	]
 }

@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:moon_prow"
+  },
+  "title": {
+   "translate": "advancement.ironstar.aboard"
+  },
+  "description": {
+   "translate": "advancement.ironstar.aboard.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:ship"
+}

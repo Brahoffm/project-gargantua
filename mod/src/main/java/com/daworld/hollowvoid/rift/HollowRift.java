@@ -132,9 +132,10 @@ public final class HollowRift {
         double x = p.getX() - 0.5, z = p.getZ() - 0.5;
         return Math.sqrt(x * x + z * z) <= RiftBoss.ARENA_R && p.getY() >= ARENA_Y && p.getY() < ARENA_Y + 30;
     }
+    /** everybody at the arena. Whoever is out in the ruins has no part in what happens here */
     static List<ServerPlayer> hollowPlayers(MinecraftServer s) {
         List<ServerPlayer> out = new ArrayList<>();
-        for (ServerPlayer p : s.getPlayerList().getPlayers()) if (p.level().dimension() == DIM) out.add(p);
+        for (ServerPlayer p : s.getPlayerList().getPlayers()) if (p.level().dimension() == DIM && Math.max(Math.abs(p.getX()), Math.abs(p.getZ())) <= 110) out.add(p);
         return out;
     }
 

@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_2",
+ "display": {
+  "icon": {
+   "id": "minecraft:filled_map"
+  },
+  "title": {
+   "translate": "advancement.starnexus.scout"
+  },
+  "description": {
+   "translate": "advancement.starnexus.scout.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

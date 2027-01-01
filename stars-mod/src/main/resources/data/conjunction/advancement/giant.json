@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:sun",
+ "display": {
+  "icon": {
+   "id": "minecraft:glowstone"
+  },
+  "title": {
+   "translate": "advancement.conjunction.giant"
+  },
+  "description": {
+   "translate": "advancement.conjunction.giant.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

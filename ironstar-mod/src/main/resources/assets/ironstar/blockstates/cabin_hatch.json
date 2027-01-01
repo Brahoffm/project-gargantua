@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ironstar:block/cabin_hatch"
+  },
+  "facing=east": {
+   "model": "ironstar:block/cabin_hatch",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ironstar:block/cabin_hatch",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ironstar:block/cabin_hatch",
+   "y": 270
+  }
+ }
+}

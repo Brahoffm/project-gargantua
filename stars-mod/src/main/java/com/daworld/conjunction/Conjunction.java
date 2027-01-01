@@ -82,6 +82,7 @@ public final class Conjunction {
             // a pipe may end at any tile of the floor
             Block[] t = {TILE.get()}; e.registerBlock(Capabilities.ItemHandler.BLOCK, (l, p, s, b, d) -> { HeartBE h = TileBlock.heart(l, p); return h == null ? null : h.items; }, t); e.registerBlock(Capabilities.FluidHandler.BLOCK, (l, p, s, b, d) -> { HeartBE h = TileBlock.heart(l, p); return h == null ? null : h.liquids; }, t);
         });
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.tick.PlayerTickEvent.Post e) -> { if (e.getEntity() instanceof net.minecraft.server.level.ServerPlayer p && p.tickCount % 100 == 41) Deeds.look(p); });
         if (FMLEnvironment.dist.isClient()) com.daworld.conjunction.client.ClientSetup.init(bus);
     }
 }

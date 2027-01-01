@@ -1296,6 +1296,172 @@
    "make": []
   },
   {
+   "id": "ironstar:weight",
+   "name": "ironstar.guide.weight",
+   "tab": 6,
+   "icon": "ironstar:gravity_anchor",
+   "pages": [
+    {
+     "text": "ironstar.guide.weight.1"
+    },
+    {
+     "text": "ironstar.guide.weight.2",
+     "items": [
+      "ironstar:gravity_core",
+      "ironstar:gravity_anchor"
+     ]
+    },
+    {
+     "text": "ironstar.guide.weight.3"
+    }
+   ],
+   "make": [
+    "ironstar:bench/gravity_anchor"
+   ]
+  },
+  {
+   "id": "ironstar:ruins6",
+   "name": "ironstar.guide.ruins6",
+   "tab": 6,
+   "icon": "ironstar:gravity_core",
+   "pages": [
+    {
+     "text": "ironstar.guide.ruins6.1",
+     "pic": "ruin_ring"
+    },
+    {
+     "text": "ironstar.guide.ruins6.2",
+     "pic": "ruin_eater"
+    },
+    {
+     "text": "ironstar.guide.ruins6.3",
+     "pic": "ruin_street"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "ironstar:farwake",
+   "name": "ironstar.guide.farwake",
+   "tab": 6,
+   "icon": "ironstar:star_heart",
+   "pages": [
+    {
+     "text": "ironstar.guide.farwake.1",
+     "pic": "wreck"
+    },
+    {
+     "text": "ironstar.guide.farwake.2",
+     "pic": "ship"
+    },
+    {
+     "text": "ironstar.guide.farwake.3",
+     "items": [
+      "ironstar:ship_beacon"
+     ]
+    },
+    {
+     "text": "ironstar.guide.farwake.4",
+     "pic": "cabin"
+    }
+   ],
+   "make": [
+    "ironstar:bench/ship_beacon"
+   ]
+  },
+  {
+   "id": "ironstar:shipdock",
+   "name": "ironstar.guide.shipdock",
+   "tab": 6,
+   "icon": "ironstar:ship_dock",
+   "pages": [
+    {
+     "text": "ironstar.guide.shipdock.1",
+     "pic": "shipdock",
+     "items": [
+      "ironstar:ship_dock"
+     ]
+    },
+    {
+     "text": "ironstar.guide.shipdock.2",
+     "items": [
+      "ironstar:moon_prow",
+      "ironstar:lantern_prow",
+      "ironstar:horned_prow",
+      "ironstar:star_heart",
+      "ironstar:three_moons",
+      "ironstar:little_black_hole"
+     ]
+    },
+    {
+     "text": "ironstar.guide.shipdock.3",
+     "items": [
+      "ironstar:sky_rings",
+      "ironstar:sails_of_light",
+      "ironstar:standing_stones",
+      "ironstar:ship_storage",
+      "ironstar:ship_oxygen",
+      "ironstar:ship_workshop",
+      "ironstar:ship_bunks",
+      "ironstar:ship_battery"
+     ]
+    },
+    {
+     "text": "ironstar.guide.shipdock.4",
+     "pic": "shipdrive",
+     "items": [
+      "ironstar:star_drive",
+      "ironstar:bound_star"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/ship_dock",
+    "ironstar:bench/moon_prow",
+    "ironstar:bench/lantern_prow",
+    "ironstar:bench/horned_prow",
+    "ironstar:bench/star_heart",
+    "ironstar:bench/three_moons",
+    "ironstar:bench/little_black_hole",
+    "ironstar:bench/sky_rings",
+    "ironstar:bench/sails_of_light",
+    "ironstar:bench/standing_stones",
+    "ironstar:bench/ship_storage",
+    "ironstar:bench/ship_oxygen",
+    "ironstar:bench/ship_workshop",
+    "ironstar:bench/ship_bunks",
+    "ironstar:bench/ship_battery",
+    "ironstar:bench/star_drive",
+    "ironstar:bench/bound_star"
+   ]
+  },
+  {
+   "id": "ironstar:nostars",
+   "name": "ironstar.guide.nostars",
+   "tab": 6,
+   "icon": "ironstar:dark_piece_belt",
+   "pages": [
+    {
+     "text": "ironstar.guide.nostars.1",
+     "pic": "disc"
+    },
+    {
+     "text": "ironstar.guide.nostars.2",
+     "items": [
+      "ironstar:dark_piece_belt",
+      "ironstar:dark_piece_fault",
+      "ironstar:dark_piece_hollow",
+      "ironstar:dark_piece_sereth",
+      "ironstar:dark_piece_hole",
+      "ironstar:lightless_star"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/lightless_star"
+   ]
+  },
+  {
    "id": "ironstar:site6",
    "name": "ironstar.guide.site6",
    "tab": 6,
@@ -1652,6 +1818,101 @@
     },
     {
      "text": "ironstar.guide.deepfault.2"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "ironstar:pressure",
+   "name": "ironstar.guide.pressure",
+   "tab": 8,
+   "icon": "ironstar:pressure_core",
+   "pages": [
+    {
+     "text": "ironstar.guide.pressure.1"
+    },
+    {
+     "text": "ironstar.guide.pressure.2",
+     "pic": "gauge"
+    },
+    {
+     "text": "ironstar.guide.pressure.3",
+     "items": [
+      "ironstar:pressure_core",
+      "ironstar:pressure_pump"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/pressure_pump"
+   ]
+  },
+  {
+   "id": "ironstar:doors8",
+   "name": "ironstar.guide.doors8",
+   "tab": 8,
+   "icon": "ironstar:star_door",
+   "pages": [
+    {
+     "text": "ironstar.guide.doors8.1",
+     "pic": "doors",
+     "items": [
+      "ironstar:bulkhead_door",
+      "ironstar:star_door",
+      "ironstar:great_star_door"
+     ]
+    },
+    {
+     "text": "ironstar.guide.doors8.2",
+     "items": [
+      "ironstar:rig_hammer"
+     ]
+    }
+   ],
+   "make": [
+    "ironstar:bench/bulkhead_door",
+    "ironstar:bench/star_door",
+    "ironstar:bench/great_star_door"
+   ]
+  },
+  {
+   "id": "ironstar:ruins8",
+   "name": "ironstar.guide.ruins8",
+   "tab": 8,
+   "icon": "ironstar:loose_hushstone",
+   "pages": [
+    {
+     "text": "ironstar.guide.ruins8.1",
+     "pic": "ruin_camp"
+    },
+    {
+     "text": "ironstar.guide.ruins8.2",
+     "pic": "ruin_stair"
+    },
+    {
+     "text": "ironstar.guide.ruins8.3",
+     "pic": "ruin_bell"
+    }
+   ],
+   "make": []
+  },
+  {
+   "id": "ironstar:hollow8",
+   "name": "ironstar.guide.hollow8",
+   "tab": 8,
+   "icon": "ironstar:star_shard",
+   "pages": [
+    {
+     "text": "ironstar.guide.hollow8.1",
+     "pic": "hollow_door"
+    },
+    {
+     "text": "ironstar.guide.hollow8.2",
+     "pic": "ruin_court"
+    },
+    {
+     "text": "ironstar.guide.hollow8.3",
+     "pic": "ruin_archive"
     }
    ],
    "make": []

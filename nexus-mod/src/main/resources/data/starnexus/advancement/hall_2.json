@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:hall_1",
+ "display": {
+  "icon": {
+   "id": "starnexus:hall"
+  },
+  "title": {
+   "translate": "advancement.starnexus.hall_2"
+  },
+  "description": {
+   "translate": "advancement.starnexus.hall_2.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

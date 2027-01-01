@@ -1,0 +1,67 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:dark_piece_belt"
+  },
+  "title": {
+   "translate": "advancement.ironstar.dark_piece"
+  },
+  "description": {
+   "translate": "advancement.ironstar.dark_piece.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "dark_piece_belt": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dark_piece_belt"
+     }
+    ]
+   }
+  },
+  "dark_piece_fault": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dark_piece_fault"
+     }
+    ]
+   }
+  },
+  "dark_piece_hollow": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dark_piece_hollow"
+     }
+    ]
+   }
+  },
+  "dark_piece_sereth": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dark_piece_sereth"
+     }
+    ]
+   }
+  },
+  "dark_piece_hole": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:dark_piece_hole"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:ship"
+}

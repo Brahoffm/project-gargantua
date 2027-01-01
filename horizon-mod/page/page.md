@@ -30,6 +30,14 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 ### Dimensions
 - **The Sundered Belt:** floating islands, each kind with its own ores. There is no air, so wear a whole Goliath Suit and watch its oxygen.
 - **The Deep Fault:** a dark, three-layer cave world. The Faultbreaker can dig it open late in the game, by a button. It never opens by itself.
+- **Weight and pressure:** every place in the Belt pulls a little differently, and the Deep Fault presses harder the deeper you go. Each tier of the Goliath Suit bears more of it. A Gravity Anchor sets the weight around it, a Pressure Pump fills a closed room with air.
+- **Nine ruins** to find in the Belt, the Deep Fault and the Hollow.
+- **Airtight doors:** square Star Doors and the smaller Bulkhead Door. Link two, and they are an airlock.
+
+### The ship
+- **Farwake**, a mystical ship that sleeps in a wreck in the Sundered Belt. Wake it, and it carries up to six players through the Belt with air, a hold and a cabin of your own.
+- **Make it yours** at a Ship Dock: three prows, three hearts, three things that turn around it, any dye on hull, metal and glow, and a name on its side.
+- A beacon calls it to you, and a Star Drive jumps to places you have been to.
 
 ### Gear
 - **The Goliath Suit:** a mech suit in six tiers with an oxygen tank that a machine refills, a headlamp and a built-in drill that grows from 3x3 to 7x7.
@@ -79,6 +87,7 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Good to know
 - **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Conjunction, Drifter Packs, The Nexus and so on). They always come together.
+- **Quests:** our quests are on one page, from left to right in the order you reach them.
 - **FTB Quests:** if it is installed and your quest book is empty, the mod fills it with its own quests. A book that already has quests is left alone.
 - **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
 - **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
@@ -88,6 +97,25 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Credits
 Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.5.0
+
+A ship of your own, airtight doors, ruins to explore, and all our quests on one page.
+
+- New: Farwake, a ship you find as a wreck in the Sundered Belt, repair and wake. It flies in the Belt only, with up to six players, and has air, a hold and a cabin
+- New: the Ship Dock, where you change its prow, its heart, what turns around it, its colors and its name
+- New: a beacon that calls the ship, and the Star Drive, which jumps to places you have been to
+- New: airtight doors, square for holes of 2x2 and 3x3, and one wide and two high. Link two with a Rig Hammer for an airlock
+- New: weight is different from place to place in the Sundered Belt. A Gravity Anchor sets it around itself in any world
+- New: pressure in the Deep Fault grows with depth, and each tier of the Goliath Suit bears more. A Pressure Pump fills a closed room with air
+- New: nine ruins in the Sundered Belt, the Deep Fault and the Hollow
+- New: something dark in the sky of the Belt, and signs that it is a place
+- New: more than 100 quests, and chapters about all of this in the Gargantua Guide
+- Changed: the quests of our mods are on one page, from left to right in the order you reach them
+- Good to know: ruins appear only in parts of a world that nobody has visited yet
+- Your worlds and your quest progress stay as they are
 
 ---
 

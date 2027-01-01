@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_1",
+ "display": {
+  "icon": {
+   "id": "minecraft:furnace"
+  },
+  "title": {
+   "translate": "advancement.starnexus.supply"
+  },
+  "description": {
+   "translate": "advancement.starnexus.supply.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

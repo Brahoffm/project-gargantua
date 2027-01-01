@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/beltium",
+   "count": 6
+  },
+  {
+   "item": "ironstar:parts_bench",
+   "count": 1
+  },
+  {
+   "item": "minecraft:crafting_table",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:ship_workshop",
+  "count": 1
+ }
+}

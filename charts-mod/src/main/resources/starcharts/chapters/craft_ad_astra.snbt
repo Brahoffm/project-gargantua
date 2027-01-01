@@ -20,8 +20,8 @@
 			tasks: [
 				{ count: 8L, id: "7600E8D74943EE47", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:steel_ingot)item_tag(c:ingots/steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.85d
-			y: 1.5d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["53EDF1E84C413601"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ id: "3BC072CDA8FAFE79", item: { count: 1, id: "ad_astra:coal_generator" }, type: "item" }
 			]
-			x: -10.85d
-			y: 1.5d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3D835A7D2EBF8FA8"]
@@ -49,8 +49,8 @@
 			tasks: [
 				{ id: "114201EEFD6136A6", item: { count: 1, id: "ad_astra:etrionic_blast_furnace" }, type: "item" }
 			]
-			x: -10.85d
-			y: -0.1d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -61,8 +61,8 @@
 			tasks: [
 				{ id: "51713D74DD0F9A27", item: { count: 1, id: "ad_astra:compressor" }, type: "item" }
 			]
-			x: -13.85d
-			y: -1.7d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -74,8 +74,8 @@
 			tasks: [
 				{ count: 4L, id: "5F5E63F7E1119C6B", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:iron_plate)item_tag(c:plates/iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -12.35d
-			y: -1.7d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -87,8 +87,8 @@
 			tasks: [
 				{ count: 4L, id: "5D0F8819E8F80733", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:steel_plate)item_tag(c:plates/steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.85d
-			y: -1.7d
+			x: 7.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -100,8 +100,8 @@
 			tasks: [
 				{ count: 2L, id: "14CF198C4955222E", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:iron_rod)item_tag(c:rods/iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -15.35d
-			y: -1.7d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -112,8 +112,8 @@
 			tasks: [
 				{ id: "5D9DDAEFFD2E257D", item: { count: 1, id: "ad_astra:wrench" }, type: "item" }
 			]
-			x: -13.1d
-			y: -3.0d
+			x: 7.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -124,8 +124,8 @@
 			tasks: [
 				{ id: "1C9C199D1F7A5C2A", item: { count: 1, id: "ad_astra:etrionic_capacitor" }, type: "item" }
 			]
-			x: -9.35d
-			y: -1.7d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["57B95249E2DBEEBF"]
@@ -136,8 +136,8 @@
 			tasks: [
 				{ id: "541D95A3C1413254", item: { count: 1, id: "ad_astra:energizer" }, type: "item" }
 			]
-			x: -9.35d
-			y: -3.3d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -148,8 +148,8 @@
 			tasks: [
 				{ id: "101574E54EEA7ECE", item: { count: 1, id: "ad_astra:solar_panel" }, type: "item" }
 			]
-			x: -11.6d
-			y: -3.0d
+			x: 7.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["54FA0408D1C47242"]
@@ -163,8 +163,8 @@
 			tasks: [
 				{ id: "3312272517767891", item: { count: 1, id: "ad_astra:fuel_refinery" }, type: "item" }
 			]
-			x: -7.1d
-			y: -1.7d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5EA87C234CCF90DA"]
@@ -175,8 +175,8 @@
 			tasks: [
 				{ id: "3A5E8F1DFA652928", item: { count: 1, id: "ad_astra:water_pump" }, type: "item" }
 			]
-			x: -7.85d
-			y: -3.3d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5EA87C234CCF90DA"]
@@ -190,8 +190,8 @@
 			tasks: [
 				{ id: "3A5FA5FE6AFB4A47", item: { count: 1, id: "ad_astra:oxygen_loader" }, type: "item" }
 			]
-			x: -6.35d
-			y: -3.3d
+			x: 8.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7A33A6D134912019"]
@@ -204,8 +204,8 @@
 			tasks: [
 				{ id: "1D3F1FC423DAED88", item: { count: 1, id: "ad_astra:gas_tank" }, type: "item" }
 			]
-			x: -15.35d
-			y: -3.3d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["53EDF1E84C413601"]
@@ -219,7 +219,7 @@
 			tasks: [
 				{ id: "7CD2DD47B5FFC58F", item: { count: 1, id: "ad_astra:nasa_workbench" }, type: "item" }
 			]
-			x: -4.85d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -231,8 +231,8 @@
 			tasks: [
 				{ id: "75010509596B9274", item: { count: 1, id: "ad_astra:rocket_nose_cone" }, type: "item" }
 			]
-			x: -3.25d
-			y: -2.25d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -243,8 +243,8 @@
 			tasks: [
 				{ count: 4L, id: "3CED466AE62E28B9", item: { count: 1, id: "ad_astra:rocket_fin" }, type: "item" }
 			]
-			x: -3.25d
-			y: -0.75d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -255,8 +255,8 @@
 			tasks: [
 				{ id: "7BA8AAF890A82294", item: { count: 1, id: "ad_astra:fan" }, type: "item" }
 			]
-			x: -3.25d
-			y: 0.75d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -267,8 +267,8 @@
 			tasks: [
 				{ id: "13F150FF0D2F07C7", item: { count: 1, id: "ad_astra:engine_frame" }, type: "item" }
 			]
-			x: -3.25d
-			y: -3.75d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58124166B4DD9E93"]
@@ -279,8 +279,8 @@
 			tasks: [
 				{ id: "1AA2EBB0FDAD372D", item: { count: 1, id: "ad_astra:steel_engine" }, type: "item" }
 			]
-			x: -1.65d
-			y: -3.75d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -291,8 +291,8 @@
 			tasks: [
 				{ count: 2L, id: "1A6236789B863221", item: { count: 1, id: "ad_astra:steel_tank" }, type: "item" }
 			]
-			x: -1.95d
-			y: -1.5d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -303,8 +303,8 @@
 			tasks: [
 				{ count: 9L, id: "79E778E559DE7B96", item: { count: 1, id: "ad_astra:launch_pad" }, type: "item" }
 			]
-			x: -1.95d
-			y: 0.0d
+			x: 12.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1219FB0EB6064CF8"]
@@ -319,8 +319,8 @@
 			tasks: [
 				{ id: "71A2198712542FDD", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:space_helmet)item(ad_astra:space_suit)item(ad_astra:space_pants)item(ad_astra:space_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.25d
-			y: 3.0d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3F61A75DB282AB82"]
@@ -334,8 +334,8 @@
 			tasks: [
 				{ id: "5B051EDD08D61281", item: { count: 1, id: "ad_astra:tier_1_rocket" }, type: "item" }
 			]
-			x: -1.65d
-			y: 3.0d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10208910ACCF95F5"]
@@ -346,8 +346,8 @@
 			tasks: [
 				{ id: "5A9AA994B11CD4AB", item: { count: 1, id: "ad_astra:tier_1_rover" }, type: "item" }
 			]
-			x: -0.05d
-			y: 2.25d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10208910ACCF95F5"]
@@ -360,8 +360,8 @@
 			tasks: [
 				{ id: "5B10DCF0D5057116", item: { count: 1, id: "ad_astra:ti_69" }, type: "item" }
 			]
-			x: -0.05d
-			y: 3.75d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["10208910ACCF95F5"]
@@ -374,7 +374,7 @@
 			tasks: [
 				{ count: 8L, id: "163401FF532EC639", item: { count: 1, id: "ad_astra:moon_stone" }, type: "item" }
 			]
-			x: 0.6d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -386,8 +386,8 @@
 			tasks: [
 				{ id: "32867FD060EF6A08", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }
 			]
-			x: 2.2d
-			y: -3.75d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7785FD95E7B8A1E5"]
@@ -398,8 +398,8 @@
 			tasks: [
 				{ count: 4L, id: "34B54EEB667610EA", item: { count: 1, id: "ad_astra:ice_shard" }, type: "item" }
 			]
-			x: 2.2d
-			y: -2.25d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7785FD95E7B8A1E5"]
@@ -413,8 +413,8 @@
 			tasks: [
 				{ count: 4L, id: "5AB1C1D7F8FE2383", item: { count: 1, id: "ad_astra:desh_ingot" }, type: "item" }
 			]
-			x: 2.2d
-			y: 1.5d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -425,8 +425,8 @@
 			tasks: [
 				{ id: "5B3B9484B18112C4", item: { count: 1, id: "ad_astra:desh_plate" }, type: "item" }
 			]
-			x: 3.8d
-			y: 0.0d
+			x: 24.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -437,8 +437,8 @@
 			tasks: [
 				{ id: "701BBDA78BCA0C28", item: { count: 1, id: "ad_astra:desh_engine" }, type: "item" }
 			]
-			x: 3.8d
-			y: 1.5d
+			x: 24.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -449,8 +449,8 @@
 			tasks: [
 				{ id: "1FC45BE16A52C899", item: { count: 1, id: "ad_astra:desh_tank" }, type: "item" }
 			]
-			x: 3.8d
-			y: 3.0d
+			x: 24.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -461,8 +461,8 @@
 			tasks: [
 				{ id: "39F041E3DAB3F5DC", item: { count: 1, id: "ad_astra:oxygen_distributor" }, type: "item" }
 			]
-			x: 5.1d
-			y: -0.75d
+			x: 24.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -474,8 +474,8 @@
 			tasks: [
 				{ id: "5C1C86E8D88E65D8", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:airlock)item(ad_astra:steel_sliding_door)item(ad_astra:iron_sliding_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.1d
-			y: 0.75d
+			x: 24.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -486,8 +486,8 @@
 			tasks: [
 				{ id: "5813C247FFDDEC4B", item: { count: 1, id: "ad_astra:gravity_normalizer" }, type: "item" }
 			]
-			x: 5.1d
-			y: 2.25d
+			x: 24.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["15241CA518B214CF"]
@@ -503,8 +503,8 @@
 			tasks: [
 				{ id: "31DA11C202869B82", item: { count: 1, id: "ad_astra:tier_2_rocket" }, type: "item" }
 			]
-			x: 5.1d
-			y: 3.75d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E39C3E1C136EDF2"]
@@ -517,8 +517,8 @@
 			tasks: [
 				{ count: 8L, id: "3AEB8C4C0F5CB25B", item: { count: 1, id: "ad_astra:mars_stone" }, type: "item" }
 			]
-			x: 7.35d
-			y: 0.75d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1AC82A0385EB37E7"]
@@ -532,8 +532,8 @@
 			tasks: [
 				{ count: 4L, id: "51060CED49E0D7EB", item: { count: 1, id: "ad_astra:ostrum_ingot" }, type: "item" }
 			]
-			x: 8.95d
-			y: 0.75d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["75F6AF26BDF71F79"]
@@ -544,8 +544,8 @@
 			tasks: [
 				{ id: "7A10F838B928A426", item: { count: 1, id: "ad_astra:ostrum_plate" }, type: "item" }
 			]
-			x: 10.55d
-			y: -0.75d
+			x: 29.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["75F6AF26BDF71F79"]
@@ -556,8 +556,8 @@
 			tasks: [
 				{ id: "7D2103260A0C5781", item: { count: 1, id: "ad_astra:ostrum_engine" }, type: "item" }
 			]
-			x: 10.55d
-			y: -2.25d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["75F6AF26BDF71F79"]
@@ -568,8 +568,8 @@
 			tasks: [
 				{ id: "3AAE48EABC747142", item: { count: 1, id: "ad_astra:ostrum_tank" }, type: "item" }
 			]
-			x: 10.55d
-			y: 0.75d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["75F6AF26BDF71F79"]
@@ -584,8 +584,8 @@
 			tasks: [
 				{ id: "798A359FFF552EC2", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:netherite_space_helmet)item(ad_astra:netherite_space_suit)item(ad_astra:netherite_space_pants)item(ad_astra:netherite_space_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.55d
-			y: 3.0d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["72EF5A9CF283C2EA"]
@@ -596,8 +596,8 @@
 			tasks: [
 				{ id: "572997B6D00E448E", item: { count: 1, id: "ad_astra:cryo_freezer" }, type: "item" }
 			]
-			x: 12.15d
-			y: 2.25d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["72EF5A9CF283C2EA"]
@@ -611,8 +611,8 @@
 			tasks: [
 				{ id: "18BADC6F65DCC659", item: { count: 1, id: "ad_astra:tier_3_rocket" }, type: "item" }
 			]
-			x: 12.15d
-			y: 3.75d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["74893AA912271EFB"]
@@ -626,8 +626,8 @@
 			tasks: [
 				{ count: 4L, id: "5BDEDA118EEB8493", item: { count: 1, id: "ad_astra:calorite_ingot" }, type: "item" }
 			]
-			x: 13.75d
-			y: 3.75d
+			x: 33.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5B8F13C6B9D81AD9"]
@@ -638,8 +638,8 @@
 			tasks: [
 				{ id: "17645EA1851CDB0E", item: { count: 1, id: "ad_astra:calorite_plate" }, type: "item" }
 			]
-			x: 15.35d
-			y: 3.75d
+			x: 35.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["77D41B7E6597E9DA"]
@@ -650,8 +650,8 @@
 			tasks: [
 				{ id: "511484FDBE3C9046", item: { count: 1, id: "ad_astra:calorite_engine" }, type: "item" }
 			]
-			x: 12.15d
-			y: -2.25d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7BFBE41C22EC29D8"]
@@ -662,8 +662,8 @@
 			tasks: [
 				{ id: "15AAFFC19B2D4E76", item: { count: 1, id: "ad_astra:calorite_tank" }, type: "item" }
 			]
-			x: 12.15d
-			y: 0.75d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5EB61932DCAF9643"]
@@ -678,8 +678,8 @@
 			tasks: [
 				{ id: "5EEDBD2A0F550338", item: { components: { "ftbfiltersystem:filter": "or(item(ad_astra:jet_suit)item(ad_astra:jet_suit_helmet)item(ad_astra:jet_suit_pants)item(ad_astra:jet_suit_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 13.75d
-			y: 0.75d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7776675E79612ECE"]
@@ -695,8 +695,8 @@
 			tasks: [
 				{ id: "563309F6ACFE51D2", item: { count: 1, id: "ad_astra:tier_4_rocket" }, type: "item" }
 			]
-			x: 15.35d
-			y: 0.75d
+			x: 35.0d
+			y: 0.0d
 		}
 	]
 }

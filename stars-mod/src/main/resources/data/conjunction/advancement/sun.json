@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:galaxy",
+ "display": {
+  "icon": {
+   "id": "minecraft:sunflower"
+  },
+  "title": {
+   "translate": "advancement.conjunction.sun"
+  },
+  "description": {
+   "translate": "advancement.conjunction.sun.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

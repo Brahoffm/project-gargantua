@@ -38,6 +38,7 @@ final class TalkScreen extends Screen {
         if (says.rite() != Talk.Rite.NOT_YET && !asked) { boolean r = says.rite() == Talk.Rite.READY; l.add(new Choice(Ui.tr("talk.awaken"), () -> send(Talk.AWAKEN), r, Ui.tr("rite." + says.rite().name().toLowerCase(Locale.ROOT)))); }
         if (says.star() != Talk.Star.NOT_YET && !asked) l.add(new Choice(Ui.tr("talk.star"), () -> send(Talk.STAR), says.star() == Talk.Star.READY, Ui.tr("star." + says.star().name().toLowerCase(Locale.ROOT))));
         if (asked) l.add(new Choice(Ui.tr("talk.back"), () -> { asked = false; pages.clear(); pages.add(String.valueOf(Math.max(1, says.step()))); turn(0); }, true, null)); else l.add(new Choice(Ui.tr("talk.show"), () -> send(Talk.SHOW), true, null));
+        if (says.last() && !key().equals("ask.last")) l.add(new Choice(Ui.tr("talk.ask.last"), () -> { PacketDistributor.sendToServer(new Talk.Answer(says.who(), Talk.LAST)); ask("last"); }, true, null));
         for (String k : List.of("ship", "forge", "powers", "way")) if (!key().equals("ask." + k)) l.add(new Choice(Ui.tr("talk.ask." + k), () -> ask(k), true, null)); l.add(new Choice(Ui.tr("talk.bye"), this::onClose, true, null)); return l;
     }
     /** two to a row, from the bottom up */

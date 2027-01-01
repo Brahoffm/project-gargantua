@@ -19,8 +19,8 @@
 			tasks: [
 				{ count: 8L, id: "5E323AFBAA050DB5", item: { count: 1, id: "minecraft:scaffolding" }, type: "item" }
 			]
-			x: -0.85d
-			y: 3.75d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3C2E89611941264F"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "1C22721E667A25C9", item: { count: 1, id: "buildinggadgets2:gadget_building" }, type: "item" }
 			]
-			x: -3.85d
-			y: 2.25d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["570ECC54898E936C"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "5B2D01BA50C36EA6", item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }, type: "item" }
 			]
-			x: -7.6d
-			y: 0.65d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["570ECC54898E936C"]
@@ -60,8 +60,8 @@
 			tasks: [
 				{ id: "53B517527000CA82", item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }, type: "item" }
 			]
-			x: -1.6d
-			y: 0.65d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5EC307854723447C"]
@@ -72,8 +72,8 @@
 			tasks: [
 				{ id: "57C1042A161A34CD", item: { count: 1, id: "buildinggadgets2:gadget_cut_paste" }, type: "item" }
 			]
-			x: -3.1d
-			y: -0.95d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5EC307854723447C"]
@@ -84,8 +84,8 @@
 			tasks: [
 				{ id: "159A096FF3B84DA8", item: { count: 1, id: "buildinggadgets2:gadget_destruction" }, type: "item" }
 			]
-			x: -1.6d
-			y: -0.95d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5EC307854723447C"]
@@ -96,8 +96,8 @@
 			tasks: [
 				{ id: "1B106A22A3D5C97B", item: { count: 1, id: "buildinggadgets2:template_manager" }, type: "item" }
 			]
-			x: -0.1d
-			y: -0.95d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["570ECC54898E936C"]
@@ -109,8 +109,8 @@
 			tasks: [
 				{ id: "500AAFBB646C8355", item: { components: { "ftbfiltersystem:filter": "or(item(constructionstick:wooden_stick)item(constructionstick:copper_stick)item(constructionstick:iron_stick)item(constructionstick:diamond_stick)item(constructionstick:netherite_stick))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.1d
-			y: 0.65d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5EC307854723447C"]
@@ -122,8 +122,8 @@
 			tasks: [
 				{ id: "311BA6DB0F5F02A2", item: { components: { "ftbfiltersystem:filter": "or(item(constructionstick:template_angel)item(constructionstick:template_destruction)item(constructionstick:template_replacement)item(constructionstick:template_battery))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.35d
-			y: -2.25d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["570ECC54898E936C"]
@@ -134,8 +134,8 @@
 			tasks: [
 				{ id: "3025B294D4F02F30", item: { count: 1, id: "utilitarian:angel_block" }, type: "item" }
 			]
-			x: -4.6d
-			y: 0.65d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5EC307854723447C"]
@@ -149,8 +149,8 @@
 			tasks: [
 				{ id: "7A048045D17145C9", item: { components: { "ftbfiltersystem:filter": "or(item(crafting_on_a_stick:crafting_table)item(crafting_on_a_stick:anvil)item(crafting_on_a_stick:smithing_table)item(crafting_on_a_stick:stonecutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.85d
-			y: -2.25d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3C2E89611941264F"]
@@ -165,8 +165,8 @@
 			tasks: [
 				{ id: "70F25E65DBF85E52", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:mininggadget)item(mininggadgets:mininggadget_simple)item(mininggadgets:mininggadget_fancy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.65d
-			y: 0.75d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30E2F6AD622945EF"]
@@ -177,8 +177,8 @@
 			tasks: [
 				{ id: "31C16B18690F08D1", item: { count: 1, id: "mininggadgets:modificationtable" }, type: "item" }
 			]
-			x: 2.25d
-			y: -1.5d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["30E2F6AD622945EF"]
@@ -189,8 +189,8 @@
 			tasks: [
 				{ count: 2L, id: "17ECE9BA31530210", item: { count: 1, id: "mininggadgets:upgrade_empty" }, type: "item" }
 			]
-			x: 2.25d
-			y: 1.5d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["345709B74A13B28F"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ id: "31EC8352EC78F5EA", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_size_1)item(mininggadgets:upgrade_size_2)item(mininggadgets:upgrade_size_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.85d
-			y: 0.0d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["345709B74A13B28F"]
@@ -215,8 +215,8 @@
 			tasks: [
 				{ id: "5D46EB213808C782", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_efficiency_1)item(mininggadgets:upgrade_efficiency_3)item(mininggadgets:upgrade_efficiency_5))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.85d
-			y: 1.5d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["345709B74A13B28F"]
@@ -228,8 +228,8 @@
 			tasks: [
 				{ id: "3432813A2042F40C", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_silk)item(mininggadgets:upgrade_fortune_1)item(mininggadgets:upgrade_fortune_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.85d
-			y: 3.0d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["345709B74A13B28F"]
@@ -241,8 +241,8 @@
 			tasks: [
 				{ id: "54BABAAFEE63EB1C", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_magnet)item(mininggadgets:upgrade_void_junk)item(mininggadgets:upgrade_light_placer)item(mininggadgets:upgrade_freezing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.15d
-			y: 0.75d
+			x: 12.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["345709B74A13B28F"]
@@ -256,8 +256,8 @@
 			tasks: [
 				{ id: "5E8B3923BA83FEA1", item: { components: { "ftbfiltersystem:filter": "or(item(mininggadgets:upgrade_battery_1)item(mininggadgets:upgrade_battery_2)item(mininggadgets:upgrade_battery_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.15d
-			y: 2.25d
+			x: 12.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["30E2F6AD622945EF"]
@@ -270,8 +270,8 @@
 			tasks: [
 				{ count: 3L, id: "13AA8AEF3F53AFEB", item: { count: 1, id: "quarryplus:marker" }, type: "item" }
 			]
-			x: 4.4d
-			y: -2.25d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1D26F992903BFA99"]
@@ -286,8 +286,8 @@
 			tasks: [
 				{ id: "59CC7953DC87F70D", item: { components: { "ftbfiltersystem:filter": "or(item(quarryplus:quarry)item(quarryplus:solid_fuel_quarry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.0d
-			y: -3.75d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1D26F992903BFA99"]
@@ -302,8 +302,8 @@
 			tasks: [
 				{ id: "341457DD44FA8544", item: { components: { "ftbfiltersystem:filter": "or(item(quarryplus:adv_quarry)item(quarryplus:chunk_marker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.0d
-			y: -1.5d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["167D74D7178055FA"]
@@ -315,8 +315,8 @@
 			tasks: [
 				{ id: "75904CD7241AC679", item: { components: { "ftbfiltersystem:filter": "or(item(quarryplus:adv_pump)item(quarryplus:exp_module)item(quarryplus:pump_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.6d
-			y: -2.25d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["167D74D7178055FA"]
@@ -329,8 +329,8 @@
 			tasks: [
 				{ id: "54A57983FE310597", item: { count: 1, id: "quarryplus:status_checker" }, type: "item" }
 			]
-			x: 7.6d
-			y: -0.75d
+			x: 14.0d
+			y: 1.65d
 		}
 	]
 }

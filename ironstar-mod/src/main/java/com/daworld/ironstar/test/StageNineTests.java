@@ -68,7 +68,8 @@ public final class StageNineTests {
         ServerPlayer p = player(h); int halls = 180, low = 100; check(h, !Deep.bears(p, halls), "bare skin"); for (Tier t : Tier.values()) { StageEightTests.dress(p, t, t == Tier.HOLE ? 0 : 100_000); eq(h, t.compareTo(Tier.BELT) >= 0, Deep.bears(p, halls), t + " in the halls"); eq(h, t.compareTo(Tier.FAULT) >= 0, Deep.bears(p, low), t + " in the Narrows"); }
         StageEightTests.dress(p, Tier.FAULT, 100_000); p.setItemSlot(EquipmentSlot.FEET, ItemStack.EMPTY); check(h, !Deep.bears(p, halls), "without boots"); h.succeed();
     }
-    @GameTest(template = "arena", timeoutTicks = 260) public static void umbriteShowsInTheBeam(GameTestHelper h) {
+    /** in a batch of its own, because it takes the helmet off everybody */
+    @GameTest(template = "arena", batch = "helmets", timeoutTicks = 260) public static void umbriteShowsInTheBeam(GameTestHelper h) {
         ServerLevel l = h.getLevel(); BlockPos a = new BlockPos(8, 2, 10); for (int k = 0; k < 3; k++) h.setBlock(a.offset(k, 0, 0), Reg9.UMBRITE.get()); ServerPlayer p = player(h); BlockPos r = h.absolutePos(a); p.moveTo(r.getX() + 1.5, r.getY() - 1, r.getZ() - 5, 0, 0); p.setYHeadRot(0); StageEightTests.dress(p, Tier.SEALED, 100_000);
         check(h, !at(h, a).getValue(Umbrite.SEEN), "seen from the start"); Umbrite.shine(l, r); for (int k = 0; k < 3; k++) check(h, at(h, a.offset(k, 0, 0)).getValue(Umbrite.SEEN), "part " + k + " of the vein stays hidden");
         h.runAfterDelay(110, () -> { check(h, at(h, a).getValue(Umbrite.SEEN), "gone while the lamp is on it"); p.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY); for (ServerPlayer o : List.copyOf(l.players())) o.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY); });

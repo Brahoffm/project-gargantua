@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_2",
+ "display": {
+  "icon": {
+   "id": "starwrought:void_alloy"
+  },
+  "title": {
+   "translate": "advancement.starnexus.nexus_3"
+  },
+  "description": {
+   "translate": "advancement.starnexus.nexus_3.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

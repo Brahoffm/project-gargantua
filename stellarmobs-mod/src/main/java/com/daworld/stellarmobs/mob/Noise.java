@@ -45,7 +45,7 @@ public final class Noise {
     }
     static final String LAST = "stellarmobs_maw";
     public static void init() {
-        var bus = NeoForge.EVENT_BUS; bus.addListener((BlockEvent.BreakEvent e) -> { if (e.getPlayer() instanceof ServerPlayer p && Deep.here(p.level())) made(p, 1); }); bus.addListener(Noise::breach); bus.addListener((PlayerEvent.PlayerLoggedOutEvent e) -> LEVEL.remove(e.getEntity().getUUID()));
+        var bus = NeoForge.EVENT_BUS; bus.addListener((BlockEvent.BreakEvent e) -> { if (e.getPlayer() instanceof ServerPlayer p && Deep.here(p.level())) made(p, 1); }); bus.addListener(Noise::breach); bus.addListener((Deep.Rung e) -> { if (Undermaw.wake(e.by, true) != null) e.setCanceled(true); }); bus.addListener((PlayerEvent.PlayerLoggedOutEvent e) -> LEVEL.remove(e.getEntity().getUUID()));
         bus.addListener((PlayerTickEvent.Post e) -> { if (!(e.getEntity() instanceof ServerPlayer p) || p.tickCount % 20 != 0 || !Deep.here(p.level())) return; double[] n = LEVEL.get(p.getUUID()); if (n != null && n[0] > 0) n[0] = Math.max(0, n[0] - .5); if (p.tickCount % 100 == 0 && p.getRandom().nextInt(8) == 0) Undermaw.wake(p, false); });
     }
     private Noise() { }

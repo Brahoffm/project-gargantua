@@ -52,13 +52,13 @@ public final class HeartBlock extends Block implements EntityBlock {
         if (o > 0) {
             if (b.orbits >= o) say(pl, "orbit.has"); else if (b.orbits < o - 1) say(pl, "orbit.first"); else { b.orbits = o; b.stars.setChanged(); st.consume(1, pl); l.playSound(null, p, SoundEvents.BEACON_POWER_SELECT, SoundSource.BLOCKS, 1, o == 2 ? 1.1f : 1.4f); say(pl, "orbit." + o); }
         } else if (star) {
-            for (int i = 0; i < HeartBE.STARS; i++) if (b.open(i) && b.stars.getItem(i).isEmpty()) { b.stars.setItem(i, st.copyWithCount(1)); st.consume(1, pl); l.playSound(null, p, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1, 1.2f); return ItemInteractionResult.CONSUME; } say(pl, "full");
+            for (int i = 0; i < HeartBE.STARS; i++) if (b.open(i) && b.stars.getItem(i).isEmpty()) { b.stars.setItem(i, st.copyWithCount(1)); st.consume(1, pl); l.playSound(null, p, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1, 1.2f); if (pl instanceof ServerPlayer sp) Deeds.look(sp, b); return ItemInteractionResult.CONSUME; } say(pl, "full");
         } else if (bucket) { if (!FluidUtil.interactWithFluidHandler(pl, h, b.liquids)) say(pl, "dry"); }
         else { int put = 0; for (int n = 0; n < 24 && !st.isEmpty(); n++) { BlockPos q = HeartBE.tile(p, n); if (l.getBlockState(q).is(Conjunction.TILE.get()) || !l.getBlockState(q).canBeReplaced() || !pl.mayUseItemAt(q, hit.getDirection(), st) || !l.mayInteract(pl, q)) continue; l.setBlockAndUpdate(q, Conjunction.TILE.get().defaultBlockState()); st.consume(1, pl); put++; } if (put > 0) l.playSound(null, p, SoundEvents.DEEPSLATE_TILES_PLACE, SoundSource.BLOCKS, 1, 1); b.look(); if (b.missing > 0) say(pl, "tiles", b.missing); else say(pl, b.blocked > 0 ? "blocked" : "formed"); }
         return ItemInteractionResult.CONSUME;
     }
     @Override protected InteractionResult useWithoutItem(BlockState s, Level l, BlockPos p, Player pl, BlockHitResult hit) {
-        if (pl instanceof ServerPlayer sp && l.getBlockEntity(p) instanceof HeartBE b) { b.look(); sp.openMenu(new SimpleMenuProvider((w, inv, q) -> new HeartMenu(w, inv, b), getName()), p); } return InteractionResult.sidedSuccess(l.isClientSide);
+        if (pl instanceof ServerPlayer sp && l.getBlockEntity(p) instanceof HeartBE b) { b.look(); sp.openMenu(new SimpleMenuProvider((w, inv, q) -> new HeartMenu(w, inv, b), getName()), p); Deeds.look(sp, b); } return InteractionResult.sidedSuccess(l.isClientSide);
     }
     /** everything in it stays in it */
     @Override protected List<ItemStack> getDrops(BlockState s, LootParams.Builder b) { ItemStack i = new ItemStack(this); if (b.getOptionalParameter(LootContextParams.BLOCK_ENTITY) instanceof HeartBE h && h.used()) h.saveToItem(i, b.getLevel().registryAccess()); return List.of(i); }

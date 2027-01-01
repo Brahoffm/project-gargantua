@@ -64,7 +64,7 @@ public final class Site {
     }
     private void seen(BlockPos q, BlockState s) { latest.addLast(q); while (latest.size() > 6) latest.removeFirst(); hub.fly(2, q.getCenter(), Key.of(s.getBlock().asItem())); }
     private void round(ServerLevel l) {
-        boolean all = found == 0; if (all) { finish(l); hub.sites.remove(this); hub.changed(); return; } lastDone = done; lastBlocked = blocked; lastLacks = lacks; next = found = done = blocked = 0; lacks = ""; rest = 40; tried.values().removeIf(v -> v < Hubs.server().getTickCount());
+        boolean all = found == 0; if (all) { finish(l); if (!down) com.daworld.nexus.Deeds.give(l.getServer(), hub, "builder"); hub.sites.remove(this); hub.changed(); return; } lastDone = done; lastBlocked = blocked; lastLacks = lacks; next = found = done = blocked = 0; lacks = ""; rest = 40; tried.values().removeIf(v -> v < Hubs.server().getTickCount());
     }
     private int lastDone, lastBlocked; private String lastLacks = "";
     /** how much stands, how many places are taken by something else, and what there isn't enough of */

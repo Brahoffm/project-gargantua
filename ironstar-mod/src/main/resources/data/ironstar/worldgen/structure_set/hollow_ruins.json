@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "ironstar:mirrored_court",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:archive",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 16,
+  "separation": 7,
+  "salt": 255810633
+ }
+}

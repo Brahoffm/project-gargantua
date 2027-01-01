@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:gravity_anchor"
+  },
+  "title": {
+   "translate": "advancement.ironstar.anchor"
+  },
+  "description": {
+   "translate": "advancement.ironstar.anchor.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "gravity_anchor": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:gravity_anchor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:belt_ruin"
+}

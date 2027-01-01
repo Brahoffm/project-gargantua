@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "facing=north,onward=true": {
+   "model": "ironstar:block/hollow_door_onward"
+  },
+  "facing=north,onward=false": {
+   "model": "ironstar:block/hollow_door_back"
+  },
+  "facing=south,onward=true": {
+   "model": "ironstar:block/hollow_door_onward"
+  },
+  "facing=south,onward=false": {
+   "model": "ironstar:block/hollow_door_back"
+  },
+  "facing=east,onward=true": {
+   "model": "ironstar:block/hollow_door_onward"
+  },
+  "facing=east,onward=false": {
+   "model": "ironstar:block/hollow_door_back"
+  },
+  "facing=west,onward=true": {
+   "model": "ironstar:block/hollow_door_onward"
+  },
+  "facing=west,onward=false": {
+   "model": "ironstar:block/hollow_door_back"
+  }
+ }
+}

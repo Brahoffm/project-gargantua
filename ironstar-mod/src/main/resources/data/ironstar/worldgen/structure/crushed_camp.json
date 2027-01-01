@@ -1,0 +1,10 @@
+{
+ "type": "ironstar:ruin",
+ "biomes": "#ironstar:deep_fault",
+ "spawn_overrides": {},
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "template": "ironstar:ruins/crushed_camp",
+ "spot": "hall",
+ "ground": 5
+}

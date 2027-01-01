@@ -19,8 +19,8 @@
 			tasks: [
 				{ count: 4L, id: "7B30DC2C8D8D7912", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }
 			]
-			x: 5.35d
-			y: 4.22d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["37E611D0D8E9F79D"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 4L, id: "525D818A9BDCAF95", item: { count: 1, id: "rftoolsbase:machine_frame" }, type: "item" }
 			]
-			x: 2.35d
-			y: 2.72d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
@@ -48,8 +48,8 @@
 			tasks: [
 				{ id: "30F256FFCD92F6EB", item: { count: 1, id: "rftoolsbase:machine_infuser" }, type: "item" }
 			]
-			x: -1.4d
-			y: 1.12d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["570D7F4BB0416E50"]
@@ -60,8 +60,8 @@
 			tasks: [
 				{ id: "15C55719F5D94C15", item: { count: 1, id: "rftoolsbase:smartwrench" }, type: "item" }
 			]
-			x: -2.15d
-			y: -0.48d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["570D7F4BB0416E50"]
@@ -72,8 +72,8 @@
 			tasks: [
 				{ id: "501FA68808D1A4D8", item: { count: 1, id: "rftoolsbase:manual" }, type: "item" }
 			]
-			x: -0.65d
-			y: -0.48d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
@@ -84,8 +84,8 @@
 			tasks: [
 				{ id: "356389C82E3B9ACE", item: { count: 1, id: "rftoolspower:coalgenerator" }, type: "item" }
 			]
-			x: 1.6d
-			y: 1.12d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
@@ -96,8 +96,8 @@
 			tasks: [
 				{ id: "150091D2577D4869", item: { count: 1, id: "rftoolspower:blazing_generator" }, type: "item" }
 			]
-			x: 3.1d
-			y: 1.12d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
@@ -108,11 +108,12 @@
 			tasks: [
 				{ id: "5DDA10F5DD77FBE7", item: { count: 1, id: "rftoolspower:blazing_agitator" }, type: "item" }
 			]
-			x: 4.6d
-			y: 1.12d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
+			hide_dependency_lines: true
 			id: "791AA3025B2E270D"
 			rewards: [
 				{ id: "36A01092A899FCB0", type: "xp", xp: 50 }
@@ -120,11 +121,12 @@
 			tasks: [
 				{ id: "743219538DAE12A7", item: { count: 1, id: "rftoolspower:blazing_infuser" }, type: "item" }
 			]
-			x: 0.85d
-			y: -0.18d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
+			hide_dependency_lines: true
 			id: "56A0EECDD028C3CC"
 			rewards: [
 				{ id: "5F3F77FA2AE6764B", type: "xp", xp: 50 }
@@ -135,11 +137,12 @@
 			tasks: [
 				{ id: "5F70D61C9AB35CD2", item: { count: 1, id: "rftoolspower:endergenic" }, type: "item" }
 			]
-			x: 6.85d
-			y: 1.12d
+			x: 21.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
+			hide_dependency_lines: true
 			id: "7FF6F806953E1CF5"
 			rewards: [
 				{ id: "326EB1AD2816427D", type: "xp", xp: 50 }
@@ -147,8 +150,8 @@
 			tasks: [
 				{ id: "7F0C011E0348D1F0", item: { count: 1, id: "rftoolspower:pearl_injector" }, type: "item" }
 			]
-			x: 2.35d
-			y: -0.18d
+			x: 21.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["56A0EECDD028C3CC"]
@@ -159,11 +162,12 @@
 			tasks: [
 				{ id: "320B638166B1B286", item: { count: 1, id: "rftoolspower:ender_monitor" }, type: "item" }
 			]
-			x: 6.85d
-			y: -0.48d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
+			hide_dependency_lines: true
 			icon: { id: "rftoolspower:cell2" }
 			id: "5BE0FB7D27D0E6B5"
 			rewards: [
@@ -172,11 +176,12 @@
 			tasks: [
 				{ id: "1A71E5730080F468", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolspower:cell1)item(rftoolspower:cell2)item(rftoolspower:cell3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.85d
-			y: -0.18d
+			x: 21.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
+			hide_dependency_lines: true
 			icon: { id: "rftoolspower:dimensionalcell" }
 			id: "553E6A37EF5FF3FF"
 			rewards: [
@@ -190,8 +195,8 @@
 			tasks: [
 				{ id: "59F486E4AD054B1A", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolspower:dimensionalcell_simple)item(rftoolspower:dimensionalcell)item(rftoolspower:dimensionalcell_advanced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.35d
-			y: -0.18d
+			x: 21.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1F1C47935D3BB444"]
@@ -206,8 +211,8 @@
 			tasks: [
 				{ id: "7AC15D1B383F398F", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:crafter1)item(rftoolsutility:crafter2)item(rftoolsutility:crafter3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.1d
-			y: 4.22d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -218,8 +223,8 @@
 			tasks: [
 				{ count: 2L, id: "7E9E0C1809EB68E9", item: { count: 1, id: "rftoolsutility:screen" }, type: "item" }
 			]
-			x: -3.65d
-			y: 5.82d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -231,8 +236,8 @@
 			tasks: [
 				{ id: "5B7D1E3511639D1A", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:text_module)item(rftoolsutility:energy_module)item(rftoolsutility:inventory_module)item(rftoolsutility:clock_module)item(rftoolsutility:fluid_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.15d
-			y: 5.82d
+			x: 26.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -243,8 +248,8 @@
 			tasks: [
 				{ id: "77B65A2D59C4C893", item: { count: 1, id: "rftoolsutility:screen_controller" }, type: "item" }
 			]
-			x: -0.65d
-			y: 5.82d
+			x: 26.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -255,8 +260,8 @@
 			tasks: [
 				{ id: "1D79CEAC00727140", item: { count: 1, id: "rftoolsutility:tank" }, type: "item" }
 			]
-			x: -3.65d
-			y: 7.12d
+			x: 26.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -267,8 +272,8 @@
 			tasks: [
 				{ id: "37DBA04DAA12FA8F", item: { count: 1, id: "rftoolsutility:matter_beamer" }, type: "item" }
 			]
-			x: -2.15d
-			y: 7.12d
+			x: 26.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -282,8 +287,8 @@
 			tasks: [
 				{ id: "7627DEA058D8D132", item: { count: 1, id: "rftoolsutility:spawner" }, type: "item" }
 			]
-			x: 2.35d
-			y: 5.82d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D4CB276198A33BF"]
@@ -294,8 +299,8 @@
 			tasks: [
 				{ id: "1C9C4F27FDA2A225", item: { count: 1, id: "rftoolsutility:syringe" }, type: "item" }
 			]
-			x: 0.85d
-			y: 7.42d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D4CB276198A33BF"]
@@ -309,8 +314,8 @@
 			tasks: [
 				{ id: "3DAECB46AA7DB063", item: { count: 1, id: "rftoolsutility:environmental_controller" }, type: "item" }
 			]
-			x: 3.1d
-			y: 7.42d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["736FAE1695240130"]
@@ -322,8 +327,8 @@
 			tasks: [
 				{ id: "724DDAAECDC20F27", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:regeneration_module)item(rftoolsutility:speed_module)item(rftoolsutility:flight_module)item(rftoolsutility:peaceful_module)item(rftoolsutility:haste_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.85d
-			y: 9.03d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B0326CE6A3CE58D"]
@@ -335,8 +340,8 @@
 			tasks: [
 				{ id: "7D3F6258BBAF549C", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:sequencer)item(rftoolsutility:logic)item(rftoolsutility:timer)item(rftoolsutility:counter)item(rftoolsutility:sensor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.65d
-			y: 7.12d
+			x: 26.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["33A67C7A06D295DB"]
@@ -347,8 +352,8 @@
 			tasks: [
 				{ id: "396D5502DD9576C1", item: { count: 1, id: "rftoolsutility:redstone_transmitter" }, type: "item" }
 			]
-			x: 2.35d
-			y: 9.03d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["33A67C7A06D295DB"]
@@ -361,8 +366,8 @@
 			tasks: [
 				{ id: "5CAC67795614BF7D", item: { count: 1, id: "rftoolsutility:redstone_receiver" }, type: "item" }
 			]
-			x: 3.85d
-			y: 9.03d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["570D7F4BB0416E50"]
@@ -376,8 +381,8 @@
 			tasks: [
 				{ id: "5709A93776828094", item: { count: 1, id: "rftoolsutility:matter_transmitter" }, type: "item" }
 			]
-			x: -3.65d
-			y: 1.87d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -388,8 +393,8 @@
 			tasks: [
 				{ id: "5FEE5ADC1E7A3480", item: { count: 1, id: "rftoolsutility:matter_receiver" }, type: "item" }
 			]
-			x: -5.25d
-			y: -1.88d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -400,8 +405,8 @@
 			tasks: [
 				{ id: "7BB8375D77AA180C", item: { count: 1, id: "rftoolsutility:dialing_device" }, type: "item" }
 			]
-			x: -5.25d
-			y: -0.38d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -412,8 +417,8 @@
 			tasks: [
 				{ id: "58D8D1EC231E82F0", item: { count: 1, id: "rftoolsutility:destination_analyzer" }, type: "item" }
 			]
-			x: -5.25d
-			y: 1.12d
+			x: 8.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -424,8 +429,8 @@
 			tasks: [
 				{ id: "7DB6AFC1A888660D", item: { count: 1, id: "rftoolsutility:matter_booster" }, type: "item" }
 			]
-			x: -6.55d
-			y: -1.12d
+			x: 8.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -437,8 +442,8 @@
 			tasks: [
 				{ id: "127A92C178BBC994", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsutility:charged_porter)item(rftoolsutility:advanced_charged_porter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.55d
-			y: 0.37d
+			x: 8.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["7E37511C99F7A5F0"]
@@ -452,8 +457,8 @@
 			tasks: [
 				{ id: "134E34A8D4D61012", item: { count: 1, id: "rftoolsstorage:storage_scanner" }, type: "item" }
 			]
-			x: -5.25d
-			y: 4.12d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["19B439F4A8A9FB1E"]
@@ -464,8 +469,8 @@
 			tasks: [
 				{ id: "7E3667976856651E", item: { count: 1, id: "rftoolsstorage:modular_storage" }, type: "item" }
 			]
-			x: -6.85d
-			y: 2.62d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["19B439F4A8A9FB1E"]
@@ -477,8 +482,8 @@
 			tasks: [
 				{ id: "50AC11B5F8E8A5C3", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsstorage:storage_module0)item(rftoolsstorage:storage_module1)item(rftoolsstorage:storage_module2)item(rftoolsstorage:storage_module3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.85d
-			y: 4.12d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["19B439F4A8A9FB1E"]
@@ -491,8 +496,8 @@
 			tasks: [
 				{ id: "56EC0321E83F056C", item: { count: 1, id: "rftoolsbase:tablet" }, type: "item" }
 			]
-			x: -6.85d
-			y: 5.62d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["570D7F4BB0416E50"]
@@ -506,8 +511,8 @@
 			tasks: [
 				{ id: "560B248947C414B5", item: { count: 1, id: "rftoolsbuilder:builder" }, type: "item" }
 			]
-			x: -1.4d
-			y: -2.62d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["546EBCED7E007D39"]
@@ -518,8 +523,8 @@
 			tasks: [
 				{ id: "18BD0EB2F4CB83C4", item: { count: 1, id: "rftoolsbuilder:shape_card_def" }, type: "item" }
 			]
-			x: -0.65d
-			y: -4.22d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1E99709966AAA08B"]
@@ -534,8 +539,8 @@
 			tasks: [
 				{ id: "380021F46E9B8A96", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:shape_card_quarry)item(rftoolsbuilder:shape_card_quarry_silk)item(rftoolsbuilder:shape_card_quarry_fortune))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.1d
-			y: -5.83d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1E99709966AAA08B"]
@@ -547,8 +552,8 @@
 			tasks: [
 				{ id: "77DE491420F19E52", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:shape_card_pump)item(rftoolsbuilder:shape_card_liquid)item(rftoolsbuilder:shape_card_void))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.65d
-			y: -5.83d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["10F566642E554372"]
@@ -559,8 +564,8 @@
 			tasks: [
 				{ id: "1D0533DF37E8D8F2", item: { count: 1, id: "rftoolsbuilder:composer" }, type: "item" }
 			]
-			x: -2.15d
-			y: -7.43d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["10F566642E554372"]
@@ -571,8 +576,8 @@
 			tasks: [
 				{ id: "3080A22715D3F5D1", item: { count: 1, id: "rftoolsbuilder:scanner" }, type: "item" }
 			]
-			x: -0.65d
-			y: -7.43d
+			x: 17.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["10F566642E554372"]
@@ -583,8 +588,8 @@
 			tasks: [
 				{ id: "7838814E0CD32112", item: { count: 1, id: "rftoolsbuilder:projector" }, type: "item" }
 			]
-			x: 0.85d
-			y: -7.43d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["10F566642E554372"]
@@ -599,8 +604,8 @@
 			tasks: [
 				{ id: "138A7C0B6A9F08E6", item: { components: { "ftbfiltersystem:filter": "or(item(rftoolsbuilder:shield_block1)item(rftoolsbuilder:shield_block2)item(rftoolsbuilder:shield_block3)item(rftoolsbuilder:shield_block4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.35d
-			y: -7.43d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["546EBCED7E007D39"]
@@ -611,8 +616,8 @@
 			tasks: [
 				{ id: "5F2D3C34A5D1B185", item: { count: 1, id: "rftoolsbuilder:mover" }, type: "item" }
 			]
-			x: -5.15d
-			y: -4.22d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1D8E901C8F14AE63"]
@@ -625,8 +630,8 @@
 			tasks: [
 				{ id: "5FD01EF3ABBFC8A4", item: { count: 1, id: "rftoolsbuilder:vehicle_builder" }, type: "item" }
 			]
-			x: 2.35d
-			y: -9.03d
+			x: 19.25d
+			y: 0.0d
 		}
 	]
 }

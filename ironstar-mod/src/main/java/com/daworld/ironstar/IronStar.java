@@ -33,8 +33,8 @@ public final class IronStar {
         bus.addListener((net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent e) -> e.enqueueWork(() -> { Reg.meet(); Reg3.meet(); Reg4.meet(); }));
         NeoForge.EVENT_BUS.addListener(Scans::tick);
         NeoForge.EVENT_BUS.addListener(Scans::left);
-        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> { com.daworld.ironstar.world.Fleet.clear(); com.daworld.ironstar.world.Belt.clear(); });
-        com.daworld.ironstar.world.Belt.init(); com.daworld.ironstar.world.Deep.init();
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> { com.daworld.ironstar.world.Fleet.clear(); com.daworld.ironstar.world.Belt.clear(); com.daworld.ironstar.ship.Yard.clear(); });
+        com.daworld.ironstar.world.Belt.init(); com.daworld.ironstar.world.Deep.init(); com.daworld.ironstar.world.Hollow.init(); com.daworld.ironstar.ship.Yard.init();
         NeoForge.EVENT_BUS.addListener(Wearables::tick); com.daworld.ironstar.item.Suits.init(); com.daworld.ironstar.item.Goliath.init(); NeoForge.EVENT_BUS.addListener(com.daworld.ironstar.machine.BeaconBE::spawn);
         if (FMLEnvironment.dist == Dist.CLIENT) com.daworld.ironstar.client.ClientSetup.init(bus);
     }

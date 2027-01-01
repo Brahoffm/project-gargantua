@@ -21,7 +21,7 @@
 				{ id: "109B8159079926BE", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "58AA61951BCEF0A2", item: { count: 1, id: "starwrought:star_sieve" }, type: "item" }
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 3.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7FCFFC4B9B7C2A55"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ count: 16L, id: "1CFC81973CC8F869", item: { count: 1, id: "starwrought:star_alloy" }, type: "item" }
 			]
-			x: 4.5d
-			y: 0.0d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["126CD88631B5DCB8"]
@@ -63,8 +63,8 @@
 			tasks: [
 				{ id: "37C193B872DB440A", item: { count: 1, id: "starwrought:meteor_drill" }, type: "item" }
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5C2F95C3A4A9F98A"]
@@ -77,8 +77,8 @@
 			tasks: [
 				{ id: "19BBBA5DAA1270F5", item: { count: 1, id: "starwrought:alloy_fuser" }, type: "item" }
 			]
-			x: 7.5d
-			y: 0.0d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7EC47ADA7BD7349A"]
@@ -94,8 +94,8 @@
 			tasks: [
 				{ id: "3ADF8328E59B475C", item: { count: 1, id: "starwrought:star_core" }, type: "item" }
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["70D2F8FB79E83719"]
@@ -108,8 +108,8 @@
 			tasks: [
 				{ id: "1B0EFD7D7516BAEE", item: { count: 1, id: "starwrought:void_collector" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3111364E0713CC70"]
@@ -122,8 +122,8 @@
 			tasks: [
 				{ count: 8L, id: "3F56EE2D59B97EAA", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 14.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3E8CBF5155A6E933"]
@@ -136,8 +136,8 @@
 			tasks: [
 				{ count: 8L, id: "169D7ECDC1451EF4", item: { count: 1, id: "starwrought:void_casing" }, type: "item" }
 			]
-			x: 13.5d
-			y: 0.0d
+			x: 15.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7829308EC15A0E62"]
@@ -151,8 +151,8 @@
 			tasks: [
 				{ id: "1C5BFBEEF89157BA", item: { count: 1, id: "starwrought:singularity_press" }, type: "item" }
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["761FB3D044204C75"]
@@ -169,8 +169,8 @@
 			tasks: [
 				{ id: "528C214B2526B0EF", item: { components: { "ftbfiltersystem:filter": "or(item(starwrought:matter_singularity)item(starwrought:tidal_singularity)item(starwrought:light_singularity)item(starwrought:living_singularity)item(starwrought:soul_singularity))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 16.5d
-			y: 0.0d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["126CD88631B5DCB8"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ id: "1664E4CC8AD72617", item: { count: 1, id: "starwrought:biodome" }, type: "item" }
 			]
-			x: 9.0d
-			y: -1.5d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["11333A876C2F1D85"]
@@ -203,8 +203,8 @@
 			tasks: [
 				{ id: "1AC63CDC8B10061B", item: { count: 1, id: "starwrought:salvage_beacon" }, type: "item" }
 			]
-			x: 10.5d
-			y: -1.5d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["17B9698710CAC3B6"]
@@ -220,8 +220,8 @@
 			tasks: [
 				{ id: "729AD5DF90CBBC91", item: { count: 1, id: "starwrought:star_foundry" }, type: "item" }
 			]
-			x: 12.0d
-			y: -1.5d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7ABCEA75FFD93277"]
@@ -232,8 +232,8 @@
 			tasks: [
 				{ id: "74DDE3D46D1F1836", item: { count: 1, id: "starwrought:star_cell" }, type: "item" }
 			]
-			x: 13.5d
-			y: -1.5d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7F1CE47283489D04"]
@@ -244,8 +244,8 @@
 			tasks: [
 				{ id: "5166CE698B51263F", item: { count: 1, id: "starwrought:soul_lantern" }, type: "item" }
 			]
-			x: 15.0d
-			y: -1.5d
+			x: 14.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -260,8 +260,8 @@
 			tasks: [
 				{ advancement: "ironstar:root", criterion: "", id: "396A44ED96A4FF9C", type: "advancement" }
 			]
-			x: -3.0d
-			y: 0.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1E901EA2921EC8FF"]
@@ -273,8 +273,8 @@
 			tasks: [
 				{ advancement: "ironstar:seep", criterion: "", id: "3E067C5F5355408F", type: "advancement" }
 			]
-			x: -4.5d
-			y: 0.0d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["167B0FD80BF4F220"]
@@ -289,8 +289,8 @@
 			tasks: [
 				{ advancement: "ironstar:ferrotite", criterion: "", id: "75E509AD22C57A93", type: "advancement" }
 			]
-			x: -6.0d
-			y: 0.0d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7224A12387882AAF"]
@@ -302,8 +302,8 @@
 			tasks: [
 				{ advancement: "ironstar:bench", criterion: "", id: "30EE2DE21AE63A02", type: "advancement" }
 			]
-			x: -7.5d
-			y: 0.0d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["39109E983D0AC5C8"]
@@ -318,8 +318,8 @@
 			tasks: [
 				{ advancement: "ironstar:rigsteel", criterion: "", id: "355C59749BF6FE22", type: "advancement" }
 			]
-			x: -9.0d
-			y: 0.0d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["379E6439CFFE4613"]
@@ -331,8 +331,8 @@
 			tasks: [
 				{ advancement: "ironstar:circuit", criterion: "", id: "1C87AF7E92A5E75C", type: "advancement" }
 			]
-			x: -10.5d
-			y: 0.0d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1A8B9C805D9FA4F4"]
@@ -344,8 +344,8 @@
 			tasks: [
 				{ advancement: "ironstar:power", criterion: "", id: "13EA1EA7576F4307", type: "advancement" }
 			]
-			x: -12.0d
-			y: 0.0d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5A64CA5F586AF4B5"]
@@ -357,8 +357,8 @@
 			tasks: [
 				{ advancement: "ironstar:controller", criterion: "", id: "172F20A7DFBD1D15", type: "advancement" }
 			]
-			x: -13.5d
-			y: 0.0d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["34B5B9163615739E"]
@@ -373,8 +373,8 @@
 			tasks: [
 				{ advancement: "ironstar:crude", criterion: "", id: "388CD12214DDABAF", type: "advancement" }
 			]
-			x: -15.0d
-			y: 0.0d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["55021CEC5A428685"]
@@ -389,8 +389,8 @@
 			tasks: [
 				{ advancement: "ironstar:pressium", criterion: "", id: "1852915BB48C50BA", type: "advancement" }
 			]
-			x: -16.5d
-			y: 0.0d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C22A3BDC19F9836"]
@@ -402,8 +402,8 @@
 			tasks: [
 				{ advancement: "ironstar:works", criterion: "", id: "5593E05B73A5F7AD", type: "advancement" }
 			]
-			x: -16.5d
-			y: 1.5d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3FCC4E4B307C2063"]
@@ -415,8 +415,8 @@
 			tasks: [
 				{ advancement: "ironstar:fuel", criterion: "", id: "3A6141449A91C7FA", type: "advancement" }
 			]
-			x: -15.0d
-			y: 1.5d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7711CBE521645751"]
@@ -428,8 +428,8 @@
 			tasks: [
 				{ advancement: "ironstar:uranium", criterion: "", id: "5E7D6362B185F95C", type: "advancement" }
 			]
-			x: -13.5d
-			y: 1.5d
+			x: 24.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["356DF7730EA53096"]
@@ -444,8 +444,8 @@
 			tasks: [
 				{ advancement: "ironstar:duskium", criterion: "", id: "7A58697109DDF38A", type: "advancement" }
 			]
-			x: -12.0d
-			y: 1.5d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1CC9301D69DFFF63"]
@@ -460,8 +460,8 @@
 			tasks: [
 				{ advancement: "ironstar:reactor", criterion: "", id: "3632320414164A36", type: "advancement" }
 			]
-			x: -10.5d
-			y: 1.5d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1094D2791B5DF652"]
@@ -473,8 +473,8 @@
 			tasks: [
 				{ advancement: "ironstar:nightsteel", criterion: "", id: "52CCC6CC9B84CD9E", type: "advancement" }
 			]
-			x: -9.0d
-			y: 1.5d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["509BB7E805194EF7"]
@@ -489,8 +489,8 @@
 			tasks: [
 				{ advancement: "ironstar:shadesteel", criterion: "", id: "1E12DBBB70DBD2E7", type: "advancement" }
 			]
-			x: -7.5d
-			y: 1.5d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3FE313BED40970E2"]
@@ -505,8 +505,8 @@
 			tasks: [
 				{ advancement: "ironstar:leviathan_start", criterion: "", id: "5E068AEAADEBDFA2", type: "advancement" }
 			]
-			x: -7.5d
-			y: 3.25d
+			x: 33.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["35662FEF74571DEC"]
@@ -518,8 +518,8 @@
 			tasks: [
 				{ advancement: "ironstar:jacket", criterion: "", id: "5C627CED68B04779", type: "advancement" }
 			]
-			x: -9.0d
-			y: 3.25d
+			x: 35.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3FE313BED40970E2"]
@@ -534,8 +534,8 @@
 			tasks: [
 				{ advancement: "ironstar:gate_open", criterion: "", id: "7E49706C3813D0C2", type: "advancement" }
 			]
-			x: -7.5d
-			y: 5.0d
+			x: 33.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3D8A0407B6FCA5B1"]
@@ -550,8 +550,8 @@
 			tasks: [
 				{ advancement: "ironstar:belt", criterion: "", id: "1571B8C4159F15D2", type: "advancement" }
 			]
-			x: -9.0d
-			y: 5.0d
+			x: 35.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3A662DC484DAFB58"]
@@ -563,8 +563,8 @@
 			tasks: [
 				{ advancement: "ironstar:beltium", criterion: "", id: "101280AF508187B4", type: "advancement" }
 			]
-			x: -10.5d
-			y: 5.0d
+			x: 36.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FFAD0A66F2B2493"]
@@ -579,8 +579,8 @@
 			tasks: [
 				{ advancement: "ironstar:skysteel", criterion: "", id: "3BD1D22AAA3BB529", type: "advancement" }
 			]
-			x: -12.0d
-			y: 5.0d
+			x: 38.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["379E6439CFFE4613"]
@@ -591,8 +591,8 @@
 			tasks: [
 				{ id: "78A7F7B267B686CC", item: { count: 1, id: "starhold:rigsteel_drum" }, type: "item" }
 			]
-			x: -4.5d
-			y: 1.5d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7B34A844CDD6ECFA"]
@@ -606,8 +606,8 @@
 			tasks: [
 				{ count: 2L, id: "547793D2A85C2233", item: { count: 1, id: "starhold:rigsteel_dock" }, type: "item" }
 			]
-			x: -4.5d
-			y: 3.0d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["76BA733E745B3AD9"]
@@ -621,8 +621,8 @@
 			tasks: [
 				{ id: "18DF00B218495651", item: { count: 1, id: "starhold:silo_controller" }, type: "item" }
 			]
-			x: -4.5d
-			y: 4.5d
+			x: 15.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -635,8 +635,8 @@
 			tasks: [
 				{ id: "383079E12D1E167A", type: "checkmark" }
 			]
-			x: 3.0d
-			y: 3.0d
+			x: 3.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1D0D9179C8FFF260"]
@@ -647,8 +647,8 @@
 			tasks: [
 				{ id: "7C8EF005F4ADE89B", item: { count: 1, id: "dwquests:hollow_mark" }, type: "item" }
 			]
-			x: 4.75d
-			y: 3.0d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["522A6292D2AC31D1"]
@@ -659,8 +659,8 @@
 			tasks: [
 				{ id: "38D6920F74722D38", type: "checkmark" }
 			]
-			x: 6.5d
-			y: 3.0d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7D5EBC08940AA452"]
@@ -677,8 +677,8 @@
 			tasks: [
 				{ id: "5648EC4CD0BD0837", item: { components: { "ftbfiltersystem:filter": "or(item(starwrought:unmade_heart)item(starwrought:devourer_fang)item(starwrought:echo_mirror))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.25d
-			y: 3.0d
+			x: 8.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7BE80C0309230BD5"]
@@ -692,8 +692,8 @@
 			tasks: [
 				{ id: "7D0E1758084A6038", item: { count: 1, id: "starwrought:rift_extractor" }, type: "item" }
 			]
-			x: 10.0d
-			y: 3.0d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7D5F3C615CFA6F42"]
@@ -704,8 +704,8 @@
 			tasks: [
 				{ id: "7EC300145042B4E9", item: { count: 1, id: "startouched:rift_compass" }, type: "item" }
 			]
-			x: 13.5d
-			y: 2.0d
+			x: 21.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7A553ADA4AAE1E3C"]
@@ -720,8 +720,8 @@
 			tasks: [
 				{ advancement: "startouched:aboard", criterion: "", id: "509536F83E6FFAA5", type: "advancement" }
 			]
-			x: 15.0d
-			y: 2.0d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["38D9240C266D6F27"]
@@ -736,8 +736,8 @@
 			tasks: [
 				{ advancement: "startouched:first_star", criterion: "", id: "790262E3CEF51B3D", type: "advancement" }
 			]
-			x: 16.5d
-			y: 2.0d
+			x: 24.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7D5F3C615CFA6F42" "55BCE6EBC64E5938"]
@@ -752,12 +752,11 @@
 			tasks: [
 				{ id: "5CCA613965159AA2", item: { count: 1, id: "starwrought:star_forge" }, type: "item" }
 			]
-			x: 19.0d
-			y: 0.0d
+			x: 22.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "mekanism:electrolytic_separator" }
 			id: "51B8CDBE65D8B3BB"
 			rewards: [
@@ -769,8 +768,8 @@
 			tasks: [
 				{ id: "10CF9A1A0FA8D2D7", item: { count: 1, id: "mekanism:electrolytic_separator" }, type: "item" }
 			]
-			x: -12.5d
-			y: -5.5d
+			x: 3.5d
+			y: 18.15d
 		}
 		{
 			dependencies: ["51B8CDBE65D8B3BB"]
@@ -784,12 +783,11 @@
 			tasks: [
 				{ id: "321D3B3E2485B980", item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }, type: "item" }
 			]
-			x: -12.5d
-			y: -7.0d
+			x: 5.25d
+			y: 18.15d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "modern_industrialization:forge_hammer" }
 			id: "505A09E117F5A940"
 			rewards: [
@@ -801,8 +799,8 @@
 			tasks: [
 				{ id: "767E8E5E85981397", item: { count: 1, id: "modern_industrialization:forge_hammer" }, type: "item" }
 			]
-			x: -7.5d
-			y: -5.5d
+			x: 3.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["505A09E117F5A940"]
@@ -813,8 +811,8 @@
 			tasks: [
 				{ id: "5ED24AF461EAD2BF", item: { count: 1, id: "modern_industrialization:steam_blast_furnace" }, type: "item" }
 			]
-			x: -7.5d
-			y: -7.0d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["79F36683DFF073FF"]
@@ -825,8 +823,8 @@
 			tasks: [
 				{ id: "786145ED0046E260", item: { count: 1, id: "modern_industrialization:electronic_circuit" }, type: "item" }
 			]
-			x: -7.5d
-			y: -8.5d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7D79436AB3FC5D83"]
@@ -840,12 +838,11 @@
 			tasks: [
 				{ id: "31CFF0B6B8DD54C5", item: { count: 1, id: "modern_industrialization:electric_blast_furnace" }, type: "item" }
 			]
-			x: -7.5d
-			y: -10.0d
+			x: 8.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "powah:dielectric_paste" }
 			id: "1165F386268CE17F"
 			rewards: [
@@ -857,8 +854,8 @@
 			tasks: [
 				{ id: "3DA6ED58BF723DC3", item: { count: 1, id: "powah:dielectric_paste" }, type: "item" }
 			]
-			x: -2.5d
-			y: -5.5d
+			x: 3.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["1165F386268CE17F"]
@@ -869,8 +866,8 @@
 			tasks: [
 				{ id: "76E1D02E5BDEF897", item: { count: 1, id: "powah:capacitor_basic" }, type: "item" }
 			]
-			x: -2.5d
-			y: -7.0d
+			x: 5.25d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["505E27E71F89408D"]
@@ -884,12 +881,11 @@
 			tasks: [
 				{ id: "3C6243B16C1F932D", item: { count: 1, id: "powah:energizing_rod_starter" }, type: "item" }
 			]
-			x: -2.5d
-			y: -8.5d
+			x: 7.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "ae2:charger" }
 			id: "5A338D802B13725B"
 			rewards: [
@@ -901,8 +897,8 @@
 			tasks: [
 				{ id: "5EB559194960C64E", item: { count: 1, id: "ae2:charger" }, type: "item" }
 			]
-			x: 2.5d
-			y: -5.5d
+			x: 3.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5A338D802B13725B"]
@@ -913,8 +909,8 @@
 			tasks: [
 				{ id: "168AC13989301A46", item: { count: 1, id: "ae2:inscriber" }, type: "item" }
 			]
-			x: 2.5d
-			y: -7.0d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["364F41D870A08034"]
@@ -925,8 +921,8 @@
 			tasks: [
 				{ id: "5EC89FDF9994F00F", item: { count: 1, id: "ae2:drive" }, type: "item" }
 			]
-			x: 2.5d
-			y: -8.5d
+			x: 7.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["1DF5DA5BB458029F"]
@@ -940,12 +936,11 @@
 			tasks: [
 				{ id: "7BF7D0F48DC78458", item: { count: 1, id: "ae2:crafting_terminal" }, type: "item" }
 			]
-			x: 2.5d
-			y: -10.0d
+			x: 8.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:prosperity_shard" }
 			id: "7E6E62DEB26D3080"
 			rewards: [
@@ -957,8 +952,8 @@
 			tasks: [
 				{ id: "1028C83EC5E52D5A", item: { count: 1, id: "mysticalagriculture:prosperity_shard" }, type: "item" }
 			]
-			x: 7.5d
-			y: -5.5d
+			x: 3.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["7E6E62DEB26D3080"]
@@ -969,8 +964,8 @@
 			tasks: [
 				{ id: "1DE7B43899611C8D", item: { count: 1, id: "mysticalagriculture:inferium_seeds" }, type: "item" }
 			]
-			x: 7.5d
-			y: -7.0d
+			x: 5.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["1B7AC3203C519683"]
@@ -981,8 +976,8 @@
 			tasks: [
 				{ id: "1CE3AEE299E1EF30", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, type: "item" }
 			]
-			x: 7.5d
-			y: -8.5d
+			x: 7.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["5C6843A607AD5078"]
@@ -996,12 +991,11 @@
 			tasks: [
 				{ id: "1C289B3FDFD8CB5B", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 			]
-			x: 7.5d
-			y: -10.0d
+			x: 8.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "forbidden_arcanus:arcane_crystal" }
 			id: "7D5D31DFA992B33C"
 			rewards: [
@@ -1013,8 +1007,8 @@
 			tasks: [
 				{ id: "1C4D6A53B8D2981F", item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }, type: "item" }
 			]
-			x: 12.5d
-			y: -5.5d
+			x: 3.5d
+			y: 13.2d
 		}
 		{
 			dependencies: ["7D5D31DFA992B33C"]
@@ -1025,8 +1019,8 @@
 			tasks: [
 				{ id: "77B2E7414C269522", item: { count: 1, id: "forbidden_arcanus:clibano_core" }, type: "item" }
 			]
-			x: 12.5d
-			y: -7.0d
+			x: 5.25d
+			y: 13.2d
 		}
 		{
 			dependencies: ["3988E272A6D94778"]
@@ -1040,12 +1034,11 @@
 			tasks: [
 				{ id: "31DDCD3603E0573A", item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }, type: "item" }
 			]
-			x: 12.5d
-			y: -8.5d
+			x: 7.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "justdirethings:gooblock_tier1" }
 			id: "10A2486B207AEB68"
 			rewards: [
@@ -1057,8 +1050,8 @@
 			tasks: [
 				{ id: "36CEDB336C474F25", item: { count: 1, id: "justdirethings:gooblock_tier1" }, type: "item" }
 			]
-			x: -12.5d
-			y: 8.5d
+			x: 3.5d
+			y: 14.85d
 		}
 		{
 			dependencies: ["10A2486B207AEB68"]
@@ -1069,8 +1062,8 @@
 			tasks: [
 				{ id: "1F75D05066BA684F", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }
 			]
-			x: -12.5d
-			y: 10.0d
+			x: 5.25d
+			y: 14.85d
 		}
 		{
 			dependencies: ["34BB05AC286E59C9"]
@@ -1084,12 +1077,11 @@
 			tasks: [
 				{ id: "3757F5371DFAAE60", item: { count: 1, id: "justdirethings:gooblock_tier3" }, type: "item" }
 			]
-			x: -12.5d
-			y: 11.5d
+			x: 7.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
-			hide_dependency_lines: true
 			icon: { id: "oritech:pulverizer_block" }
 			id: "3A781E9EB5BD1B5A"
 			rewards: [
@@ -1101,8 +1093,8 @@
 			tasks: [
 				{ id: "30AF7B468A356EED", item: { count: 1, id: "oritech:pulverizer_block" }, type: "item" }
 			]
-			x: -7.5d
-			y: 8.5d
+			x: 3.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3A781E9EB5BD1B5A"]
@@ -1113,8 +1105,8 @@
 			tasks: [
 				{ id: "392798BBE548DAC6", item: { count: 1, id: "oritech:laser_arm_block" }, type: "item" }
 			]
-			x: -7.5d
-			y: 10.0d
+			x: 5.25d
+			y: 16.5d
 		}
 		{
 			dependencies: ["539A857428AECA3A"]
@@ -1128,8 +1120,8 @@
 			tasks: [
 				{ id: "358B6A42BFD86F07", item: { count: 1, id: "oritech:assembler_block" }, type: "item" }
 			]
-			x: -7.5d
-			y: 11.5d
+			x: 7.0d
+			y: 18.15d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -1145,8 +1137,8 @@
 			tasks: [
 				{ id: "7944462B85DAC129", item: { count: 1, id: "ars_nouveau:novice_spell_book" }, type: "item" }
 			]
-			x: -2.5d
-			y: 8.5d
+			x: 40.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["779496929BEE7448"]
@@ -1157,8 +1149,8 @@
 			tasks: [
 				{ id: "740CB384DF0D9836", item: { count: 1, id: "ars_nouveau:imbuement_chamber" }, type: "item" }
 			]
-			x: -2.5d
-			y: 10.0d
+			x: 42.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3587206F6871589E"]
@@ -1169,8 +1161,8 @@
 			tasks: [
 				{ id: "55FA899868EF2B06", item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }, type: "item" }
 			]
-			x: -2.5d
-			y: 11.5d
+			x: 43.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5CDC7BD0CACB104B"]
@@ -1184,8 +1176,8 @@
 			tasks: [
 				{ id: "13BCEA7101F6719A", item: { count: 1, id: "ars_nouveau:ritual_brazier" }, type: "item" }
 			]
-			x: -2.5d
-			y: 13.0d
+			x: 45.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -1201,8 +1193,8 @@
 			tasks: [
 				{ id: "54D8C837C722559C", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 			]
-			x: 2.5d
-			y: 8.5d
+			x: 40.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["765FBEFF4F4745D9"]
@@ -1213,8 +1205,8 @@
 			tasks: [
 				{ id: "532E96867AB0DFF1", item: { count: 1, id: "draconicevolution:draconium_core" }, type: "item" }
 			]
-			x: 2.5d
-			y: 10.0d
+			x: 42.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5CC9160C30DFE713"]
@@ -1228,8 +1220,8 @@
 			tasks: [
 				{ id: "15A2AEE48D649920", item: { count: 1, id: "draconicevolution:wyvern_core" }, type: "item" }
 			]
-			x: 2.5d
-			y: 11.5d
+			x: 43.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -1245,8 +1237,8 @@
 			tasks: [
 				{ id: "5E72D0961860A718", item: { components: { "ftbfiltersystem:filter": "or(item(cataclysm:mech_eye)item(cataclysm:flame_eye)item(cataclysm:monstrous_eye)item(cataclysm:void_eye))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.5d
-			y: 8.5d
+			x: 40.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
@@ -1262,11 +1254,12 @@
 			tasks: [
 				{ id: "3E239C640A98D3AC", item: { count: 1, id: "minecraft:sculk_catalyst" }, type: "item" }
 			]
-			x: 12.5d
-			y: 8.5d
+			x: 40.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3F3C6F7CB5ED7400"]
+			hide_dependency_lines: true
 			icon: { id: "minecraft:filled_map" }
 			id: "1DF0D7DC03F519B4"
 			rewards: [
@@ -1274,8 +1267,8 @@
 			tasks: [
 				{ id: "132FB71AEEF37A07", type: "checkmark" }
 			]
-			x: -3.0d
-			y: -2.5d
+			x: 40.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1286,8 +1279,8 @@
 			tasks: [
 				{ id: "1D4030F4257898F1", item: { count: 1, id: "create:mechanical_press" }, type: "item" }
 			]
-			x: -4.5d
-			y: -2.5d
+			x: 42.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1298,8 +1291,8 @@
 			tasks: [
 				{ id: "318B5B13C1BB0A6A", item: { count: 1, id: "immersiveengineering:hammer" }, type: "item" }
 			]
-			x: -6.0d
-			y: -2.5d
+			x: 42.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1310,8 +1303,8 @@
 			tasks: [
 				{ id: "5E5D63165D8AE720", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }
 			]
-			x: -7.5d
-			y: -2.5d
+			x: 42.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1322,8 +1315,8 @@
 			tasks: [
 				{ id: "36FB4423BF97900A", item: { count: 1, id: "occultism:dictionary_of_spirits" }, type: "item" }
 			]
-			x: -9.0d
-			y: -2.5d
+			x: 42.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1334,8 +1327,8 @@
 			tasks: [
 				{ id: "7D0D750C133E0EAB", item: { count: 1, id: "hostilenetworks:deep_learner" }, type: "item" }
 			]
-			x: -10.5d
-			y: -2.5d
+			x: 42.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["1DF0D7DC03F519B4"]
@@ -1346,8 +1339,8 @@
 			tasks: [
 				{ id: "54A7F25847978090", item: { count: 1, id: "pneumaticcraft:air_compressor" }, type: "item" }
 			]
-			x: -12.0d
-			y: -2.5d
+			x: 42.0d
+			y: 14.85d
 		}
 	]
 }

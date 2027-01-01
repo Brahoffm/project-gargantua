@@ -37,7 +37,7 @@ public final class Hubs {
     /** only our own checks set this, which run while the server makes new land */ public static boolean calm;
     public static boolean busy(MinecraftServer s) { return !calm && s.getAverageTickTimeNanos() > 40_000_000L; }
     static void forget(Hub h, Plan p) { try { Files.deleteIfExists(dir(h).resolve("plan_" + p.id + ".nbt")); Files.deleteIfExists(dir(h).resolve("plan_" + p.id + ".nbt.old")); } catch (IOException e) { Nexus.LOG.warn("The Nexus could not forget a plan", e); } }
-    static void tick(MinecraftServer s) { Crafts.tick(s); if (s == server) for (Hub h : ALL.values()) h.tick(s); }
+    static void tick(MinecraftServer s) { Crafts.tick(s); if (s == server) { for (Hub h : ALL.values()) h.tick(s); Deeds.tick(s); } }
 
     static void load(MinecraftServer s) {
         ALL.clear(); CELLS.clear(); Hall.forget(); server = s; Path root = root(s); if (!Files.isDirectory(root)) return; var r = s.registryAccess(); List<Path> dirs; try (Stream<Path> q = Files.list(root)) { dirs = q.filter(Files::isDirectory).toList(); } catch (IOException e) { Nexus.LOG.error("The Nexus could not look through {}", root, e); return; }

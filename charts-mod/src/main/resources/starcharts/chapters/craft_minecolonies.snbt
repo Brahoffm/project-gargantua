@@ -20,8 +20,8 @@
 			tasks: [
 				{ id: "17B2099D5E9E3486", item: { components: { "ftbfiltersystem:filter": "or(item(structurize:sceptergold)item(minecolonies:supplychestdeployer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.95d
-			y: 0.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["14B6668F68798600"]
@@ -36,8 +36,8 @@
 			tasks: [
 				{ id: "54BDBC5120DD6D72", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:supplychestdeployer)item(minecolonies:supplycampdeployer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.95d
-			y: 0.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3585DE8C864F3FB6"]
@@ -51,8 +51,8 @@
 			tasks: [
 				{ id: "1ABC28E3EAA686C5", item: { count: 1, id: "minecolonies:blockhuttownhall" }, type: "item" }
 			]
-			x: -3.95d
-			y: -1.6d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -63,8 +63,8 @@
 			tasks: [
 				{ id: "529254987A1028CE", item: { count: 1, id: "minecolonies:blockhutbuilder" }, type: "item" }
 			]
-			x: -8.45d
-			y: -3.2d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -75,8 +75,8 @@
 			tasks: [
 				{ id: "577E43392635217F", item: { count: 1, id: "minecolonies:clipboard" }, type: "item" }
 			]
-			x: -6.95d
-			y: -3.2d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -87,8 +87,8 @@
 			tasks: [
 				{ id: "78A9850FE83168EA", item: { count: 1, id: "minecolonies:blockhutcitizen" }, type: "item" }
 			]
-			x: -5.45d
-			y: -3.2d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -99,8 +99,8 @@
 			tasks: [
 				{ id: "1A48C1F226B43028", item: { count: 1, id: "minecolonies:blockhuttavern" }, type: "item" }
 			]
-			x: -3.95d
-			y: -3.2d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -111,8 +111,8 @@
 			tasks: [
 				{ id: "5BA679168A4B0980", item: { count: 1, id: "minecolonies:blockhutfarmer" }, type: "item" }
 			]
-			x: -8.45d
-			y: -4.5d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -123,8 +123,8 @@
 			tasks: [
 				{ id: "1333126AD4EF45BC", item: { count: 1, id: "minecolonies:blockhutlumberjack" }, type: "item" }
 			]
-			x: -6.95d
-			y: -4.5d
+			x: 7.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ id: "3E0C7E78414D6D55", item: { count: 1, id: "minecolonies:blockhutminer" }, type: "item" }
 			]
-			x: -5.45d
-			y: -4.5d
+			x: 7.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "3EDAB23778273F9A", item: { count: 1, id: "minecolonies:blockhutfisherman" }, type: "item" }
 			]
-			x: -3.95d
-			y: -4.5d
+			x: 7.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["348FF8EB7F33836C"]
@@ -162,8 +162,8 @@
 			tasks: [
 				{ id: "7724FB47BA0D36F4", item: { count: 1, id: "minecolonies:blockhutwarehouse" }, type: "item" }
 			]
-			x: -0.95d
-			y: -3.2d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5466F77BA0F4B884"]
@@ -174,8 +174,8 @@
 			tasks: [
 				{ id: "1CFA6C656266EA9E", item: { count: 1, id: "minecolonies:blockhutdeliveryman" }, type: "item" }
 			]
-			x: -2.45d
-			y: -4.8d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5466F77BA0F4B884"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ id: "5F8D7DC370DD1209", item: { count: 1, id: "minecolonies:blockhutcook" }, type: "item" }
 			]
-			x: -0.95d
-			y: -4.8d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5466F77BA0F4B884"]
@@ -200,8 +200,8 @@
 			tasks: [
 				{ id: "113FC1BA4DF228EB", item: { count: 1, id: "minecolonies:blockhutbaker" }, type: "item" }
 			]
-			x: 0.55d
-			y: -4.8d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["14B6668F68798600"]
@@ -214,7 +214,7 @@
 			tasks: [
 				{ id: "53476106B4DA78CE", item: { count: 1, id: "minecolonies:blockhutguardtower" }, type: "item" }
 			]
-			x: 2.05d
+			x: 12.25d
 			y: 0.0d
 		}
 		{
@@ -229,7 +229,7 @@
 			tasks: [
 				{ id: "36962A4436557530", item: { count: 1, id: "minecolonies:blockhutbarracks" }, type: "item" }
 			]
-			x: 3.65d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -242,8 +242,8 @@
 			tasks: [
 				{ id: "15B7F44B351AE21E", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutarchery)item(minecolonies:blockhutcombatacademy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: -5.25d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["59A9058162DCE7B6"]
@@ -254,8 +254,8 @@
 			tasks: [
 				{ id: "3005D131E806CEB7", item: { count: 1, id: "minecolonies:blockhuthospital" }, type: "item" }
 			]
-			x: 5.25d
-			y: -3.75d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["59A9058162DCE7B6"]
@@ -266,8 +266,8 @@
 			tasks: [
 				{ id: "5AC0940ED4BDC2F3", item: { count: 1, id: "minecolonies:blockhutschool" }, type: "item" }
 			]
-			x: 5.25d
-			y: -2.25d
+			x: 15.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["59A9058162DCE7B6"]
@@ -278,8 +278,8 @@
 			tasks: [
 				{ id: "383D98938E97B6B1", item: { count: 1, id: "minecolonies:blockhutlibrary" }, type: "item" }
 			]
-			x: 6.55d
-			y: -3.75d
+			x: 15.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["59A9058162DCE7B6"]
@@ -293,8 +293,8 @@
 			tasks: [
 				{ id: "7DC6B754B43FFEC3", item: { count: 1, id: "minecolonies:blockhutuniversity" }, type: "item" }
 			]
-			x: 5.25d
-			y: 2.25d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -306,8 +306,8 @@
 			tasks: [
 				{ id: "7DFDB80A34DCDE9E", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutblacksmith)item(minecolonies:blockhutsawmill)item(minecolonies:blockhutstonemason)item(minecolonies:blockhutfletcher)item(minecolonies:blockhutglassblower)item(minecolonies:blockhutdyer)item(minecolonies:blockhutmechanic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.85d
-			y: -0.75d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -319,8 +319,8 @@
 			tasks: [
 				{ id: "5106E2BADBF56043", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutsmeltery)item(minecolonies:blockhutstonesmeltery)item(minecolonies:blockhutcrusher)item(minecolonies:blockhutsifter)item(minecolonies:blockhutconcretemixer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.85d
-			y: 0.75d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -332,8 +332,8 @@
 			tasks: [
 				{ id: "50DD8508C12A3297", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutcowboy)item(minecolonies:blockhutshepherd)item(minecolonies:blockhutswineherder)item(minecolonies:blockhutchickenherder)item(minecolonies:blockhutbeekeeper)item(minecolonies:blockhutrabbithutch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.85d
-			y: 2.25d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -345,8 +345,8 @@
 			tasks: [
 				{ id: "3FDA22C3E00824CF", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:blockhutplantation)item(minecolonies:blockhutflorist)item(minecolonies:blockhutcomposter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.15d
-			y: 0.0d
+			x: 19.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -357,8 +357,8 @@
 			tasks: [
 				{ id: "15B1879BF1222E0A", item: { count: 1, id: "minecolonies:blockhutenchanter" }, type: "item" }
 			]
-			x: 8.15d
-			y: 1.5d
+			x: 19.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["525BBCBCCF29DA2C"]
@@ -372,8 +372,8 @@
 			tasks: [
 				{ id: "5352FBC34067A557", item: { count: 1, id: "minecolonies:blockhutnetherworker" }, type: "item" }
 			]
-			x: 6.85d
-			y: 4.5d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["37873A7029198EC1"]
@@ -384,8 +384,8 @@
 			tasks: [
 				{ id: "5837CF157B5F6318", item: { count: 1, id: "minecolonies:blockhutmysticalsite" }, type: "item" }
 			]
-			x: 8.45d
-			y: 3.75d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["37873A7029198EC1"]
@@ -399,8 +399,8 @@
 			tasks: [
 				{ id: "31593BDA4C34F44E", item: { components: { "ftbfiltersystem:filter": "or(item(minecolonies:scroll_tp)item(minecolonies:scroll_area_tp)item(minecolonies:scroll_guard_help))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.45d
-			y: 5.25d
+			x: 21.0d
+			y: 1.65d
 		}
 	]
 }

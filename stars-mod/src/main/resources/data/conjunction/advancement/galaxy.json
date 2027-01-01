@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "conjunction:galaxy_heart"
+  },
+  "title": {
+   "translate": "advancement.conjunction.galaxy"
+  },
+  "description": {
+   "translate": "advancement.conjunction.galaxy.text"
+  },
+  "frame": "goal",
+  "background": "minecraft:textures/block/deepslate_tiles.png"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -19,8 +19,8 @@
 			tasks: [
 				{ count: 4L, id: "156DA32BC16ADBC9", item: { count: 1, id: "ae2:fluix_crystal" }, type: "item" }
 			]
-			x: -2.07d
-			y: 3.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79B6910251C0915A"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 4L, id: "11A6396F7D61E879", item: { count: 1, id: "megacells:sky_steel_ingot" }, type: "item" }
 			]
-			x: -2.07d
-			y: -0.75d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["13CF51CB9E870440"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "70608BBE79785EA2", item: { count: 1, id: "megacells:accumulation_processor_press" }, type: "item" }
 			]
-			x: -0.47d
-			y: -5.25d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["13CF51CB9E870440"]
@@ -57,8 +57,8 @@
 			tasks: [
 				{ count: 4L, id: "35A2EE4CF0AF0EBD", item: { count: 1, id: "megacells:accumulation_processor" }, type: "item" }
 			]
-			x: -0.47d
-			y: 0.0d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["15A3FF806751A5A2"]
@@ -69,8 +69,8 @@
 			tasks: [
 				{ id: "33272F5806AD84DA", item: { count: 1, id: "megacells:cell_component_1m" }, type: "item" }
 			]
-			x: 1.13d
-			y: 0.75d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3424C87BE2DABB0A"]
@@ -81,8 +81,8 @@
 			tasks: [
 				{ id: "5932C880D8CD523E", item: { count: 1, id: "megacells:cell_component_4m" }, type: "item" }
 			]
-			x: 2.73d
-			y: 0.75d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["30EA593FB2971430"]
@@ -93,8 +93,8 @@
 			tasks: [
 				{ id: "7BFF31DE55E271A0", item: { count: 1, id: "megacells:cell_component_16m" }, type: "item" }
 			]
-			x: 4.33d
-			y: 0.75d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["13CE64C3B073F0FE"]
@@ -108,8 +108,8 @@
 			tasks: [
 				{ id: "5FDA43CD6A34C1D2", item: { count: 1, id: "megacells:cell_component_64m" }, type: "item" }
 			]
-			x: 5.93d
-			y: 0.75d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["32CB55AB8321768C"]
@@ -123,8 +123,8 @@
 			tasks: [
 				{ id: "3332BCB952FB95C1", item: { count: 1, id: "megacells:cell_component_256m" }, type: "item" }
 			]
-			x: 7.53d
-			y: 0.75d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7AB9C4FACDC67F17"]
@@ -136,8 +136,8 @@
 			tasks: [
 				{ id: "7BC36DE9CCC668B2", item: { components: { "ftbfiltersystem:filter": "or(item(megacells:item_storage_cell_1m)item(megacells:item_storage_cell_4m)item(megacells:item_storage_cell_16m)item(megacells:item_storage_cell_64m)item(megacells:item_storage_cell_256m))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.12d
-			y: -2.25d
+			x: 15.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7AB9C4FACDC67F17"]
@@ -149,8 +149,8 @@
 			tasks: [
 				{ id: "1F82D58F4DC345AB", item: { components: { "ftbfiltersystem:filter": "or(item(megacells:fluid_storage_cell_1m)item(megacells:fluid_storage_cell_4m)item(megacells:fluid_storage_cell_16m)item(megacells:fluid_storage_cell_64m)item(megacells:fluid_storage_cell_256m))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.12d
-			y: -0.75d
+			x: 15.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7AB9C4FACDC67F17"]
@@ -164,8 +164,8 @@
 			tasks: [
 				{ id: "3C1B667704695BDA", item: { count: 1, id: "megacells:bulk_item_cell" }, type: "item" }
 			]
-			x: 9.12d
-			y: 3.0d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1E9EF7EFC27CE572"]
@@ -176,8 +176,8 @@
 			tasks: [
 				{ id: "31EB5054AFA819F6", item: { count: 1, id: "megacells:compression_card" }, type: "item" }
 			]
-			x: 10.72d
-			y: 2.25d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["15A3FF806751A5A2"]
@@ -189,8 +189,8 @@
 			tasks: [
 				{ id: "124CFC665D8F51C0", item: { components: { "ftbfiltersystem:filter": "or(item(megacells:mega_interface)item(megacells:mega_pattern_provider))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.13d
-			y: -3.75d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7AB9C4FACDC67F17"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ id: "190207250EB24948", item: { components: { "ftbfiltersystem:filter": "or(item(megacells:1m_crafting_storage)item(megacells:4m_crafting_storage)item(megacells:16m_crafting_storage)item(megacells:64m_crafting_storage)item(megacells:256m_crafting_storage))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.12d
-			y: 0.75d
+			x: 15.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1E9EF7EFC27CE572"]
@@ -216,8 +216,8 @@
 			tasks: [
 				{ id: "38470C101F26D558", item: { count: 1, id: "megacells:mega_crafting_accelerator" }, type: "item" }
 			]
-			x: 10.72d
-			y: 3.75d
+			x: 17.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["79B6910251C0915A"]
@@ -230,7 +230,7 @@
 			tasks: [
 				{ count: 4L, id: "120F2729B6C5246A", item: { count: 1, id: "extendedae:entro_crystal" }, type: "item" }
 			]
-			x: -4.32d
+			x: 19.25d
 			y: 0.0d
 		}
 		{
@@ -242,8 +242,8 @@
 			tasks: [
 				{ id: "3DAC162F4B380BFF", item: { count: 1, id: "extendedae:machine_frame" }, type: "item" }
 			]
-			x: -5.92d
-			y: -2.25d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["578798410A7DDEC8"]
@@ -257,8 +257,8 @@
 			tasks: [
 				{ id: "1E2314D5A9AE0711", item: { count: 1, id: "extendedae:ex_pattern_provider" }, type: "item" }
 			]
-			x: -5.92d
-			y: 2.25d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7040AEA2F9085BF0"]
@@ -269,8 +269,8 @@
 			tasks: [
 				{ id: "53C4722EC16FA518", item: { count: 1, id: "extendedae:ex_interface" }, type: "item" }
 			]
-			x: -7.52d
-			y: 0.75d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7040AEA2F9085BF0"]
@@ -281,8 +281,8 @@
 			tasks: [
 				{ id: "3692A3120533F43E", item: { count: 1, id: "extendedae:ex_drive" }, type: "item" }
 			]
-			x: -7.52d
-			y: 2.25d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7040AEA2F9085BF0"]
@@ -293,8 +293,8 @@
 			tasks: [
 				{ id: "71A5B13FEFCAEDA7", item: { count: 1, id: "extendedae:ex_inscriber" }, type: "item" }
 			]
-			x: -7.52d
-			y: 3.75d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7040AEA2F9085BF0"]
@@ -305,8 +305,8 @@
 			tasks: [
 				{ id: "5BCA916D7480AE26", item: { count: 1, id: "extendedae:ex_charger" }, type: "item" }
 			]
-			x: -8.82d
-			y: 1.5d
+			x: 22.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7040AEA2F9085BF0"]
@@ -317,8 +317,8 @@
 			tasks: [
 				{ id: "501F5FF3CE6D9E42", item: { count: 1, id: "extendedae:ex_molecular_assembler" }, type: "item" }
 			]
-			x: -8.82d
-			y: 3.0d
+			x: 22.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["30117D28AD881ED7"]
@@ -329,8 +329,8 @@
 			tasks: [
 				{ id: "14A4A463670113A6", item: { count: 1, id: "extendedae:crystal_assembler" }, type: "item" }
 			]
-			x: -7.52d
-			y: -2.25d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["761EBACEEB9A0B5D"]
@@ -344,8 +344,8 @@
 			tasks: [
 				{ id: "7FA86A458E3AF623", item: { count: 1, id: "extendedae:circuit_cutter" }, type: "item" }
 			]
-			x: -9.12d
-			y: -3.75d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["761EBACEEB9A0B5D"]
@@ -356,8 +356,8 @@
 			tasks: [
 				{ count: 2L, id: "1BB6C38B8C3E8A52", item: { count: 1, id: "extendedae:wireless_connect" }, type: "item" }
 			]
-			x: -9.12d
-			y: -2.25d
+			x: 24.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5CE72059B54213C6"]
@@ -369,8 +369,8 @@
 			tasks: [
 				{ id: "14476D3C8F7EF5F8", item: { components: { "ftbfiltersystem:filter": "or(item(extendedae:tag_storage_bus)item(extendedae:mod_storage_bus)item(extendedae:precise_storage_bus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.72d
-			y: -3.75d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["761EBACEEB9A0B5D"]
@@ -385,8 +385,8 @@
 			tasks: [
 				{ count: 8L, id: "11CC169649C80AEF", item: { components: { "ftbfiltersystem:filter": "or(item(extendedae:assembler_matrix_frame)item(extendedae:assembler_matrix_crafter)item(extendedae:assembler_matrix_pattern))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.12d
-			y: -0.75d
+			x: 24.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5050D82C7F848CDB"]
@@ -400,8 +400,8 @@
 			tasks: [
 				{ id: "719D5336D49B904A", item: { components: { "ftbfiltersystem:filter": "or(item(extendedae:infinity_water_cell)item(extendedae:infinity_cobblestone_cell))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.72d
-			y: -0.75d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79B6910251C0915A"]
@@ -415,8 +415,8 @@
 			tasks: [
 				{ id: "70A472A8142951A7", item: { count: 1, id: "advanced_ae:reaction_chamber" }, type: "item" }
 			]
-			x: -5.07d
-			y: 4.5d
+			x: 35.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AEFC1F2A275E0F2"]
@@ -427,8 +427,8 @@
 			tasks: [
 				{ count: 2L, id: "365E9EEDCCA26EF1", item: { count: 1, id: "advanced_ae:shattered_singularity" }, type: "item" }
 			]
-			x: -7.32d
-			y: 6.1d
+			x: 36.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["34F0A6F0133016B8"]
@@ -439,8 +439,8 @@
 			tasks: [
 				{ count: 4L, id: "5EE6AB50591DBB38", item: { count: 1, id: "advanced_ae:quantum_infused_dust" }, type: "item" }
 			]
-			x: -9.57d
-			y: 7.7d
+			x: 38.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["34F0A6F0133016B8"]
@@ -451,8 +451,8 @@
 			tasks: [
 				{ count: 2L, id: "16F59E13E61E551E", item: { count: 1, id: "advanced_ae:quantum_alloy" }, type: "item" }
 			]
-			x: -8.07d
-			y: 7.7d
+			x: 38.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AEFC1F2A275E0F2"]
@@ -463,8 +463,8 @@
 			tasks: [
 				{ count: 4L, id: "5D93B3B799F25411", item: { count: 1, id: "advanced_ae:quantum_processor" }, type: "item" }
 			]
-			x: -0.57d
-			y: 6.1d
+			x: 36.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3AEFC1F2A275E0F2"]
@@ -476,8 +476,8 @@
 			tasks: [
 				{ id: "18B91F65C2D4EB0F", item: { components: { "ftbfiltersystem:filter": "or(item(advanced_ae:adv_pattern_provider)item(advanced_ae:small_adv_pattern_provider))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.57d
-			y: 6.1d
+			x: 36.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AEFC1F2A275E0F2"]
@@ -488,8 +488,8 @@
 			tasks: [
 				{ count: 8L, id: "15A63EDE399F8F5A", item: { count: 1, id: "advanced_ae:quantum_structure" }, type: "item" }
 			]
-			x: -2.07d
-			y: 6.1d
+			x: 36.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["34F0A6F0133016B8"]
@@ -503,8 +503,8 @@
 			tasks: [
 				{ id: "3FA60C2CD2C43877", item: { count: 1, id: "advanced_ae:quantum_core" }, type: "item" }
 			]
-			x: -6.57d
-			y: 7.7d
+			x: 38.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["34F0A6F0133016B8"]
@@ -516,8 +516,8 @@
 			tasks: [
 				{ id: "16E5D6A3BF818969", item: { components: { "ftbfiltersystem:filter": "or(item(advanced_ae:quantum_storage_128)item(advanced_ae:quantum_storage_256))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.07d
-			y: 9.0d
+			x: 38.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["34F0A6F0133016B8"]
@@ -528,8 +528,8 @@
 			tasks: [
 				{ id: "5FDDF4B47763DF89", item: { count: 1, id: "advanced_ae:quantum_accelerator" }, type: "item" }
 			]
-			x: -5.07d
-			y: 7.7d
+			x: 38.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E797D933055D76D"]
@@ -540,8 +540,8 @@
 			tasks: [
 				{ id: "56C76C9E117D74AD", item: { count: 1, id: "advanced_ae:quantum_crafter" }, type: "item" }
 			]
-			x: -5.07d
-			y: 9.3d
+			x: 40.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["34D3E5020F5C574F"]
@@ -556,8 +556,8 @@
 			tasks: [
 				{ id: "70134F29542770D4", item: { components: { "ftbfiltersystem:filter": "or(item(advanced_ae:quantum_helmet)item(advanced_ae:quantum_chestplate)item(advanced_ae:quantum_leggings)item(advanced_ae:quantum_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.57d
-			y: 7.7d
+			x: 38.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["389F160287BD0CEB"]
@@ -571,8 +571,8 @@
 			tasks: [
 				{ id: "117D0459C3AE6B20", item: { components: { "ftbfiltersystem:filter": "or(item(advanced_ae:flight_card)item(advanced_ae:strength_card)item(advanced_ae:regeneration_card)item(advanced_ae:walk_speed_card)item(advanced_ae:magnet_card)item(advanced_ae:auto_feeding_card))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.57d
-			y: 9.3d
+			x: 40.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["578798410A7DDEC8"]
@@ -585,8 +585,8 @@
 			tasks: [
 				{ count: 4L, id: "1693FCFFDB9C1679", item: { count: 1, id: "appflux:charged_redstone" }, type: "item" }
 			]
-			x: -5.82d
-			y: -4.5d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -597,8 +597,8 @@
 			tasks: [
 				{ count: 2L, id: "38F1428F321D4F44", item: { count: 1, id: "appflux:energy_processor" }, type: "item" }
 			]
-			x: -10.32d
-			y: -6.1d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -613,8 +613,8 @@
 			tasks: [
 				{ id: "36DFF6B06E960AF9", item: { components: { "ftbfiltersystem:filter": "or(item(appflux:fe_1k_cell)item(appflux:fe_4k_cell)item(appflux:fe_16k_cell)item(appflux:fe_64k_cell)item(appflux:fe_256k_cell)item(appflux:fe_1m_cell))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.82d
-			y: -6.1d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5AFC997054B498C2"]
@@ -625,8 +625,8 @@
 			tasks: [
 				{ id: "1BC8AF75B81859C0", item: { count: 1, id: "appflux:flux_accessor" }, type: "item" }
 			]
-			x: -10.32d
-			y: -7.7d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["34E70F3F67367DF3"]
@@ -637,8 +637,8 @@
 			tasks: [
 				{ id: "1DFDC3695D72B4EF", item: { count: 1, id: "appflux:induction_card" }, type: "item" }
 			]
-			x: -10.32d
-			y: -9.3d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -652,8 +652,8 @@
 			tasks: [
 				{ id: "312ECE9F89A832F4", item: { count: 1, id: "ae2wtlib:wireless_universal_terminal" }, type: "item" }
 			]
-			x: -2.82d
-			y: -6.1d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7439439518F63775"]
@@ -664,8 +664,8 @@
 			tasks: [
 				{ id: "32B4B3AA5F8D8876", item: { count: 1, id: "ae2wtlib:quantum_bridge_card" }, type: "item" }
 			]
-			x: -4.32d
-			y: -7.7d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7439439518F63775"]
@@ -677,8 +677,8 @@
 			tasks: [
 				{ id: "5D7472356FC8A749", item: { components: { "ftbfiltersystem:filter": "or(item(ae2wtlib:magnet_card)item(ae2wtlib:wireless_pattern_encoding_terminal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.82d
-			y: -7.7d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -690,8 +690,8 @@
 			tasks: [
 				{ id: "73FD22D632F74BFC", item: { components: { "ftbfiltersystem:filter": "or(item(expandedae:exp_pattern_provider)item(expandedae:exp_io_port))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.32d
-			y: -6.1d
+			x: 29.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7439439518F63775"]
@@ -703,8 +703,8 @@
 			tasks: [
 				{ id: "5AA918E7BB15E90C", item: { components: { "ftbfiltersystem:filter": "or(item(expandedae:exp_crafting_accelerator_4)item(expandedae:exp_crafting_accelerator_16)item(expandedae:exp_crafting_accelerator_64)item(expandedae:exp_crafting_accelerator_256))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -1.32d
-			y: -7.7d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -716,8 +716,8 @@
 			tasks: [
 				{ id: "1947D713C696D65F", item: { components: { "ftbfiltersystem:filter": "or(item(enderdrives:ender_disk_1k)item(enderdrives:ender_disk_4k)item(enderdrives:ender_disk_16k)item(enderdrives:ender_disk_64k)item(enderdrives:ender_disk_256k))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.82d
-			y: -6.1d
+			x: 29.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -729,8 +729,8 @@
 			tasks: [
 				{ id: "5BBD0219806D35F7", item: { components: { "ftbfiltersystem:filter": "or(item(appmek:chemical_storage_cell_1k)item(appmek:chemical_storage_cell_4k)item(appmek:chemical_storage_cell_16k)item(appmek:chemical_storage_cell_64k))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.07d
-			y: -7.4d
+			x: 29.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["58B56DF7685B6551"]
@@ -744,8 +744,8 @@
 			tasks: [
 				{ id: "79E1A5162AC2D071", item: { components: { "ftbfiltersystem:filter": "or(item(industrialization_overdrive:me_item_input_hatch)item(industrialization_overdrive:me_item_output_hatch)item(industrialization_overdrive:multi_processing_array))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.57d
-			y: -7.4d
+			x: 29.75d
+			y: 9.899999999999999d
 		}
 	]
 }

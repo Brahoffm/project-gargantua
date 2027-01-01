@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:lightless_star"
+  },
+  "title": {
+   "translate": "advancement.ironstar.lightless_star"
+  },
+  "description": {
+   "translate": "advancement.ironstar.lightless_star.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "lightless_star": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:lightless_star"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:dark_piece"
+}

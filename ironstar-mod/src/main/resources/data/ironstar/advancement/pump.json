@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressure_pump"
+  },
+  "title": {
+   "translate": "advancement.ironstar.pump"
+  },
+  "description": {
+   "translate": "advancement.ironstar.pump.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pressure_pump": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pressure_pump"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:oxygen"
+}

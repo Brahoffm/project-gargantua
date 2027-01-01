@@ -20,8 +20,8 @@
 			tasks: [
 				{ id: "5B9030745A2D05AE", item: { components: { "ftbfiltersystem:filter": "or(item(waystones:waystone)item(waystones:mossy_waystone)item(waystones:sandy_waystone)item(waystones:blackstone_waystone)item(waystones:deepslate_waystone)item(waystones:end_stone_waystone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C757BAD703E4EAF"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ count: 4L, id: "35656CA25D47322E", item: { count: 1, id: "waystones:warp_dust" }, type: "item" }
 			]
-			x: 0.0d
-			y: -1.5d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["795DB26BE6B919E0"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ id: "7A9DC45E83491087", item: { count: 1, id: "waystones:warp_scroll" }, type: "item" }
 			]
-			x: -3.75d
-			y: -3.1d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["795DB26BE6B919E0"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ id: "3C2676C30AB7ED5E", item: { count: 1, id: "waystones:return_scroll" }, type: "item" }
 			]
-			x: -2.25d
-			y: -3.1d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["795DB26BE6B919E0"]
@@ -70,8 +70,8 @@
 			tasks: [
 				{ id: "34D6E2E35AA54E77", item: { count: 1, id: "waystones:bound_scroll" }, type: "item" }
 			]
-			x: -0.75d
-			y: -3.1d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["795DB26BE6B919E0"]
@@ -85,8 +85,8 @@
 			tasks: [
 				{ id: "158BB6CD14985401", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }
 			]
-			x: 2.25d
-			y: -3.1d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["795DB26BE6B919E0"]
@@ -97,8 +97,8 @@
 			tasks: [
 				{ count: 2L, id: "3C0DA36816D807A3", item: { count: 1, id: "waystones:warp_plate" }, type: "item" }
 			]
-			x: -2.25d
-			y: -4.4d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["331F30CE2ECCDEFA"]
@@ -109,8 +109,8 @@
 			tasks: [
 				{ id: "59480653C06611C1", item: { count: 1, id: "waystones:attuned_shard" }, type: "item" }
 			]
-			x: 0.75d
-			y: -4.7d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["331F30CE2ECCDEFA"]
@@ -125,8 +125,8 @@
 			tasks: [
 				{ id: "36DECCA4B9DA42FB", item: { components: { "ftbfiltersystem:filter": "item_tag(waystones:sharestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.25d
-			y: -4.7d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["331F30CE2ECCDEFA"]
@@ -140,8 +140,8 @@
 			tasks: [
 				{ id: "33938E95A3501EF2", item: { components: { "ftbfiltersystem:filter": "or(item(waystones:black_portstone)item(waystones:white_portstone)item(waystones:red_portstone)item(waystones:blue_portstone)item(waystones:green_portstone)item(waystones:yellow_portstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.75d
-			y: -4.7d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5C757BAD703E4EAF"]
@@ -156,8 +156,8 @@
 			tasks: [
 				{ id: "76D23CB5D80C495C", item: { components: { "ftbfiltersystem:filter": "or(item(tempad:tempad)item(tempad:time_twister))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.0d
-			y: 1.5d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["11D1BAEC7377AABA"]
@@ -169,8 +169,8 @@
 			tasks: [
 				{ id: "3F2DAD9DD43F0CD2", item: { components: { "ftbfiltersystem:filter": "or(item(tempad:chronomark)item(tempad:timedoor_projector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.25d
-			y: 3.1d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["11D1BAEC7377AABA"]
@@ -181,8 +181,8 @@
 			tasks: [
 				{ id: "749381C666C33C87", item: { count: 1, id: "ironjetpacks:strap" }, type: "item" }
 			]
-			x: -0.75d
-			y: 3.1d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["11D1BAEC7377AABA"]
@@ -193,8 +193,8 @@
 			tasks: [
 				{ count: 2L, id: "3D06BA83D4CAA6F6", item: { count: 1, id: "ironjetpacks:thruster" }, type: "item" }
 			]
-			x: -3.75d
-			y: 3.1d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5EB0EED7C897AEFD"]
@@ -208,8 +208,8 @@
 			tasks: [
 				{ id: "30CBA295ECBA92DB", item: { count: 1, id: "ironjetpacks:jetpack" }, type: "item" }
 			]
-			x: -3.75d
-			y: 4.7d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["11D1BAEC7377AABA"]
@@ -221,8 +221,8 @@
 			tasks: [
 				{ count: 2L, id: "3F342B885F2298E9", item: { components: { "ftbfiltersystem:filter": "or(item(elevatorid:elevator_white)item_tag(elevatorid:elevators))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.75d
-			y: 3.1d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["11D1BAEC7377AABA"]
@@ -237,8 +237,8 @@
 			tasks: [
 				{ id: "7FA13DAA1F6D8B74", item: { components: { "ftbfiltersystem:filter": "or(item(explorerscompass:explorerscompass)item(naturescompass:naturescompass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.0d
-			y: 3.1d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C51C9FAC27EBEA7"]
@@ -250,8 +250,8 @@
 			tasks: [
 				{ id: "5FAEEAE18B31A7E3", item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:sleeping_bags)item(comforts:sleeping_bag_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.25d
-			y: 4.7d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C51C9FAC27EBEA7"]
@@ -265,8 +265,8 @@
 			tasks: [
 				{ id: "394DE6D73282D151", item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:hammocks)item(comforts:hammock_red))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.75d
-			y: 4.7d
+			x: 12.25d
+			y: 3.3d
 		}
 	]
 }

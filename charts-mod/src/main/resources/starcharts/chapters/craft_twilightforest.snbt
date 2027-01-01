@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "16F8D63CBEF85E67", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
 			]
-			x: -0.53d
-			y: 4.17d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FE1F57DA8DC12D4"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ id: "3449EB8E95701968", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:twilight_oak_sapling)item(twilightforest:twilight_oak_log)item(twilightforest:canopy_log)item(twilightforest:mangrove_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.53d
-			y: 1.17d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["12F4DA98B364ABA5"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ id: "735623CDD147D034", item: { count: 1, id: "twilightforest:raven_feather" }, type: "item" }
 			]
-			x: 1.07d
-			y: 1.17d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["181E5F0A4AB13C95"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ id: "19DC20C60E8E6DFE", item: { count: 1, id: "twilightforest:magic_map_focus" }, type: "item" }
 			]
-			x: 2.67d
-			y: 1.17d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["170F2A5BA3675875"]
@@ -73,8 +73,8 @@
 			tasks: [
 				{ id: "3E2E12EFC4185494", item: { count: 1, id: "twilightforest:magic_map" }, type: "item" }
 			]
-			x: 4.28d
-			y: 1.17d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -85,8 +85,8 @@
 			tasks: [
 				{ id: "3A3D9946F11F4FDD", item: { count: 1, id: "twilightforest:torchberries" }, type: "item" }
 			]
-			x: 5.88d
-			y: -0.33d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -98,8 +98,8 @@
 			tasks: [
 				{ id: "54A893DDBA9CE107", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:liveroot)item(twilightforest:root_strand))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.88d
-			y: 1.17d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -110,8 +110,8 @@
 			tasks: [
 				{ count: 4L, id: "5FBD17589A4EACF1", item: { count: 1, id: "twilightforest:ironwood_ingot" }, type: "item" }
 			]
-			x: 5.88d
-			y: -1.83d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C8AEE80C19B64C9"]
@@ -123,8 +123,8 @@
 			tasks: [
 				{ id: "5D757983AAA4C8F4", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:ironwood_sword)item(twilightforest:ironwood_pickaxe)item(twilightforest:ironwood_axe)item(twilightforest:ironwood_shovel)item(twilightforest:ironwood_hoe)item(twilightforest:ironwood_helmet)item(twilightforest:ironwood_chestplate)item(twilightforest:ironwood_leggings)item(twilightforest:ironwood_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.47d
-			y: -1.83d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ count: 4L, id: "3EF0E48541A301C9", item: { count: 1, id: "twilightforest:steeleaf_ingot" }, type: "item" }
 			]
-			x: 5.88d
-			y: 4.17d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["56BEC782C490A3D7"]
@@ -148,8 +148,8 @@
 			tasks: [
 				{ id: "1D25FB0DDB5070FD", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:steeleaf_sword)item(twilightforest:steeleaf_pickaxe)item(twilightforest:steeleaf_axe)item(twilightforest:steeleaf_shovel)item(twilightforest:steeleaf_hoe)item(twilightforest:steeleaf_helmet)item(twilightforest:steeleaf_chestplate)item(twilightforest:steeleaf_leggings)item(twilightforest:steeleaf_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.47d
-			y: 4.17d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -160,8 +160,8 @@
 			tasks: [
 				{ id: "350DF2208ED723C4", item: { count: 1, id: "twilightforest:moonworm_queen" }, type: "item" }
 			]
-			x: 5.88d
-			y: 2.67d
+			x: 10.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
@@ -172,11 +172,12 @@
 			tasks: [
 				{ id: "58D8208986CB50C4", item: { count: 1, id: "twilightforest:ore_magnet" }, type: "item" }
 			]
-			x: 7.17d
-			y: 0.42d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1C83DDE85E5A4B17"]
+			hide_dependency_lines: true
 			id: "3D2137B78044169D"
 			rewards: [
 				{ count: 1, id: "3A5674A6C2D2C518", item: { count: 1, id: "twilightforest:magic_beans" }, type: "item" }
@@ -186,8 +187,8 @@
 			tasks: [
 				{ id: "152892FDA9A3B2AC", item: { count: 1, id: "twilightforest:transformation_powder" }, type: "item" }
 			]
-			x: 7.17d
-			y: 1.92d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FE1F57DA8DC12D4"]
@@ -201,8 +202,8 @@
 			tasks: [
 				{ count: 4L, id: "76BD1DDCF8015723", item: { count: 1, id: "twilightforest:naga_scale" }, type: "item" }
 			]
-			x: -4.28d
-			y: 4.17d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5EBA9499984C34D4"]
@@ -214,8 +215,8 @@
 			tasks: [
 				{ id: "1499CD51CB20DCB6", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:naga_chestplate)item(twilightforest:naga_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.53d
-			y: 2.57d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5EBA9499984C34D4"]
@@ -229,8 +230,8 @@
 			tasks: [
 				{ id: "3645D2404700CF31", item: { count: 1, id: "twilightforest:lich_trophy" }, type: "item" }
 			]
-			x: -3.53d
-			y: 2.57d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["789314EE0F4AC4A0"]
@@ -242,8 +243,8 @@
 			tasks: [
 				{ id: "73100F26FD7A4E53", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:twilight_scepter)item(twilightforest:lifedrain_scepter)item(twilightforest:zombie_scepter)item(twilightforest:fortification_scepter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.03d
-			y: 0.97d
+			x: 21.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["789314EE0F4AC4A0"]
@@ -257,8 +258,8 @@
 			tasks: [
 				{ id: "5E2A6A05F49D378E", item: { count: 1, id: "twilightforest:meef_stroganoff" }, type: "item" }
 			]
-			x: -2.78d
-			y: 0.97d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53E12FA067E32BB7"]
@@ -269,8 +270,8 @@
 			tasks: [
 				{ id: "380D95FB8764554A", item: { count: 1, id: "twilightforest:mazebreaker_pickaxe" }, type: "item" }
 			]
-			x: -3.53d
-			y: -0.63d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["53E12FA067E32BB7"]
@@ -284,8 +285,8 @@
 			tasks: [
 				{ id: "50E69A9E2D3FA333", item: { count: 1, id: "twilightforest:fiery_blood" }, type: "item" }
 			]
-			x: -2.03d
-			y: -0.63d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5CBE1C5DF3638745"]
@@ -296,8 +297,8 @@
 			tasks: [
 				{ count: 2L, id: "5B99D00FD82A00E8", item: { count: 1, id: "twilightforest:fiery_ingot" }, type: "item" }
 			]
-			x: -2.03d
-			y: -2.23d
+			x: 24.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["37379DB782883682"]
@@ -311,8 +312,8 @@
 			tasks: [
 				{ id: "507C3345C8103A5C", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:fiery_sword)item(twilightforest:fiery_pickaxe)item(twilightforest:fiery_helmet)item(twilightforest:fiery_chestplate)item(twilightforest:fiery_leggings)item(twilightforest:fiery_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.03d
-			y: -3.83d
+			x: 26.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["789314EE0F4AC4A0"]
@@ -325,8 +326,8 @@
 			tasks: [
 				{ count: 9L, id: "1E7D8E0C8F48F02A", item: { count: 1, id: "twilightforest:armor_shard" }, type: "item" }
 			]
-			x: -8.03d
-			y: 0.32d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["522D21B221D7E5CA"]
@@ -337,8 +338,8 @@
 			tasks: [
 				{ id: "1363F0E937DC57FF", item: { count: 1, id: "twilightforest:armor_shard_cluster" }, type: "item" }
 			]
-			x: -10.28d
-			y: -1.28d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7BFC861DDB7F5BDD"]
@@ -349,8 +350,8 @@
 			tasks: [
 				{ count: 4L, id: "3F2BA2AAD775680A", item: { count: 1, id: "twilightforest:knightmetal_ingot" }, type: "item" }
 			]
-			x: -10.28d
-			y: -2.88d
+			x: 24.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1041A8CAFB289562"]
@@ -362,8 +363,8 @@
 			tasks: [
 				{ id: "5BDDF2038DE5E272", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:knightmetal_sword)item(twilightforest:knightmetal_pickaxe)item(twilightforest:knightmetal_axe)item(twilightforest:knightmetal_helmet)item(twilightforest:knightmetal_chestplate)item(twilightforest:knightmetal_leggings)item(twilightforest:knightmetal_boots)item(twilightforest:knightmetal_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -11.03d
-			y: -4.48d
+			x: 26.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1041A8CAFB289562"]
@@ -374,8 +375,8 @@
 			tasks: [
 				{ id: "748406851EF78479", item: { count: 1, id: "twilightforest:block_and_chain" }, type: "item" }
 			]
-			x: -9.53d
-			y: -4.48d
+			x: 26.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["522D21B221D7E5CA"]
@@ -390,8 +391,8 @@
 			tasks: [
 				{ id: "7C779A08A01CCCDF", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:phantom_helmet)item(twilightforest:phantom_chestplate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.53d
-			y: -1.28d
+			x: 22.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["73CC4175CAEB3AF8"]
@@ -402,8 +403,8 @@
 			tasks: [
 				{ id: "7C608EE2CCE85AE5", item: { count: 1, id: "twilightforest:tower_key" }, type: "item" }
 			]
-			x: -8.03d
-			y: -2.88d
+			x: 24.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["73CC4175CAEB3AF8"]
@@ -414,8 +415,8 @@
 			tasks: [
 				{ count: 4L, id: "7DFE8A2DE8A16F4D", item: { count: 1, id: "twilightforest:carminite" }, type: "item" }
 			]
-			x: -5.03d
-			y: -2.88d
+			x: 24.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3D9F1735E24CDBC5"]
@@ -426,8 +427,8 @@
 			tasks: [
 				{ id: "5D5FC8953468A5DB", item: { count: 1, id: "twilightforest:carminite_reactor" }, type: "item" }
 			]
-			x: -5.03d
-			y: -4.48d
+			x: 26.25d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["73CC4175CAEB3AF8"]
@@ -443,8 +444,8 @@
 			tasks: [
 				{ id: "7D32DEE087F03F5A", item: { count: 1, id: "twilightforest:fiery_tears" }, type: "item" }
 			]
-			x: -6.53d
-			y: -2.88d
+			x: 24.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["789314EE0F4AC4A0"]
@@ -458,8 +459,8 @@
 			tasks: [
 				{ id: "15A03DFF415A6E64", item: { count: 1, id: "twilightforest:alpha_yeti_fur" }, type: "item" }
 			]
-			x: -7.28d
-			y: 4.82d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["33ADEB013D0FDE32"]
@@ -471,8 +472,8 @@
 			tasks: [
 				{ id: "194D9DA7D92027BA", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:yeti_helmet)item(twilightforest:yeti_chestplate)item(twilightforest:yeti_leggings)item(twilightforest:yeti_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.88d
-			y: 4.07d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["33ADEB013D0FDE32"]
@@ -483,8 +484,8 @@
 			tasks: [
 				{ count: 4L, id: "13F7BB8820EE30E6", item: { count: 1, id: "twilightforest:arctic_fur" }, type: "item" }
 			]
-			x: -8.88d
-			y: 2.57d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["75CBC6C09B1F188C"]
@@ -496,8 +497,8 @@
 			tasks: [
 				{ id: "592806C96D00BC85", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:arctic_helmet)item(twilightforest:arctic_chestplate)item(twilightforest:arctic_leggings)item(twilightforest:arctic_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.47d
-			y: 2.57d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["33ADEB013D0FDE32"]
@@ -508,8 +509,8 @@
 			tasks: [
 				{ id: "13C50783C7C03FDD", item: { count: 1, id: "twilightforest:ice_bomb" }, type: "item" }
 			]
-			x: -8.88d
-			y: 5.57d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["33ADEB013D0FDE32"]
@@ -523,8 +524,8 @@
 			tasks: [
 				{ id: "146F390683C67AE0", item: { count: 1, id: "twilightforest:snow_queen_trophy" }, type: "item" }
 			]
-			x: -8.88d
-			y: 7.07d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["700B294255BB8418"]
@@ -541,8 +542,8 @@
 			tasks: [
 				{ id: "367BA7B267E022B8", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:triple_bow)item(twilightforest:seeker_bow)item(twilightforest:ender_bow)item(twilightforest:ice_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.47d
-			y: 7.07d
+			x: 33.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["53E12FA067E32BB7"]
@@ -556,8 +557,8 @@
 			tasks: [
 				{ id: "1E1A73386A978563", item: { count: 1, id: "twilightforest:magic_beans" }, type: "item" }
 			]
-			x: 3.22d
-			y: -2.03d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["39637684A725BBDB"]
@@ -568,8 +569,8 @@
 			tasks: [
 				{ id: "52F42CEFEC993805", item: { count: 1, id: "twilightforest:uberous_soil" }, type: "item" }
 			]
-			x: 3.22d
-			y: -3.63d
+			x: 24.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["39637684A725BBDB"]
@@ -583,8 +584,8 @@
 			tasks: [
 				{ id: "7417744AFD6812CF", item: { count: 1, id: "twilightforest:giant_pickaxe" }, type: "item" }
 			]
-			x: 0.97d
-			y: -3.63d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3321BDE374AB85C5"]
@@ -595,8 +596,8 @@
 			tasks: [
 				{ id: "32348FB77B7EB4FA", item: { count: 1, id: "twilightforest:giant_sword" }, type: "item" }
 			]
-			x: 0.22d
-			y: -5.23d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3321BDE374AB85C5"]
@@ -610,8 +611,8 @@
 			tasks: [
 				{ id: "5748AA0C8FCB5B1B", item: { count: 1, id: "twilightforest:lamp_of_cinders" }, type: "item" }
 			]
-			x: 1.72d
-			y: -5.23d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["300AF6A09BD756B1"]
@@ -622,8 +623,8 @@
 			tasks: [
 				{ id: "5FE3BBA531A2FB06", item: { count: 1, id: "twilightforest:moss_soup" }, type: "item" }
 			]
-			x: 1.72d
-			y: -6.83d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["39637684A725BBDB"]
@@ -637,8 +638,8 @@
 			tasks: [
 				{ id: "7CE92B768C5209A7", item: { count: 1, id: "twilightforest:quest_ram_trophy" }, type: "item" }
 			]
-			x: 5.47d
-			y: -3.63d
+			x: 24.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79DE4CD3D6443B52"]
@@ -649,8 +650,8 @@
 			tasks: [
 				{ id: "7AA6535016FAE110", item: { count: 1, id: "twilightforest:crumble_horn" }, type: "item" }
 			]
-			x: 4.72d
-			y: -5.23d
+			x: 26.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["79DE4CD3D6443B52"]
@@ -663,8 +664,8 @@
 			tasks: [
 				{ id: "14027AF20BE2DA7B", item: { count: 1, id: "twilightforest:peacock_feather_fan" }, type: "item" }
 			]
-			x: 6.22d
-			y: -5.23d
+			x: 26.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7C8AEE80C19B64C9"]
@@ -678,8 +679,8 @@
 			tasks: [
 				{ id: "50453ABD568914CF", item: { count: 1, id: "twilightforest:uncrafting_table" }, type: "item" }
 			]
-			x: 8.12d
-			y: -4.08d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -691,8 +692,8 @@
 			tasks: [
 				{ id: "3CB415E24B2FF7C3", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:time_sapling)item(twilightforest:time_log_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.72d
-			y: -6.33d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -704,8 +705,8 @@
 			tasks: [
 				{ id: "50EFBF8EE76A7CA3", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:transformation_sapling)item(twilightforest:transformation_log_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.72d
-			y: -4.83d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -717,8 +718,8 @@
 			tasks: [
 				{ id: "76DB6678EBD65101", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:mining_sapling)item(twilightforest:mining_log_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.72d
-			y: -3.33d
+			x: 14.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -730,8 +731,8 @@
 			tasks: [
 				{ id: "747A937213A30483", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:sorting_sapling)item(twilightforest:sorting_log_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.72d
-			y: -1.83d
+			x: 14.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -743,8 +744,8 @@
 			tasks: [
 				{ id: "17446742B40A5016", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:charm_of_life_1)item(twilightforest:charm_of_life_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 11.03d
-			y: -7.08d
+			x: 14.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -756,8 +757,8 @@
 			tasks: [
 				{ id: "32C8707DBE8CC105", item: { components: { "ftbfiltersystem:filter": "or(item(twilightforest:charm_of_keeping_1)item(twilightforest:charm_of_keeping_2)item(twilightforest:charm_of_keeping_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 11.03d
-			y: -5.58d
+			x: 14.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -768,8 +769,8 @@
 			tasks: [
 				{ id: "337CD538F21146DF", item: { count: 1, id: "twilightforest:travellers_goggles" }, type: "item" }
 			]
-			x: 11.03d
-			y: -4.08d
+			x: 14.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -780,8 +781,8 @@
 			tasks: [
 				{ id: "108F8F077308B8A1", item: { count: 1, id: "twilightforest:firefly_jar" }, type: "item" }
 			]
-			x: 11.03d
-			y: -2.58d
+			x: 14.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["7C7422D0ABBF4C7B"]
@@ -797,8 +798,8 @@
 			tasks: [
 				{ id: "160DE874AD170DC4", item: { count: 1, id: "twilightforest:hydra_chop" }, type: "item" }
 			]
-			x: 11.03d
-			y: -1.08d
+			x: 14.0d
+			y: 14.85d
 		}
 	]
 }

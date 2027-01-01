@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_1",
+ "display": {
+  "icon": {
+   "id": "ironstar:nightsteel_plate"
+  },
+  "title": {
+   "translate": "advancement.starnexus.nexus_2"
+  },
+  "description": {
+   "translate": "advancement.starnexus.nexus_2.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

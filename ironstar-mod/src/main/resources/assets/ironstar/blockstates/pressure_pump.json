@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "facing=north,lit=true": {
+   "model": "ironstar:block/pressure_pump_on"
+  },
+  "facing=north,lit=false": {
+   "model": "ironstar:block/pressure_pump"
+  },
+  "facing=south,lit=true": {
+   "model": "ironstar:block/pressure_pump_on"
+  },
+  "facing=south,lit=false": {
+   "model": "ironstar:block/pressure_pump"
+  },
+  "facing=east,lit=true": {
+   "model": "ironstar:block/pressure_pump_on"
+  },
+  "facing=east,lit=false": {
+   "model": "ironstar:block/pressure_pump"
+  },
+  "facing=west,lit=true": {
+   "model": "ironstar:block/pressure_pump_on"
+  },
+  "facing=west,lit=false": {
+   "model": "ironstar:block/pressure_pump"
+  }
+ }
+}

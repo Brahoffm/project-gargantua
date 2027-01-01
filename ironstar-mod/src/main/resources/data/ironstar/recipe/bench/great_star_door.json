@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:star_door",
+   "count": 1
+  },
+  {
+   "tag": "c:plates/nightsteel",
+   "count": 10
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 4
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 2
+  },
+  {
+   "item": "minecraft:obsidian",
+   "count": 5
+  }
+ ],
+ "result": {
+  "id": "ironstar:great_star_door",
+  "count": 1
+ }
+}

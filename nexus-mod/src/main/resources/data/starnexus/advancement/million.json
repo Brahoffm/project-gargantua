@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:nexus_1",
+ "display": {
+  "icon": {
+   "id": "minecraft:chest"
+  },
+  "title": {
+   "translate": "advancement.starnexus.million"
+  },
+  "description": {
+   "translate": "advancement.starnexus.million.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

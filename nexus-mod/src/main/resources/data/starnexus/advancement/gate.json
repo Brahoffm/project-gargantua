@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:scout",
+ "display": {
+  "icon": {
+   "id": "minecraft:crying_obsidian"
+  },
+  "title": {
+   "translate": "advancement.starnexus.gate"
+  },
+  "description": {
+   "translate": "advancement.starnexus.gate.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

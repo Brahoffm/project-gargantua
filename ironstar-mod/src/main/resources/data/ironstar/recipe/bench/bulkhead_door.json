@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/rigsteel",
+   "count": 6
+  },
+  {
+   "item": "ironstar:seal",
+   "count": 2
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:bulkhead_door",
+  "count": 1
+ }
+}

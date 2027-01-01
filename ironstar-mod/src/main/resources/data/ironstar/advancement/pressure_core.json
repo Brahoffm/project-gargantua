@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressure_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.pressure_core"
+  },
+  "description": {
+   "translate": "advancement.ironstar.pressure_core.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "pressure_core": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:pressure_core"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:deep_fault"
+}

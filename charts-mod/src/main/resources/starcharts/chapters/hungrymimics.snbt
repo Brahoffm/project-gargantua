@@ -1,0 +1,308 @@
+{
+	autofocus_id: "5FD393C1B1A26F35"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hungrymimics"
+	group: "34E6D11269B5C1E2"
+	icon: { id: "hungrymimics:copper_pot" }
+	id: "151EBF380640B0AD"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5FD393C1B1A26F35"
+			rewards: [
+				{ count: 1, id: "515A123AAE0447DA", item: { count: 1, id: "hungrymimics:kitchen_knife" }, type: "item" }
+				{ id: "1709A23F6848E95A", type: "xp", xp: 50 }
+				{ id: "3A84A8206C08C422", table_id: 6157656341584226561L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "54DAA7CC1DE95012", item: { count: 1, id: "hungrymimics:copper_pot" }, type: "item" }
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			id: "3BBC3D943DFB7C64"
+			rewards: [
+				{ count: 16, id: "7FADA1FEF92DC589", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+				{ id: "71CFF898E34DCCEE", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "3F1B59B69339631D", item: { count: 1, id: "hungrymimics:garden_pouch" }, type: "item" }
+			]
+			x: 1.75d
+			y: 3.3d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			icon: { id: "hungrymimics:plate" }
+			id: "7D2E6F5A47DC070B"
+			rewards: [
+				{ count: 8, id: "582F0A90602F852E", item: { count: 1, id: "minecraft:bowl" }, type: "item" }
+				{ id: "79DCF65F996F53D4", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "787060D86D42BD2E", item: { count: 1, id: "hungrymimics:plate" }, type: "item" }
+				{ id: "5409272A0648B9CE", item: { count: 1, id: "hungrymimics:mug" }, type: "item" }
+				{ id: "574625CC069E9FD6", item: { count: 1, id: "hungrymimics:jar" }, type: "item" }
+			]
+			x: 1.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D2E6F5A47DC070B"]
+			icon: { id: "hungrymimics:broth" }
+			id: "1521FE2B849A60F1"
+			rewards: [
+				{ count: 1, id: "7FEEA0F30462FA6E", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }
+				{ id: "57A7D82A738B2614", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "51954894056D7364", item: { count: 1, id: "hungrymimics:broth" }, type: "item" }
+				{ id: "55610A7E7423142A", item: { count: 1, id: "hungrymimics:tomato_sauce" }, type: "item" }
+				{ id: "3570617BA1674D82", item: { count: 1, id: "hungrymimics:oil" }, type: "item" }
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			id: "34FAB377A97BB2B0"
+			rewards: [
+				{ count: 16, id: "56F40A9F39560D87", item: { count: 1, id: "minecraft:beef" }, type: "item" }
+				{ id: "58694567EC04EC0E", type: "xp", xp: 100 }
+				{ id: "100988E892B7D2A5", table_id: 6157656341584226561L, type: "random" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "512A246E15106023", item: { count: 1, id: "hungrymimics:beef_stew" }, type: "item" }
+			]
+			x: 1.75d
+			y: 4.949999999999999d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			id: "1EB73B23B5E80767"
+			rewards: [
+				{ id: "71E2D7680F34CCE9", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ id: "13000DA0D2EEE6BB", item: { count: 1, id: "hungrymimics:mystery_slop" }, type: "item" }
+			]
+			x: 1.75d
+			y: 6.6d
+		}
+		{
+			dependencies: ["34FAB377A97BB2B0" "1521FE2B849A60F1"]
+			icon: { id: "hungrymimics:beef_stew" }
+			id: "731F2E4E50C978DB"
+			rewards: [
+				{ count: 16, id: "3E00E5942ED15F65", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }
+				{ id: "5FDF976860CCB96F", type: "xp", xp: 500 }
+				{ id: "7D1CEEDF161924BD", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "18D9F41F7596408C", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "18BE3F7BFC214D09", item: { components: {"hungrymimics:quality": 4}, count: 1, id: "hungrymimics:beef_stew" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["731F2E4E50C978DB"]
+			icon: { id: "hungrymimics:ember_pot" }
+			id: "5F68DA42863B5364"
+			rewards: [
+				{ count: 2, id: "7DF9FDDEC0423E1C", item: { count: 1, id: "hungrymimics:ember_pepper" }, type: "item" }
+				{ count: 2, id: "7A8C0CA895B7A0F5", item: { count: 1, id: "hungrymimics:frostmint" }, type: "item" }
+				{ count: 2, id: "33A5466C72F11CAC", item: { count: 1, id: "hungrymimics:moonmelon" }, type: "item" }
+				{ count: 2, id: "55448C871F7CC265", item: { count: 1, id: "hungrymimics:honeybell" }, type: "item" }
+				{ count: 2, id: "1AD4D3FF31540EF8", item: { count: 1, id: "hungrymimics:cloudcap" }, type: "item" }
+				{ id: "334B9F75D540A12C", type: "xp", xp: 500 }
+				{ id: "5CB579409575804A", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1EA1007ADD56CA8E", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "18EE6167751D9BB3", item: { count: 1, id: "hungrymimics:ember_pot" }, type: "item" }
+				{ id: "1FC661B440C6A562", item: { count: 1, id: "hungrymimics:frost_pot" }, type: "item" }
+				{ id: "3ABC06F40D0A68C7", item: { count: 1, id: "hungrymimics:moon_pot" }, type: "item" }
+				{ id: "5DCAAE1B81CB83B6", item: { count: 1, id: "hungrymimics:honey_pot" }, type: "item" }
+				{ id: "19BE23521A0AFDFC", item: { count: 1, id: "hungrymimics:cloud_pot" }, type: "item" }
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F68DA42863B5364"]
+			icon: { id: "hungrymimics:moonmelon_sorbet" }
+			id: "312FCFD25BF23F32"
+			rewards: [
+				{ count: 8, id: "35E12E8F8D19B62C", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "1771F7590018E8BD", type: "xp", xp: 1000 }
+				{ exclude_from_claim_all: true, id: "7DBD702AEBB1BABC", table_id: 6175258031088014277L, type: "choice" }
+			]
+			tasks: [
+				{ id: "3C70A12A8DFF5306", item: { count: 1, id: "hungrymimics:fiery_ember_pasta" }, type: "item" }
+				{ id: "301FC9CCEA59D68C", item: { count: 1, id: "hungrymimics:iced_frostmint_tea" }, type: "item" }
+				{ id: "1CD3EC63F39BC4A8", item: { count: 1, id: "hungrymimics:moonmelon_sorbet" }, type: "item" }
+				{ id: "111BA5B419A86D6E", item: { count: 1, id: "hungrymimics:honeybell_glazed_chicken" }, type: "item" }
+				{ id: "1B14EE4E3E18F5B6", item: { count: 1, id: "hungrymimics:cloudcap_risotto" }, type: "item" }
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F68DA42863B5364"]
+			icon: { id: "hungrymimics:strawberry_shortcake" }
+			id: "79E828D5C3A68379"
+			rewards: [
+				{ count: 1, id: "74B6D9E1CA48733D", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
+				{ id: "3C000A62E8852BEC", type: "xp", xp: 2000 }
+				{ id: "791628AEB174069B", table_id: 4146438410572293441L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5DDE74E3FD979F0F", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "16C28E8B50369B64", item: { count: 1, id: "hungrymimics:pasta_with_sauce_and_meatballs" }, type: "item" }
+				{ id: "57C57B6DB85BAEFC", item: { count: 1, id: "hungrymimics:seafood_paella" }, type: "item" }
+				{ id: "128D8F0E40101D5B", item: { count: 1, id: "hungrymimics:bacon_cheeseburger" }, type: "item" }
+				{ id: "5A05201CB42498DB", item: { count: 1, id: "hungrymimics:garden_salad" }, type: "item" }
+				{ id: "1CF24051C1764696", item: { count: 1, id: "hungrymimics:blueberry_pancakes" }, type: "item" }
+				{ id: "1660642141D25D62", item: { count: 1, id: "hungrymimics:strawberry_shortcake" }, type: "item" }
+				{ id: "1A877C8797FCD7E5", item: { count: 1, id: "hungrymimics:hot_chocolate" }, type: "item" }
+			]
+			x: 8.75d
+			y: 1.65d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			id: "35B593B2AEEF0815"
+			rewards: [
+				{ count: 16, id: "754E41FFE9C6B366", item: { count: 1, id: "minecraft:glass_bottle" }, type: "item" }
+				{ id: "16F0896AAD477975", type: "xp", xp: 100 }
+				{ id: "36342B789542C4F5", table_id: 6157656341584226561L, type: "random" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "19C0845164E80C87", item: { count: 1, id: "hungrymimics:blaze_brewer" }, type: "item" }
+			]
+			x: 1.75d
+			y: 1.65d
+		}
+		{
+			dependencies: ["35B593B2AEEF0815"]
+			id: "3E973F091C4B817E"
+			rewards: [
+				{ count: 4, id: "74E1078E47FADE87", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }
+				{ id: "3303C8DCB009D6A0", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "7F319DD2633CE88B", item: { count: 1, id: "hungrymimics:big_flask" }, type: "item" }
+			]
+			x: 3.5d
+			y: 1.65d
+		}
+		{
+			dependencies: ["35B593B2AEEF0815"]
+			icon: { id: "minecraft:diamond_ore" }
+			id: "10393D54E69F04F8"
+			rewards: [
+				{ count: 8, id: "3B0EA45129E32037", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+				{ id: "517A4D921195D2F7", type: "xp", xp: 1000 }
+				{ id: "54E2A9E77A48F04E", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "1AF9A96C042862E5", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7EC68569EBCF6CF8", item: { components: {"hungrymimics:brew": "miners_brew"}, count: 1, id: "minecraft:potion" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.5d
+			y: 3.3d
+		}
+		{
+			dependencies: ["35B593B2AEEF0815"]
+			icon: { id: "minecraft:totem_of_undying" }
+			id: "5147FECBDDA701A8"
+			rewards: [
+				{ count: 4, id: "5E939609ECFB967D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "77BCBA8D28F8350A", type: "xp", xp: 1000 }
+				{ id: "7670F33298C0FC9B", table_id: 8927593352232356306L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5409A87DF937E489", table_id: 6175258031088014277L, type: "choice" }
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "7029C274274B8630", item: { components: {"hungrymimics:brew": "second_wind"}, count: 1, id: "minecraft:potion" }, match_components: "fuzzy", type: "item" }
+			]
+			x: 3.5d
+			y: 4.949999999999999d
+		}
+		{
+			dependencies: ["5FD393C1B1A26F35"]
+			id: "362212A2169C93A0"
+			rewards: [
+				{ count: 2, id: "3E8376A15A6FF1C7", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }
+				{ id: "17ACFC1FB35B2DCC", type: "xp", xp: 250 }
+				{ id: "3AD87677AE70FD6F", table_id: 6157656341584226561L, type: "random" }
+				{ exclude_from_claim_all: true, id: "5C9E9119FB70F56A", table_id: 4436195549521129445L, type: "choice" }
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{ id: "116E202DEE70CC95", item: { count: 1, id: "hungrymimics:spellbook" }, type: "item" }
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["362212A2169C93A0"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "526ABDA1B4BEBAD7"
+			rewards: [
+			]
+			tasks: [
+				{ id: "74C0864A76FC709D", type: "checkmark" }
+			]
+			x: 12.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["526ABDA1B4BEBAD7"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "1D12D27CCFB9B936"
+			rewards: [
+			]
+			tasks: [
+				{ id: "58101FBA0FBAB9ED", type: "checkmark" }
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["526ABDA1B4BEBAD7"]
+			icon: { id: "minecraft:netherite_sword" }
+			id: "5A26E7C036D034C7"
+			rewards: [
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{ id: "31480DA32D483F50", type: "checkmark" }
+			]
+			x: 14.0d
+			y: 1.65d
+		}
+	]
+}

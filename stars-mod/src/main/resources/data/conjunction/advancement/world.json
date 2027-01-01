@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:galaxy",
+ "display": {
+  "icon": {
+   "id": "minecraft:grass_block"
+  },
+  "title": {
+   "translate": "advancement.conjunction.world"
+  },
+  "description": {
+   "translate": "advancement.conjunction.world.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

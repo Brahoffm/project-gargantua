@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/chimegold",
+   "count": 12
+  },
+  {
+   "item": "ironstar:beltium_gear",
+   "count": 4
+  },
+  {
+   "tag": "c:plates/umbrite",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:horned_prow",
+  "count": 1
+ }
+}

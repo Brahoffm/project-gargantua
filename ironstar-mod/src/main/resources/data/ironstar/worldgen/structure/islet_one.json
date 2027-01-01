@@ -1,0 +1,10 @@
+{
+ "type": "ironstar:ruin",
+ "biomes": "minecraft:the_void",
+ "spawn_overrides": {},
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "template": "ironstar:ruins/islet_one",
+ "spot": "hollow",
+ "ground": 8
+}

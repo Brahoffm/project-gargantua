@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:pod_1",
+ "display": {
+  "icon": {
+   "id": "starnexus:rune_starlight"
+  },
+  "title": {
+   "translate": "advancement.starnexus.rune"
+  },
+  "description": {
+   "translate": "advancement.starnexus.rune.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

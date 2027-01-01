@@ -1,0 +1,37 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:bulkhead_door"
+  },
+  "title": {
+   "translate": "advancement.ironstar.airtight"
+  },
+  "description": {
+   "translate": "advancement.ironstar.airtight.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "bulkhead_door": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:bulkhead_door"
+     }
+    ]
+   }
+  },
+  "star_door": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "ironstar:star_door"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "ironstar:pump"
+}

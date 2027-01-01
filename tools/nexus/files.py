@@ -500,8 +500,8 @@ G=[('start','Your Nexus','controller',['starnexus:controller'],[
  ('hall','The Assembly Hall','hall',['starnexus:hall','starnexus:pattern','starnexus:blank_chip','starnexus:blank_rune'],[
  'In the *Assembly Hall* drones put together what you order. Place its desk near your Nexus. A blue outline shows where the hall will stand. Then hand in the parts on the *Build and grow* page.',
  'Choose what to build on the first page of the desk, or order in your Nexus as always. The plan shows every step, on which pad it is made and when it is done.\n\n*Carriers* bring the parts, *placers* set them in, *welders* and *torches* join them, and the thing slowly takes shape on a pad. What is missing on the way is made too.\n\nThings from the crafting table are still ready at once.',
- 'With *machine chips* the hall crafts what the machines of other mods can. Click a machine or a finished multiblock with a *Blank Pattern*, put the pattern into the hall and let the drones build its chip.\\n\\nA chip uses up the real parts of the machine and a *Blank Chip*, so every machine still has to be earned.',
- 'The chip goes into the rack by itself. One of each is enough. The page *Machines it can use* lists every machine there are recipes for.\\n\\nMachines of our own mods work without a chip when they lie in your Nexus.',
+ 'With *machine chips* the hall crafts what the machines of other mods can. Click a machine or a finished multiblock with a *Blank Pattern*, put the pattern into the hall and let the drones build its chip.\n\nA chip uses up the real parts of the machine and a *Blank Chip*, so every machine still has to be earned.',
+ 'The chip goes into the rack by itself. One of each is enough. The page *Machines it can use* lists every machine there are recipes for.\n\nMachines of our own mods work without a chip when they lie in your Nexus.',
  'Things that a machine only makes by chance are not counted on. A recipe that needs heat, power or a tool still needs it: keep the tool and the liquids in your Nexus.',
  'The *Rune Pod* does the rituals of magic mods. Build it on the *Rune Pod* page of the desk. It joins the right side of the hall and is as big as one pad.\n\nPut in a *rune circuit* for each kind of magic: Source, Blood, Starlight, Aura, Spirit or Alchemy. Then order as always. Rituals and machine steps stand in one plan.',
   'Runes need no power. Each runs on its own magic and fills up out of your Nexus: *Source Gems*, *Essentia Vitae*, *Liquid Starlight*, *flowers* or *Gold Leaves*, spirit *essences* and *Mercury*.\n\nA blood orb, altar or catalyst that a ritual asks for has to lie in the Nexus, but isn\'t used up. A bigger pod needs a bigger hall.',
@@ -515,6 +515,18 @@ for k,n,ic,bl,pg in G:
     L['starnexus.guide.'+k]=n; q=[]
     for i,t in enumerate(pg): L[f'starnexus.guide.{k}.{i+1}']=t; q.append({'text':f'starnexus.guide.{k}.{i+1}'})
     ch.append({'id':'starnexus:'+k,'name':'starnexus.guide.'+k,'tab':0,'icon':'starnexus:'+ic,'blocks':bl,'pages':q,'make':['starnexus:'+ic]})
+# what has been reached; Deeds.java gives them. id: (after, icon, frame, name, text)
+I='ironstar:'; X='starnexus:'; MC='minecraft:'
+V={'nexus_1':('ironstar:pressteel',X+'controller','goal','Nexus I','Raise the tower of a Nexus'),'farm':('nexus_1',MC+'wheat','task','Harvest','Have a dock bring things in as a Farm'),'supply':('nexus_1',MC+'furnace','task','Never Empty','Keep a machine on Supply'),
+ 'million':('nexus_1',MC+'chest','goal','A Million Things','Keep a million things in your Nexus'),'nexus_2':('nexus_1',I+'nightsteel_plate','goal','Nexus II','Make your Nexus the second size'),'scout':('nexus_2',MC+'filled_map','task','Over There','Let a scout find a place for you'),
+ 'gate':('scout',MC+'crying_obsidian','task','A Very Small Portal','Build a portal for the scouts'),'builder':('nexus_2',MC+'bricks','goal','Twice as Nice','Let the builders finish a building'),'nexus_3':('nexus_2','starwrought:void_alloy','challenge','Nexus III','Make your Nexus the third size'),
+ 'billion':('nexus_3',MC+'ender_chest','challenge','A Billion Things','Keep a billion things in your Nexus'),'hall_1':('nexus_1',X+'hall','goal','Hall I','Build an Assembly Hall'),'chip':('hall_1',X+'blank_chip','goal','It Learns','Put a machine chip into the rack of the hall'),
+ 'chips':('chip',X+'blank_chip','goal','A Full Rack','Have eight different machine chips'),'hall_2':('hall_1',X+'hall','goal','Hall II','Make your hall the second size'),'hall_3':('hall_2',X+'hall','challenge','Hall III','Make your hall the third size'),
+ 'pod_1':('hall_1',MC+'amethyst_cluster','goal','The Rune Pod','Build a Rune Pod at the side of the hall'),'rune':('pod_1',X+'rune_starlight','task','No Power Needed','Put a rune circuit into the pod'),'pod_2':('pod_1',MC+'amethyst_cluster','goal','Rune Pod II','Make your pod the second size'),
+ 'pod_3':('pod_2',MC+'amethyst_cluster','challenge','Rune Pod III','Make your pod the third size'),'runes':('pod_3',X+'rune_alchemy','challenge','Every Magic There Is','Have all six rune circuits in one pod')}
+for k,(up,ic,fr,n,t) in V.items():
+    L['advancement.starnexus.'+k]=n; L['advancement.starnexus.'+k+'.text']=t
+    out(D+'advancement/'+k+'.json',{'parent':up if ':' in up else X+up,'display':{'icon':{'id':ic},'title':{'translate':'advancement.starnexus.'+k},'description':{'translate':'advancement.starnexus.'+k+'.text'},'frame':fr},'criteria':{'opened':{'trigger':'minecraft:impossible'}}})
 out(A+'guide.json',{'name':'starnexus.guide.book','icon':'starnexus:controller','tabs':[{'name':'starnexus.guide.tab.0','icon':'starnexus:controller'}],'chapters':ch}); out(A+'lang/en_us.json',L)
 # ---- blocks
 S='starhold:block/'

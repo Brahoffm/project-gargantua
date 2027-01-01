@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "ironstar:block/archive_shelf_2_on",
+  "end": "ironstar:block/hollow_door_side"
+ }
+}

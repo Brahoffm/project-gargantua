@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "ironstar:crushed_camp",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:long_stair",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:bell_house",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 14,
+  "separation": 6,
+  "salt": 380551927
+ }
+}

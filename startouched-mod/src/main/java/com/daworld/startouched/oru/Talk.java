@@ -4,6 +4,7 @@ import com.daworld.startouched.*;
 import com.daworld.startouched.power.*;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.minecraft.network.VarInt;
 import net.minecraft.network.codec.*;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.server.level.ServerPlayer;
@@ -19,12 +20,13 @@ public final class Talk {
     /** whether the keeper will make a Star of the Sereth */
     public enum Star { NOT_YET, NO_PARTS, BUSY, READY }
     /** thanks: the step that was just finished, or 0 */
-    public record Says(int who, int step, int thanks, int count, Rite rite, Star star) implements CustomPacketPayload {
+    public record Says(int who, int step, int thanks, int count, Rite rite, Star star, boolean last) implements CustomPacketPayload {
         public static final Type<Says> TYPE = new Type<>(StarTouched.rl("says"));
-        public static final StreamCodec<ByteBuf, Says> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, Says::who, ByteBufCodecs.VAR_INT, Says::step, ByteBufCodecs.VAR_INT, Says::thanks, ByteBufCodecs.VAR_INT, Says::count, ByteBufCodecs.idMapper(k -> Rite.values()[Math.floorMod(k, Rite.values().length)], Rite::ordinal), Says::rite, ByteBufCodecs.idMapper(k -> Star.values()[Math.floorMod(k, Star.values().length)], Star::ordinal), Says::star, Says::new);
+        public static final StreamCodec<ByteBuf, Says> CODEC = StreamCodec.of((b, s) -> { VarInt.write(b, s.who); VarInt.write(b, s.step); VarInt.write(b, s.thanks); VarInt.write(b, s.count); VarInt.write(b, s.rite.ordinal()); VarInt.write(b, s.star.ordinal()); b.writeBoolean(s.last); },
+            b -> new Says(VarInt.read(b), VarInt.read(b), VarInt.read(b), VarInt.read(b), Rite.values()[Math.floorMod(VarInt.read(b), Rite.values().length)], Star.values()[Math.floorMod(VarInt.read(b), Star.values().length)], b.readBoolean()));
         @Override public Type<Says> type() { return TYPE; }
     }
-    public static final int AWAKEN = 0, SHOW = 1, STAR = 2;
+    public static final int AWAKEN = 0, SHOW = 1, STAR = 2, LAST = 3;
     public record Answer(int who, int what) implements CustomPacketPayload {
         public static final Type<Answer> TYPE = new Type<>(StarTouched.rl("answer"));
         public static final StreamCodec<RegistryFriendlyByteBuf, Answer> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, Answer::who, ByteBufCodecs.VAR_INT, Answer::what, Answer::new);
@@ -36,9 +38,17 @@ public final class Talk {
     static int cosmic(ServerPlayer p) { var i = p.getInventory(); for (int k = 0; k < i.getContainerSize(); k++) if (Power.cosmic(i.getItem(k))) return k; return -1; }
     public static Rite rite(ServerPlayer p, Keeper k) { if (Story.of(p).step < Story.AWAKEN) return Rite.NOT_YET; if (k.busy()) return Rite.BUSY; if (!Touch.ready(p.getMainHandItem())) return Rite.NO_WEAPON; return cosmic(p) < 0 ? Rite.NO_COSMIC : Rite.READY; }
     public static Says open(ServerPlayer p, Keeper k) {
-        Story s = Story.of(p); int was = s.step; boolean on = s.advance(p); Says m = new Says(k.getId(), was == 0 ? 0 : s.step, on ? was : 0, s.step == Story.FIGHT ? s.kills : s.best, rite(p, k), star(p, k)); if (p.connection.hasChannel(Says.TYPE)) PacketDistributor.sendToPlayer(p, m); return m;
+        Story s = Story.of(p); int was = s.step; boolean on = s.advance(p); Says m = new Says(k.getId(), was == 0 ? 0 : s.step, on ? was : 0, s.step == Story.FIGHT ? s.kills : s.best, rite(p, k), star(p, k), last(p)); if (p.connection.hasChannel(Says.TYPE)) PacketDistributor.sendToPlayer(p, m); return m;
     }
-    public static void answered(ServerPlayer p, Answer a) { if (!(p.level().getEntity(a.who) instanceof Keeper k) || p.distanceToSqr(k) > 100 || !p.isAlive()) return; if (a.what == AWAKEN) awaken(p, k); else if (a.what == SHOW) k.show(p); else if (a.what == STAR) star(p, k, true); }
+    public static void answered(ServerPlayer p, Answer a) { if (!(p.level().getEntity(a.who) instanceof Keeper k) || p.distanceToSqr(k) > 100 || !p.isAlive()) return; if (a.what == AWAKEN) awaken(p, k); else if (a.what == SHOW) k.show(p); else if (a.what == STAR) star(p, k, true); else if (a.what == LAST) piece(p); }
+    /** after the Undermaw, Oru can be asked about what the star grew out of */
+    public static boolean last(ServerPlayer p) { var a = p.server.getAdvancements().get(net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("stellarmobs", "undermaw")); return a != null && p.getAdvancements().getOrStartProgress(a).isDone(); }
+    private static final String GIVEN = "startouched_dark_piece";
+    /** and gives what the Sereth kept, once */
+    public static boolean piece(ServerPlayer p) {
+        if (!last(p)) return false; var i = item("ironstar:dark_piece_sereth"); var all = p.getPersistentData(); var t = all.getCompound(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG); if (i == net.minecraft.world.item.Items.AIR || t.getBoolean(GIVEN)) return false;
+        t.putBoolean(GIVEN, true); all.put(net.minecraft.world.entity.player.Player.PERSISTED_NBT_TAG, t); net.neoforged.neoforge.items.ItemHandlerHelper.giveItemToPlayer(p, new ItemStack(i)); return true;
+    }
     /** what one Star of the Sereth takes. Nothing in it waits for a day or a week */
     public static final java.util.LinkedHashMap<String, Integer> STAR_PARTS = new java.util.LinkedHashMap<>(); static { STAR_PARTS.put("starwrought:rift_essence", 8); STAR_PARTS.put("starwrought:star_core", 16); STAR_PARTS.put("starwrought:soul", 256); }
     private static net.minecraft.world.item.Item item(String id) { return net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(id)); }

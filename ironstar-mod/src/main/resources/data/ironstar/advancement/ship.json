@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_heart"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ship"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ship.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:belt"
+}

@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:galaxy",
+ "display": {
+  "icon": {
+   "id": "conjunction:orbit_3"
+  },
+  "title": {
+   "translate": "advancement.conjunction.full"
+  },
+  "description": {
+   "translate": "advancement.conjunction.full.text"
+  },
+  "frame": "challenge"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

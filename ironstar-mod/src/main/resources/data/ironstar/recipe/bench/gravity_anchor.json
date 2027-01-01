@@ -1,0 +1,26 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:gravity_core",
+   "count": 1
+  },
+  {
+   "tag": "c:ingots/beltium",
+   "count": 8
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 4
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:gravity_anchor",
+  "count": 1
+ }
+}

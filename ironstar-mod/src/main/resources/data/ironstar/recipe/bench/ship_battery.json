@@ -1,0 +1,18 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/beltium",
+   "count": 6
+  },
+  {
+   "item": "ironstar:lithium_cell",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:ship_battery",
+  "count": 1
+ }
+}

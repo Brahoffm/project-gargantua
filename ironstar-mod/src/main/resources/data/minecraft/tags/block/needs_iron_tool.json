@@ -1,5 +1,12 @@
 {
  "values": [
-  "ironstar:beltium_ore"
+  "ironstar:beltium_ore",
+  "ironstar:gravity_core",
+  "ironstar:gravity_anchor",
+  "ironstar:pressure_pump",
+  "ironstar:bulkhead_door",
+  "ironstar:star_door",
+  "ironstar:great_star_door",
+  "ironstar:ship_dock"
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:bound_star"
+  },
+  "title": {
+   "translate": "advancement.ironstar.leap"
+  },
+  "description": {
+   "translate": "advancement.ironstar.leap.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:star_drive"
+}

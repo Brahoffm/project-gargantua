@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "1FA0FAC64245982B", item: { count: 1, id: "irons_spellbooks:inscription_table" }, type: "item" }
 			]
-			x: -4.1d
-			y: 0.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["54D9361E8BDBECA5"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 8L, id: "1453F73C30CE5D8A", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
 			]
-			x: -1.1d
-			y: 0.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["129EDC42E38D928A"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ id: "309F3B1922F2AE1D", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:copper_spell_book)item(irons_spellbooks:iron_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.5d
-			y: -1.5d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["129EDC42E38D928A"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ id: "3625C78A13E4BCD8", item: { count: 1, id: "irons_spellbooks:gold_spell_book" }, type: "item" }
 			]
-			x: 0.5d
-			y: 0.0d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["129EDC42E38D928A"]
@@ -73,8 +73,8 @@
 			tasks: [
 				{ id: "36BC4AF30D34D1DB", item: { count: 1, id: "irons_spellbooks:diamond_spell_book" }, type: "item" }
 			]
-			x: 0.5d
-			y: 1.5d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3C1CA3ACA841DC4D"]
@@ -89,8 +89,8 @@
 			tasks: [
 				{ id: "1FAA61E954190465", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:netherite_spell_book)item(irons_spellbooks:dragonskin_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.1d
-			y: 1.5d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1F933A3618F205BC"]
@@ -104,8 +104,8 @@
 			tasks: [
 				{ id: "73A65B10DC9C4FAB", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:druidic_spell_book)item(irons_spellbooks:ice_spell_book)item(irons_spellbooks:villager_spell_book)item(irons_spellbooks:rotten_spell_book)item(irons_spellbooks:blaze_spell_book)item(irons_spellbooks:cursed_doll_spell_book))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.7d
-			y: 1.5d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["54D9361E8BDBECA5"]
@@ -118,8 +118,8 @@
 			tasks: [
 				{ id: "778CC944EE571533", item: { count: 1, id: "irons_spellbooks:scroll_forge" }, type: "item" }
 			]
-			x: -1.85d
-			y: -3.0d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -130,8 +130,8 @@
 			tasks: [
 				{ count: 2L, id: "7685E445FD3C88A7", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }
 			]
-			x: -6.35d
-			y: -4.6d
+			x: 26.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -142,8 +142,8 @@
 			tasks: [
 				{ count: 2L, id: "1EE6671D584A3A28", item: { count: 1, id: "irons_spellbooks:uncommon_ink" }, type: "item" }
 			]
-			x: -4.85d
-			y: -4.6d
+			x: 26.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -154,8 +154,8 @@
 			tasks: [
 				{ id: "75A3E868441BB154", item: { count: 1, id: "irons_spellbooks:rare_ink" }, type: "item" }
 			]
-			x: -3.35d
-			y: -4.6d
+			x: 26.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -166,8 +166,8 @@
 			tasks: [
 				{ id: "1F0D78A240FD6407", item: { count: 1, id: "irons_spellbooks:epic_ink" }, type: "item" }
 			]
-			x: -4.85d
-			y: -5.9d
+			x: 26.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -181,8 +181,8 @@
 			tasks: [
 				{ id: "7120975A1B5A06BA", item: { count: 1, id: "irons_spellbooks:legendary_ink" }, type: "item" }
 			]
-			x: 0.4d
-			y: -4.6d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["56CD9EC620B2DDE5"]
@@ -193,8 +193,8 @@
 			tasks: [
 				{ id: "34F6B7B9A06819DA", item: { count: 1, id: "irons_spellbooks:scroll" }, type: "item" }
 			]
-			x: -1.85d
-			y: -6.2d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["56CD9EC620B2DDE5"]
@@ -208,8 +208,8 @@
 			tasks: [
 				{ id: "5A86599FFCAE5C5E", item: { count: 1, id: "irons_spellbooks:alchemist_cauldron" }, type: "item" }
 			]
-			x: 1.15d
-			y: -6.2d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["124E0CFB4F9BB9F2"]
@@ -221,8 +221,8 @@
 			tasks: [
 				{ id: "5DB357CC3CD15ECC", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:blood_vial)item(irons_spellbooks:ice_venom_vial))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.35d
-			y: -7.8d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["124E0CFB4F9BB9F2"]
@@ -234,8 +234,8 @@
 			tasks: [
 				{ id: "3819B7CA99F6E15F", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:oakskin_elixir)item(irons_spellbooks:invisibility_elixir)item(irons_spellbooks:evasion_elixir))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.15d
-			y: -7.8d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["124E0CFB4F9BB9F2"]
@@ -252,8 +252,8 @@
 			tasks: [
 				{ id: "78CBA6B0E1856977", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:greater_oakskin_elixir)item(irons_spellbooks:greater_invisibility_elixir)item(irons_spellbooks:greater_evasion_elixir)item(irons_spellbooks:greater_healing_potion))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.65d
-			y: -7.8d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["129EDC42E38D928A"]
@@ -266,8 +266,8 @@
 			tasks: [
 				{ count: 2L, id: "7AD14642D3D44601", item: { count: 1, id: "irons_spellbooks:arcane_ingot" }, type: "item" }
 			]
-			x: -1.85d
-			y: 3.0d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10C3ECDD3F417667"]
@@ -281,8 +281,8 @@
 			tasks: [
 				{ id: "54AF87642ABC0B4E", item: { count: 1, id: "irons_spellbooks:arcane_anvil" }, type: "item" }
 			]
-			x: -4.1d
-			y: 4.6d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5241B1BC941C515F"]
@@ -293,8 +293,8 @@
 			tasks: [
 				{ id: "7893F66D03A80846", item: { count: 1, id: "irons_spellbooks:blank_rune" }, type: "item" }
 			]
-			x: -4.1d
-			y: 6.2d
+			x: 14.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7130B507E30B0176"]
@@ -306,8 +306,8 @@
 			tasks: [
 				{ id: "756DB636D1F28B49", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:fire_rune)item(irons_spellbooks:ice_rune)item(irons_spellbooks:lightning_rune)item(irons_spellbooks:holy_rune)item(irons_spellbooks:blood_rune)item(irons_spellbooks:evocation_rune)item(irons_spellbooks:ender_rune)item(irons_spellbooks:nature_rune)item(irons_spellbooks:arcane_rune)item(irons_spellbooks:cooldown_rune)item(irons_spellbooks:protection_rune))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -4.1d
-			y: 7.8d
+			x: 15.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["10C3ECDD3F417667"]
@@ -321,8 +321,8 @@
 			tasks: [
 				{ id: "15C1FADF1B735C59", item: { count: 1, id: "irons_spellbooks:upgrade_orb" }, type: "item" }
 			]
-			x: -1.1d
-			y: 4.6d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["79E9055C634282B9"]
@@ -334,8 +334,8 @@
 			tasks: [
 				{ id: "7AE5FB742BACA521", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:fire_upgrade_orb)item(irons_spellbooks:ice_upgrade_orb)item(irons_spellbooks:lightning_upgrade_orb)item(irons_spellbooks:holy_upgrade_orb)item(irons_spellbooks:blood_upgrade_orb)item(irons_spellbooks:evocation_upgrade_orb)item(irons_spellbooks:ender_upgrade_orb)item(irons_spellbooks:nature_upgrade_orb)item(irons_spellbooks:mana_upgrade_orb)item(irons_spellbooks:cooldown_upgrade_orb)item(irons_spellbooks:protection_upgrade_orb))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.6d
-			y: 6.2d
+			x: 14.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["79E9055C634282B9"]
@@ -346,8 +346,8 @@
 			tasks: [
 				{ id: "101B37C306ED4193", item: { count: 1, id: "irons_spellbooks:shriving_stone" }, type: "item" }
 			]
-			x: -1.1d
-			y: 6.2d
+			x: 14.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["79E9055C634282B9"]
@@ -360,8 +360,8 @@
 			tasks: [
 				{ id: "14C295AE304FD875", item: { count: 1, id: "irons_spellbooks:lesser_spell_slot_upgrade" }, type: "item" }
 			]
-			x: 0.4d
-			y: 6.2d
+			x: 14.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["129EDC42E38D928A"]
@@ -374,8 +374,8 @@
 			tasks: [
 				{ count: 4L, id: "391DBEBBA390C5EC", item: { count: 1, id: "irons_spellbooks:magic_cloth" }, type: "item" }
 			]
-			x: -6.35d
-			y: 3.0d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -387,8 +387,8 @@
 			tasks: [
 				{ id: "59FB4058DF4AF579", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:wizard_helmet)item(irons_spellbooks:wizard_chestplate)item(irons_spellbooks:wizard_leggings)item(irons_spellbooks:wizard_boots)item(irons_spellbooks:wandering_magician_helmet)item(irons_spellbooks:wandering_magician_chestplate)item(irons_spellbooks:wandering_magician_leggings)item(irons_spellbooks:wandering_magician_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.95d
-			y: 0.75d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -400,8 +400,8 @@
 			tasks: [
 				{ id: "161777B1EC4CE1FB", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:pyromancer_helmet)item(irons_spellbooks:pyromancer_chestplate)item(irons_spellbooks:pyromancer_leggings)item(irons_spellbooks:pyromancer_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.95d
-			y: 2.25d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -413,8 +413,8 @@
 			tasks: [
 				{ id: "756D1C7C91575C15", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:cryomancer_helmet)item(irons_spellbooks:cryomancer_chestplate)item(irons_spellbooks:cryomancer_leggings)item(irons_spellbooks:cryomancer_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.95d
-			y: 3.75d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -426,8 +426,8 @@
 			tasks: [
 				{ id: "36ABC3F07C006F9F", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:electromancer_helmet)item(irons_spellbooks:electromancer_chestplate)item(irons_spellbooks:electromancer_leggings)item(irons_spellbooks:electromancer_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.95d
-			y: 5.25d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -439,8 +439,8 @@
 			tasks: [
 				{ id: "1A0B394124D140FE", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:priest_helmet)item(irons_spellbooks:priest_chestplate)item(irons_spellbooks:priest_leggings)item(irons_spellbooks:priest_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.25d
-			y: 0.0d
+			x: 22.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -452,8 +452,8 @@
 			tasks: [
 				{ id: "772BB040E40EF921", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:cultist_helmet)item(irons_spellbooks:cultist_chestplate)item(irons_spellbooks:cultist_leggings)item(irons_spellbooks:cultist_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.25d
-			y: 1.5d
+			x: 22.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -465,8 +465,8 @@
 			tasks: [
 				{ id: "7D14F7BEEE161F9F", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:archevoker_helmet)item(irons_spellbooks:archevoker_chestplate)item(irons_spellbooks:archevoker_leggings)item(irons_spellbooks:archevoker_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.25d
-			y: 3.0d
+			x: 22.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -478,8 +478,8 @@
 			tasks: [
 				{ id: "5143BA6F56662521", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:shadowwalker_helmet)item(irons_spellbooks:shadowwalker_chestplate)item(irons_spellbooks:shadowwalker_leggings)item(irons_spellbooks:shadowwalker_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.25d
-			y: 4.5d
+			x: 22.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -491,8 +491,8 @@
 			tasks: [
 				{ id: "3AA1C2685B5FEB6E", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:plagued_helmet)item(irons_spellbooks:plagued_chestplate)item(irons_spellbooks:plagued_leggings)item(irons_spellbooks:plagued_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.25d
-			y: 6.0d
+			x: 22.75d
+			y: 13.2d
 		}
 		{
 			dependencies: ["3AC7AF5E67E666C9"]
@@ -509,8 +509,8 @@
 			tasks: [
 				{ id: "592992C98EA4812D", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:netherite_mage_helmet)item(irons_spellbooks:netherite_mage_chestplate)item(irons_spellbooks:netherite_mage_leggings)item(irons_spellbooks:netherite_mage_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.55d
-			y: 3.0d
+			x: 22.75d
+			y: 14.85d
 		}
 		{
 			dependencies: ["10C3ECDD3F417667"]
@@ -524,8 +524,8 @@
 			tasks: [
 				{ id: "344B8A073A69EB45", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:raw_mithril)item(irons_spellbooks:mithril_scrap))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 4.15d
-			y: 3.75d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["74869A6B1073050C"]
@@ -536,8 +536,8 @@
 			tasks: [
 				{ id: "3B812E782D898C48", item: { count: 1, id: "irons_spellbooks:mithril_ingot" }, type: "item" }
 			]
-			x: 5.75d
-			y: 6.0d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5279F588FBCBFC3D"]
@@ -548,8 +548,8 @@
 			tasks: [
 				{ id: "51C748CAC4376FF8", item: { count: 1, id: "irons_spellbooks:weapon_parts" }, type: "item" }
 			]
-			x: 7.35d
-			y: 6.75d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["583CAE5F6BCA07FC"]
@@ -564,8 +564,8 @@
 			tasks: [
 				{ id: "385D41C5EFF36760", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:spellbreaker)item(irons_spellbooks:amethyst_rapier)item(irons_spellbooks:boreal_blade)item(irons_spellbooks:twilight_gale)item(irons_spellbooks:legionnaire_flamberge)item(irons_spellbooks:hellrazor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.95d
-			y: 6.75d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["13CE5A1F55D50D2D"]
@@ -577,8 +577,8 @@
 			tasks: [
 				{ id: "5B03FC05FE512CAB", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:graybeard_staff)item(irons_spellbooks:ice_staff)item(irons_spellbooks:pyrium_staff)item(irons_spellbooks:blood_staff)item(irons_spellbooks:artificer_cane))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.55d
-			y: 6.0d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["13CE5A1F55D50D2D"]
@@ -589,8 +589,8 @@
 			tasks: [
 				{ id: "13D506DB05E93A0E", item: { count: 1, id: "irons_spellbooks:mana_ring" }, type: "item" }
 			]
-			x: 10.55d
-			y: 7.5d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["74869A6B1073050C"]
@@ -601,8 +601,8 @@
 			tasks: [
 				{ id: "724A7E1EC778F8D6", item: { count: 1, id: "irons_spellbooks:cooldown_ring" }, type: "item" }
 			]
-			x: 5.75d
-			y: 0.0d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["74869A6B1073050C"]
@@ -613,8 +613,8 @@
 			tasks: [
 				{ id: "1CE2C90030C92C0F", item: { count: 1, id: "irons_spellbooks:cast_time_ring" }, type: "item" }
 			]
-			x: 5.75d
-			y: 1.5d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["74869A6B1073050C"]
@@ -626,8 +626,8 @@
 			tasks: [
 				{ id: "3245301489D594A9", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:fireward_ring)item(irons_spellbooks:frostward_ring)item(irons_spellbooks:poisonward_ring)item(irons_spellbooks:emerald_stoneplate_ring)item(irons_spellbooks:expulsion_ring)item(irons_spellbooks:visibility_ring))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.75d
-			y: 3.0d
+			x: 14.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5279F588FBCBFC3D"]
@@ -639,8 +639,8 @@
 			tasks: [
 				{ id: "7F25670EB7ECE563", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:heavy_chain_necklace)item(irons_spellbooks:concentration_amulet)item(irons_spellbooks:amethyst_resonance_charm))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.35d
-			y: 4.5d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["74869A6B1073050C"]
@@ -654,8 +654,8 @@
 			tasks: [
 				{ id: "76E77E353E12F0A4", item: { components: { "ftbfiltersystem:filter": "or(item(irons_spellbooks:conjurers_talisman)item(irons_spellbooks:greater_conjurers_talisman))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.05d
-			y: 1.5d
+			x: 14.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5E539D771B183930"]
@@ -668,8 +668,8 @@
 			tasks: [
 				{ id: "16378448A3ABBCDD", item: { count: 1, id: "irons_spellbooks:wayward_compass" }, type: "item" }
 			]
-			x: 2.65d
-			y: -3.75d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1738D76F3A84D3E4"]
@@ -680,8 +680,8 @@
 			tasks: [
 				{ count: 2L, id: "70C15316CEC174CD", item: { count: 1, id: "irons_spellbooks:portal_frame" }, type: "item" }
 			]
-			x: 4.25d
-			y: -5.25d
+			x: 28.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1738D76F3A84D3E4"]
@@ -692,8 +692,8 @@
 			tasks: [
 				{ id: "19910C29E45679ED", item: { count: 1, id: "irons_spellbooks:pedestal" }, type: "item" }
 			]
-			x: 4.25d
-			y: -3.75d
+			x: 28.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1738D76F3A84D3E4"]
@@ -704,8 +704,8 @@
 			tasks: [
 				{ id: "508DB293964EE8C3", item: { count: 1, id: "irons_spellbooks:firefly_jar" }, type: "item" }
 			]
-			x: 4.25d
-			y: -2.25d
+			x: 28.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1738D76F3A84D3E4"]
@@ -721,8 +721,8 @@
 			tasks: [
 				{ id: "7D8F9108FE0F6B94", item: { count: 1, id: "irons_spellbooks:eldritch_manuscript" }, type: "item" }
 			]
-			x: 5.55d
-			y: -3.75d
+			x: 28.0d
+			y: 8.25d
 		}
 	]
 }

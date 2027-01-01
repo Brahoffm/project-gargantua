@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:star_shard",
+   "count": 24
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 6
+  },
+  {
+   "item": "ironstar:beltium_rod",
+   "count": 8
+  }
+ ],
+ "result": {
+  "id": "ironstar:sails_of_light",
+  "count": 1
+ }
+}

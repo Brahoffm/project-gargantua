@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_shard"
+  },
+  "title": {
+   "translate": "advancement.ironstar.archive"
+  },
+  "description": {
+   "translate": "advancement.ironstar.archive.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:hollow_ruin"
+}

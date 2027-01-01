@@ -20,8 +20,8 @@
 			tasks: [
 				{ id: "10705E917697C4DE", type: "checkmark" }
 			]
-			x: 3.25d
-			y: 0.6d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7BC34F981C1EC9ED"]
@@ -36,8 +36,8 @@
 			tasks: [
 				{ entity: "minecraft:zombie", id: "7DBD5AC6F37D6D46", type: "kill", value: 10L }
 			]
-			x: 4.75d
-			y: -2.4d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5CA239A129857B31"]
@@ -50,8 +50,8 @@
 			tasks: [
 				{ entity: "minecraft:zombie", id: "798D548B3C5EBE10", type: "kill", value: 40L }
 			]
-			x: 6.35d
-			y: -5.4d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["358A2116157E6C79"]
@@ -67,8 +67,8 @@
 			tasks: [
 				{ entity: "minecraft:zombie", id: "721243216A02E6EA", type: "kill", value: 120L }
 			]
-			x: 7.95d
-			y: -5.4d
+			x: 7.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["5CA239A129857B31"]
@@ -81,8 +81,8 @@
 			tasks: [
 				{ entity: "minecraft:husk", id: "191F1BB06B847E5B", type: "kill", value: 5L }
 			]
-			x: 6.35d
-			y: -2.4d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5D118A6B4C2C1B86"]
@@ -95,8 +95,8 @@
 			tasks: [
 				{ entity: "minecraft:husk", id: "16D7150F67A8560C", type: "kill", value: 20L }
 			]
-			x: 7.95d
-			y: -0.9d
+			x: 7.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["10B931C37EB7A58F"]
@@ -112,8 +112,8 @@
 			tasks: [
 				{ entity: "minecraft:husk", id: "3B6EA4846D5A6CFA", type: "kill", value: 60L }
 			]
-			x: 9.55d
-			y: -0.9d
+			x: 8.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["5CA239A129857B31"]
@@ -126,8 +126,8 @@
 			tasks: [
 				{ entity: "minecraft:drowned", id: "51CABA5B0047AF3E", type: "kill", value: 5L }
 			]
-			x: 6.35d
-			y: 0.6d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["143460934C6C8B83"]
@@ -140,8 +140,8 @@
 			tasks: [
 				{ entity: "minecraft:drowned", id: "5E84ED9D5B87D9CD", type: "kill", value: 20L }
 			]
-			x: 7.95d
-			y: 0.6d
+			x: 7.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["57C0F5C6788AA942"]
@@ -157,8 +157,8 @@
 			tasks: [
 				{ entity: "minecraft:drowned", id: "7613225F33E9B90A", type: "kill", value: 60L }
 			]
-			x: 9.55d
-			y: 0.6d
+			x: 8.75d
+			y: 14.85d
 		}
 		{
 			dependencies: ["5D118A6B4C2C1B86"]
@@ -171,8 +171,8 @@
 			tasks: [
 				{ entity: "variantsandventures:gelid", id: "1ED65B7100D3953C", type: "kill", value: 10L }
 			]
-			x: 7.95d
-			y: -3.9d
+			x: 7.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["5D118A6B4C2C1B86"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ entity: "variantsandventures:thicket", id: "50351F95A034ACFC", type: "kill", value: 10L }
 			]
-			x: 7.95d
-			y: -2.4d
+			x: 7.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["7BC34F981C1EC9ED"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ entity: "minecraft:skeleton", id: "740F0A32958D3E90", type: "kill", value: 10L }
 			]
-			x: 1.75d
-			y: -2.4d
+			x: 3.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["120B7727F98C7C27"]
@@ -216,8 +216,8 @@
 			tasks: [
 				{ entity: "minecraft:skeleton", id: "7E6207C0094EC0D6", type: "kill", value: 40L }
 			]
-			x: 0.15d
-			y: -5.4d
+			x: 5.25d
+			y: 13.2d
 		}
 		{
 			dependencies: ["38D8BC2708257543"]
@@ -233,8 +233,8 @@
 			tasks: [
 				{ entity: "minecraft:skeleton", id: "5334A861EE382583", type: "kill", value: 120L }
 			]
-			x: -1.45d
-			y: -5.4d
+			x: 7.0d
+			y: 31.349999999999998d
 		}
 		{
 			dependencies: ["120B7727F98C7C27"]
@@ -247,8 +247,8 @@
 			tasks: [
 				{ entity: "minecraft:stray", id: "1CF21B3E2D6FF9CF", type: "kill", value: 5L }
 			]
-			x: 0.15d
-			y: -2.4d
+			x: 5.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["59B84B6905BC07A0"]
@@ -261,8 +261,8 @@
 			tasks: [
 				{ entity: "minecraft:stray", id: "7EE0370090B6E06C", type: "kill", value: 20L }
 			]
-			x: -1.45d
-			y: -0.9d
+			x: 7.0d
+			y: 24.75d
 		}
 		{
 			dependencies: ["133976EE5D7C1866"]
@@ -278,8 +278,8 @@
 			tasks: [
 				{ entity: "minecraft:stray", id: "332CF7133C22237A", type: "kill", value: 60L }
 			]
-			x: -3.05d
-			y: -0.9d
+			x: 8.75d
+			y: 24.75d
 		}
 		{
 			dependencies: ["120B7727F98C7C27"]
@@ -292,8 +292,8 @@
 			tasks: [
 				{ entity: "minecraft:bogged", id: "1886A358AC5A9D86", type: "kill", value: 5L }
 			]
-			x: 0.15d
-			y: 0.6d
+			x: 5.25d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["7E4F784B1BFCC53D"]
@@ -306,8 +306,8 @@
 			tasks: [
 				{ entity: "minecraft:bogged", id: "7DA83AFC25E5EBE7", type: "kill", value: 20L }
 			]
-			x: -1.45d
-			y: 0.6d
+			x: 7.0d
+			y: 29.7d
 		}
 		{
 			dependencies: ["58ADE2060F515F63"]
@@ -323,8 +323,8 @@
 			tasks: [
 				{ entity: "minecraft:bogged", id: "7C11D757E0F37A65", type: "kill", value: 60L }
 			]
-			x: -3.05d
-			y: 0.6d
+			x: 8.75d
+			y: 29.7d
 		}
 		{
 			dependencies: ["59B84B6905BC07A0"]
@@ -337,8 +337,8 @@
 			tasks: [
 				{ entity: "variantsandventures:murk", id: "35694CAF49EF29EE", type: "kill", value: 10L }
 			]
-			x: -1.45d
-			y: -3.9d
+			x: 7.0d
+			y: 26.4d
 		}
 		{
 			dependencies: ["59B84B6905BC07A0"]
@@ -352,8 +352,8 @@
 			tasks: [
 				{ entity: "variantsandventures:verdant", id: "10EAEDDB9DB1C474", type: "kill", value: 10L }
 			]
-			x: -1.45d
-			y: -2.4d
+			x: 7.0d
+			y: 28.049999999999997d
 		}
 		{
 			dependencies: ["7BC34F981C1EC9ED"]
@@ -368,8 +368,8 @@
 			tasks: [
 				{ entity: "minecraft:creeper", id: "3EA1AB503E6A479B", type: "kill", value: 10L }
 			]
-			x: 3.25d
-			y: 3.6d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -382,8 +382,8 @@
 			tasks: [
 				{ entity: "minecraft:creeper", id: "106F64274ACB74D5", type: "kill", value: 40L }
 			]
-			x: 7.75d
-			y: 5.2d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["39DE23A04CFED529"]
@@ -399,8 +399,8 @@
 			tasks: [
 				{ entity: "minecraft:creeper", id: "5E48D5C0B36EC59F", type: "kill", value: 120L }
 			]
-			x: 7.75d
-			y: 6.8d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -413,8 +413,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:badlands_creeper", id: "7E5AB3E902474AA8", type: "kill", value: 5L }
 			]
-			x: -0.5d
-			y: 5.2d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -427,8 +427,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:bamboo_creeper", id: "3C8ACF435AE46EC2", type: "kill", value: 5L }
 			]
-			x: 1.0d
-			y: 5.2d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -441,8 +441,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:beach_creeper", id: "30059BC6238380D9", type: "kill", value: 5L }
 			]
-			x: 2.5d
-			y: 5.2d
+			x: 14.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -455,8 +455,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:birch_creeper", id: "1CDB269DF0962538", type: "kill", value: 5L }
 			]
-			x: 4.0d
-			y: 5.2d
+			x: 14.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -469,8 +469,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:cave_creeper", id: "7FAC79E1EB8B2D63", type: "kill", value: 5L }
 			]
-			x: 5.5d
-			y: 5.2d
+			x: 14.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -483,8 +483,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:dark_oak_creeper", id: "30E6F17C938A7E28", type: "kill", value: 5L }
 			]
-			x: -1.25d
-			y: 6.5d
+			x: 14.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -497,8 +497,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:desert_creeper", id: "3F9356360FDFAEE6", type: "kill", value: 5L }
 			]
-			x: 0.25d
-			y: 6.5d
+			x: 14.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -511,8 +511,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:dripstone_creeper", id: "73ECE1A20F3F347B", type: "kill", value: 5L }
 			]
-			x: 1.75d
-			y: 6.5d
+			x: 14.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -525,8 +525,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:hills_creeper", id: "12A8BEEC85B62003", type: "kill", value: 5L }
 			]
-			x: 3.25d
-			y: 6.5d
+			x: 14.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -539,8 +539,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:jungle_creeper", id: "14C746C83D45976A", type: "kill", value: 5L }
 			]
-			x: 4.75d
-			y: 6.5d
+			x: 14.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -553,8 +553,8 @@
 			tasks: [
 				{ entity: "creeperoverhaul:mushroom_creeper", id: "35021EEAA6C6BA4D", type: "kill", value: 5L }
 			]
-			x: 6.25d
-			y: 6.5d
+			x: 14.0d
+			y: 18.15d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -567,11 +567,12 @@
 			tasks: [
 				{ entity: "creeperoverhaul:ocean_creeper", id: "5D4985BBBBF33918", type: "kill", value: 5L }
 			]
-			x: -0.5d
-			y: 7.8d
+			x: 14.0d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
+			hide_dependency_lines: true
 			icon: { id: "creeperoverhaul:savannah_creeper_spawn_egg" }
 			id: "15D6947867F201E2"
 			rewards: [
@@ -581,11 +582,12 @@
 			tasks: [
 				{ entity: "creeperoverhaul:savannah_creeper", id: "7C51C01086A662DA", type: "kill", value: 5L }
 			]
-			x: 1.0d
-			y: 7.8d
+			x: 14.0d
+			y: 21.45d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
+			hide_dependency_lines: true
 			icon: { id: "creeperoverhaul:snowy_creeper_spawn_egg" }
 			id: "10703BF94DFCE95A"
 			rewards: [
@@ -595,11 +597,12 @@
 			tasks: [
 				{ entity: "creeperoverhaul:snowy_creeper", id: "74ED84024D1BAD20", type: "kill", value: 5L }
 			]
-			x: 2.5d
-			y: 7.8d
+			x: 14.0d
+			y: 23.099999999999998d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
+			hide_dependency_lines: true
 			icon: { id: "creeperoverhaul:spruce_creeper_spawn_egg" }
 			id: "7CF8B10A7CAA6446"
 			rewards: [
@@ -609,11 +612,12 @@
 			tasks: [
 				{ entity: "creeperoverhaul:spruce_creeper", id: "7825C98F04AD4E07", type: "kill", value: 5L }
 			]
-			x: 4.0d
-			y: 7.8d
+			x: 14.0d
+			y: 24.75d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
+			hide_dependency_lines: true
 			icon: { id: "creeperoverhaul:swamp_creeper_spawn_egg" }
 			id: "7A6848564A1A854F"
 			rewards: [
@@ -624,11 +628,12 @@
 			tasks: [
 				{ entity: "creeperoverhaul:swamp_creeper", id: "5BB38E4CD1BD4515", type: "kill", value: 5L }
 			]
-			x: 5.5d
-			y: 7.8d
+			x: 14.0d
+			y: 26.4d
 		}
 		{
 			dependencies: ["7BC34F981C1EC9ED"]
+			hide_dependency_lines: true
 			icon: { id: "minecraft:enderman_spawn_egg" }
 			id: "3EEC22A30257B2F8"
 			rewards: [
@@ -640,8 +645,8 @@
 			tasks: [
 				{ entity: "minecraft:enderman", id: "11DE66FE52E2BFC0", type: "kill", value: 5L }
 			]
-			x: 10.0d
-			y: 2.85d
+			x: 40.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -654,8 +659,8 @@
 			tasks: [
 				{ entity: "minecraft:enderman", id: "56ABDC1D547E5E1C", type: "kill", value: 25L }
 			]
-			x: 11.6d
-			y: 7.35d
+			x: 42.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["17F4456C543ED70E"]
@@ -671,8 +676,8 @@
 			tasks: [
 				{ entity: "minecraft:enderman", id: "57D89D92E8FCFE94", type: "kill", value: 80L }
 			]
-			x: 13.2d
-			y: 7.35d
+			x: 43.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -685,8 +690,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:badlands_enderman", id: "5D73ED6E6ADA9BA6", type: "kill", value: 3L }
 			]
-			x: 11.6d
-			y: -0.9d
+			x: 42.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -699,8 +704,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:cave_enderman", id: "1A067F68FC9E54E3", type: "kill", value: 3L }
 			]
-			x: 11.6d
-			y: 0.6d
+			x: 42.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -713,8 +718,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:coral_enderman", id: "3097B700F9060A49", type: "kill", value: 3L }
 			]
-			x: 11.6d
-			y: 2.1d
+			x: 42.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -727,8 +732,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:crimson_forest_enderman", id: "7A6077FE6C348F7B", type: "kill", value: 3L }
 			]
-			x: 11.6d
-			y: 3.6d
+			x: 42.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -741,8 +746,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:dark_oak_enderman", id: "7E53A632416278EA", type: "kill", value: 3L }
 			]
-			x: 11.6d
-			y: 5.1d
+			x: 42.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -755,8 +760,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:desert_enderman", id: "1CD7A559EACA37FD", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: -1.65d
+			x: 42.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -769,8 +774,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:end_enderman", id: "1E03E95507B6C0E4", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: -0.15d
+			x: 42.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -783,8 +788,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:end_islands_enderman", id: "320EBF11FBD95EEC", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: 1.35d
+			x: 42.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -797,8 +802,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:flower_fields_enderman", id: "34610EB9F1B9FEFB", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: 2.85d
+			x: 42.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -811,8 +816,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:ice_spikes_enderman", id: "798ADF21DE49017B", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: 4.35d
+			x: 42.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -825,8 +830,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:mushroom_fields_enderman", id: "555F0ADB1844183B", type: "kill", value: 3L }
 			]
-			x: 12.9d
-			y: 5.85d
+			x: 42.0d
+			y: 18.15d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -839,11 +844,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:nether_wastes_enderman", id: "3349C2F00F115423", type: "kill", value: 3L }
 			]
-			x: 14.2d
-			y: -0.9d
+			x: 42.0d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:savanna_enderman_spawn_egg" }
 			id: "1DE2D0B5FA521020"
 			rewards: [
@@ -853,11 +859,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:savanna_enderman", id: "1AEDE6912CC26C70", type: "kill", value: 3L }
 			]
-			x: 14.2d
-			y: 0.6d
+			x: 42.0d
+			y: 21.45d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:snowy_enderman_spawn_egg" }
 			id: "510D2FA375BE0632"
 			rewards: [
@@ -867,11 +874,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:snowy_enderman", id: "79DD5A4F7767FD41", type: "kill", value: 3L }
 			]
-			x: 14.2d
-			y: 2.1d
+			x: 42.0d
+			y: 23.099999999999998d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:soulsand_valley_enderman_spawn_egg" }
 			id: "798F2DDCA328DC41"
 			rewards: [
@@ -881,11 +889,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:soulsand_valley_enderman", id: "1C94489DDB5CD979", type: "kill", value: 3L }
 			]
-			x: 14.2d
-			y: 3.6d
+			x: 42.0d
+			y: 24.75d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:swamp_enderman_spawn_egg" }
 			id: "35F3CF64D5DB42E3"
 			rewards: [
@@ -895,11 +904,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:swamp_enderman", id: "11240795DBD0C70D", type: "kill", value: 3L }
 			]
-			x: 14.2d
-			y: 5.1d
+			x: 42.0d
+			y: 26.4d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:warped_forest_enderman_spawn_egg" }
 			id: "13D1FB4C639D2EC4"
 			rewards: [
@@ -909,11 +919,12 @@
 			tasks: [
 				{ entity: "endermanoverhaul:warped_forest_enderman", id: "5598386047AEF1EF", type: "kill", value: 3L }
 			]
-			x: 15.5d
-			y: 1.35d
+			x: 42.0d
+			y: 28.049999999999997d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
+			hide_dependency_lines: true
 			icon: { id: "endermanoverhaul:windswept_hills_enderman_spawn_egg" }
 			id: "37FA89E9FF40BB85"
 			rewards: [
@@ -924,8 +935,8 @@
 			tasks: [
 				{ entity: "endermanoverhaul:windswept_hills_enderman", id: "3C55CF43D8FCD8C7", type: "kill", value: 3L }
 			]
-			x: 15.5d
-			y: 2.85d
+			x: 42.0d
+			y: 29.7d
 		}
 		{
 			dependencies: ["120B7727F98C7C27"]
@@ -940,8 +951,8 @@
 			tasks: [
 				{ entity: "minecraft:spider", id: "12831515CEEBCF74", type: "kill", value: 10L }
 			]
-			x: 2.5d
-			y: -6.15d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["36A66D2D32A5868D"]
@@ -954,8 +965,8 @@
 			tasks: [
 				{ entity: "minecraft:spider", id: "39D37E4DAFAA7C0F", type: "kill", value: 40L }
 			]
-			x: 0.25d
-			y: -7.75d
+			x: 7.0d
+			y: 23.099999999999998d
 		}
 		{
 			dependencies: ["72620896DA455D62"]
@@ -971,8 +982,8 @@
 			tasks: [
 				{ entity: "minecraft:spider", id: "7CFA72D85C8A33EE", type: "kill", value: 120L }
 			]
-			x: 0.25d
-			y: -9.35d
+			x: 8.75d
+			y: 23.099999999999998d
 		}
 		{
 			dependencies: ["36A66D2D32A5868D"]
@@ -985,8 +996,8 @@
 			tasks: [
 				{ entity: "minecraft:cave_spider", id: "5D301C383E066963", type: "kill", value: 5L }
 			]
-			x: 1.75d
-			y: -7.75d
+			x: 7.0d
+			y: 18.15d
 		}
 		{
 			dependencies: ["7E7808E5AD7F9B54"]
@@ -999,8 +1010,8 @@
 			tasks: [
 				{ entity: "minecraft:cave_spider", id: "3FB40BD354CA3391", type: "kill", value: 25L }
 			]
-			x: 1.75d
-			y: -9.35d
+			x: 8.75d
+			y: 18.15d
 		}
 		{
 			dependencies: ["73D376E6962C5354"]
@@ -1016,8 +1027,8 @@
 			tasks: [
 				{ entity: "minecraft:cave_spider", id: "1CDF30065B5E0E48", type: "kill", value: 80L }
 			]
-			x: 1.75d
-			y: -10.95d
+			x: 10.5d
+			y: 18.15d
 		}
 		{
 			dependencies: ["36A66D2D32A5868D"]
@@ -1030,8 +1041,8 @@
 			tasks: [
 				{ entity: "minecraft:slime", id: "7D013228394BA304", type: "kill", value: 10L }
 			]
-			x: 3.25d
-			y: -7.75d
+			x: 7.0d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["368A559C985C0B6E"]
@@ -1044,8 +1055,8 @@
 			tasks: [
 				{ entity: "minecraft:slime", id: "5515A1D6FDA3B054", type: "kill", value: 40L }
 			]
-			x: 3.25d
-			y: -9.35d
+			x: 8.75d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["1FB63C833B2FA91A"]
@@ -1061,8 +1072,8 @@
 			tasks: [
 				{ entity: "minecraft:slime", id: "73C17CCFFC269F07", type: "kill", value: 120L }
 			]
-			x: 3.25d
-			y: -10.95d
+			x: 10.5d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["36A66D2D32A5868D"]
@@ -1075,8 +1086,8 @@
 			tasks: [
 				{ entity: "minecraft:silverfish", id: "3CB2AFCE6ADD5290", type: "kill", value: 5L }
 			]
-			x: 4.75d
-			y: -7.75d
+			x: 7.0d
+			y: 21.45d
 		}
 		{
 			dependencies: ["7E90276530E55A08"]
@@ -1089,8 +1100,8 @@
 			tasks: [
 				{ entity: "minecraft:silverfish", id: "70B27641352C1416", type: "kill", value: 20L }
 			]
-			x: 4.75d
-			y: -9.35d
+			x: 8.75d
+			y: 21.45d
 		}
 		{
 			dependencies: ["598650C873DA4E0E"]
@@ -1107,8 +1118,8 @@
 			tasks: [
 				{ entity: "minecraft:silverfish", id: "1CB0021F31802C77", type: "kill", value: 60L }
 			]
-			x: 4.75d
-			y: -10.95d
+			x: 10.5d
+			y: 21.45d
 		}
 		{
 			dependencies: ["5CA239A129857B31"]
@@ -1123,8 +1134,8 @@
 			tasks: [
 				{ entity: "minecraft:pillager", id: "56DE651DBA4CB86A", type: "kill", value: 5L }
 			]
-			x: 7.0d
-			y: -10.65d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5DC5A011305F913F"]
@@ -1137,8 +1148,8 @@
 			tasks: [
 				{ entity: "minecraft:pillager", id: "1461B7C96D12735F", type: "kill", value: 25L }
 			]
-			x: 8.6d
-			y: -13.65d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5B2DE3AF63BC2909"]
@@ -1154,8 +1165,8 @@
 			tasks: [
 				{ entity: "minecraft:pillager", id: "57C68BD388B226B9", type: "kill", value: 80L }
 			]
-			x: 10.2d
-			y: -13.65d
+			x: 8.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5DC5A011305F913F"]
@@ -1168,8 +1179,8 @@
 			tasks: [
 				{ entity: "minecraft:vindicator", id: "5130DE02907F376D", type: "kill", value: 3L }
 			]
-			x: 8.6d
-			y: -12.15d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3C4A182A7B35AA05"]
@@ -1182,8 +1193,8 @@
 			tasks: [
 				{ entity: "minecraft:vindicator", id: "15E3382CD3470ECD", type: "kill", value: 12L }
 			]
-			x: 10.2d
-			y: -12.15d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["774C2751FB548BF9"]
@@ -1199,8 +1210,8 @@
 			tasks: [
 				{ entity: "minecraft:vindicator", id: "7320D0BA0F02F13E", type: "kill", value: 40L }
 			]
-			x: 11.8d
-			y: -12.15d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5DC5A011305F913F"]
@@ -1213,8 +1224,8 @@
 			tasks: [
 				{ entity: "minecraft:evoker", id: "119E868AA0440FDD", type: "kill", value: 1L }
 			]
-			x: 8.6d
-			y: -9.15d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3F4A828C5EE086D0"]
@@ -1227,8 +1238,8 @@
 			tasks: [
 				{ entity: "minecraft:evoker", id: "1E1D1731CF1FF8F3", type: "kill", value: 5L }
 			]
-			x: 10.2d
-			y: -9.15d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5A863B3669E8473C"]
@@ -1244,8 +1255,8 @@
 			tasks: [
 				{ entity: "minecraft:evoker", id: "7FE374AB19982308", type: "kill", value: 15L }
 			]
-			x: 11.8d
-			y: -9.15d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5DC5A011305F913F"]
@@ -1258,8 +1269,8 @@
 			tasks: [
 				{ entity: "minecraft:witch", id: "3C627D2A50FC82CD", type: "kill", value: 3L }
 			]
-			x: 8.6d
-			y: -7.65d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["539E64A4474A925A"]
@@ -1272,8 +1283,8 @@
 			tasks: [
 				{ entity: "minecraft:witch", id: "3D4308667FE617A6", type: "kill", value: 12L }
 			]
-			x: 10.2d
-			y: -7.65d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5560762F767A5CE4"]
@@ -1289,8 +1300,8 @@
 			tasks: [
 				{ entity: "minecraft:witch", id: "56B6AE2DDD900819", type: "kill", value: 40L }
 			]
-			x: 11.8d
-			y: -7.65d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5DC5A011305F913F"]
@@ -1307,8 +1318,8 @@
 			tasks: [
 				{ entity: "minecraft:ravager", id: "33CB0FD4A0D6191E", type: "kill", value: 3L }
 			]
-			x: 8.6d
-			y: -10.65d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7B1E2222A33ED686"]
@@ -1323,8 +1334,8 @@
 			tasks: [
 				{ entity: "minecraft:blaze", id: "711B350BF976C858", type: "kill", value: 5L }
 			]
-			x: -3.5d
-			y: 3.6d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1337,8 +1348,8 @@
 			tasks: [
 				{ entity: "minecraft:blaze", id: "5365622A34FD0D7F", type: "kill", value: 25L }
 			]
-			x: -5.1d
-			y: -0.15d
+			x: 19.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1ED720D8621C5098"]
@@ -1354,8 +1365,8 @@
 			tasks: [
 				{ entity: "minecraft:blaze", id: "3E450E350C09FE18", type: "kill", value: 80L }
 			]
-			x: -6.7d
-			y: -0.15d
+			x: 21.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1368,8 +1379,8 @@
 			tasks: [
 				{ entity: "minecraft:wither_skeleton", id: "5E065D7632D27181", type: "kill", value: 5L }
 			]
-			x: -5.1d
-			y: 1.35d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["507B9A988078193C"]
@@ -1382,8 +1393,8 @@
 			tasks: [
 				{ entity: "minecraft:wither_skeleton", id: "345E399F37C23FCD", type: "kill", value: 25L }
 			]
-			x: -6.7d
-			y: 1.35d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5BF94F8E0EF90480"]
@@ -1399,8 +1410,8 @@
 			tasks: [
 				{ entity: "minecraft:wither_skeleton", id: "36C756DED0D7DE76", type: "kill", value: 100L }
 			]
-			x: -8.3d
-			y: 1.35d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1413,8 +1424,8 @@
 			tasks: [
 				{ entity: "minecraft:magma_cube", id: "34A4D15D79A8B132", type: "kill", value: 5L }
 			]
-			x: -5.1d
-			y: 4.35d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["705DA6066CEB942B"]
@@ -1427,8 +1438,8 @@
 			tasks: [
 				{ entity: "minecraft:magma_cube", id: "7A06DA74008F6500", type: "kill", value: 25L }
 			]
-			x: -6.7d
-			y: 4.35d
+			x: 21.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["54D1BFEF9F204FDF"]
@@ -1444,8 +1455,8 @@
 			tasks: [
 				{ entity: "minecraft:magma_cube", id: "5AED642777334747", type: "kill", value: 80L }
 			]
-			x: -8.3d
-			y: 4.35d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1458,8 +1469,8 @@
 			tasks: [
 				{ entity: "minecraft:ghast", id: "18A657DAC287EC31", type: "kill", value: 1L }
 			]
-			x: -5.1d
-			y: 5.85d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["75888703BC1D58C0"]
@@ -1472,8 +1483,8 @@
 			tasks: [
 				{ entity: "minecraft:ghast", id: "59C3074EF66C6717", type: "kill", value: 5L }
 			]
-			x: -6.7d
-			y: 5.85d
+			x: 21.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5FAB50521EEA32F6"]
@@ -1489,8 +1500,8 @@
 			tasks: [
 				{ entity: "minecraft:ghast", id: "14C5C643380260C6", type: "kill", value: 15L }
 			]
-			x: -8.3d
-			y: 5.85d
+			x: 22.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1503,8 +1514,8 @@
 			tasks: [
 				{ entity: "minecraft:hoglin", id: "7BCC8A5D937A20B1", type: "kill", value: 3L }
 			]
-			x: -5.1d
-			y: 7.35d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["50B87F0A2C7BBF86"]
@@ -1517,8 +1528,8 @@
 			tasks: [
 				{ entity: "minecraft:hoglin", id: "3EC0FEBF80F0E379", type: "kill", value: 15L }
 			]
-			x: -6.7d
-			y: 7.35d
+			x: 21.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7B058D3E1A31C202"]
@@ -1534,8 +1545,8 @@
 			tasks: [
 				{ entity: "minecraft:hoglin", id: "14096ACF2F928122", type: "kill", value: 50L }
 			]
-			x: -8.3d
-			y: 7.35d
+			x: 22.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7D2CA3CB9ECDC397"]
@@ -1552,8 +1563,8 @@
 			tasks: [
 				{ entity: "minecraft:piglin_brute", id: "75AC096FAAF452F5", type: "kill", value: 3L }
 			]
-			x: -5.1d
-			y: 2.85d
+			x: 19.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3EEC22A30257B2F8"]
@@ -1568,8 +1579,8 @@
 			tasks: [
 				{ entity: "minecraft:shulker", id: "5CB1A3ECA72712FE", type: "kill", value: 3L }
 			]
-			x: 9.25d
-			y: 8.85d
+			x: 45.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["18FA31050B159C0D"]
@@ -1582,8 +1593,8 @@
 			tasks: [
 				{ entity: "minecraft:shulker", id: "351699D15DD89D2B", type: "kill", value: 12L }
 			]
-			x: 6.25d
-			y: 10.45d
+			x: 47.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["553A134D22CCDECA"]
@@ -1599,8 +1610,8 @@
 			tasks: [
 				{ entity: "minecraft:shulker", id: "1D8DB208E21C6B57", type: "kill", value: 40L }
 			]
-			x: 6.25d
-			y: 12.05d
+			x: 49.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["18FA31050B159C0D"]
@@ -1613,8 +1624,8 @@
 			tasks: [
 				{ entity: "minecraft:endermite", id: "58B4E01D08CD47CB", type: "kill", value: 1L }
 			]
-			x: 7.75d
-			y: 10.45d
+			x: 47.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5AFDA4F330144496"]
@@ -1627,8 +1638,8 @@
 			tasks: [
 				{ entity: "minecraft:endermite", id: "5FA0AE2313D3F090", type: "kill", value: 3L }
 			]
-			x: 7.75d
-			y: 12.05d
+			x: 49.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3FF2D99D134637FE"]
@@ -1644,8 +1655,8 @@
 			tasks: [
 				{ entity: "minecraft:endermite", id: "1991E3D1E473F256", type: "kill", value: 10L }
 			]
-			x: 7.75d
-			y: 13.65d
+			x: 50.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["18FA31050B159C0D"]
@@ -1658,8 +1669,8 @@
 			tasks: [
 				{ entity: "minecraft:phantom", id: "39BDAFD111753854", type: "kill", value: 3L }
 			]
-			x: 9.25d
-			y: 10.45d
+			x: 47.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1C7E6D04D4867D96"]
@@ -1672,8 +1683,8 @@
 			tasks: [
 				{ entity: "minecraft:phantom", id: "3F67A456388D0FD4", type: "kill", value: 12L }
 			]
-			x: 9.25d
-			y: 12.05d
+			x: 49.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7552FDBABF8D7D75"]
@@ -1689,8 +1700,8 @@
 			tasks: [
 				{ entity: "minecraft:phantom", id: "546F2341F84344FC", type: "kill", value: 40L }
 			]
-			x: 9.25d
-			y: 13.65d
+			x: 50.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["18FA31050B159C0D"]
@@ -1703,8 +1714,8 @@
 			tasks: [
 				{ entity: "minecraft:guardian", id: "55C950B975A627B0", type: "kill", value: 5L }
 			]
-			x: 10.75d
-			y: 10.45d
+			x: 47.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["199F1FBDAC062878"]
@@ -1717,8 +1728,8 @@
 			tasks: [
 				{ entity: "minecraft:guardian", id: "7740DF55F333B911", type: "kill", value: 25L }
 			]
-			x: 10.75d
-			y: 12.05d
+			x: 49.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["16F0A9792042E502"]
@@ -1734,8 +1745,8 @@
 			tasks: [
 				{ entity: "minecraft:guardian", id: "30FFC7E9880CB9E6", type: "kill", value: 80L }
 			]
-			x: 10.75d
-			y: 13.65d
+			x: 50.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["18FA31050B159C0D"]
@@ -1748,8 +1759,8 @@
 			tasks: [
 				{ entity: "minecraft:breeze", id: "5326CC52582A9710", type: "kill", value: 3L }
 			]
-			x: 12.25d
-			y: 10.45d
+			x: 47.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7B49323EF1FB8C3D"]
@@ -1762,8 +1773,8 @@
 			tasks: [
 				{ entity: "minecraft:breeze", id: "547E1A0EC246F0C7", type: "kill", value: 10L }
 			]
-			x: 12.25d
-			y: 12.05d
+			x: 49.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["187F002530E7392F"]
@@ -1780,8 +1791,8 @@
 			tasks: [
 				{ entity: "minecraft:breeze", id: "50766BCA98F241D4", type: "kill", value: 30L }
 			]
-			x: 12.25d
-			y: 13.65d
+			x: 50.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["507B9A988078193C"]
@@ -1796,8 +1807,8 @@
 			tasks: [
 				{ entity: "minecraft:elder_guardian", id: "792583BD575869D7", type: "kill", value: 1L }
 			]
-			x: -10.35d
-			y: 4.35d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["590431D53FEF3AE1"]
@@ -1813,8 +1824,8 @@
 			tasks: [
 				{ entity: "minecraft:wither", id: "597816C325CDD78F", type: "kill", value: 1L }
 			]
-			x: -10.35d
-			y: 2.75d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5625E2534E5E7A6B"]
@@ -1830,8 +1841,8 @@
 			tasks: [
 				{ entity: "minecraft:warden", id: "5C52C361E58B566C", type: "kill", value: 1L }
 			]
-			x: -10.35d
-			y: 1.15d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["317C3994ECB811EB"]
@@ -1848,8 +1859,8 @@
 			tasks: [
 				{ entity: "minecraft:ender_dragon", id: "79A24C9EB3563962", type: "kill", value: 1L }
 			]
-			x: -10.35d
-			y: -0.45d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["317C3994ECB811EB"]
@@ -1864,8 +1875,8 @@
 			tasks: [
 				{ entity: "twilightforest:naga", id: "3EFC9CE98B149FF1", type: "kill", value: 1L }
 			]
-			x: -8.1d
-			y: -1.85d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32EA514D9642D94A"]
@@ -1881,8 +1892,8 @@
 			tasks: [
 				{ entity: "twilightforest:lich", id: "53CEBC7497C5AFDA", type: "kill", value: 1L }
 			]
-			x: -5.85d
-			y: -3.45d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32EA514D9642D94A"]
@@ -1895,8 +1906,8 @@
 			tasks: [
 				{ entity: "twilightforest:minoshroom", id: "39F0FCDEEB7E2FB1", type: "kill", value: 1L }
 			]
-			x: -10.35d
-			y: -3.45d
+			x: 28.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3D251EAF40685DD8"]
@@ -1912,8 +1923,8 @@
 			tasks: [
 				{ entity: "twilightforest:hydra", id: "3ACCB0DB47098609", type: "kill", value: 1L }
 			]
-			x: -5.85d
-			y: -5.05d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32EA514D9642D94A"]
@@ -1926,8 +1937,8 @@
 			tasks: [
 				{ entity: "twilightforest:knight_phantom", id: "36B346BCC4DA670E", type: "kill", value: 6L }
 			]
-			x: -8.85d
-			y: -3.45d
+			x: 28.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["56D8039C09B2FD92"]
@@ -1943,8 +1954,8 @@
 			tasks: [
 				{ entity: "twilightforest:ur_ghast", id: "3D1CD4D9A37A5D7F", type: "kill", value: 1L }
 			]
-			x: -5.85d
-			y: -6.65d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32EA514D9642D94A"]
@@ -1957,8 +1968,8 @@
 			tasks: [
 				{ entity: "twilightforest:alpha_yeti", id: "19F2E0DD1A998C33", type: "kill", value: 1L }
 			]
-			x: -7.35d
-			y: -3.45d
+			x: 28.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["583313907EEFFE3B"]
@@ -1975,8 +1986,8 @@
 			tasks: [
 				{ entity: "twilightforest:snow_queen", id: "7F7A05E7EF637E87", type: "kill", value: 1L }
 			]
-			x: -5.85d
-			y: -8.25d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32EA514D9642D94A"]
@@ -1991,8 +2002,8 @@
 			tasks: [
 				{ entity: "aether:slider", id: "7AC6B27A9FD08866", type: "kill", value: 1L }
 			]
-			x: -8.1d
-			y: -8.6d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C75E81ED5B58C8E"]
@@ -2008,8 +2019,8 @@
 			tasks: [
 				{ entity: "aether:valkyrie_queen", id: "1E6E2C94E264E348", type: "kill", value: 1L }
 			]
-			x: -11.1d
-			y: -10.2d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["355414B5B4E49AB2"]
@@ -2025,8 +2036,8 @@
 			tasks: [
 				{ entity: "aether:sun_spirit", id: "7955D0B95D98E859", type: "kill", value: 1L }
 			]
-			x: -11.1d
-			y: -11.8d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C75E81ED5B58C8E"]
@@ -2042,8 +2053,8 @@
 			tasks: [
 				{ entity: "undergarden:forgotten_guardian", id: "16BBC86F3CE32896", type: "kill", value: 1L }
 			]
-			x: -9.6d
-			y: -10.2d
+			x: 29.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5C75E81ED5B58C8E"]
@@ -2059,8 +2070,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:starlight_golem", id: "39E2FB1208A44488", type: "kill", value: 1L }
 			]
-			x: -6.6d
-			y: -10.2d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1DC7DA80ECC7805C"]
@@ -2076,8 +2087,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:lunar_monstrosity", id: "7882719E2224F9EB", type: "kill", value: 1L }
 			]
-			x: -6.6d
-			y: -11.8d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5C75E81ED5B58C8E"]
@@ -2093,8 +2104,8 @@
 			tasks: [
 				{ entity: "ars_nouveau:wilden_boss", id: "555DEED9A8754F86", type: "kill", value: 1L }
 			]
-			x: -8.1d
-			y: -10.2d
+			x: 29.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5C75E81ED5B58C8E"]
@@ -2110,8 +2121,8 @@
 			tasks: [
 				{ entity: "irons_spellbooks:dead_king", id: "5AD8C74F47F8CA0E", type: "kill", value: 1L }
 			]
-			x: -5.1d
-			y: -10.2d
+			x: 29.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["15CCD8EAD87E1516"]
@@ -2128,8 +2139,8 @@
 			tasks: [
 				{ entity: "irons_spellbooks:fire_boss", id: "31A381B712A8C8D6", type: "kill", value: 1L }
 			]
-			x: -5.1d
-			y: -11.8d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5625E2534E5E7A6B"]
@@ -2144,8 +2155,8 @@
 			tasks: [
 				{ entity: "cataclysm:ender_guardian", id: "31095942523C08A0", type: "kill", value: 1L }
 			]
-			x: -12.6d
-			y: 2.75d
+			x: 35.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2161,8 +2172,8 @@
 			tasks: [
 				{ entity: "cataclysm:netherite_monstrosity", id: "3386A1E05B4086F5", type: "kill", value: 1L }
 			]
-			x: -14.2d
-			y: 1.25d
+			x: 36.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2178,8 +2189,8 @@
 			tasks: [
 				{ entity: "cataclysm:ignis", id: "57B1A98E8CBF2288", type: "kill", value: 1L }
 			]
-			x: -14.2d
-			y: 2.75d
+			x: 36.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2195,8 +2206,8 @@
 			tasks: [
 				{ entity: "cataclysm:the_harbinger", id: "59E926F9E4F87263", type: "kill", value: 1L }
 			]
-			x: -14.2d
-			y: 4.25d
+			x: 36.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2212,8 +2223,8 @@
 			tasks: [
 				{ entity: "cataclysm:the_leviathan", id: "3970D6A4C278E8A9", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: 0.5d
+			x: 36.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2229,8 +2240,8 @@
 			tasks: [
 				{ entity: "cataclysm:ancient_remnant", id: "33ECD3185D52C5CA", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: 2.0d
+			x: 36.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2246,8 +2257,8 @@
 			tasks: [
 				{ entity: "cataclysm:maledictus", id: "7EF131560FA0019F", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: 3.5d
+			x: 36.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2264,8 +2275,8 @@
 			tasks: [
 				{ entity: "cataclysm:scylla", id: "3E5AF25EA640450C", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: 5.0d
+			x: 36.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["502B9A9017547D62"]
@@ -2280,8 +2291,8 @@
 			tasks: [
 				{ entity: "iceandfire:cyclops", id: "51CBC03AE7BA5883", type: "kill", value: 1L }
 			]
-			x: -12.6d
-			y: -3.45d
+			x: 28.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2294,8 +2305,8 @@
 			tasks: [
 				{ entity: "iceandfire:troll", id: "5B691F5042F272CD", type: "kill", value: 3L }
 			]
-			x: -14.2d
-			y: -4.95d
+			x: 29.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2311,8 +2322,8 @@
 			tasks: [
 				{ entity: "iceandfire:gorgon", id: "76987A884363E2C5", type: "kill", value: 1L }
 			]
-			x: -14.2d
-			y: -3.45d
+			x: 29.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2328,8 +2339,8 @@
 			tasks: [
 				{ entity: "iceandfire:sea_serpent", id: "10B4657991BB535F", type: "kill", value: 1L }
 			]
-			x: -14.2d
-			y: -1.95d
+			x: 29.75d
+			y: 13.2d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2345,8 +2356,8 @@
 			tasks: [
 				{ entity: "iceandfire:hydra", id: "72E713519F4B8121", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: -5.7d
+			x: 29.75d
+			y: 14.85d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2362,8 +2373,8 @@
 			tasks: [
 				{ entity: "iceandfire:fire_dragon", id: "708B57666720694B", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: -4.2d
+			x: 29.75d
+			y: 16.5d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2379,8 +2390,8 @@
 			tasks: [
 				{ entity: "iceandfire:ice_dragon", id: "50296A2064069F76", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: -2.7d
+			x: 29.75d
+			y: 18.15d
 		}
 		{
 			dependencies: ["75BDB56FC861866E"]
@@ -2397,8 +2408,8 @@
 			tasks: [
 				{ entity: "iceandfire:lightning_dragon", id: "19025FC2560FF7E1", type: "kill", value: 1L }
 			]
-			x: -15.5d
-			y: -1.2d
+			x: 29.75d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["72F0347F6E34775E"]
@@ -2413,8 +2424,8 @@
 			tasks: [
 				{ entity: "dwquests:unmade", id: "544DD94CF12BA132", type: "kill", value: 1L }
 			]
-			x: -12.6d
-			y: 6.5d
+			x: 36.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["335521EB67585049"]
@@ -2430,8 +2441,8 @@
 			tasks: [
 				{ entity: "dwquests:devourer", id: "11969F58FC594680", type: "kill", value: 1L }
 			]
-			x: -14.1d
-			y: 8.1d
+			x: 38.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["335521EB67585049"]
@@ -2447,8 +2458,8 @@
 			tasks: [
 				{ entity: "dwquests:echo", id: "1347537AA09FDA22", type: "kill", value: 1L }
 			]
-			x: -12.6d
-			y: 8.1d
+			x: 38.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["335521EB67585049"]
@@ -2465,8 +2476,8 @@
 			tasks: [
 				{ entity: "draconicevolution:draconic_guardian", id: "19C0EEBB2C488942", type: "kill", value: 1L }
 			]
-			x: -11.1d
-			y: 8.1d
+			x: 38.5d
+			y: 3.3d
 		}
 	]
 }

@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "ironstar:broken_ring",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:first_eater",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:last_street",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:wreck",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 14,
+  "separation": 6,
+  "salt": 714025513
+ }
+}

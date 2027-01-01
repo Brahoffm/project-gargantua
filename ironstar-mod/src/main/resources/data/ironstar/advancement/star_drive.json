@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_drive"
+  },
+  "title": {
+   "translate": "advancement.ironstar.star_drive"
+  },
+  "description": {
+   "translate": "advancement.ironstar.star_drive.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:ship_part"
+}

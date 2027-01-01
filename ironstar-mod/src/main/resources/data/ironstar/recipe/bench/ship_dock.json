@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/beltium",
+   "count": 8
+  },
+  {
+   "tag": "c:plates/chimegold",
+   "count": 4
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 4
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 4
+  },
+  {
+   "item": "ironstar:dusk_processor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:ship_dock",
+  "count": 1
+ }
+}

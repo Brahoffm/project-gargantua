@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "16F79F4D10B28195", item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }, type: "item" }
 			]
-			x: -0.58d
-			y: -0.33d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ count: 8L, id: "3EA1B2F31217C697", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:lunar_log)item(eternal_starlight:northland_log)item(eternal_starlight:banyin_log)item(eternal_starlight:scarlet_log)item(eternal_starlight:torreya_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.92d
-			y: -3.33d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ count: 16L, id: "1016BB0DD7BB3F10", item: { count: 1, id: "eternal_starlight:grimstone" }, type: "item" }
 			]
-			x: 2.52d
-			y: -6.33d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AF01E34F68DBBB2"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ count: 8L, id: "542911EB457DD9B8", item: { count: 1, id: "eternal_starlight:voidstone" }, type: "item" }
 			]
-			x: 4.12d
-			y: -6.33d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -70,8 +70,8 @@
 			tasks: [
 				{ id: "7D8C35B17B294A43", item: { count: 1, id: "eternal_starlight:starlight_flower" }, type: "item" }
 			]
-			x: 2.52d
-			y: -0.33d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -82,8 +82,8 @@
 			tasks: [
 				{ id: "75760B4936161AAD", item: { count: 1, id: "eternal_starlight:lunar_berries" }, type: "item" }
 			]
-			x: 2.52d
-			y: -4.83d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -94,8 +94,8 @@
 			tasks: [
 				{ id: "7976955F8A818BF5", item: { count: 1, id: "eternal_starlight:crinoa_seeds" }, type: "item" }
 			]
-			x: 2.52d
-			y: -3.33d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -106,8 +106,8 @@
 			tasks: [
 				{ id: "19C6CD33F9755828", item: { count: 1, id: "eternal_starlight:glowing_mushroom" }, type: "item" }
 			]
-			x: 2.52d
-			y: -1.83d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["72C67C6288018977"]
@@ -118,8 +118,8 @@
 			tasks: [
 				{ id: "564487E2ADA4B6CD", item: { count: 1, id: "eternal_starlight:lunaris_cactus_fruit" }, type: "item" }
 			]
-			x: 3.83d
-			y: -3.33d
+			x: 5.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["1666BEFF8E7EF97B"]
@@ -133,8 +133,8 @@
 			tasks: [
 				{ id: "724CBD97C67266A6", item: { count: 1, id: "eternal_starlight:seeking_eye" }, type: "item" }
 			]
-			x: 4.12d
-			y: -0.33d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1A832BEA02B86294"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "5CA38ED73F066695", item: { count: 1, id: "eternal_starlight:book" }, type: "item" }
 			]
-			x: 5.73d
-			y: -0.33d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
@@ -161,8 +161,8 @@
 			tasks: [
 				{ count: 4L, id: "7D822F2CEDBB1990", item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }, type: "item" }
 			]
-			x: -2.08d
-			y: -3.33d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -174,8 +174,8 @@
 			tasks: [
 				{ id: "3D15CC65BBB74FDB", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:thermal_springstone_sword)item(eternal_starlight:thermal_springstone_pickaxe)item(eternal_starlight:thermal_springstone_axe)item(eternal_starlight:thermal_springstone_hoe)item(eternal_starlight:thermal_springstone_shovel)item(eternal_starlight:thermal_springstone_scythe)item(eternal_starlight:thermal_springstone_hammer)item(eternal_starlight:thermal_springstone_helmet)item(eternal_starlight:thermal_springstone_chestplate)item(eternal_starlight:thermal_springstone_leggings)item(eternal_starlight:thermal_springstone_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.68d
-			y: -5.58d
+			x: 19.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ count: 4L, id: "3883D32F46C58F74", item: { count: 1, id: "eternal_starlight:glacite_shard" }, type: "item" }
 			]
-			x: -3.68d
-			y: -8.57d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FFDD6DB5FACD60C"]
@@ -199,8 +199,8 @@
 			tasks: [
 				{ id: "129ADD8221FD74D8", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:glacite_sword)item(eternal_starlight:glacite_pickaxe)item(eternal_starlight:glacite_axe)item(eternal_starlight:glacite_hoe)item(eternal_starlight:glacite_shovel)item(eternal_starlight:glacite_scythe)item(eternal_starlight:glacite_helmet)item(eternal_starlight:glacite_chestplate)item(eternal_starlight:glacite_leggings)item(eternal_starlight:glacite_boots)item(eternal_starlight:glacite_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.28d
-			y: -8.57d
+			x: 21.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -211,8 +211,8 @@
 			tasks: [
 				{ count: 2L, id: "50A0646D9CC922AB", item: { count: 1, id: "eternal_starlight:starlit_diamond" }, type: "item" }
 			]
-			x: -3.68d
-			y: -7.08d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["124FEA97C6F0F652"]
@@ -224,8 +224,8 @@
 			tasks: [
 				{ id: "108A141C36F599F0", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:starlit_diamond_sword)item(eternal_starlight:starlit_diamond_pickaxe)item(eternal_starlight:starlit_diamond_axe)item(eternal_starlight:starlit_diamond_hoe)item(eternal_starlight:starlit_diamond_shovel)item(eternal_starlight:starlit_diamond_helmet)item(eternal_starlight:starlit_diamond_chestplate)item(eternal_starlight:starlit_diamond_leggings)item(eternal_starlight:starlit_diamond_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.28d
-			y: -7.08d
+			x: 21.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -236,8 +236,8 @@
 			tasks: [
 				{ count: 4L, id: "7B43641B6A9E917D", item: { count: 1, id: "eternal_starlight:deepsilver_ingot" }, type: "item" }
 			]
-			x: -3.68d
-			y: -1.83d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1F5D9F13215E741B"]
@@ -249,8 +249,8 @@
 			tasks: [
 				{ id: "165D27F013751F33", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:deepsilver_sword)item(eternal_starlight:deepsilver_pickaxe)item(eternal_starlight:deepsilver_axe)item(eternal_starlight:deepsilver_hoe)item(eternal_starlight:deepsilver_shovel)item(eternal_starlight:deepsilver_sickle)item(eternal_starlight:deepsilver_helmet)item(eternal_starlight:deepsilver_chestplate)item(eternal_starlight:deepsilver_leggings)item(eternal_starlight:deepsilver_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.28d
-			y: -2.58d
+			x: 21.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -261,8 +261,8 @@
 			tasks: [
 				{ count: 2L, id: "3630C366E6C767F2", item: { count: 1, id: "eternal_starlight:malarite" }, type: "item" }
 			]
-			x: -3.68d
-			y: 0.42d
+			x: 19.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7C2FFECA1A1946F7"]
@@ -274,8 +274,8 @@
 			tasks: [
 				{ id: "1D74143BF59064BE", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:malarite_sword)item(eternal_starlight:malarite_pickaxe)item(eternal_starlight:malarite_axe)item(eternal_starlight:malarite_hoe)item(eternal_starlight:malarite_shovel)item(eternal_starlight:malarite_sickle)item(eternal_starlight:malarite_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.28d
-			y: 0.42d
+			x: 21.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -286,8 +286,8 @@
 			tasks: [
 				{ count: 2L, id: "3D1776BF908C2663", item: { count: 1, id: "eternal_starlight:amaramber_ingot" }, type: "item" }
 			]
-			x: -3.68d
-			y: -4.08d
+			x: 19.25d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -301,8 +301,8 @@
 			tasks: [
 				{ count: 4L, id: "14E3E5FAE54577E2", item: { count: 1, id: "eternal_starlight:aethersent_ingot" }, type: "item" }
 			]
-			x: -3.68d
-			y: 1.92d
+			x: 19.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["73258E39F43CF0DA"]
@@ -317,8 +317,8 @@
 			tasks: [
 				{ id: "372B89100B18F016", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:starfall_longbow)item(eternal_starlight:rage_of_stars))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.28d
-			y: 1.92d
+			x: 21.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["1F5D9F13215E741B"]
@@ -331,8 +331,8 @@
 			tasks: [
 				{ count: 2L, id: "3E3B4A1C52495C28", item: { count: 1, id: "eternal_starlight:unrealium_ingot" }, type: "item" }
 			]
-			x: -5.28d
-			y: -1.08d
+			x: 21.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["1A832BEA02B86294"]
@@ -347,8 +347,8 @@
 			tasks: [
 				{ count: 4L, id: "783733AF1FB234EB", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:golem_steel_ingot)item(eternal_starlight:oxidized_golem_steel_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.38d
-			y: -2.58d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1D557AB9C038D91E"]
@@ -359,8 +359,8 @@
 			tasks: [
 				{ id: "5F5A102CEF243946", item: { count: 1, id: "eternal_starlight:energy_block" }, type: "item" }
 			]
-			x: 7.98d
-			y: -6.33d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1D557AB9C038D91E"]
@@ -372,8 +372,8 @@
 			tasks: [
 				{ id: "12FE356A5432CF5E", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:energy_sword)item(eternal_starlight:golem_steel_greatsword)item(eternal_starlight:mechanical_crossbow)item(eternal_starlight:energy_boomerang))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.98d
-			y: -4.83d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1D557AB9C038D91E"]
@@ -384,8 +384,8 @@
 			tasks: [
 				{ id: "784029161C01A47B", item: { count: 1, id: "eternal_starlight:alloy_furnace" }, type: "item" }
 			]
-			x: 7.98d
-			y: -3.33d
+			x: 10.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1D557AB9C038D91E"]
@@ -400,8 +400,8 @@
 			tasks: [
 				{ id: "359B35F34A6C6877", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:tenacious_petal)item(eternal_starlight:tenacious_vine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.98d
-			y: -0.33d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["32971F537C3B407E"]
@@ -413,8 +413,8 @@
 			tasks: [
 				{ id: "1F57C179BD791F51", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:petal_scythe)item(eternal_starlight:wand_of_teleportation)item(eternal_starlight:wilted_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.57d
-			y: -1.83d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["32971F537C3B407E"]
@@ -426,8 +426,8 @@
 			tasks: [
 				{ id: "1D26012986BA46B9", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:moonring_bow)item(eternal_starlight:moonring_greatsword)item(eternal_starlight:crescent_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 9.57d
-			y: -0.33d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["32971F537C3B407E"]
@@ -441,8 +441,8 @@
 			tasks: [
 				{ id: "567BB2B7B116AA1A", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }
 			]
-			x: 9.57d
-			y: 1.17d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7021319621A06BCA"]
@@ -455,8 +455,8 @@
 			tasks: [
 				{ id: "54FDAE267F6C0BE1", item: { count: 1, id: "eternal_starlight:blossom_of_stars" }, type: "item" }
 			]
-			x: 11.18d
-			y: 1.17d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
@@ -469,8 +469,8 @@
 			tasks: [
 				{ id: "531459D0523AAEBF", item: { count: 1, id: "eternal_starlight:accumulator" }, type: "item" }
 			]
-			x: 2.42d
-			y: 1.92d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -481,8 +481,8 @@
 			tasks: [
 				{ id: "7B1E0950E2742C9E", item: { count: 1, id: "eternal_starlight:crystalborn_catalyst" }, type: "item" }
 			]
-			x: 0.17d
-			y: 3.52d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -493,8 +493,8 @@
 			tasks: [
 				{ id: "5FABE40D904705E7", item: { count: 1, id: "eternal_starlight:energy_transmitter" }, type: "item" }
 			]
-			x: 1.67d
-			y: 3.52d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -505,8 +505,8 @@
 			tasks: [
 				{ id: "59CC74E18B4B43E0", item: { count: 1, id: "eternal_starlight:etheric_eye" }, type: "item" }
 			]
-			x: 3.17d
-			y: 3.52d
+			x: 28.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -517,8 +517,8 @@
 			tasks: [
 				{ id: "5B908ED879D1E373", item: { count: 1, id: "eternal_starlight:jingling_pickle" }, type: "item" }
 			]
-			x: 4.67d
-			y: 3.52d
+			x: 28.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -529,8 +529,8 @@
 			tasks: [
 				{ id: "170C7840DD586ACF", item: { count: 1, id: "eternal_starlight:eternal_ice" }, type: "item" }
 			]
-			x: -0.58d
-			y: 4.83d
+			x: 28.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -541,8 +541,8 @@
 			tasks: [
 				{ id: "7D3BBF1F5F72DC23", item: { count: 1, id: "eternal_starlight:torreya_campfire" }, type: "item" }
 			]
-			x: 0.92d
-			y: 4.83d
+			x: 28.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -553,8 +553,8 @@
 			tasks: [
 				{ id: "3BAA2771939A039A", item: { count: 1, id: "eternal_starlight:lunar_mosaic" }, type: "item" }
 			]
-			x: 2.42d
-			y: 4.83d
+			x: 28.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -566,8 +566,8 @@
 			tasks: [
 				{ count: 4L, id: "5CEAB1FFBC9A2A84", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:blue_starlight_crystal_shard)item(eternal_starlight:red_starlight_crystal_shard))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.92d
-			y: 4.83d
+			x: 28.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -579,8 +579,8 @@
 			tasks: [
 				{ id: "58AAA7F94C381F7D", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:blue_starlight_crystal_lantern)item(eternal_starlight:red_starlight_crystal_lantern))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.42d
-			y: 4.83d
+			x: 28.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -591,8 +591,8 @@
 			tasks: [
 				{ id: "56DD3FEB89054404", item: { count: 1, id: "eternal_starlight:amaramber_lantern" }, type: "item" }
 			]
-			x: 1.67d
-			y: 6.12d
+			x: 28.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["3AA06027425811D8"]
@@ -605,8 +605,8 @@
 			tasks: [
 				{ id: "70DDA0AF13C8D3E1", item: { count: 1, id: "eternal_starlight:thioquartz_shard" }, type: "item" }
 			]
-			x: 3.17d
-			y: 6.12d
+			x: 28.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
@@ -619,8 +619,8 @@
 			tasks: [
 				{ id: "1C43E08749DB6987", item: { count: 1, id: "eternal_starlight:crinoa_porridge" }, type: "item" }
 			]
-			x: -2.83d
-			y: 5.67d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -631,8 +631,8 @@
 			tasks: [
 				{ id: "33E586628CA5CBE2", item: { count: 1, id: "eternal_starlight:crinoa_ball" }, type: "item" }
 			]
-			x: -5.08d
-			y: 7.27d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -643,8 +643,8 @@
 			tasks: [
 				{ id: "548C5D6DC033E2B8", item: { count: 1, id: "eternal_starlight:bouldershroom_stew" }, type: "item" }
 			]
-			x: -3.58d
-			y: 7.27d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -655,8 +655,8 @@
 			tasks: [
 				{ id: "562E000C6F0B14D4", item: { count: 1, id: "eternal_starlight:pungency_stew" }, type: "item" }
 			]
-			x: -2.08d
-			y: 7.27d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -667,8 +667,8 @@
 			tasks: [
 				{ id: "166D1EC17B11A085", item: { count: 1, id: "eternal_starlight:silver_pungency_fruit" }, type: "item" }
 			]
-			x: -0.58d
-			y: 7.27d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -679,8 +679,8 @@
 			tasks: [
 				{ id: "72F30025670DFC15", item: { count: 1, id: "eternal_starlight:jinglestem_sandwich" }, type: "item" }
 			]
-			x: -5.83d
-			y: 8.57d
+			x: 31.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -691,8 +691,8 @@
 			tasks: [
 				{ id: "52873F18194C1779", item: { count: 1, id: "eternal_starlight:cooked_aurora_deer_steak" }, type: "item" }
 			]
-			x: -4.33d
-			y: 8.57d
+			x: 31.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -703,8 +703,8 @@
 			tasks: [
 				{ id: "39F09570610BAF1A", item: { count: 1, id: "eternal_starlight:rookfish_skewer" }, type: "item" }
 			]
-			x: -2.83d
-			y: 8.57d
+			x: 31.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -715,8 +715,8 @@
 			tasks: [
 				{ id: "3EAB40864F9B2B7C", item: { count: 1, id: "eternal_starlight:shadow_escargot" }, type: "item" }
 			]
-			x: -1.33d
-			y: 8.57d
+			x: 31.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["510BC8B41BF112E4"]
@@ -729,8 +729,8 @@
 			tasks: [
 				{ id: "135921E393160AAD", item: { count: 1, id: "eternal_starlight:shadow_snail_pie" }, type: "item" }
 			]
-			x: 0.17d
-			y: 8.57d
+			x: 31.5d
+			y: 13.2d
 		}
 		{
 			dependencies: ["765667D9E06F08A4"]
@@ -743,8 +743,8 @@
 			tasks: [
 				{ id: "5EE7123A3504AFA7", item: { count: 1, id: "eternal_starlight:starfire_upgrade_smithing_template" }, type: "item" }
 			]
-			x: -7.33d
-			y: -3.33d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E0575FD64300477"]
@@ -759,8 +759,8 @@
 			tasks: [
 				{ id: "7B1939E67F506E3A", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:starfire_axe)item(eternal_starlight:starfire_crossbow)item(eternal_starlight:starfire_hammer)item(eternal_starlight:starfire_hoe)item(eternal_starlight:starfire_scythe)item(eternal_starlight:starfire_shovel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.93d
-			y: -5.58d
+			x: 21.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3F3314C2EDDA2122"]
@@ -771,8 +771,8 @@
 			tasks: [
 				{ id: "106462340033F1E5", item: { count: 1, id: "eternal_starlight:flowglaze_upgrade_smithing_template" }, type: "item" }
 			]
-			x: -11.18d
-			y: -6.33d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E0575FD64300477"]
@@ -783,8 +783,8 @@
 			tasks: [
 				{ id: "524265E1445BAA3F", item: { count: 1, id: "eternal_starlight:flowglaze" }, type: "item" }
 			]
-			x: -8.93d
-			y: -4.08d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D3F2B4084443570"]
@@ -796,8 +796,8 @@
 			tasks: [
 				{ id: "7BAD02B205AC87BA", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:flowglaze_sword)item(eternal_starlight:flowglaze_axe)item(eternal_starlight:flowglaze_bow)item(eternal_starlight:flowglaze_hoe)item(eternal_starlight:flowglaze_pickaxe)item(eternal_starlight:flowglaze_scythe)item(eternal_starlight:flowglaze_shield)item(eternal_starlight:flowglaze_shovel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -11.18d
-			y: -7.92d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E0575FD64300477"]
@@ -808,8 +808,8 @@
 			tasks: [
 				{ id: "387681D675C2BE64", item: { count: 1, id: "eternal_starlight:pungency_fruit_upgrade_smithing_template" }, type: "item" }
 			]
-			x: -8.93d
-			y: -1.08d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3F04361461005746"]
@@ -821,8 +821,8 @@
 			tasks: [
 				{ id: "1503B04E9F5B3A11", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:pungency_fruit_axe)item(eternal_starlight:pungency_fruit_spear))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.52d
-			y: -1.08d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3E0575FD64300477"]
@@ -834,8 +834,8 @@
 			tasks: [
 				{ id: "79F7C0629A4B0C17", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:unrealium_sword)item(eternal_starlight:unrealium_pickaxe)item(eternal_starlight:unrealium_axe)item(eternal_starlight:unrealium_hoe)item(eternal_starlight:unrealium_shovel)item(eternal_starlight:unrealium_sickle)item(eternal_starlight:unrealium_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.93d
-			y: -2.58d
+			x: 21.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3E0575FD64300477"]
@@ -849,8 +849,8 @@
 			tasks: [
 				{ id: "3B762CE430398E07", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:amaramber_sword)item(eternal_starlight:amaramber_pickaxe)item(eternal_starlight:amaramber_axe)item(eternal_starlight:amaramber_hoe)item(eternal_starlight:amaramber_shovel)item(eternal_starlight:amaramber_sickle))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -10.23d
-			y: -4.08d
+			x: 21.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
@@ -863,8 +863,8 @@
 			tasks: [
 				{ id: "326C981C7488C2AE", item: { count: 1, id: "eternal_starlight:dagger_of_hunger" }, type: "item" }
 			]
-			x: -6.58d
-			y: 4.17d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -875,8 +875,8 @@
 			tasks: [
 				{ id: "1FFEAC5BFF9D4333", item: { count: 1, id: "eternal_starlight:chain_of_souls" }, type: "item" }
 			]
-			x: -8.18d
-			y: 1.17d
+			x: 35.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -887,8 +887,8 @@
 			tasks: [
 				{ id: "34A4F327524F1F27", item: { count: 1, id: "eternal_starlight:soulit_spectator" }, type: "item" }
 			]
-			x: -8.18d
-			y: 2.67d
+			x: 35.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -899,8 +899,8 @@
 			tasks: [
 				{ id: "1486B396B8C96B0D", item: { count: 1, id: "eternal_starlight:crystal_crossbow" }, type: "item" }
 			]
-			x: -8.18d
-			y: 4.17d
+			x: 35.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -911,8 +911,8 @@
 			tasks: [
 				{ id: "3F80ED373681B932", item: { count: 1, id: "eternal_starlight:galactic_quiver" }, type: "item" }
 			]
-			x: -8.18d
-			y: 5.67d
+			x: 35.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -924,8 +924,8 @@
 			tasks: [
 				{ count: 8L, id: "39C40531A5FE7195", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:glacite_arrow)item(eternal_starlight:malarite_arrow)item(eternal_starlight:amaramber_arrow)item(eternal_starlight:aethersent_arrow)item(eternal_starlight:thioquartz_arrow)item(eternal_starlight:voracious_arrow)item(eternal_starlight:air_sac_arrow)item(eternal_starlight:spiral_arrow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.48d
-			y: 1.17d
+			x: 35.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -936,8 +936,8 @@
 			tasks: [
 				{ id: "1724D6D69B6DFBC2", item: { count: 1, id: "eternal_starlight:frozen_bomb" }, type: "item" }
 			]
-			x: -9.48d
-			y: 2.67d
+			x: 35.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -948,8 +948,8 @@
 			tasks: [
 				{ id: "581B41D74C9100E6", item: { count: 1, id: "eternal_starlight:tear_bomb" }, type: "item" }
 			]
-			x: -9.48d
-			y: 4.17d
+			x: 35.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -960,8 +960,8 @@
 			tasks: [
 				{ id: "14ED2BCE79D796C8", item: { count: 1, id: "eternal_starlight:sonar_bomb" }, type: "item" }
 			]
-			x: -9.48d
-			y: 5.67d
+			x: 35.0d
+			y: 13.2d
 		}
 		{
 			dependencies: ["720942DCCDFCDE30"]
@@ -975,8 +975,8 @@
 			tasks: [
 				{ id: "3D707C362EC71974", item: { count: 1, id: "eternal_starlight:aetherstrike_rocket" }, type: "item" }
 			]
-			x: -8.18d
-			y: 7.17d
+			x: 35.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F520F75FA529D90"]
@@ -989,11 +989,12 @@
 			tasks: [
 				{ id: "185FCB80E16FA884", item: { count: 1, id: "eternal_starlight:underminer" }, type: "item" }
 			]
-			x: -9.77d
-			y: 7.17d
+			x: 36.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["51D6D90045CED9FE"]
+			hide_dependency_lines: true
 			icon: { id: "eternal_starlight:air_sac_mask" }
 			id: "3896A539CA864E33"
 			rewards: [
@@ -1004,8 +1005,8 @@
 			tasks: [
 				{ id: "5256CEA3D85E32FE", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:air_sac_mask)item(eternal_starlight:air_sac_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -1.33d
-			y: -7.08d
+			x: 33.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3896A539CA864E33"]
@@ -1017,8 +1018,8 @@
 			tasks: [
 				{ id: "122FE1385317EBDA", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:alchemist_mask)item(eternal_starlight:alchemist_robe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.27d
-			y: -8.57d
+			x: 35.0d
+			y: 14.85d
 		}
 		{
 			dependencies: ["3896A539CA864E33"]
@@ -1029,8 +1030,8 @@
 			tasks: [
 				{ id: "55904874006FED6C", item: { count: 1, id: "eternal_starlight:butterfly_wings_amulet" }, type: "item" }
 			]
-			x: 0.27d
-			y: -7.08d
+			x: 35.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3896A539CA864E33"]
@@ -1044,8 +1045,8 @@
 			tasks: [
 				{ id: "346CAE11B00E4C2E", item: { components: { "ftbfiltersystem:filter": "or(item(eternal_starlight:lunar_mat)item(eternal_starlight:starlit_painting))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.27d
-			y: -5.58d
+			x: 35.0d
+			y: 18.15d
 		}
 		{
 			dependencies: ["1A832BEA02B86294"]
@@ -1059,8 +1060,8 @@
 			tasks: [
 				{ id: "3A514D748AB632B1", type: "checkmark" }
 			]
-			x: 7.12d
-			y: 1.92d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7F9BBD0344AEA6F1"]
@@ -1075,8 +1076,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:permafrost", id: "33881A8167328B16", type: "kill", value: 1L }
 			]
-			x: 7.12d
-			y: 3.52d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7A789194F708C48F"]
@@ -1091,8 +1092,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:starlight_golem", id: "3D1F036446257AD3", type: "kill", value: 1L }
 			]
-			x: 7.12d
-			y: 5.12d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3841564FAB0AF171"]
@@ -1107,8 +1108,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:lunar_monstrosity", id: "508ED23CCA647D4A", type: "kill", value: 1L }
 			]
-			x: 7.12d
-			y: 6.73d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1D73C9D2C79B5482"]
@@ -1120,8 +1121,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:creteor", id: "750A97554A53E6F7", type: "kill", value: 3L }
 			]
-			x: 5.62d
-			y: 8.32d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1D73C9D2C79B5482"]
@@ -1133,8 +1134,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:lonestar_skeleton", id: "792431EDE41B22E0", type: "kill", value: 10L }
 			]
-			x: 7.12d
-			y: 8.32d
+			x: 15.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1D73C9D2C79B5482"]
@@ -1148,8 +1149,8 @@
 			tasks: [
 				{ entity: "eternal_starlight:nightfall_spider", id: "50E3864440CFEFDD", type: "kill", value: 10L }
 			]
-			x: 8.62d
-			y: 8.32d
+			x: 15.75d
+			y: 4.949999999999999d
 		}
 	]
 }

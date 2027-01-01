@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.5.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.6.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -21,11 +21,11 @@ Project Gargantua is a big tech and magic pack with a goal: every road leads to 
 
 ### What's in it
 
-- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars, ten backpacks, and the Nexus: one tower for all your storage, with drones that carry, scout and build. Its Assembly Hall crafts for you: drones put your order together while you watch.
+- **Our own mod at its heart.** Giant machines, a mech suit in six tiers, singularities, a mining dimension, three weekly bosses, a farm of tiny stars, ten backpacks, and the Nexus: one tower for all your storage, with drones that carry, scout and build. Its Assembly Hall crafts for you: drones put your order together while you watch. Far out in the Belt, a mystical ship waits to be woken.
 - **Hungry Mimics.** Living pots, a potion brewer and a spellbook that eat what you feed them and give you meals, potions and enchantments.
 - **Woodworker's Haven.** 142 pieces of furniture that you saw, shape and put together by hand.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
-- **A quest book that teaches.** 101 chapters, for our own mod and the big mods around it.
+- **A quest book that teaches.** 96 chapters, for our own mod and the big mods around it.
 - **Tech and magic side by side.** Create, Mekanism, Applied Energistics 2 and Oritech next to Ars Nouveau, Iron's Spells, Occultism and Mystical Agriculture.
 - **Skill trees and villager jobs** with perks and trades made for this pack.
 
@@ -43,6 +43,24 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.6.0
+
+A ship of your own, airtight doors, ruins to explore, and our quests on one page. Comes with Project Gargantua (our mod) 1.5.0.
+
+- New: Farwake, a ship you find as a wreck in the Sundered Belt, repair and wake. It carries up to six players through the Belt, with air, a hold and a cabin
+- New: the Ship Dock, where you change its parts, its colors and its name, a beacon that calls it, and the Star Drive, which jumps to places you have been to
+- New: airtight doors, square for holes of 2x2 and 3x3, and one wide and two high. Link two with a Rig Hammer for an airlock
+- New: weight differs from place to place in the Belt, and pressure in the Deep Fault grows with depth. The Gravity Anchor and the Pressure Pump help with both
+- New: nine ruins in the Sundered Belt, the Deep Fault and the Hollow
+- New: something dark in the sky of the Belt
+- New: more than 100 quests, and pages about all of it in the Gargantua Guide
+- Changed: the quests of our mod are on one page, and every chapter runs from left to right in the order you reach things
+- Good to know: ruins appear only in parts of a world that nobody has visited yet
+- All other mods stay the same, and so do your world and quest progress
+- Servers and players need the same version
 
 ---
 

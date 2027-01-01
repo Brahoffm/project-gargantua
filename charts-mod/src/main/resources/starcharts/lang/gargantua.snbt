@@ -1,0 +1,715 @@
+{
+	chapter.39F68563630AEE89.title: "Project Gargantua"
+	quest.1013CA3A02B36AEA.quest_desc: ["4 stacks to a slot, and two tanks for liquids. Click one with a bucket."]
+	quest.1013CA3A02B36AEA.title: "&bTidesteel Drifter Pack"
+	quest.10233E756A6EC3CF.quest_desc: ["Make a Dense Cell."]
+	quest.10233E756A6EC3CF.title: "Four Times the Charge"
+	quest.1023855C178ADF97.quest_desc: ["Find the wreck on a drifting island in the Sundered Belt and bring it what it lacks."]
+	quest.1023855C178ADF97.title: "It Was Only Sleeping"
+	quest.1074C83B15FEC76F.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.1074C83B15FEC76F.title: "&bTidecaller robes"
+	quest.10B770F68FAB91D0.quest_desc: ["The Hollow Merchant sells it for 8 &6Sigils&r. Bring him what he seeks, and beat the weekly boss, to earn them."]
+	quest.10C9A5EBADC502A6.quest_desc: ["Anywhere in the same world."]
+	quest.10E9A4BF5C5C2EEC.quest_desc: ["Gathers dropped items within 16 blocks, and sorts them into chests."]
+	quest.10F98C7ED8E8DDA6.quest_desc: ["One for each kind of magic. Each is made from the things of its own mod. Any of the six will do."]
+	quest.10F98C7ED8E8DDA6.title: "&dA rune circuit"
+	quest.110D806E01229846.quest_desc: ["Its arrows burst into flames."]
+	quest.115E3D451F508697.quest_desc: ["The Rift Extractor makes one after about ten extractions of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.11986166E1C889C1.quest_desc: ["Put one on any side of a chest, drum, silo or machine. It sees by itself what it sits on."]
+	quest.11BC602822238889.quest_desc: ["Board the ship."]
+	quest.11BC602822238889.title: "All Aboard"
+	quest.11BF9FB66678E541.quest_desc: ["Join gold and Singing Quartz into Chimegold."]
+	quest.11BF9FB66678E541.title: "Rings True"
+	quest.11FCB36A197507C5.quest_desc: ["Room for all six runes, and eight rituals at once."]
+	quest.11FCB36A197507C5.title: "&dRune Pod III"
+	quest.120AC59824BEC95A.quest_desc: ["Catches the souls of all that dies within 16 blocks. Put one in your mob farm."]
+	quest.122124F0E8AF214B.quest_desc: ["Throw two different ore stars of the same rank at each other. One place, both things."]
+	quest.122124F0E8AF214B.title: "&bTwo in one"
+	quest.1251AA3A7DC1E748.quest_desc: ["Make Rigplast."]
+	quest.1251AA3A7DC1E748.title: "Future Material"
+	quest.127B2C5350CB5364.quest_desc: ["Hand in the parts on the &6Build and grow&r page. Then choose something to build and watch it take shape on the pad."]
+	quest.127B2C5350CB5364.title: "&6Hall I"
+	quest.129BE98B948112EA.quest_desc: ["Lay them in the direction you look. Curves and slopes come by themselves, and you can ride along."]
+	quest.129BE98B948112EA.title: "&6Conveyors"
+	quest.12BF73EFBB3B4808.quest_desc: ["Make Emberglass."]
+	quest.12BF73EFBB3B4808.title: "Window to the Fire"
+	quest.12E8CB83D02E2B73.quest_desc: ["Make an Overclock Upgrade."]
+	quest.12E8CB83D02E2B73.title: "Keep It Cool"
+	quest.134D1BB846811302.quest_desc: ["Split natural gas in a Gas Separator."]
+	quest.134D1BB846811302.title: "Lighter Than Air"
+	quest.13560F237DE1E351.quest_desc: ["Ore falls into its star, and one dust comes out for every planet that shines. It needs Stardust, which lights three. Add Void Matter as well to light all five."]
+	quest.138EE27B0ECCB7F0.quest_desc: ["It needs no arrows."]
+	quest.13C9DFAF23AFC020.quest_desc: ["Put a black hole into the Goliath Suit. It never needs power again."]
+	quest.13C9DFAF23AFC020.title: "Heart of Darkness"
+	quest.13F0F13F7B5D2A5E.quest_desc: ["The last orbit, for 32 stars. It takes Tidesteel, Beltium and Star Shards."]
+	quest.1413FBB52F3FFF58.quest_desc: ["Find a Dark Piece. There are five, and each lies in another place."]
+	quest.1413FBB52F3FFF58.title: "It Drinks the Light"
+	quest.142620D14F4F8315.quest_desc: ["Make an Upgrade Blank."]
+	quest.142620D14F4F8315.title: "Room to Improve"
+	quest.146267187A71BEB1.quest_desc: ["Shakes ores and &6Stardust&r out of cobblestone, gravel or sand. It works without power, only slower."]
+	quest.146BED1E944F4997.quest_desc: ["The &bAlloy Fuser&r melts up to three things together. It opens up everything that follows."]
+	quest.146BED1E944F4997.title: "&bMid game"
+	quest.1473FC8011E3FAD5.quest_desc: ["Fill a bucket with Duskwater."]
+	quest.1473FC8011E3FAD5.title: "Liquid Cold"
+	quest.14C81849CB069684.quest_desc: ["Make a Cold Core."]
+	quest.14C81849CB069684.title: "Cold Heart"
+	quest.14E9785127300326.quest_desc: ["A hammer that is also a pickaxe, up to 7 by 7. Sneak and right-click the air to change how wide."]
+	quest.157275A6DB38D4A8.quest_desc: ["Landing cracks the ground instead of hurting you, and every fifth hit strikes twice."]
+	quest.157275A6DB38D4A8.title: "&aFaultsteel armor"
+	quest.15B18A1717DDA2BC.quest_desc: ["Grows four crops or trees at once, and keeps the seeds."]
+	quest.162F398A18D23CFF.quest_desc: ["Every stone has a picture of its own."]
+	quest.162F398A18D23CFF.title: "Chiseled"
+	quest.1630C55D10D7DBC9.quest_desc: ["Make the whole Goliath Suit again with Cindersteel. It swims in lava."]
+	quest.1630C55D10D7DBC9.title: "Warm Bath"
+	quest.163C11A71DF9AC13.quest_desc: ["Set a dock on a machine to &6Supply&r. Choose what it should always have, and what it makes comes back."]
+	quest.163C11A71DF9AC13.title: "&6Never empty"
+	quest.16711B1752B30AB6.quest_desc: ["Pick a building or a biome on the &6Scouts&r page. A scout finds the nearest one."]
+	quest.16711B1752B30AB6.title: "&3Over there"
+	quest.169A516E8511C671.quest_desc: ["As far as 1,024 blocks. Keep the chunks at both ends loaded."]
+	quest.16B44E3AC9DB1745.quest_desc: ["They stand up or lie down, the way you place them."]
+	quest.16B44E3AC9DB1745.title: "Pillars"
+	quest.16C6653850B773F4.quest_desc: ["Room for four runes, and three rituals at once."]
+	quest.16C6653850B773F4.title: "&5Rune Pod II"
+	quest.16DF407E7D4D9353.quest_desc: ["Digs 3 by 3 through anything."]
+	quest.16E0599FFACE6773.quest_desc: ["Make a Field Kiln and put Bog Bricks round it."]
+	quest.16E0599FFACE6773.title: "Bigger Fire"
+	quest.16E896990E5A150F.quest_desc: ["Blocking pushes monsters back."]
+	quest.172692EBF2C0119B.quest_desc: ["Holds 32 buckets of one liquid or gas. Break it and the liquid stays inside."]
+	quest.172692EBF2C0119B.title: "&6Drums"
+	quest.172ED9E7226240C5.quest_desc: ["Make a Descent Capsule."]
+	quest.172ED9E7226240C5.title: "The Way Down"
+	quest.17559FB033646225.quest_desc: ["Void Alloy, Core Processors and one of all five singularities. It starts at a billion things, and every singularity you feed it makes more room."]
+	quest.17559FB033646225.title: "&dNexus III"
+	quest.175D285407EACA00.quest_desc: ["Iron, copper and two Stardust make two ingots. Nearly every early machine needs them."]
+	quest.17A34C41F1551748.quest_desc: ["Take the Gravity Core out of a Broken Ring in the Sundered Belt."]
+	quest.17A34C41F1551748.title: "Somebody Lived Here"
+	quest.17F275E35E849197.quest_desc: ["Cut down its eight tentacles and it rises. Kill both arms before you hit the eye. Everyone who is there when it dies gets its heart."]
+	quest.17F275E35E849197.title: "&dThe Unmade"
+	quest.18171C378BAEA129.quest_desc: ["The farther you fall, the harder it hits. You can fly now, so fall far."]
+	quest.182A8192F6278356.quest_desc: ["4,096 items or 5,000 buckets a second."]
+	quest.1841DD5F7E935C4B.quest_desc: ["Make Faultsteel."]
+	quest.1841DD5F7E935C4B.title: "Forged in Light"
+	quest.1860CB761D97792A.quest_desc: ["Make Blackbrass."]
+	quest.1860CB761D97792A.title: "Slippery Customer"
+	quest.18740181453A0A01.quest_desc: ["Make Drift Boots."]
+	quest.18740181453A0A01.title: "Barely Touching"
+	quest.188224009623B117.quest_desc: ["Flat blue plates with six sides, lying over each other like scales."]
+	quest.18ADE1E0D34D2CF5.quest_desc: ["For redstone, lapis, quartz, gold and most metals."]
+	quest.18ADE1E0D34D2CF5.title: "Lunar Catalyst"
+	quest.18DC52472D0727B9.quest_desc: ["Copper, silver and redstone."]
+	quest.18E89D010F9C3587.quest_desc: ["Make all five Shadesteel tools."]
+	quest.18E89D010F9C3587.title: "Full Set"
+	quest.190D61F3F95CFC2B.quest_desc: ["Made of spent fuel, or of plain power once you switch the press to it."]
+	quest.192335CF7E6E1876.quest_desc: ["Its arrows strike a second time."]
+	quest.19566A4F8C8F90F0.quest_desc: ["Made in Starwrought's &6Star Forge&r, from two Marks, a Seal, Rift Essence and more. The strongest metal for Silent Gear."]
+	quest.19C135D3CD4288FE.quest_desc: ["Right-click one dock, then the other, and they are linked. Then set the first one to Take."]
+	quest.19D15E16A8D691DB.quest_desc: ["Make a Perforator."]
+	quest.19D15E16A8D691DB.title: "Holes in Holes"
+	quest.19DFDF2C88AEE1CD.quest_desc: ["Two more to go."]
+	quest.19DFECD3FAB13491.quest_desc: ["Ride a Descent Capsule into the Deep Fault."]
+	quest.19DFECD3FAB13491.title: "Under Everything"
+	quest.19E1F699274A90C9.quest_desc: ["Make Cindersteel."]
+	quest.19E1F699274A90C9.title: "Won't Melt"
+	quest.19EAD04269C08BC9.quest_desc: ["The first star pack. It runs on power, each slot holds 2 stacks, and loose items within 8 blocks fly in."]
+	quest.19EAD04269C08BC9.title: "&5Nightsteel Drifter Pack"
+	quest.19FA97DF7D26529C.quest_desc: ["Find a Pressure Core in a ruin of the Deep Fault."]
+	quest.19FA97DF7D26529C.title: "It Pushes Back"
+	quest.1A12165FE19D1423.quest_desc: ["Make a Leviathan Drill Head."]
+	quest.1A12165FE19D1423.title: "Bigger Bite"
+	quest.1A6497028118E8D0.quest_desc: ["Make a Worldeater Controller and set it down on a wide plate."]
+	quest.1A6497028118E8D0.title: "Think Bigger"
+	quest.1A7DB7C1F4AC4B9D.quest_desc: ["Look for rounded lumps with rings in them, in hills and shallow caves."]
+	quest.1A7FBA5F7B9B3A62.quest_desc: ["Make an Abyssal Processor, the fourth circuit."]
+	quest.1A7FBA5F7B9B3A62.title: "Deep Thought"
+	quest.1AB7D10F3EFD68B8.quest_desc: ["&6Stage 1: by hand&r" "" "Craft a Hand Scanner and look for Seep."]
+	quest.1AB7D10F3EFD68B8.title: "Prospector"
+	quest.1ADF61E098001E84.quest_desc: ["270 slots of 64 stacks. It does everything the others do, and never needs power."]
+	quest.1ADF61E098001E84.title: "&dBlack Hole Drifter Pack"
+	quest.1B122676B8B4E54B.quest_desc: ["Void Matter, Stellar Alloy and netherite, fused."]
+	quest.1B26C51E551E1E0C.quest_desc: ["Link two airtight doors into an airlock with a Rig Hammer."]
+	quest.1B26C51E551E1E0C.title: "One at a Time"
+	quest.1B3062486AF3601F.quest_desc: ["Kill ten &eDelvers&r. They hear your drill from 48 blocks away, and Faultrock does not stop them."]
+	quest.1B3062486AF3601F.title: "They heard you"
+	quest.1B46DDD60260B700.quest_desc: ["Join Ferrotite and Coke into Rigsteel."]
+	quest.1B46DDD60260B700.title: "Ready to Drill"
+	quest.1B6ABB899D147C23.quest_desc: ["Keep a million things in your Nexus at once."]
+	quest.1B6ABB899D147C23.title: "&eA million things"
+	quest.1B75878010297C1A.quest_desc: ["Runes make a machine faster, cheaper to run or luckier. Each machine has room for three."]
+	quest.1B75878010297C1A.title: "Runes"
+	quest.1B984B3CB88E29CC.quest_desc: ["Be near when the rock cracks and everything comes up."]
+	quest.1B984B3CB88E29CC.title: "There It Goes"
+	quest.1BA3E3CF3684092D.quest_desc: ["Reach the bottom of the Deep Fault."]
+	quest.1BA3E3CF3684092D.title: "Lake of Light"
+	quest.1BC08EBC9E6A0549.quest_desc: ["The Singularity Press makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.1BC1DB1A06D252D6.quest_desc: ["Keep a billion things in your Nexus at once. Nobody will count them."]
+	quest.1BC1DB1A06D252D6.title: "&6A billion things"
+	quest.1BDAFA3665BC3C4C.quest_desc: ["The Unmaker goes into it. It breaks anything, up to 7 by 7."]
+	quest.1C0CD3F77E8F76E1.quest_desc: ["Finish all four stages of the digger."]
+	quest.1C0CD3F77E8F76E1.title: "Worldeater"
+	quest.1C31B6B799E7E266.quest_desc: ["Blocking sets the monster on fire."]
+	quest.1C397DD42A528310.quest_desc: ["Raise a Launch Gate, fill it and open it."]
+	quest.1C397DD42A528310.title: "The Way Is Open"
+	quest.1C49ADF37523BD1D.quest_desc: ["Your first bag of its own space, with 27 slots. Sneak and use it in the air to put it on your back. &6Shift + B&r opens it there. Sneak and use it on a block to put it down like a chest."]
+	quest.1C49ADF37523BD1D.title: "&6Leather Drifter Pack"
+	quest.1C51A1711F1202C9.quest_desc: ["Pour the pad, the first stage of the Faultbreaker."]
+	quest.1C51A1711F1202C9.title: "Solid Ground"
+	quest.1CAE9176B10C76B2.quest_desc: ["Make a Fault Processor."]
+	quest.1CAE9176B10C76B2.title: "Sixth and Last"
+	quest.1CB1A35443724039.quest_desc: ["Five Black Holes in one. The last recipe wants four of these."]
+	quest.1CB9175143F96559.quest_desc: ["Make the whole Goliath Suit again with Beltium. It flies."]
+	quest.1CB9175143F96559.title: "Lift-Off"
+	quest.1CC183A48A0611C8.quest_desc: ["Free the First Ember with a catalyst in the Faultbreaker."]
+	quest.1CC183A48A0611C8.title: "First Ember"
+	quest.1D1AA0533A9152EB.quest_desc: ["Raise a Field Still and fill a bucket with Rig Fuel."]
+	quest.1D1AA0533A9152EB.title: "Distilled"
+	quest.1D30243BB28E8282.quest_desc: ["Tin, silver and glowstone."]
+	quest.1D455D046D3C233C.quest_desc: ["For Tidesteel, Beltium and Star Shards."]
+	quest.1D455D046D3C233C.title: "Nebula Catalyst"
+	quest.1D5AADFE1CDD0C2B.quest_desc: ["Each piece of the last set melts the same piece of all three sets around a &5Cosmic Black Hole&r. The Voidwalker's Crown and The Unmaker already have theirs inside."]
+	quest.1D5AADFE1CDD0C2B.title: "&5One to a piece"
+	quest.1D5EF0BF6938A02E.quest_desc: ["Sprays of fine golden needles."]
+	quest.1D75EEFA5A76ED7E.quest_desc: ["The metal of the Leviathan. A whole set of armor takes 24."]
+	quest.1D7F3E24BCC6BBFA.quest_desc: ["Only what is on its list passes, or everything but that."]
+	quest.1D9D304758D23A5D.quest_desc: ["Make a Heat Upgrade."]
+	quest.1D9D304758D23A5D.title: "Turn It Up"
+	quest.1DB3C50FC51252E0.quest_desc: ["Three pads, each making 1,024 at a time. It needs Nexus II."]
+	quest.1DB3C50FC51252E0.title: "&5Hall II"
+	quest.1DDDE36C34F0ABBD.quest_desc: ["Finish all four stages of the Faultbreaker."]
+	quest.1DDDE36C34F0ABBD.title: "Faultbreaker"
+	quest.1DFC8EA58697357A.quest_desc: ["Cook iron in Seep to make Ferrotite."]
+	quest.1DFC8EA58697357A.title: "First Metal"
+	quest.1E1F8A175EE219E9.quest_desc: ["Craft a Seep Crucible."]
+	quest.1E1F8A175EE219E9.title: "Low Heat"
+	quest.1E25EC5CAA092120.quest_desc: ["For Faultsteel and Stardust. The best one does everything."]
+	quest.1E6EAC69EE103625.quest_desc: ["Its arrows push a wave where they hit."]
+	quest.1E72D01AB1D16853.quest_desc: ["One galaxy with 32 stars."]
+	quest.1E72D01AB1D16853.title: "&dEvery place taken"
+	quest.1EA7D75E206290B7.quest_desc: ["A black hole you can read."]
+	quest.1F02371C510CEE1C.quest_desc: ["The floor of a galaxy takes 24 of them."]
+	quest.1F0627017364F8C9.quest_desc: ["Made of liquids, by pipe or by bucket."]
+	quest.1F49E3D51F76F528.quest_desc: ["Make a Circuit Press."]
+	quest.1F49E3D51F76F528.title: "Mass Production"
+	quest.1F5E03B981608D0C.quest_desc: ["Make a Core Rod."]
+	quest.1F5E03B981608D0C.title: "Handle with Care"
+	quest.1F7AE6EC9AAD279F.quest_desc: ["Put one against each of two machines. Shuttles fly items, liquids, gas and power between them."]
+	quest.1F7AE6EC9AAD279F.title: "&6Shuttle docks"
+	quest.30404D3DE8A43E13.quest_desc: ["Add all seven rooms to the Faultbreaker."]
+	quest.30404D3DE8A43E13.title: "A Room for Everything"
+	quest.306F237AF4B4C375.quest_desc: ["Use a star on the finished heart. It grows, flares, and what it sheds waits inside. Pipes can take it out."]
+	quest.306F237AF4B4C375.title: "&dA small galaxy"
+	quest.30B9CB302AE1A55A.quest_desc: ["Make a Works Controller. It can become fourteen different things."]
+	quest.30B9CB302AE1A55A.title: "The Works"
+	quest.30C9AB15A13953F6.quest_desc: ["Etch a board in acid and make a Pressure Circuit."]
+	quest.30C9AB15A13953F6.title: "Fine Print"
+	quest.30D4CD41668E54E5.quest_desc: ["Place it and use the tiles on it: they lay themselves, 5 by 5. Keep the 4 blocks above them free."]
+	quest.311455317836DD7D.quest_desc: ["Crushes 128,000 points of almost anything into one singularity. What makes up 51% of it decides the kind. Point at an item in its window to see what it counts for."]
+	quest.312AB618C41CF339.quest_desc: ["Make an Oxygen Station. With power, it fills the tank of every Goliath Suit within 4 blocks."]
+	quest.312AB618C41CF339.title: "Deep Breath"
+	quest.316A89067E754D61.quest_desc: ["The sixth and last rank, a black hole that gives 32 times as much."]
+	quest.316A89067E754D61.title: "&5Quasar"
+	quest.319872A1314E7C59.quest_desc: ["Make Night Goggles."]
+	quest.319872A1314E7C59.title: "Seeing Violet"
+	quest.31E01EE3396A39AB.quest_desc: ["Make a Fault Rod."]
+	quest.31E01EE3396A39AB.title: "Glowing Report"
+	quest.3258BC1332B00719.quest_desc: ["Raise the first stage of the Leviathan."]
+	quest.3258BC1332B00719.title: "Four Legs in the Deep"
+	quest.32821525BD7F25CA.quest_desc: ["Craft a Rig Hammer."]
+	quest.32821525BD7F25CA.title: "Persuasion"
+	quest.32ABCCCD7368A430.quest_desc: ["Bring up Deep Amber with a Core Drill."]
+	quest.32ABCCCD7368A430.title: "From the Deep"
+	quest.32BA31020AEF8B48.quest_desc: ["Ruby breaks out in jagged clusters, sapphire in long columns, and peridot in round glassy grains."]
+	quest.32BA31020AEF8B48.title: "Three stones"
+	quest.32FBF8D5C5690DB4.quest_desc: ["Eight different machine chips in one hall."]
+	quest.32FBF8D5C5690DB4.title: "&bA full rack"
+	quest.33DA2CC6E621F3E7.quest_desc: ["The material goes in one side and a catalyst in the other. They circle, they meet, and a star falls out."]
+	quest.346D3EC26F9A2EB9.quest_desc: ["The best of its kind."]
+	quest.34782BA9CF19105E.quest_desc: ["Heavy dark cubes, deep down."]
+	quest.34915AC91E40A755.quest_desc: ["Breathe, see and swim fast under water. Every hit pushes a wave through the monsters around."]
+	quest.34915AC91E40A755.title: "&bTidesteel armor"
+	quest.34E1A0D9ABDE5BEE.quest_desc: ["Bring up Pitchstone with Heavy Mud and a Pressium head."]
+	quest.34E1A0D9ABDE5BEE.title: "It Glows by Itself"
+	quest.34EBB306CFFBA155.quest_desc: ["Make a Climbing Line."]
+	quest.34EBB306CFFBA155.title: "The Quick Way Up"
+	quest.35287AD31E7E0057.quest_desc: ["As far as 96 blocks. The better chip of two linked docks counts."]
+	quest.352BF0404FB4CFE9.quest_desc: ["With all four robes your spells cost no mana at all."]
+	quest.352BF0404FB4CFE9.title: "&dSpells without end"
+	quest.3537CF70A663DD43.quest_desc: ["&6Stage 4: cold power&r" "" "Make a Pressium Canister. Duskium no longer fades while you carry it."]
+	quest.3537CF70A663DD43.title: "Kept in the Dark"
+	quest.35576776CA3C07E3.quest_desc: ["All five stars on one weapon."]
+	quest.35576776CA3C07E3.title: "&dFull sky"
+	quest.358C11A611995B51.quest_desc: ["80 items a second. Right-click a placed belt with it to swap them."]
+	quest.35BA6312B7CBAB11.quest_desc: ["Right-click sends a crack along the ground."]
+	quest.35BBF478073EE31B.quest_desc: ["320 items a second."]
+	quest.35C5C843D82496B8.quest_desc: ["Step aboard. The compass takes you back again too."]
+	quest.35C5C843D82496B8.title: "&bOut of the void"
+	quest.35CEB8997C2BD317.quest_desc: ["&6Stage 6: the Worldeater&r" "" "Go through the Launch Gate to the Sundered Belt."]
+	quest.35CEB8997C2BD317.title: "One Small Step"
+	quest.35EF10A006B5AE97.quest_desc: ["Make a Hard Hat and Rig Boots."]
+	quest.35EF10A006B5AE97.title: "Dressed for Work"
+	quest.361CAA000CBDE9EA.quest_desc: ["From one iron ingot and a pool of green liquid to three machines the size of ships. Craft the &6Gargantua Guide&r from a book and an iron nugget: it goes with these quests, stage by stage."]
+	quest.361CAA000CBDE9EA.title: "&6IronStar Industries"
+	quest.3667F237CE931D19.quest_desc: ["Black pitch, with seams that glow. You will see it before it sees you."]
+	quest.36AC360D02787AC0.quest_desc: ["Tops up the stack in your hand while you build."]
+	quest.36EA22A80502820B.quest_desc: ["The &dVoid Collector&r pulls Void Matter out of nothing. It is slow, so start early, and give it Speed and Fortune Runes."]
+	quest.36EA22A80502820B.title: "&dVery late game"
+	quest.3702CD5A3CA8FAA8.quest_desc: ["Turns the relics of the Rift bosses into &dRift Essence&r and more. A Nether Star works too, but rarely gives Essence."]
+	quest.370C7B83726D4DB9.quest_desc: ["Shows off a singularity from Starwrought."]
+	quest.372EA42F031B68EB.quest_desc: ["The fifth star wants a relic of one of the three bosses in the &5Hollow Rift&r. Any of them will do. Tick this once you have one."]
+	quest.372EA42F031B68EB.title: "&5A relic of the Rift"
+	quest.378A976691806932.quest_desc: ["Each tank now holds 512 buckets."]
+	quest.37FCF7D8881E74FB.quest_desc: ["Find an Abyssal Heart."]
+	quest.37FCF7D8881E74FB.title: "It Beats"
+	quest.3885EF5751FCC003.quest_desc: ["Put Seep Diamond on a drill head."]
+	quest.3885EF5751FCC003.title: "Hard as It Gets"
+	quest.38A8A443DADE76C9.quest_desc: ["Sixteen chiseled blocks of iridium, enderium or platinum."]
+	quest.38A8A443DADE76C9.title: "&6Showing off"
+	quest.3939DFB7C2818801.quest_desc: ["Make all four pieces of the Goliath Suit, our mech suit. Charge its core at a battery."]
+	quest.3939DFB7C2818801.title: "Heavy Metal"
+	quest.39872E95DA288A07.quest_desc: ["For packs with tanks. Each one now holds 64 buckets."]
+	quest.39872E95DA288A07.title: "Bigger Tanks I"
+	quest.39B2B3CA94C67F34.quest_desc: ["Click two corners of a building, then sneak and click to save it."]
+	quest.39E8624C8296A6C3.quest_desc: ["Make a Ship Dock. It charges the ship and changes its parts and colors."]
+	quest.39E8624C8296A6C3.title: "Dry Dock"
+	quest.39FC30B85AC90303.quest_desc: ["Swap a casing for a Rune Hatch to connect pipes and cables. Every big machine that needs power needs one."]
+	quest.3A353A01FFE5AC03.quest_desc: ["Bucket up Seep from a pool in a cave or a swamp."]
+	quest.3A353A01FFE5AC03.title: "Something Green Down There"
+	quest.3A35C9B5F87BC72D.quest_desc: ["312 building blocks, made of our own stones, metals and gems. Cut them in a &6Stonecutter&r or with Rechiseled's chisel, and change them back whenever you like. Tick this to begin."]
+	quest.3A35C9B5F87BC72D.title: "&6Built from the stars"
+	quest.3AB026721D3D5528.quest_desc: ["Everything here starts with Stardust. Keep the sieve running."]
+	quest.3AB81C9784828170.quest_desc: ["Make a Valve Board, the first circuit."]
+	quest.3AB81C9784828170.title: "It Glows, So It Works"
+	quest.3B5867F9FA6EBC28.quest_desc: ["&dLumen Moths&r circle where Star Shards grow."]
+	quest.3B5867F9FA6EBC28.title: "Follow the moths"
+	quest.3B6400005E21276D.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.3B7CB74221584DCA.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.3B9A047081987244.quest_desc: ["Go down to the &aDeep Fault&r, under a Faultbreaker that dug too deep."]
+	quest.3B9A047081987244.title: "&aNobody down here is friendly"
+	quest.3BCD490B1D04C555.quest_desc: ["Kill five &6Leech Mites&r. Each bite costs your suit 40,000 FE, and killing the thief gives it back."]
+	quest.3BCD490B1D04C555.title: "Pest control"
+	quest.3C8B4DAFA1172621.quest_desc: ["Make an Auto Bench."]
+	quest.3C8B4DAFA1172621.title: "Look, No Hands"
+	quest.3C9AB8A788EC6F9D.quest_desc: ["Bring Oru the weapon and a &6Black Hole&r. It never breaks again, every power grows, and it can open a black hole."]
+	quest.3C9AB8A788EC6F9D.title: "&6Awakened"
+	quest.3CC8B43B407A6DA9.quest_desc: ["Made of the souls a Soul Lantern catches."]
+	quest.3D10C47112517EA8.quest_desc: ["Four Black Holes 1x, four relics of each of the eight big machines, and much more. Chapter 3 shows every road to it. Each one becomes a thing without end."]
+	quest.3D10C47112517EA8.title: "&dCosmic Black Hole"
+	quest.3D308E92D464A553.quest_desc: ["The last step: 8,192 buckets in one drum."]
+	quest.3D62EC6719B0BC00.quest_desc: ["He sells it for 8 &6Sigils&r. The void metal needs one for each ingot."]
+	quest.3D88A93FA73305A9.quest_desc: ["640 items a second."]
+	quest.3D8C2A1C2738EB0A.quest_desc: ["Dig up a Planet Seed with a catalyst in the Worldeater."]
+	quest.3D8C2A1C2738EB0A.title: "Planet Seed"
+	quest.3D9FFB12E5818CA4.quest_desc: ["Make Tidesteel."]
+	quest.3D9FFB12E5818CA4.title: "Under Pressure"
+	quest.3DA27903A0DC62E9.quest_desc: ["Beat &dthe Devourer&r in the Hollow Rift. Everyone who is there when it dies gets one."]
+	quest.3EB3191E1B63AC66.quest_desc: ["Bring up a Drowned Moon with a catalyst in the Leviathan."]
+	quest.3EB3191E1B63AC66.title: "Drowned Moon"
+	quest.3EE6C7A268AB7EA4.quest_desc: ["Redstone, quartz and Star Alloy, fused."]
+	quest.3EF90AD167F982B3.quest_desc: ["Finish all four stages of the platform."]
+	quest.3EF90AD167F982B3.title: "Leviathan"
+	quest.3EF92751BB28769D.quest_desc: ["One of every other card: Speed, Priority, Share, Keep and Redstone."]
+	quest.3EF92751BB28769D.title: "A full deck"
+	quest.3F362B630BEF7228.quest_desc: ["Good for 8 collisions. It makes stars of coal, copper, iron and most of the World Stars. Any better catalyst will do too."]
+	quest.3F362B630BEF7228.title: "Ember Catalyst"
+	quest.3F8C44607E99AB32.quest_desc: ["Beat &dthe Unmade&r in the Hollow Rift. Everyone who is there when it dies gets one."]
+	quest.3F96F0B59636E580.quest_desc: ["Star Alloy, gold and a diamond, fused."]
+	quest.3FA2AB0B6DDB2462.quest_desc: ["Make an Air Maker."]
+	quest.3FA2AB0B6DDB2462.title: "Take a Breath"
+	quest.3FCBFCDEE92CEFA2.quest_desc: ["Make the whole Goliath Suit again with Faultsteel. Its drill digs 7 by 7, and it finds ores."]
+	quest.3FCBFCDEE92CEFA2.title: "Heavy Digging"
+	quest.3FF6A1D7F26B1088.quest_desc: ["Put a rune circuit into the pod. It fills up with its own magic out of your Nexus."]
+	quest.3FF6A1D7F26B1088.title: "&dNo power needed"
+	quest.500A3F7ED6405939.quest_desc: ["Jump the rings, and do not hit it while it guards. Everyone who is there when it dies gets its mirror."]
+	quest.500A3F7ED6405939.title: "&dThe Echo"
+	quest.50560795318CF507.quest_desc: ["Blow up a Quasar in the window of the heart. It gives up to four hours of its work at once, and then it is gone. Let it shine there first."]
+	quest.50560795318CF507.title: "&cSupernova"
+	quest.5099EEFB32B221B9.quest_desc: ["Hold it and right-click in the &6End&r or the &6Sundered Belt&r. It points to the nearest ship. Within 200 blocks it takes you aboard."]
+	quest.50B40E8CFD4F07B1.quest_desc: ["Hear something on the radio of the ship. It says one line on each flight."]
+	quest.50B40E8CFD4F07B1.title: "Somebody Is Listening"
+	quest.50B801AAB620FF76.quest_desc: ["Use it on a placed Rigsteel Drum: four times the room, and nothing is lost."]
+	quest.50C141842312F21E.quest_desc: ["Make a Dusk Rod. Side by side they give more."]
+	quest.50C141842312F21E.title: "Better Together"
+	quest.50F551CE44CC0AF7.quest_desc: ["Craft a Parts Bench."]
+	quest.50F551CE44CC0AF7.title: "Made to Measure"
+	quest.5107D3FECDC4D5E9.quest_desc: ["Nothing can hurt you. You fly, you never go hungry, and you have the powers of all three sets. Only in the Hollow Rift its protection sleeps."]
+	quest.5107D3FECDC4D5E9.title: "&dWearing a black hole"
+	quest.5108256389798079.quest_desc: ["No fire and no knockback. What hurts you heats the core until it bursts."]
+	quest.5108256389798079.title: "&6Beltium armor"
+	quest.513E153DFE391A0C.quest_desc: ["&6Stage 3: the works&r" "" "Make Pressteel in the Field Kiln."]
+	quest.513E153DFE391A0C.title: "Holds Under Load"
+	quest.5169B438327C11BC.quest_desc: ["Make a Deep Upgrade for the Faultbreaker."]
+	quest.5169B438327C11BC.title: "Pressure from Below"
+	quest.51C470B248AAFED2.quest_desc: ["The drones turn a pattern into a machine chip, out of the real parts of that machine and a Blank Chip. Now the hall can do its recipes."]
+	quest.51C470B248AAFED2.title: "&bIt learns"
+	quest.51C8A3161A8E7035.quest_desc: ["Grow what you need out of tiny stars. No power, no water, no replanting. The &6Gargantua Guide&r has its chapters."]
+	quest.51C8A3161A8E7035.title: "&dConjunction"
+	quest.51DBB1C73385EE0B.quest_desc: ["Build it on the &6Rune Pod&r page of the hall. It joins the right side, and its drones dress for the job."]
+	quest.51DBB1C73385EE0B.title: "&dThe Rune Pod"
+	quest.51E1DE69EE2E7BAD.quest_desc: ["Some stars break the rules. The Wanderer makes the others faster, the Echo copies its neighbour, and nobody knows what the Wishing Star will give."]
+	quest.51E1DE69EE2E7BAD.title: "&dA Wonder Star"
+	quest.51FBE3A826C676D8.quest_desc: ["Keeps what your machines make, and brings it where you need it. It all starts with &6Rigsteel&r from IronStar Industries. The Gargantua Guide explains every part under the Starhold bookmark."]
+	quest.51FBE3A826C676D8.title: "&bStarhold"
+	quest.520D0F9F2AD0222B.quest_desc: ["Smooth veins that branch through the rock like lightning."]
+	quest.523DBF609F9CBA1D.quest_desc: ["Three copper and one tin. Mix the dusts by hand, or let a machine melt the ingots."]
+	quest.524531EFE05D5DD6.quest_desc: ["Square terraces that step inwards, each in another colour. Rare in the End, common in the Sundered Belt."]
+	quest.524531EFE05D5DD6.title: "&dIridium"
+	quest.52778B0A01E5E36E.quest_desc: ["Raise the first stage of the Worldeater."]
+	quest.52778B0A01E5E36E.title: "Hold On"
+	quest.528433D1E0A70968.quest_desc: ["Each giant brings up a metal that nothing else does. The &6Parts Bench&r turns it into armor, weapons and spell gear. The &6Gargantua Guide&r says what every piece can do."]
+	quest.528433D1E0A70968.title: "&bStar Armory"
+	quest.529963DC55956A0A.quest_desc: ["The &5Umbral Cleaver&r hits half as hard again where it is dark."]
+	quest.529963DC55956A0A.title: "&5Made of Teeth"
+	quest.529B5A23E11140F7.quest_desc: ["Make the whole Goliath Suit again with Tidesteel. It swims fast and sees far in the deep."]
+	quest.529B5A23E11140F7.title: "Deep Diver"
+	quest.52B4AF052A6CE0D6.quest_desc: ["Have every kind of Faultbreaker supply at once."]
+	quest.52B4AF052A6CE0D6.title: "Well Stocked"
+	quest.52CAFCE1F5C16016.quest_desc: ["Turns a Pressteel Drum into a Nightsteel Drum: 512 buckets, and it stands any heat."]
+	quest.52E146781B2449D9.quest_desc: ["Get a used supply back after an hour of work. It can be made fresh again."]
+	quest.52E146781B2449D9.title: "Waste Not"
+	quest.534FEDDC5BCC269C.quest_desc: ["Have every kind of rod at once."]
+	quest.534FEDDC5BCC269C.title: "Six of a Kind"
+	quest.535ED36B7CB3A029.quest_desc: ["Cook lava, Tar and Coke into Tarfire."]
+	quest.535ED36B7CB3A029.title: "Hotter Than Lava"
+	quest.536281BE23BE461B.quest_desc: ["The fourth rank gives eight times as much. That is eight Dwarfs in one."]
+	quest.536281BE23BE461B.title: "&6Giant"
+	quest.536C1C2CD0591BA4.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+	quest.537D6B737F0CABF9.quest_desc: ["Fill a bucket with Faultlight."]
+	quest.537D6B737F0CABF9.title: "Light from Below"
+	quest.53E86BD68E57D613.quest_desc: ["Make a Ship Beacon. It calls your ship to you from anywhere in the Belt."]
+	quest.53E86BD68E57D613.title: "Come Here"
+	quest.544D706F86578706.quest_desc: ["Bring up Duskium Ore. It fades while you carry it."]
+	quest.544D706F86578706.title: "Handle Quickly"
+	quest.546C0F6D4EA5217A.quest_desc: ["Bring him what he seeks. Each gift earns a Mark, a skill point and 1 to 3 Hollow Sigils. Keep the Marks."]
+	quest.549692FB863EBB24.quest_desc: ["For drums, or for a silo: in its window it gives four times the room."]
+	quest.54B7D5CFAABC4C16.quest_desc: ["The Nether has fewer ores, in bigger veins. Take one block along whole, with Silk Touch."]
+	quest.54B7D5CFAABC4C16.title: "&cBelow"
+	quest.54D1CBDC2523D029.quest_desc: ["Make Nightcopper in the Arc Kiln."]
+	quest.54D1CBDC2523D029.title: "No Resistance"
+	quest.54EA9B850ECBD354.quest_desc: ["Make a Battery Bank."]
+	quest.54EA9B850ECBD354.title: "For a Rainy Day"
+	quest.5508F6AC82F8B5C9.quest_desc: ["Burns matter for power, up to a singularity. It takes two minutes to reach full strength."]
+	quest.554562825F1B3FA8.quest_desc: ["What is left when a boss of the Rift comes undone."]
+	quest.554922C2A3228728.quest_desc: ["Smelts and fuses in bulk."]
+	quest.557C302B7BB98039.quest_desc: ["Try 32 iron ingots and an Ember Catalyst. Any star will do."]
+	quest.557C302B7BB98039.title: "&6Your first star"
+	quest.557D646FA977EA59.quest_desc: ["Something sleeps under the &aLake of Light&r. Stay there, and it wakes."]
+	quest.557D646FA977EA59.title: "&a&lBack to Sleep"
+	quest.55C26AEF5BCA0759.quest_desc: ["Every star is a singularity. Make them in Starwrought's Singularity Press."]
+	quest.55C940D1664C9C88.quest_desc: ["Make Shadesteel."]
+	quest.55C940D1664C9C88.title: "Shade Upon Shade"
+	quest.55D688D9D83EFC01.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.560B588C2D855354.quest_desc: ["512 items or 640 buckets a second."]
+	quest.561970C840A0967E.quest_desc: ["Blocking gives part of the damage back."]
+	quest.561D64C44D9D5EA7.quest_desc: ["Speak with Oru, beside the forge. They walk you through your first weapon and reward each step."]
+	quest.561D64C44D9D5EA7.title: "&bThe last of the Sereth"
+	quest.56289C5C623896DF.quest_desc: ["Make a Radiation Meter."]
+	quest.56289C5C623896DF.title: "Click, Click"
+	quest.5659DEE7167B5EEB.quest_desc: ["Pulls ores out of the ground without digging a hole. Each dimension gives different ones."]
+	quest.56A74E32FF5B3BAB.quest_desc: ["From here on you can search it."]
+	quest.56A74E32FF5B3BAB.title: "Gold Drifter Pack"
+	quest.57068B24DD54AAA2.quest_desc: ["108 slots, and nowhere near the end."]
+	quest.57068B24DD54AAA2.title: "Diamond Drifter Pack"
+	quest.57274FE5C7DDCDFF.quest_desc: ["The Voidwalker's Crown goes into this one."]
+	quest.57A294B3E48B1059.quest_desc: ["The Rune Pod does the rituals of magic mods. It starts with Blank Runes."]
+	quest.57A294B3E48B1059.title: "&dRunes"
+	quest.57BCCCA9845B3F58.quest_desc: ["Thin pale leaves, stacked like torn foil. The higher you look, the more there is."]
+	quest.57BEC4CCDCC68848.quest_desc: ["The metal of the Faultbreaker. A whole set of armor takes 24."]
+	quest.57F089C3A87D4A42.quest_desc: ["Go down into the cabin of the ship."]
+	quest.57F089C3A87D4A42.title: "Home Away From Home"
+	quest.57FF9825D975F5E3.quest_desc: ["Six loops of light turn behind whoever wears it."]
+	quest.584EEA0745FE73CC.quest_desc: ["Save your levels before a dangerous trip, and take them back later."]
+	quest.584EEA0745FE73CC.title: "XP Tank I"
+	quest.585A640D301ADA66.quest_desc: ["Place it with room behind it: that is where the tower goes up."]
+	quest.58794CC8F86D5CB4.quest_desc: ["Fire and lava can no longer hurt it."]
+	quest.58794CC8F86D5CB4.title: "Netherite Drifter Pack"
+	quest.587E052DB15D3719.quest_desc: ["Make an Ore Washer."]
+	quest.587E052DB15D3719.title: "Rinse and Repeat"
+	quest.58A3EF8C9B478DBC.quest_desc: ["The Star Foundry makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.58CD7B836DA2915F.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.58D94AF176EA61AD.quest_desc: ["Bricks with a little star inside. They light up a room without a lamp in sight."]
+	quest.58D94AF176EA61AD.title: "&eStar-lit"
+	quest.58D959C1DDCB169B.quest_desc: ["Make a Powered Crusher."]
+	quest.58D959C1DDCB169B.title: "No More Cranking"
+	quest.58EC38BE0F4548B3.quest_desc: ["Find Beltium in the Sundered Belt."]
+	quest.58EC38BE0F4548B3.title: "Pieces of a World"
+	quest.58F9C2B29328DBCC.quest_desc: ["All five kinds at 3x, and a relic of each Rift boss, in the Star Forge. The heart of all cosmic gear."]
+	quest.59470B41B2B42DB0.quest_desc: ["Put the five Dark Pieces together."]
+	quest.59470B41B2B42DB0.title: "The Fifth"
+	quest.597DB6FD9AA47753.quest_desc: ["Open the sealed room of an Archive."]
+	quest.597DB6FD9AA47753.title: "In Order of Weight"
+	quest.5A0D2DCB1C1B0CFB.quest_desc: ["Make a Pressure Pump, for a room nothing presses on."]
+	quest.5A0D2DCB1C1B0CFB.title: "Take Off Your Helmet"
+	quest.5A27CBF3E2E0D1AA.quest_desc: ["Make a Hover Crate. Sneak and right-click to push it."]
+	quest.5A27CBF3E2E0D1AA.title: "Push It Along"
+	quest.5A4FF056B74E2058.quest_desc: ["Run short of oxygen near a &3Breather&r, and it comes to you. Stand under it until your suit is full."]
+	quest.5A4FF056B74E2058.title: "Borrowed Breath"
+	quest.5A51A72BA5EDB6CF.quest_desc: ["Dig up Coreglass."]
+	quest.5A51A72BA5EDB6CF.title: "The Glow Inside"
+	quest.5A5DE0770EC1B61D.quest_desc: ["Make a Compressor."]
+	quest.5A5DE0770EC1B61D.title: "Squeeze"
+	quest.5A6A5E9F808435DB.quest_desc: ["Only its head can be hurt. Get off the glowing line before it bursts out of the floor. Everyone who is there when it dies gets a fang."]
+	quest.5A6A5E9F808435DB.title: "&dThe Devourer"
+	quest.5AAC1370E72975BE.quest_desc: ["Beat &dthe Echo&r in the Hollow Rift. Everyone who is there when it dies gets one."]
+	quest.5AB2B1A5ACE93B23.quest_desc: ["Pale green splinters, standing on end."]
+	quest.5AC0D733771A3C47.quest_desc: ["A ship that no one here built hangs in the void. Its forge fuses singularities into the weapons you already have. The &6Gargantua Guide&r has its chapters."]
+	quest.5AC0D733771A3C47.title: "&dStar Touched"
+	quest.5AE9775A932A309B.quest_desc: ["Before the first block was placed, there was only the Hollow. The &6Gargantua Guide&r tells the rest, under the Hollow Void bookmark. Craft it from a book and an iron nugget."]
+	quest.5AE9775A932A309B.title: "&dHollow Void"
+	quest.5B4FF028DEE9756A.quest_desc: ["&6Stage 7: the Faultbreaker&r" "" "Make a Faultbreaker Controller and set it down on open ground."]
+	quest.5B4FF028DEE9756A.title: "Third Time Is a Charm"
+	quest.5B522B6062086656.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.5B57681874F8F54C.quest_desc: ["Bring up Abyssite."]
+	quest.5B57681874F8F54C.title: "From the Bottom"
+	quest.5B5A70A2165B47A8.quest_desc: ["He comes to spawn every other day, and leaves at midnight. &6/hollow&r says where he is. Tick this once you have met him."]
+	quest.5B5A70A2165B47A8.title: "&5The Hollow Merchant"
+	quest.5B6E5679DCAB8DF5.quest_desc: ["The Meteor Drill makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.5B88300911993957.quest_desc: ["Craft a &6Gargantua Guide&r from a book and an iron nugget. Its Starwrought bookmark explains every machine, in the same order as these quests."]
+	quest.5B88300911993957.title: "&6Starting out"
+	quest.5B9A4FF69C020894.quest_desc: ["Carry Coremelt in a Melt Bucket."]
+	quest.5B9A4FF69C020894.title: "Super Lava"
+	quest.5BF1C950F7D272C0.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.5BF1C950F7D272C0.title: "&6Starweaver robes"
+	quest.5C12E7144887620A.quest_desc: ["One tower that all your storage is linked to, and a factory beside it. The &6Gargantua Guide&r explains it under the Nexus bookmark. You need Pressteel and circuits from IronStar Industries first."]
+	quest.5C12E7144887620A.title: "&bThe Nexus"
+	quest.5C18EA5057BA2F80.quest_desc: ["Jump to a place you have been to."]
+	quest.5C18EA5057BA2F80.title: "There and There"
+	quest.5C5FC2253AF42C42.quest_desc: ["They feed your spells, and carry the same powers as the armor. They work with both spell mods at once."]
+	quest.5C5FC2253AF42C42.title: "&aFaultseer robes"
+	quest.5C7EE1277206577E.quest_desc: ["Smelt Pitchstone in Bite."]
+	quest.5C7EE1277206577E.title: "Hot Metal"
+	quest.5CA2608D66F989B0.quest_desc: ["Press &6Place&r, click where the building should stand, and let the builders finish it. They use the blocks in your Nexus."]
+	quest.5CA2608D66F989B0.title: "&aTwice as nice"
+	quest.5CA9227B062DDA87.quest_desc: ["Make a Bulkhead Door or a Star Door, so that the air stays in."]
+	quest.5CA9227B062DDA87.title: "Shut the Door"
+	quest.5CF7AD744781D3C8.quest_desc: ["Make Nightsteel."]
+	quest.5CF7AD744781D3C8.title: "Reactor Grade"
+	quest.5D31295DA883F054.quest_desc: ["Big machines are built from casings, frames and lamps. Place the machine's controller and right-click it: a hologram shows what goes where."]
+	quest.5D31295DA883F054.title: "Building big"
+	quest.5D3F98AF009F9C18.quest_desc: ["Lead, platinum and ender pearls. The hardest of the alloys."]
+	quest.5D3F98AF009F9C18.title: "&3Enderium"
+	quest.5D408405049B8525.quest_desc: ["Find Singing Quartz in the deep caves."]
+	quest.5D408405049B8525.title: "Did You Hear That?"
+	quest.5D423987D72EFC37.quest_desc: ["1,280 items a second. Hold on."]
+	quest.5D688B90EC219808.quest_desc: ["Eight blocks around one Stardust. The sieve gets through compressed cobblestone faster than loose."]
+	quest.5D688B90EC219808.title: "Compressed blocks"
+	quest.5D7435ED95DB0CF6.quest_desc: ["Eats from the pack when you are hungry. It leaves your golden apples alone."]
+	quest.5D7435ED95DB0CF6.title: "Auto Feed I"
+	quest.5D920E33A3F71398.quest_desc: ["Fill a bucket with Fault Fuel."]
+	quest.5D920E33A3F71398.title: "Top Shelf"
+	quest.5DD2F434C2E6E695.quest_desc: ["The last and strongest set of blocks."]
+	quest.5DD2F434C2E6E695.title: "Void blocks"
+	quest.5DEC98F1E20000B3.quest_desc: ["Stores 5 million FE. Put cells side by side and they act as one."]
+	quest.5DF2285E881038FF.quest_desc: ["All four pieces of cosmic armour. Only one thing is left to build now."]
+	quest.5DF2285E881038FF.title: "&dStarwrought"
+	quest.5E2664884F430784.quest_desc: ["The farther you fall, the harder it hits."]
+	quest.5E6A50B9317E5245.quest_desc: ["Copper and zinc."]
+	quest.5E8DAF69EB920FE6.quest_desc: ["Hold up a Hollow Mark to cross into the Hollow. It is not used up. On a server with our spawn island, the gate on its west ledge leads there too. A different boss waits there each week. Bring friends, and tick this once you have crossed."]
+	quest.5E8DAF69EB920FE6.title: "&5The Hollow Rift"
+	quest.5EBC05359703E296.quest_desc: ["Pick a Star Shard."]
+	quest.5EBC05359703E296.title: "Fallen Up"
+	quest.5EE4677FC9CFE0E1.quest_desc: ["Right-click opens a black hole where you look. It drags monsters in and crushes them."]
+	quest.5EF7D156E23C5EEE.quest_desc: ["Throw two of the same star at each other. The next rank gives twice as much."]
+	quest.5EF7D156E23C5EEE.title: "&eSun"
+	quest.5EFD2B177948279B.quest_desc: ["For netherite, enderium and iridium."]
+	quest.5EFD2B177948279B.title: "Comet Catalyst"
+	quest.5F1093B53B435DAB.quest_desc: ["Place it, right-click it and pick one of four silos. Bring the parts and it builds itself. Holds 125,000 to 500,000 buckets."]
+	quest.5F1093B53B435DAB.title: "&6Silos"
+	quest.5F1D081E8D84859A.quest_desc: ["Run a rod until it is spent."]
+	quest.5F1D081E8D84859A.title: "Burnt Out"
+	quest.5F4ADF47E8B7E63D.quest_desc: ["Calls stars down on monsters, and never on players or pets."]
+	quest.5F521DDDC2A7D1B1.quest_desc: ["Click a machine or a finished multiblock of another mod with it, then put it into the hall."]
+	quest.5F69E97F21E961E2.quest_desc: ["Hand in the parts on the &6Grow&r page and raise the tower. It holds 100,000 things, and needs power to take orders. Feed it Pressteel Plates and Pressure Circuits for more room."]
+	quest.5F69E97F21E961E2.title: "&bNexus I"
+	quest.5FBA9B14C15EB8E0.quest_desc: ["Make a Thermal Lance to thaw a frozen reactor."]
+	quest.5FBA9B14C15EB8E0.title: "In Case of Ice"
+	quest.7001BF3E1E4B8F04.quest_desc: ["Forged in the Star Forge, with a Hollow Seal, two Hollow Marks and Rift Essence. The strongest metal there is."]
+	quest.7012279D5F9EB8F8.quest_desc: ["Make a Genesis Upgrade."]
+	quest.7012279D5F9EB8F8.title: "In the Beginning"
+	quest.70B5473915F29F94.quest_desc: ["The Hollow Reactor makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.70B92782309882F9.quest_desc: ["The same bricks with a finer finish. They have stairs, slabs and walls too."]
+	quest.70B92782309882F9.title: "Smooth bricks"
+	quest.711C37ED8E557AEC.quest_desc: ["Have every kind of room supply at once."]
+	quest.711C37ED8E557AEC.title: "Keep It Running"
+	quest.7129E437C1B2D73F.quest_desc: ["A sword enchantment only he sells. Hits charge it, and when it is full your next swing sends out a void slash. Tick this once you have it."]
+	quest.7129E437C1B2D73F.title: "&5Voidrend"
+	quest.7157E0B5FDA17149.quest_desc: ["Find Tarstone. Shallow oil lies under it."]
+	quest.7157E0B5FDA17149.title: "Black Rock"
+	quest.7195F3D86B255F25.quest_desc: ["Ruby, sapphire, peridot, or plain charcoal."]
+	quest.7195F3D86B255F25.title: "&dGem bricks"
+	quest.71A7A9183BD455DA.quest_desc: ["Without a chip shuttles fly 12 blocks. With this one, 32."]
+	quest.71CB12814DB44974.quest_desc: ["The Star Forge makes one after about 50 minutes of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.71D4A14C70471C48.quest_desc: ["Each pack is made from the one before, and everything inside stays inside. Every step adds 27 slots."]
+	quest.71D4A14C70471C48.title: "Iron Drifter Pack"
+	quest.71D615FD10C06D98.quest_desc: ["Build a portal for the scouts on a corner of the tower, to the Nether or the End. You will not fit through."]
+	quest.71D615FD10C06D98.title: "&5A very small portal"
+	quest.71DC502DF46D3173.quest_desc: ["Make a Gravity Anchor and set the weight yourself."]
+	quest.71DC502DF46D3173.title: "Hold On"
+	quest.71F35BCDCD896C0C.quest_desc: ["Use it on the heart. Now 14 stars fit, and the whole thing stays as small as it was."]
+	quest.71F35BCDCD896C0C.title: "Second Orbit"
+	quest.721716DB8FC56968.quest_desc: ["Find Umbrite in the Deep Fault."]
+	quest.721716DB8FC56968.title: "Only in the Light"
+	quest.726A8240741D27E8.quest_desc: ["The metal of the Worldeater. A whole set of armor takes 24."]
+	quest.7284E9C55AC08F94.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+	quest.7295355D4F5B7D3C.quest_desc: ["Crush Bogsalt into dust."]
+	quest.7295355D4F5B7D3C.title: "Season to Taste"
+	quest.72C87DC20A5A2340.quest_desc: ["Pushes back, burns, and gives double the damage back."]
+	quest.72E04A969FDCE3FE.quest_desc: ["Fit a Pressure Core to your Goliath Suit."]
+	quest.72E04A969FDCE3FE.title: "Braced"
+	quest.73139C795AA66EFD.quest_desc: ["Make a Field Controller. Put it down and open it."]
+	quest.73139C795AA66EFD.title: "Pick a Plan"
+	quest.731865AF9EBD9A62.quest_desc: ["Up to four go into each dock and change how it works."]
+	quest.731865AF9EBD9A62.title: "Cards"
+	quest.73222E2DD41F8483.quest_desc: ["A stack of bricks from any of our stones. Meteorite, Beltrock and Faultrock are good ones to start with."]
+	quest.73222E2DD41F8483.title: "Brick by brick"
+	quest.737B43A4BEC6997B.quest_desc: ["For wood, stone, water, crops, dyes and more. Right-click it in the heart and choose what it gives."]
+	quest.737B43A4BEC6997B.title: "&aA World Star"
+	quest.7394A428C89F802E.quest_desc: ["Three stars on one weapon. From the third on, the forge asks for metal and void as well."]
+	quest.7394A428C89F802E.title: "&dConstellation"
+	quest.73C0C4A1B032109B.quest_desc: ["Make a Reactor Controller."]
+	quest.73C0C4A1B032109B.title: "It Gets Colder"
+	quest.73E914F7E73ABE94.quest_desc: ["For gems, platinum and uranium."]
+	quest.73E914F7E73ABE94.title: "Solar Catalyst"
+	quest.742F9F22BD66742B.quest_desc: ["Cook coal in Tar to make Coke."]
+	quest.742F9F22BD66742B.title: "Cooked Twice"
+	quest.748BD56954963CC0.quest_desc: ["Fit a Star Drive and fill the sockets that can be filled."]
+	quest.748BD56954963CC0.title: "Four of Five"
+	quest.7498E52DEC3F7C49.quest_desc: ["Turn Copper Casings into Stellar Casings, for the next big machines."]
+	quest.7498E52DEC3F7C49.title: "Stellar blocks"
+	quest.74ABDEF5148C6940.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.74EC15365949453A.quest_desc: ["Hear all that the radio has to say."]
+	quest.74EC15365949453A.title: "We Are the Rest"
+	quest.74F20BBDF6955066.quest_desc: ["Make Bucket Teeth."]
+	quest.74F20BBDF6955066.title: "Something to Chew With"
+	quest.7545D6A5ECB00064.quest_desc: ["Oru gives you a forge of your own. Set it up at home and feed it power."]
+	quest.754F52B242AE8E92.quest_desc: ["Clean Seep into Clearseep."]
+	quest.754F52B242AE8E92.title: "Clear Now"
+	quest.7554F1A94EAC87C5.quest_desc: ["Make a Seal from Tar Resin and leather."]
+	quest.7554F1A94EAC87C5.title: "Watertight"
+	quest.755CB7D8DFC1AE13.quest_desc: ["As far as 256 blocks."]
+	quest.7604CBFF532BAB10.quest_desc: ["Kill a &cDripfang&r. Your headlamp holds it to the ceiling."]
+	quest.7604CBFF532BAB10.title: "&cLook Up"
+	quest.7617FFF022E524C4.quest_desc: ["A tiny star that never goes out. The strongest machines are built around one."]
+	quest.772E591AA1BBDBF6.quest_desc: ["Fit another part to your ship at a Ship Dock."]
+	quest.772E591AA1BBDBF6.title: "Made to Measure"
+	quest.77367B93B375FCBD.quest_desc: ["Add all seven rooms to the Worldeater."]
+	quest.77367B93B375FCBD.title: "Fully Fitted"
+	quest.776C528B8B4225A5.quest_desc: ["Make a Hand Crusher and turn the crank."]
+	quest.776C528B8B4225A5.title: "Elbow Grease"
+	quest.777633B0DB932A9E.quest_desc: ["Make a Melt Lance."]
+	quest.777633B0DB932A9E.title: "Tunnel Vision"
+	quest.779EBA0FC928231E.quest_desc: ["8 stacks to a slot. Sneak and use it on a chest to link them: one press sends your load there, from anywhere."]
+	quest.779EBA0FC928231E.title: "&6Beltium Drifter Pack"
+	quest.77B77A6326356580.quest_desc: ["Make Skysteel."]
+	quest.77B77A6326356580.title: "Light and Strong"
+	quest.77F0B3358E03D66E.quest_desc: ["Smelts four things at once, and makes some of its own power by day."]
+	quest.77F369006F200E10.quest_desc: ["Make a Resonator."]
+	quest.77F369006F200E10.title: "Good Vibrations"
+	quest.7822F600E6C9313F.quest_desc: ["Also carries Tarfire and Coremelt."]
+	quest.784673C6B1197B70.quest_desc: ["After dark, look for a thin golden light on the horizon. Bring a diamond pickaxe and &eSilk Touch&r: without it, the Star Heart breaks into what it is made of."]
+	quest.784673C6B1197B70.title: "&eA fallen star"
+	quest.78545C5927975A3D.quest_desc: ["Make a Burner Generator."]
+	quest.78545C5927975A3D.title: "Warm Hum"
+	quest.785FF1E3B312C504.quest_desc: ["Feed a &bDrift Whale&r Shard Dust three times, then use an empty hand to ride it. It has room for three."]
+	quest.785FF1E3B312C504.title: "&bSlow Boat"
+	quest.78908A0F08A2094A.quest_desc: ["The round socket of a star pack takes a singularity from Starwrought. Matter adds slots, Light makes power, Tidal brings water that never runs out, Living heals, and Soul gives more experience. Tick this once you have put one in."]
+	quest.78908A0F08A2094A.title: "&dA star in your bag"
+	quest.7908C850CFD99ED7.quest_desc: ["Add all seven rooms to the platform."]
+	quest.7908C850CFD99ED7.title: "All Hands"
+	quest.791AC857814F44B1.quest_desc: ["Spin Duskium out of its ore and open the way to stage 4."]
+	quest.791AC857814F44B1.title: "The Dark Metal"
+	quest.794A23F7CB12A4E2.quest_desc: ["Made of blocks and items. Five of one step make the next, from plain up to 5x."]
+	quest.794A23F7CB12A4E2.title: "The first singularity"
+	quest.7985813C188900B4.quest_desc: ["Destroys what you don't want as you pick it up. Hold an item and right-click the filter to put it on the list."]
+	quest.79C2B6C84F22265D.quest_desc: ["Make a Dusk Processor, the third circuit."]
+	quest.79C2B6C84F22265D.title: "Cold Logic"
+	quest.79F28F67975588E1.quest_desc: ["Shares what comes in between left, ahead and right."]
+	quest.7A0D50CBE036CD2D.quest_desc: ["Smelt Pressium and open the way to stage 3."]
+	quest.7A0D50CBE036CD2D.title: "Under Pressure"
+	quest.7A233986EFE90AA1.quest_desc: ["Make a Leviathan Controller and set it on deep water."]
+	quest.7A233986EFE90AA1.title: "Out to Sea"
+	quest.7A2861F1ADA73548.quest_desc: ["Eight pads, each making 32,768 at a time. It needs Nexus III."]
+	quest.7A2861F1ADA73548.title: "&dHall III"
+	quest.7A4465FDE9809901.quest_desc: ["Make Bellsteel in an Arc Kiln."]
+	quest.7A4465FDE9809901.title: "Lightning in a Box"
+	quest.7A6A5DDDCFA7A63B.quest_desc: ["Make a Survey Scanner."]
+	quest.7A6A5DDDCFA7A63B.title: "The Bigger Picture"
+	quest.7A73958D789C3032.quest_desc: ["Make a Core Sampler."]
+	quest.7A73958D789C3032.title: "Exact Science"
+	quest.7A74C665DFF98545.quest_desc: ["Fly towards the place in the sky where no stars are, until the ship will not."]
+	quest.7A74C665DFF98545.title: "Not With This Drive"
+	quest.7A9A12119075A148.quest_desc: ["Reach the &bSundered Belt&r of IronStar Industries. Its creatures are in the Gargantua Guide, under Stellar Mobs."]
+	quest.7A9A12119075A148.title: "&bYou are not alone"
+	quest.7ACE20A4397B5D61.quest_desc: ["A crafting table of 9 by 9. The recipe pages show every pattern, and the + there fills it in."]
+	quest.7ACE5EBE4AB8B74A.quest_desc: ["A blade from the Merchant, for 22 &6Sigils&r."]
+	quest.7B0D8804F617C9B4.quest_desc: ["Made of crops, wood and food."]
+	quest.7B29020E327C6DF9.quest_desc: ["The Salvage Beacon makes one after about an hour of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.7B2D0B94559ADF8D.quest_desc: ["Make a Depth Sounder and look for a place at sea."]
+	quest.7B2D0B94559ADF8D.title: "How Deep Does It Go"
+	quest.7B4E6BC67D3AAD73.quest_desc: ["Lay a weapon and a singularity in the Rift Forge. Each kind offers four powers. The one you pick decides the look too."]
+	quest.7B4E6BC67D3AAD73.title: "&dThe first star"
+	quest.7B750C1C9CAD05B1.quest_desc: ["Any metal you have too much of makes a fine floor."]
+	quest.7B750C1C9CAD05B1.title: "&bMetal tiles"
+	quest.7B852AC3BFCFF527.quest_desc: ["&6Stage 5: the Leviathan&r" "" "Make a Platform Frame."]
+	quest.7B852AC3BFCFF527.title: "Bones of Steel"
+	quest.7BB5E5802846D2DF.quest_desc: ["Three things from one tool: plates, dusts and rods, all by hand. It stays in the crafting grid and wears down slowly."]
+	quest.7BB5E5802846D2DF.title: "&6Star Hammer"
+	quest.7BD5C2E8956A62B8.quest_desc: ["The piece with the rare part in it, so start here."]
+	quest.7BD8637FCE4FE64D.quest_desc: ["&6Stage 2: drilling&r" "" "Make a Machine Casing."]
+	quest.7BD8637FCE4FE64D.title: "Room for a Machine"
+	quest.7BDCC4878DC342A4.quest_desc: ["Worn on your belt it adds half as much again as the robes."]
+	quest.7BEB18993990E49C.quest_desc: ["They go into the rack on the right side of the window. The first packs have one socket, the last ones five. Any plug-in will do."]
+	quest.7BEB18993990E49C.title: "&6Plug-ins"
+	quest.7C16A34E45422CDE.quest_desc: ["Tendrils, a crown and nothing but looks, for 100 &6Sigils&r. &6/hollow mantle&r shows or hides it. Tick this once you wear it."]
+	quest.7C16A34E45422CDE.title: "&5The Void Mantle"
+	quest.7C297597F404DCC0.quest_desc: ["The biggest XP tank there is."]
+	quest.7C41F68777876023.quest_desc: ["The last step."]
+	quest.7C87BAF589301B08.quest_desc: ["Carry Sunmelt in a Melt Bucket."]
+	quest.7C87BAF589301B08.title: "Hotter Still"
+	quest.7C8F5150383208E3.quest_desc: ["Right-click pulls the monster you look at to you."]
+	quest.7C9631CE383B3194.quest_desc: ["Drops of bright metal that ran together. It grows in the End and in the Sundered Belt."]
+	quest.7CAC71F78975C3DE.quest_desc: ["Kill a &dRift Stalker&r. It stands still while your headlamp is on it."]
+	quest.7CAC71F78975C3DE.title: "&dEyes Front"
+	quest.7D06A51BB967556B.quest_desc: ["Kill a &2Rubble Brute&r. Hit the core on its back."]
+	quest.7D06A51BB967556B.title: "&2Behind You"
+	quest.7D219B0F519EF659.quest_desc: ["Put a Starter Rod together."]
+	quest.7D219B0F519EF659.title: "Easy Does It"
+	quest.7D22A90DE47ED270.quest_desc: ["Let Coremelt meet Duskwater."]
+	quest.7D22A90DE47ED270.title: "Fire and Ice"
+	quest.7D2D6DFD4B7F44B6.quest_desc: ["16 stacks to a slot, and it stays with you when you die, with everything in it."]
+	quest.7D2D6DFD4B7F44B6.title: "&aFaultsteel Drifter Pack"
+	quest.7D3012D80D687B3C.quest_desc: ["What is on its first list goes left, on its second list right, and the rest straight on."]
+	quest.7D3DDBDA63B1C14D.quest_desc: ["Ring the bell in the Lake of Light."]
+	quest.7D3DDBDA63B1C14D.title: "It Tolls"
+	quest.7D759FF6C9E83556.quest_desc: ["&6Stage 8: the Deep Fault&r" "" "Tell a Faultbreaker to dig deeper, and live with what comes up."]
+	quest.7D759FF6C9E83556.title: "We Dug Too Deep"
+	quest.7D8A5AE7A5400D41.quest_desc: ["Take a door of the Hollow to one of its ruins."]
+	quest.7D8A5AE7A5400D41.title: "Further In"
+	quest.7D8E190F2E46C056.quest_desc: ["Iron and a lot of coal."]
+	quest.7DA47191A5E5C728.quest_desc: ["Made of Nightsteel and Dusk Processors. It holds 10 million things and liquids too, can use machine recipes, and wakes the scouts and builders."]
+	quest.7DA47191A5E5C728.title: "&5Nexus II"
+	quest.7DAF77ADDADC9CB3.quest_desc: ["Mix Drilling Mud in the Field Kiln."]
+	quest.7DAF77ADDADC9CB3.title: "Mostly Mud"
+	quest.7DD3EBA3864AC086.quest_desc: ["The Biodome makes one after about 4 hours of work, sooner with Speed Runes. Point at the circle in its window to see how far it is. The last quest wants four."]
+	quest.7DDBA57C2122C731.quest_desc: ["Have every kind of Worldeater supply at once."]
+	quest.7DDBA57C2122C731.title: "Stocked for the Void"
+	quest.7DDBA6173FB7F2C6.quest_desc: ["Holds one drum in each place. Racks that touch work as one big tank with many liquids."]
+	quest.7E225C8204BFEA38.quest_desc: ["Set a dock to &6Farm&r, and carriers bring everything from there into your Nexus."]
+	quest.7E225C8204BFEA38.title: "&aHarvest"
+	quest.7E7059B53C9C25F7.quest_desc: ["Coat wire in Amber Varnish."]
+	quest.7E7059B53C9C25F7.title: "Safe to Touch"
+	quest.7E98F4DD7C2298C5.quest_desc: ["The desk of a factory run by drones. Place it near your Nexus: a blue outline shows where the hall will stand."]
+	quest.7E98F4DD7C2298C5.title: "&6The Assembly Hall"
+	quest.7EF8FAC6F804D599.quest_desc: ["All six rune circuits at work in one pod."]
+	quest.7EF8FAC6F804D599.title: "&6Every magic there is"
+	quest.7F6178E10D3A8F1B.quest_desc: ["Make a Gloam Battery."]
+	quest.7F6178E10D3A8F1B.title: "Dark Reserve"
+	quest.7F72D21F481274A2.quest_desc: ["Four times as fast. Right-click a placed dock with it to swap them; every setting stays."]
+	quest.7F800AB9D9228DC8.quest_desc: ["Pickaxe, axe, shovel and hoe in one."]
+	quest.7FA2C1FEDC338BF7.quest_desc: ["Make a Memory Card."]
+	quest.7FA2C1FEDC338BF7.title: "Copy, Paste"
+	quest.7FB142A074BFAF92.quest_desc: ["Make a Core Processor."]
+	quest.7FB142A074BFAF92.title: "Fifth of Its Kind"
+	quest.7FCCE6D41C4F8DB9.quest_desc: ["Make a Cold Locker. Food in it grows back."]
+	quest.7FCCE6D41C4F8DB9.title: "Midnight Snack"
+	quest.7FCE72C51F4A79F3.quest_desc: ["Raise a Pumpjack over shallow oil and fill a bucket."]
+	quest.7FCE72C51F4A79F3.title: "Nodding Donkey"
+}

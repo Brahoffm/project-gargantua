@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "ironstar:islet_one",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:islet_two",
+   "weight": 1
+  },
+  {
+   "structure": "ironstar:islet_three",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 5,
+  "separation": 2,
+  "salt": 90241177,
+  "exclusion_zone": {
+   "other_set": "ironstar:hollow_ruins",
+   "chunk_count": 4
+  }
+ }
+}

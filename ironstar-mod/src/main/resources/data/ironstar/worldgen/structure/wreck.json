@@ -1,0 +1,15 @@
+{
+ "type": "ironstar:ruin",
+ "biomes": "#ironstar:belt",
+ "spawn_overrides": {
+  "monster": {
+   "bounding_box": "full",
+   "spawns": []
+  }
+ },
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "template": "ironstar:ruins/wreck",
+ "spot": "drift",
+ "ground": 16
+}

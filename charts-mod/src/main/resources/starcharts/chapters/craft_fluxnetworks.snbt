@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "313C0971B472DD9E", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 			]
-			x: -3.1d
-			y: 0.65d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["51DE5286B0EEE72E"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "34D6EFFAA457872F", item: { count: 1, id: "generatorgalore:copper_generator" }, type: "item" }
 			]
-			x: -1.6d
-			y: -2.35d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FC5BD106567E838"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "3A1DF973B86BC461", item: { count: 1, id: "generatorgalore:iron_generator" }, type: "item" }
 			]
-			x: -0.0d
-			y: -3.85d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["311272275658A348"]
@@ -57,8 +57,8 @@
 			tasks: [
 				{ id: "1DFE00BCB0155CDC", item: { count: 1, id: "generatorgalore:gold_generator" }, type: "item" }
 			]
-			x: 1.6d
-			y: -3.85d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7AAEAA3509E79EF7"]
@@ -72,8 +72,8 @@
 			tasks: [
 				{ id: "5942D21009F9D3C3", item: { count: 1, id: "generatorgalore:diamond_generator" }, type: "item" }
 			]
-			x: 3.2d
-			y: -3.85d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -84,8 +84,8 @@
 			tasks: [
 				{ id: "3B15F7A2AB9124F8", item: { count: 1, id: "generatorgalore:emerald_generator" }, type: "item" }
 			]
-			x: 4.8d
-			y: -6.85d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -96,8 +96,8 @@
 			tasks: [
 				{ id: "7A79B245D38333AB", item: { count: 1, id: "generatorgalore:netherite_generator" }, type: "item" }
 			]
-			x: 4.8d
-			y: -2.35d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["70F56EF559F1A78F"]
@@ -111,8 +111,8 @@
 			tasks: [
 				{ id: "3B492A645A64BDBC", item: { count: 1, id: "generatorgalore:netherstar_generator" }, type: "item" }
 			]
-			x: 6.4d
-			y: -2.35d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1FC5BD106567E838"]
@@ -123,8 +123,8 @@
 			tasks: [
 				{ id: "131249C0E6F958AF", item: { count: 1, id: "generatorgalore:culinary_generator" }, type: "item" }
 			]
-			x: -0.0d
-			y: 1.4d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3B8F371CD7A50B04"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ id: "78FD74D72CF64D92", item: { count: 1, id: "generatorgalore:potion_generator" }, type: "item" }
 			]
-			x: 1.6d
-			y: 0.65d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3B8F371CD7A50B04"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "123C0A5F24A95392", item: { count: 1, id: "generatorgalore:honey_generator" }, type: "item" }
 			]
-			x: 1.6d
-			y: 2.15d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -159,8 +159,8 @@
 			tasks: [
 				{ id: "749858B328F3EFD7", item: { count: 1, id: "generatorgalore:magmatic_generator" }, type: "item" }
 			]
-			x: 8.0d
-			y: -3.85d
+			x: 14.0d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -171,8 +171,8 @@
 			tasks: [
 				{ id: "39ABAE0E16CA149B", item: { count: 1, id: "generatorgalore:ender_generator" }, type: "item" }
 			]
-			x: 8.0d
-			y: -0.85d
+			x: 14.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3A2BCA1A871E5E5C"]
@@ -183,8 +183,8 @@
 			tasks: [
 				{ id: "57056B93C8485553", item: { count: 1, id: "generatorgalore:enchantment_generator" }, type: "item" }
 			]
-			x: 8.0d
-			y: -2.35d
+			x: 14.0d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["35D0EFD50060C0A0"]
@@ -198,8 +198,8 @@
 			tasks: [
 				{ id: "3782AB2B06086373", item: { count: 1, id: "generatorgalore:halitosis_generator" }, type: "item" }
 			]
-			x: 9.6d
-			y: -0.85d
+			x: 15.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["30FE00E2A4A35E95"]
@@ -213,8 +213,8 @@
 			tasks: [
 				{ id: "763E32ED8645FE3F", item: { components: { "ftbfiltersystem:filter": "or(item(generatorgalore:copper_generator_8x)item(generatorgalore:iron_generator_8x)item(generatorgalore:gold_generator_8x)item(generatorgalore:diamond_generator_8x))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 4.8d
-			y: -5.35d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["311272275658A348"]
@@ -227,8 +227,8 @@
 			tasks: [
 				{ count: 8L, id: "3432F9D2C3C5AC1F", item: { count: 1, id: "fluxnetworks:flux_dust" }, type: "item" }
 			]
-			x: -2.25d
-			y: -4.6d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["37A7A032EAC7023B"]
@@ -239,8 +239,8 @@
 			tasks: [
 				{ count: 2L, id: "1E0F7DC6AD4EE79B", item: { count: 1, id: "fluxnetworks:flux_core" }, type: "item" }
 			]
-			x: -3.85d
-			y: -3.85d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1743AF5F3635957B"]
@@ -251,8 +251,8 @@
 			tasks: [
 				{ id: "78024527D066167B", item: { count: 1, id: "fluxnetworks:flux_block" }, type: "item" }
 			]
-			x: -5.45d
-			y: -3.1d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -266,8 +266,8 @@
 			tasks: [
 				{ id: "373C2447413D5A4C", item: { count: 1, id: "fluxnetworks:flux_plug" }, type: "item" }
 			]
-			x: -7.05d
-			y: -4.6d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1743AF5F3635957B"]
@@ -281,8 +281,8 @@
 			tasks: [
 				{ id: "71457A763C2198FA", item: { count: 1, id: "fluxnetworks:flux_point" }, type: "item" }
 			]
-			x: -5.45d
-			y: -6.1d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -293,8 +293,8 @@
 			tasks: [
 				{ id: "51ED4712BD0C55CB", item: { count: 1, id: "fluxnetworks:flux_controller" }, type: "item" }
 			]
-			x: -7.05d
-			y: -3.1d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1B19BFBFABEE7A60"]
@@ -306,8 +306,8 @@
 			tasks: [
 				{ id: "7210BD67FE9E4DE6", item: { components: { "ftbfiltersystem:filter": "or(item(fluxnetworks:basic_flux_storage)item(fluxnetworks:herculean_flux_storage)item(fluxnetworks:gargantuan_flux_storage))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.05d
-			y: -1.6d
+			x: 22.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["37A7A032EAC7023B"]
@@ -320,8 +320,8 @@
 			tasks: [
 				{ id: "3B5CDC4BB4FC055A", item: { count: 1, id: "fluxnetworks:flux_configurator" }, type: "item" }
 			]
-			x: -3.85d
-			y: -7.6d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["51DE5286B0EEE72E"]
@@ -335,8 +335,8 @@
 			tasks: [
 				{ id: "7D05D6CF07725C6A", type: "checkmark" }
 			]
-			x: -6.1d
-			y: 2.15d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53F3E916005152D6"]
@@ -348,8 +348,8 @@
 			tasks: [
 				{ id: "720FCE67E41B90FF", type: "checkmark" }
 			]
-			x: -7.7d
-			y: 0.65d
+			x: 26.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["53F3E916005152D6"]
@@ -361,8 +361,8 @@
 			tasks: [
 				{ id: "5C697ED62D1D2BF3", type: "checkmark" }
 			]
-			x: -7.7d
-			y: 2.15d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53F3E916005152D6"]
@@ -374,8 +374,8 @@
 			tasks: [
 				{ id: "56446601550A3DE0", type: "checkmark" }
 			]
-			x: -7.7d
-			y: 3.65d
+			x: 26.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["53F3E916005152D6"]
@@ -390,8 +390,8 @@
 			tasks: [
 				{ id: "52172839DD3BB9BD", type: "checkmark" }
 			]
-			x: -9.0d
-			y: 2.15d
+			x: 26.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["53F3E916005152D6"]
@@ -406,8 +406,8 @@
 			tasks: [
 				{ id: "1B8F6DC4DBBCB521", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:watermill)item(immersiveengineering:windmill)item(immersiveengineering:dynamo))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.35d
-			y: 4.4d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C163E041407BF74"]
@@ -419,8 +419,8 @@
 			tasks: [
 				{ id: "1FD033EF6CB62926", item: { components: { "ftbfiltersystem:filter": "or(item(powah:furnator_starter)item(powah:furnator_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -7.6d
-			y: 6.0d
+			x: 28.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5C163E041407BF74"]
@@ -432,8 +432,8 @@
 			tasks: [
 				{ id: "1494450D671234D8", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:heat_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.1d
-			y: 6.0d
+			x: 28.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5C163E041407BF74"]
@@ -445,8 +445,8 @@
 			tasks: [
 				{ id: "1BAF805E64DF2896", item: { components: { "ftbfiltersystem:filter": "or(item(mekanismgenerators:solar_generator)item(powah:solar_panel_starter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -4.6d
-			y: 6.0d
+			x: 28.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5C163E041407BF74"]
@@ -461,8 +461,8 @@
 			tasks: [
 				{ id: "50B8C5B410A240A7", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:wind_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.1d
-			y: 7.3d
+			x: 28.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5C163E041407BF74"]
@@ -474,8 +474,8 @@
 			tasks: [
 				{ id: "302360E91446F53A", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:bio_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.1d
-			y: 6.0d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1140427FF124A822"]
@@ -492,8 +492,8 @@
 			tasks: [
 				{ id: "51D36A1DF40E3F36", item: { components: { "ftbfiltersystem:filter": "item(mekanismgenerators:gas_burning_generator)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.1d
-			y: 7.6d
+			x: 29.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7FCD676C3C7FDACC"]
@@ -508,8 +508,8 @@
 			tasks: [
 				{ id: "19B818343AF3380E", item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_energy_cube)item(mekanism:advanced_energy_cube))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -9.95d
-			y: -0.1d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["541D2AA717469F12"]
@@ -521,8 +521,8 @@
 			tasks: [
 				{ id: "391CD136091A7769", item: { components: { "ftbfiltersystem:filter": "or(item(powah:energy_cell_starter)item(powah:energy_cell_basic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -11.55d
-			y: -1.6d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["541D2AA717469F12"]
@@ -534,8 +534,8 @@
 			tasks: [
 				{ id: "7431A61279561B27", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:capacitor_lv)item(immersiveengineering:capacitor_mv)item(immersiveengineering:capacitor_hv))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -11.55d
-			y: -0.1d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["541D2AA717469F12"]
@@ -552,8 +552,8 @@
 			tasks: [
 				{ count: 8L, id: "7117EFA2592F780A", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:energy_pipe)item(mekanism:basic_universal_cable)item(powah:energy_cable_starter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -11.55d
-			y: 1.4d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7ED53B095556E32C"]
@@ -567,8 +567,8 @@
 			tasks: [
 				{ count: 16L, id: "7B8CAFE5AE5ADCC4", item: { count: 1, id: "dysoncubeproject:beam" }, type: "item" }
 			]
-			x: 9.3d
-			y: -7.6d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["37FDDC5FE303165A"]
@@ -579,8 +579,8 @@
 			tasks: [
 				{ id: "1F17F3B42496C3F4", item: { count: 1, id: "dysoncubeproject:beam_package" }, type: "item" }
 			]
-			x: 7.05d
-			y: -6.0d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["37FDDC5FE303165A"]
@@ -591,8 +591,8 @@
 			tasks: [
 				{ count: 16L, id: "14FB816DC8B203B3", item: { count: 1, id: "dysoncubeproject:solar_sail" }, type: "item" }
 			]
-			x: 8.55d
-			y: -6.0d
+			x: 14.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["37FDDC5FE303165A"]
@@ -603,8 +603,8 @@
 			tasks: [
 				{ id: "3959B09427EB8314", item: { count: 1, id: "dysoncubeproject:solar_sail_package" }, type: "item" }
 			]
-			x: 10.05d
-			y: -6.0d
+			x: 14.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["37FDDC5FE303165A"]
@@ -618,8 +618,8 @@
 			tasks: [
 				{ id: "37661F0E503D9919", item: { count: 1, id: "dysoncubeproject:em_railejector_controller" }, type: "item" }
 			]
-			x: 11.55d
-			y: -6.0d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["544467199DCFD301"]
@@ -635,8 +635,8 @@
 			tasks: [
 				{ id: "1E0F83C249D1E467", item: { count: 1, id: "dysoncubeproject:ray_receiver_controller" }, type: "item" }
 			]
-			x: 11.55d
-			y: -4.4d
+			x: 15.75d
+			y: 1.65d
 		}
 	]
 }

@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:dark_piece_belt",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dark_piece_fault",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dark_piece_hollow",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dark_piece_sereth",
+   "count": 1
+  },
+  {
+   "item": "ironstar:dark_piece_hole",
+   "count": 1
+  }
+ ],
+ "result": {
+  "id": "ironstar:lightless_star",
+  "count": 1
+ }
+}

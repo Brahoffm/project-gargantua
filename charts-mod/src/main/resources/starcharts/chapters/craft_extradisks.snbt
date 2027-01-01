@@ -19,8 +19,8 @@
 			tasks: [
 				{ count: 8L, id: "14C6872C1087FE25", item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }, type: "item" }
 			]
-			x: -0.95d
-			y: 3.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7592F738427549C9"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "35CA1EE6678FD215", item: { count: 1, id: "extradisks:withering_processor" }, type: "item" }
 			]
-			x: -4.7d
-			y: 3.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["71BCD7E0288FB3BB"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "70AD1B6863AF31A6", item: { count: 1, id: "extradisks:advanced_storage_housing" }, type: "item" }
 			]
-			x: -3.95d
-			y: 1.4d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["779E2484C56E6865"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ id: "7ED912A831F2794F", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:256k_item_storage_disk)item(extradisks:1024k_item_storage_disk)item(extradisks:4096k_item_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -5.45d
-			y: -0.2d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["779E2484C56E6865"]
@@ -74,8 +74,8 @@
 			tasks: [
 				{ id: "3AEC93C9E8FB9225", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:16384k_item_storage_disk)item(extradisks:65536k_item_storage_disk)item(extradisks:262144k_item_storage_disk)item(extradisks:1048576k_item_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -2.45d
-			y: -0.2d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1534B0DC9D44F23D"]
@@ -89,8 +89,8 @@
 			tasks: [
 				{ id: "5F7517C980EF7149", item: { count: 1, id: "extradisks:infinite_item_storage_disk" }, type: "item" }
 			]
-			x: -2.45d
-			y: -1.8d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["71BCD7E0288FB3BB"]
@@ -102,8 +102,8 @@
 			tasks: [
 				{ id: "12EE97A027CC6729", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:16384b_fluid_storage_disk)item(extradisks:65536b_fluid_storage_disk)item(extradisks:262144b_fluid_storage_disk)item(extradisks:1048576b_fluid_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.95d
-			y: 1.4d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["779E2484C56E6865"]
@@ -117,8 +117,8 @@
 			tasks: [
 				{ id: "15DDAC1AB81D1EC7", item: { components: { "ftbfiltersystem:filter": "or(item(extradisks:65536b_chemical_storage_disk)item(extradisks:262144b_chemical_storage_disk)item(extradisks:1048576b_chemical_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.95d
-			y: -0.2d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7592F738427549C9"]
@@ -131,7 +131,7 @@
 			tasks: [
 				{ id: "5B831EF161A7AE48", item: { count: 1, id: "extrastorage:neural_processor" }, type: "item" }
 			]
-			x: 0.55d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "70A3399CBA57B78F", item: { components: { "ftbfiltersystem:filter": "or(item(extrastorage:iron_crafter)item(extrastorage:gold_crafter)item(extrastorage:diamond_crafter)item(extrastorage:netherite_crafter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.15d
-			y: -3.0d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["73245852277FD9AB"]
@@ -160,8 +160,8 @@
 			tasks: [
 				{ id: "582BB12817745CCA", item: { components: { "ftbfiltersystem:filter": "or(item(extrastorage:advanced_importer)item(extrastorage:advanced_exporter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.75d
-			y: -3.0d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1F0F9880FA77D1BC"]
@@ -173,8 +173,8 @@
 			tasks: [
 				{ id: "514CB465C8CF79E8", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:elite_importer)item(cabletiers:elite_exporter)item(cabletiers:elite_constructor)item(cabletiers:elite_destructor)item(cabletiers:elite_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.15d
-			y: 1.5d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["71F7CDC744185A2E"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ id: "185CCDD9C2DB4A57", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:ultra_importer)item(cabletiers:ultra_exporter)item(cabletiers:ultra_constructor)item(cabletiers:ultra_destructor)item(cabletiers:ultra_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.75d
-			y: 1.5d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35D5D3340CA34DD3"]
@@ -202,8 +202,8 @@
 			tasks: [
 				{ id: "52EC7C95B805F2F3", item: { components: { "ftbfiltersystem:filter": "or(item(cabletiers:mega_importer)item(cabletiers:mega_exporter)item(cabletiers:mega_constructor)item(cabletiers:mega_destructor)item(cabletiers:mega_disk_interface))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.35d
-			y: 1.5d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F0F9880FA77D1BC"]
@@ -214,8 +214,8 @@
 			tasks: [
 				{ id: "7CF3D0F207ECDEF8", item: { count: 1, id: "refinedtypes:network_energizer" }, type: "item" }
 			]
-			x: 2.15d
-			y: -1.5d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7C15DCF1C84A26F0"]
@@ -227,7 +227,7 @@
 			tasks: [
 				{ id: "3E6F5694F00BE15A", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:64k_energy_storage_disk)item(refinedtypes:256k_energy_storage_disk)item(refinedtypes:1024k_energy_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.95d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -240,8 +240,8 @@
 			tasks: [
 				{ id: "348F884F55C47E01", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:64b_source_storage_disk)item(refinedtypes:256b_source_storage_disk)item(refinedtypes:1024b_source_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.95d
-			y: 1.5d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C15DCF1C84A26F0"]
@@ -255,8 +255,8 @@
 			tasks: [
 				{ id: "5B2BCDC912A4F782", item: { components: { "ftbfiltersystem:filter": "or(item(refinedtypes:1k_soul_storage_disk)item(refinedtypes:8k_soul_storage_disk)item(refinedtypes:64k_soul_storage_disk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 6.95d
-			y: 3.0d
+			x: 17.5d
+			y: 3.3d
 		}
 	]
 }

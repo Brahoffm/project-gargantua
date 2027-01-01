@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "item": "ironstar:hushstone",
+   "count": 32
+  },
+  {
+   "tag": "c:plates/chimegold",
+   "count": 8
+  },
+  {
+   "item": "ironstar:star_shard",
+   "count": 8
+  }
+ ],
+ "result": {
+  "id": "ironstar:standing_stones",
+  "count": 1
+ }
+}

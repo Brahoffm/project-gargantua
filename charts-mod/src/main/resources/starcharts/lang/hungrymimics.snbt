@@ -1,0 +1,35 @@
+{
+	chapter.151EBF380640B0AD.title: "Hungry Mimics"
+	quest.10393D54E69F04F8.quest_desc: ["Mix a Perfect Haste with a Perfect Night Vision: ores nearby glow through the walls. There are eight of these special mixtures."]
+	quest.10393D54E69F04F8.title: "&bMiner's Brew"
+	quest.1521FE2B849A60F1.quest_desc: ["A meal also wants a base, such as water, milk, broth, tomato sauce or oil."]
+	quest.1521FE2B849A60F1.title: "What it swims in"
+	quest.1D12D27CCFB9B936.quest_desc: ["Three unlikely pairs make an enchantment that nothing else gives. Tick this once you have found one."]
+	quest.1D12D27CCFB9B936.title: "&dOdd couples"
+	quest.1EB73B23B5E80767.quest_desc: ["Get a recipe very wrong. Everyone does it once."]
+	quest.312FCFD25BF23F32.quest_desc: ["One meal from each of the five special plants."]
+	quest.312FCFD25BF23F32.title: "&dFood with an effect"
+	quest.34FAB377A97BB2B0.quest_desc: ["Three beef, two potatoes, two carrots, an onion and garlic, in broth and a bowl. Every wrong or missing bite costs quality."]
+	quest.35B593B2AEEF0815.quest_desc: ["Feed him 3 to 5 ingredients and he spits out a potion. Press &6Push!&r while he grunts to grow his fire."]
+	quest.35B593B2AEEF0815.title: "&cThe Blaze Brewer"
+	quest.362212A2169C93A0.quest_desc: ["It eats enchanted gear and books, and keeps the enchantments as pages. Keep it fed: a hungry book gives weaker ones."]
+	quest.362212A2169C93A0.title: "&5The Spellbook"
+	quest.3BBC3D943DFB7C64.quest_desc: ["Break grass until you find one. Inside is something to plant."]
+	quest.3E973F091C4B817E.quest_desc: ["Holds eight drinks of one potion."]
+	quest.5147FECBDDA701A8.quest_desc: ["Mix a Perfect Golden Heart with a Perfect Healing. It saves you from death once."]
+	quest.5147FECBDDA701A8.title: "&eSecond Wind"
+	quest.526ABDA1B4BEBAD7.quest_desc: ["Click two equal pages, and they fuse into one that is a level higher. Tick this once you have done it."]
+	quest.526ABDA1B4BEBAD7.title: "&5Two become one"
+	quest.5A26E7C036D034C7.quest_desc: ["Gear with a level XII enchantment comes alive, and grows fangs. Going that far only works while the book is Stuffed. Tick this once yours is alive."]
+	quest.5A26E7C036D034C7.title: "&4It bites"
+	quest.5F68DA42863B5364.quest_desc: ["Ember, Frost, Moon, Honey and Cloud. Each loves something else."]
+	quest.5F68DA42863B5364.title: "The whole family"
+	quest.5FD393C1B1A26F35.quest_desc: ["It has fangs, a long tongue, and it wants to be fed. Place it on a heat source such as a campfire. The &6Book&r button in its window shows every recipe."]
+	quest.5FD393C1B1A26F35.title: "&6Hungry Mimics"
+	quest.731F2E4E50C978DB.quest_desc: ["A Perfect Beef Stew. Beef is the favorite of the Copper Pot, and its favorite makes a meal one quality better."]
+	quest.731F2E4E50C978DB.title: "&6Perfect!"
+	quest.79E828D5C3A68379.quest_desc: ["Invite everyone."]
+	quest.79E828D5C3A68379.title: "&6A feast"
+	quest.7D2E6F5A47DC070B.quest_desc: ["Each meal wants its own dish: a plate, a bowl, a mug or a jar."]
+	quest.7D2E6F5A47DC070B.title: "Setting the table"
+}

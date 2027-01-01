@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:galaxy",
+ "display": {
+  "icon": {
+   "id": "minecraft:nether_star"
+  },
+  "title": {
+   "translate": "advancement.conjunction.wonder"
+  },
+  "description": {
+   "translate": "advancement.conjunction.wonder.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 3,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": 30,
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 12
+       }
+      }
+     ],
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:lapis_lazuli",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 6,
+        "max": 20
+       }
+      }
+     ],
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "name": "dwquests:hollow_mark",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": 1
+      }
+     ],
+     "weight": 5
+    }
+   ]
+  }
+ ],
+ "random_sequence": "ironstar:chests/ruin_archive"
+}

@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=true": {
+   "model": "ironstar:block/ship_dock_on"
+  },
+  "lit=false": {
+   "model": "ironstar:block/ship_dock"
+  }
+ }
+}

@@ -45,6 +45,9 @@ public final class Deep {
         public final ServerLevel level; public final Vec3 well; public final List<ServerPlayer> near;
         public Breach(ServerLevel l, Vec3 w, List<ServerPlayer> n) { level = l; well = w; near = n; }
     }
+    /** somebody struck the bell over the lake. Whoever answers cancels it */
+    public static final class Rung extends Event implements ICancellableEvent { public final ServerLevel level; public final BlockPos bell; public final ServerPlayer by; public Rung(ServerLevel l, BlockPos b, ServerPlayer p) { level = l; bell = b; by = p; } }
+    public static boolean rung(ServerLevel l, BlockPos b, ServerPlayer p) { return l.getDifficulty() != Difficulty.PEACEFUL && NeoForge.EVENT_BUS.post(new Rung(l, b, p)).isCanceled(); }
     /** a place to stand for this kind of creature, between two distances from here, a little above or below; null when there is none */
     public static Vec3 spot(ServerLevel l, Vec3 c, double from, double to, EntityType<?> t, RandomSource r) {
         for (int k = 0; k < 40; k++) {
@@ -71,7 +74,7 @@ public final class Deep {
     }
     /** the suit that bears the weight at this height */
     public static Goliath.Tier needs(double y) { return y < NARROWS - 4 ? Goliath.Tier.FAULT : Goliath.Tier.BELT; }
-    public static boolean bears(Player p, double y) { return p.hasInfiniteMaterials() || p.isSpectator() || Goliath.on(p) && Goliath.whole(p).compareTo(needs(y)) >= 0; }
+    public static boolean bears(Player p, double y) { return p.hasInfiniteMaterials() || p.isSpectator() || Goliath.on(p) && Weight.bears(p) >= Weight.pressure(y); }
     private static void say(ServerPlayer p, String k, int color, Object... a) { p.displayClientMessage(Component.translatable("ironstar.deep." + k, a).withColor(color), true); }
     public static boolean descend(ServerPlayer p, CapsuleBE c) {
         ServerLevel l = p.server.getLevel(KEY); if (l == null || here(p.level())) return false; if (!bears(p, TOP)) { say(p, "suit", 0xFF7460); return false; }
@@ -114,14 +117,15 @@ public final class Deep {
 
     // ---- what it is like down there
     private static void tick(PlayerTickEvent.Post e) {
-        if (!(e.getEntity() instanceof ServerPlayer p) || !here(p.level()) || p.isSpectator() || p.tickCount % 40 != 0 || p.getAbilities().invulnerable) return; double y = p.getY();
-        if (!Belt.aired(p) && !bears(p, y)) { say(p, needs(y) == Goliath.Tier.FAULT ? "heavy.low" : "heavy", 0xFF7460); p.hurt(p.level().damageSources().source(WEIGHT), needs(y) == Goliath.Tier.FAULT ? 5 : 3); p.level().playSound(null, p.blockPosition(), SoundEvents.ANVIL_LAND, SoundSource.PLAYERS, .4f, .5f); }
+        if (!(e.getEntity() instanceof ServerPlayer p) || !here(p.level()) || p.isSpectator() || p.tickCount % 10 != 0) return; boolean crushed = Weight.press(p); if (p.tickCount % 40 != 0 || p.getAbilities().invulnerable) return; double y = p.getY(); boolean low = needs(y) == Goliath.Tier.FAULT;
+        if (crushed) { say(p, low ? "heavy.low" : "heavy", 0xFF7460); p.hurt(p.level().damageSources().source(WEIGHT), low ? 5 : 3); p.level().playSound(null, p.blockPosition(), SoundEvents.ANVIL_LAND, SoundSource.PLAYERS, .4f, .5f); }
+        else if (Weight.felt(p) > Weight.bears(p)) say(p, !Goliath.on(p) ? "heavy" : Weight.strain(p) >= Weight.CRACKED ? "cracks" : "groans", 0xF2A33A);
         else if (!Belt.breathes(p) && !Goliath.on(p)) say(p, "no_air", 0xFF7460); if (y < LAKE) GateBE.award(p, "lake_of_light");
     }
     private static void shifts(LevelTickEvent.Post e) { if (e.getLevel() instanceof ServerLevel l && here(l) && l.getGameTime() % 100 == 0) for (ServerPlayer p : l.players()) if (!p.isSpectator() && p.getY() < NARROWS && p.getY() > LAKE - 10 && l.random.nextInt(24) == 0) shift(l, p.blockPosition()); }
     /** the rock moves: a crack near by closes with rubble. Never on top of somebody, never where somebody built. Says how much came down */
     public static int shift(ServerLevel l, BlockPos c) {
-        RandomSource r = l.random; l.playSound(null, c, SoundEvents.WARDEN_EMERGE, SoundSource.AMBIENT, 1.4f, .5f); for (ServerPlayer p : l.getPlayers(p -> p.blockPosition().closerThan(c, 32))) say(p, "shift", 0xF2A33A); Block rock = Reg5.block("faultrock");
+        RandomSource r = l.random; l.playSound(null, c, SoundEvents.WARDEN_EMERGE, SoundSource.AMBIENT, 1.4f, .5f); for (ServerPlayer p : l.getPlayers(p -> p.blockPosition().closerThan(c, 32))) say(p, "shift", 0xF2A33A); Block rock = Reg5.block("faultrock"); com.daworld.ironstar.block.RuinBlocks.loosen(l, c);
         for (int k = 0; k < 500; k++) {
             BlockPos at = c.offset(r.nextInt(61) - 30, r.nextInt(25) - 12, r.nextInt(61) - 30); if (at.closerThan(c, 9) || !l.isLoaded(at) || !l.getBlockState(at).isAir() || Belt.calm(l, at) || l.hasNearbyAlivePlayer(at.getX(), at.getY(), at.getZ(), 7)) continue;
             boolean narrow = false; for (Direction d : List.of(Direction.EAST, Direction.SOUTH)) { int w = 0; for (int s : new int[]{1, -1}) for (int n = 1; n < 6; n++) if (natural(l.getBlockState(at.relative(d, s * n)))) { w++; break; } narrow |= w == 2; } if (!narrow) continue; int fell = 0;

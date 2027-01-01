@@ -1,0 +1,20 @@
+{
+ "parent": "conjunction:galaxy",
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_cluster"
+  },
+  "title": {
+   "translate": "advancement.conjunction.binary"
+  },
+  "description": {
+   "translate": "advancement.conjunction.binary.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

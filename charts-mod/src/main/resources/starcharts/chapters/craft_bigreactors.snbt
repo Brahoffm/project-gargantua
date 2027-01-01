@@ -20,8 +20,8 @@
 			tasks: [
 				{ count: 8L, id: "52C6EAD33CCC5C6E", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:yellorium_ingot)item_tag(c:ingots/uranium))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.75d
-			y: 3.95d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5242A5115B3273DD"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ count: 8L, id: "129D3C3C96DA3071", item: { count: 1, id: "bigreactors:graphite_ingot" }, type: "item" }
 			]
-			x: -0.75d
-			y: 3.95d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["32E271715FC24700"]
@@ -46,8 +46,8 @@
 			tasks: [
 				{ id: "793675AB1230C45B", item: { count: 1, id: "bigreactors:wrench" }, type: "item" }
 			]
-			x: -4.5d
-			y: 2.35d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["32E271715FC24700"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ count: 16L, id: "3205941F71557F65", item: { count: 1, id: "bigreactors:basic_reactorcasing" }, type: "item" }
 			]
-			x: 0.75d
-			y: 2.35d
+			x: 7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
@@ -70,8 +70,8 @@
 			tasks: [
 				{ count: 8L, id: "7AEA3ABFA1D31139", item: { count: 1, id: "bigreactors:basic_reactorglass" }, type: "item" }
 			]
-			x: -1.5d
-			y: 0.75d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
@@ -85,8 +85,8 @@
 			tasks: [
 				{ id: "1068C400F6ABF1C4", item: { count: 1, id: "bigreactors:basic_reactorcontroller" }, type: "item" }
 			]
-			x: 0.0d
-			y: 0.75d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32E271715FC24700"]
@@ -97,8 +97,8 @@
 			tasks: [
 				{ count: 4L, id: "53BE7CE20B6CC069", item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }, type: "item" }
 			]
-			x: -3.0d
-			y: 2.35d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
@@ -109,8 +109,8 @@
 			tasks: [
 				{ id: "3C8DE46B0D3BA17B", item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }, type: "item" }
 			]
-			x: 1.5d
-			y: 0.75d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
@@ -121,8 +121,8 @@
 			tasks: [
 				{ count: 2L, id: "353C288F1703F37C", item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }, type: "item" }
 			]
-			x: -0.75d
-			y: -0.55d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
@@ -137,11 +137,12 @@
 			tasks: [
 				{ id: "55DFE0DA2351F2CE", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:basic_reactorpowertapfe_passive)item(bigreactors:basic_reactorpowertapfe_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.0d
-			y: 0.75d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E5094AE80DAA3AF"]
+			hide_dependency_lines: true
 			id: "79422BB50CCBE7CF"
 			rewards: [
 				{ id: "3BABC587C6FF71F4", type: "xp", xp: 100 }
@@ -149,8 +150,8 @@
 			tasks: [
 				{ id: "38336FAAAEC288E7", item: { count: 1, id: "bigreactors:basic_reactorredstoneport" }, type: "item" }
 			]
-			x: 0.75d
-			y: -0.55d
+			x: 22.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3D98445F75032B50"]
@@ -163,8 +164,8 @@
 			tasks: [
 				{ id: "359EA3D5A91E75B9", item: { count: 1, id: "bigreactors:basic_reactorchargingportfe" }, type: "item" }
 			]
-			x: 3.0d
-			y: -0.85d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5242A5115B3273DD"]
@@ -177,8 +178,8 @@
 			tasks: [
 				{ count: 4L, id: "5708ACEE8929C78F", item: { count: 1, id: "bigreactors:cyanite_ingot" }, type: "item" }
 			]
-			x: 5.25d
-			y: 0.95d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79E38D938730B4FD"]
@@ -189,8 +190,8 @@
 			tasks: [
 				{ count: 8L, id: "5D2C83D783774B52", item: { count: 1, id: "bigreactors:reprocessorcasing" }, type: "item" }
 			]
-			x: 6.85d
-			y: -2.05d
+			x: 29.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -201,8 +202,8 @@
 			tasks: [
 				{ id: "35FEF20172495CF8", item: { count: 1, id: "bigreactors:reprocessorcontroller" }, type: "item" }
 			]
-			x: 8.45d
-			y: -3.55d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -213,8 +214,8 @@
 			tasks: [
 				{ id: "5F352E0BF9DC6D45", item: { count: 1, id: "bigreactors:reprocessorwasteinjector" }, type: "item" }
 			]
-			x: 8.45d
-			y: -2.05d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -225,8 +226,8 @@
 			tasks: [
 				{ id: "30130FED42E93B56", item: { count: 1, id: "bigreactors:reprocessorfluidinjector" }, type: "item" }
 			]
-			x: 8.45d
-			y: -0.55d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -237,8 +238,8 @@
 			tasks: [
 				{ id: "535EA5456138DC94", item: { count: 1, id: "bigreactors:reprocessorpowerport" }, type: "item" }
 			]
-			x: 9.75d
-			y: -3.55d
+			x: 31.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -249,8 +250,8 @@
 			tasks: [
 				{ id: "35EA42C78A834239", item: { count: 1, id: "bigreactors:reprocessorcollector" }, type: "item" }
 			]
-			x: 9.75d
-			y: -2.05d
+			x: 31.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["79DE13D5709A766C"]
@@ -261,8 +262,8 @@
 			tasks: [
 				{ id: "5B132B92F3414395", item: { count: 1, id: "bigreactors:reprocessoroutputport" }, type: "item" }
 			]
-			x: 9.75d
-			y: -0.55d
+			x: 31.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["79E38D938730B4FD"]
@@ -276,8 +277,8 @@
 			tasks: [
 				{ count: 4L, id: "325780E689D7361F", item: { count: 1, id: "bigreactors:blutonium_ingot" }, type: "item" }
 			]
-			x: 6.85d
-			y: 0.95d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79E38D938730B4FD"]
@@ -288,8 +289,8 @@
 			tasks: [
 				{ count: 8L, id: "15914D9DB866B527", item: { count: 1, id: "bigreactors:fluidizercasing" }, type: "item" }
 			]
-			x: 6.85d
-			y: 3.95d
+			x: 29.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5778D15DC8094EC0"]
@@ -300,8 +301,8 @@
 			tasks: [
 				{ id: "52F77BF8BBA3BD5E", item: { count: 1, id: "bigreactors:fluidizercontroller" }, type: "item" }
 			]
-			x: 8.45d
-			y: 2.45d
+			x: 31.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["5778D15DC8094EC0"]
@@ -312,8 +313,8 @@
 			tasks: [
 				{ id: "7603492671491818", item: { count: 1, id: "bigreactors:fluidizersolidinjector" }, type: "item" }
 			]
-			x: 8.45d
-			y: 3.95d
+			x: 31.5d
+			y: 13.2d
 		}
 		{
 			dependencies: ["5778D15DC8094EC0"]
@@ -324,8 +325,8 @@
 			tasks: [
 				{ id: "177DAB30CA1FC685", item: { count: 1, id: "bigreactors:fluidizeroutputport" }, type: "item" }
 			]
-			x: 8.45d
-			y: 5.45d
+			x: 31.5d
+			y: 14.85d
 		}
 		{
 			dependencies: ["5FE96397CFEBEEC5"]
@@ -339,8 +340,8 @@
 			tasks: [
 				{ count: 2L, id: "5184AC0DD84F3268", item: { count: 1, id: "bigreactors:magentite_ingot" }, type: "item" }
 			]
-			x: 8.45d
-			y: 0.95d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3FD89B543A2B66B4"]
@@ -353,8 +354,8 @@
 			tasks: [
 				{ id: "74213CF8637E3B75", item: { count: 1, id: "bigreactors:ridiculite_ingot" }, type: "item" }
 			]
-			x: 10.05d
-			y: 0.95d
+			x: 33.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["390ADEC45D9129FC"]
@@ -367,8 +368,8 @@
 			tasks: [
 				{ count: 16L, id: "174317000895BCD0", item: { count: 1, id: "bigreactors:reinforced_reactorcasing" }, type: "item" }
 			]
-			x: 0.0d
-			y: -2.25d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -379,8 +380,8 @@
 			tasks: [
 				{ count: 8L, id: "597B32FC01C6998D", item: { count: 1, id: "bigreactors:reinforced_reactorglass" }, type: "item" }
 			]
-			x: -2.25d
-			y: -3.85d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -394,8 +395,8 @@
 			tasks: [
 				{ id: "57810ADBD5728573", item: { count: 1, id: "bigreactors:reinforced_reactorcontroller" }, type: "item" }
 			]
-			x: -3.75d
-			y: -3.85d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["536A016102EC312A"]
@@ -406,8 +407,8 @@
 			tasks: [
 				{ count: 4L, id: "19431673D68A8B58", item: { count: 1, id: "bigreactors:reinforced_reactorfuelrod" }, type: "item" }
 			]
-			x: -3.75d
-			y: -5.45d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -418,8 +419,8 @@
 			tasks: [
 				{ id: "50AAAC2F9FED6D95", item: { count: 1, id: "bigreactors:reinforced_reactorcontrolrod" }, type: "item" }
 			]
-			x: -0.75d
-			y: -3.85d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -430,8 +431,8 @@
 			tasks: [
 				{ id: "75FBF23E657F3669", item: { count: 1, id: "bigreactors:reinforced_reactorsolidaccessport" }, type: "item" }
 			]
-			x: 0.75d
-			y: -3.85d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -446,8 +447,8 @@
 			tasks: [
 				{ count: 2L, id: "78C806274A0C86E2", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:reinforced_reactorfluidport_forge_passive)item(bigreactors:reinforced_reactorfluidport_forge_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.0d
-			y: -3.85d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7AB6C9588DE497FA"]
@@ -458,8 +459,8 @@
 			tasks: [
 				{ id: "7A1DF0ECC57A0F5E", item: { count: 1, id: "bigreactors:reinforced_reactorcomputerport" }, type: "item" }
 			]
-			x: -0.75d
-			y: -5.15d
+			x: 12.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["58C2CC2AFF09AA50"]
@@ -471,8 +472,8 @@
 			tasks: [
 				{ id: "5F5B3693BB92D4AA", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:anglesite_crystal)item(bigreactors:benitoite_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 2.25d
-			y: -5.45d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["58C2CC2AFF09AA50"]
@@ -488,8 +489,8 @@
 			tasks: [
 				{ count: 2L, id: "798223BEC87E3EF4", item: { count: 1, id: "bigreactors:ludicrite_ingot" }, type: "item" }
 			]
-			x: 3.75d
-			y: -5.45d
+			x: 14.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["390ADEC45D9129FC"]
@@ -502,8 +503,8 @@
 			tasks: [
 				{ count: 16L, id: "3FA4B03F843FA41C", item: { count: 1, id: "bigreactors:basic_turbinecasing" }, type: "item" }
 			]
-			x: -5.25d
-			y: -0.0d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -514,8 +515,8 @@
 			tasks: [
 				{ count: 8L, id: "37818B9F8526A1DC", item: { count: 1, id: "bigreactors:basic_turbineglass" }, type: "item" }
 			]
-			x: -6.85d
-			y: -2.25d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -529,8 +530,8 @@
 			tasks: [
 				{ id: "5E1A3326DC705075", item: { count: 1, id: "bigreactors:basic_turbinecontroller" }, type: "item" }
 			]
-			x: -6.85d
-			y: -5.25d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C531CD115D1A83A"]
@@ -541,8 +542,8 @@
 			tasks: [
 				{ id: "5281709C4CE29D21", item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }, type: "item" }
 			]
-			x: -8.45d
-			y: -6.75d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7C531CD115D1A83A"]
@@ -553,8 +554,8 @@
 			tasks: [
 				{ count: 4L, id: "117BF364BA672E99", item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }, type: "item" }
 			]
-			x: -8.45d
-			y: -5.25d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7C531CD115D1A83A"]
@@ -565,8 +566,8 @@
 			tasks: [
 				{ count: 8L, id: "36C3F67D53DF6557", item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }, type: "item" }
 			]
-			x: -8.45d
-			y: -3.75d
+			x: 19.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -578,8 +579,8 @@
 			tasks: [
 				{ id: "51E1A42B3F668DDE", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:basic_turbinefluidport_forge_passive)item(bigreactors:basic_turbinefluidport_forge_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.85d
-			y: -0.75d
+			x: 17.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -594,8 +595,8 @@
 			tasks: [
 				{ id: "3CD4983311DE0FAB", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:basic_turbinepowertapfe_passive)item(bigreactors:basic_turbinepowertapfe_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -6.85d
-			y: 0.75d
+			x: 17.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -606,8 +607,8 @@
 			tasks: [
 				{ count: 16L, id: "7C9B570A775506CE", item: { count: 1, id: "bigreactors:reinforced_turbinecasing" }, type: "item" }
 			]
-			x: -6.85d
-			y: 3.0d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["32020A3304A5E528"]
@@ -621,8 +622,8 @@
 			tasks: [
 				{ id: "19A12D33539F983C", item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }, type: "item" }
 			]
-			x: -8.45d
-			y: 3.0d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["351E423008060835"]
@@ -633,8 +634,8 @@
 			tasks: [
 				{ count: 8L, id: "72E32D0FF459756B", item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }, type: "item" }
 			]
-			x: -10.05d
-			y: 2.25d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1D603BFBBD5F0C4E"]
@@ -645,8 +646,8 @@
 			tasks: [
 				{ count: 16L, id: "101E147E3A03CAB6", item: { count: 1, id: "bigreactors:energizercasing" }, type: "item" }
 			]
-			x: -6.85d
-			y: 6.0d
+			x: 17.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5C44E56608F3196E"]
@@ -657,8 +658,8 @@
 			tasks: [
 				{ id: "32ED2B992E41EE17", item: { count: 1, id: "bigreactors:energizercontroller" }, type: "item" }
 			]
-			x: -8.45d
-			y: 5.25d
+			x: 19.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["351E423008060835"]
@@ -672,8 +673,8 @@
 			tasks: [
 				{ count: 4L, id: "3BA0524B9AA22BB0", item: { count: 1, id: "bigreactors:energizercell" }, type: "item" }
 			]
-			x: -10.05d
-			y: 3.75d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C44E56608F3196E"]
@@ -687,8 +688,8 @@
 			tasks: [
 				{ id: "71964B52BAC99D00", item: { components: { "ftbfiltersystem:filter": "or(item(bigreactors:energizerpowerport_fe)item(bigreactors:energizerpowerport_fe_active))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -8.45d
-			y: 6.75d
+			x: 19.25d
+			y: 8.25d
 		}
 	]
 }

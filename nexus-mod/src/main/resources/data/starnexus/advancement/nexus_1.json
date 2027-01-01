@@ -1,0 +1,20 @@
+{
+ "parent": "ironstar:pressteel",
+ "display": {
+  "icon": {
+   "id": "starnexus:controller"
+  },
+  "title": {
+   "translate": "advancement.starnexus.nexus_1"
+  },
+  "description": {
+   "translate": "advancement.starnexus.nexus_1.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

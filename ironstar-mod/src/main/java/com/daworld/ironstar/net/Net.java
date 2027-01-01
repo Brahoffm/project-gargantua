@@ -94,8 +94,39 @@ public final class Net {
         @Override public Type<Ores> type() { return TYPE; }
     }
 
+    /** what presses on the player, and what their suit bears: for the gauge in the visor. A pressure of -1 means there is nothing to show */
+    public record Load(float weight, int press, int bears, int strain) implements CustomPacketPayload {
+        public static final Type<Load> TYPE = Net.type("load"); static final StreamCodec<RegistryFriendlyByteBuf, Load> CODEC = StreamCodec.composite(ByteBufCodecs.FLOAT, Load::weight, ByteBufCodecs.VAR_INT, Load::press, ByteBufCodecs.VAR_INT, Load::bears, ByteBufCodecs.VAR_INT, Load::strain, Load::new);
+        @Override public Type<Load> type() { return TYPE; }
+    }
+    // ---- the ship
+    /** a press in its window, see Dock.asked */
+    public record ShipDo(int ship, int what, String text) implements CustomPacketPayload {
+        public static final Type<ShipDo> TYPE = Net.type("ship_do"); static final StreamCodec<RegistryFriendlyByteBuf, ShipDo> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, ShipDo::ship, ByteBufCodecs.VAR_INT, ShipDo::what, ByteBufCodecs.stringUtf8(64), ShipDo::text, ShipDo::new);
+        @Override public Type<ShipDo> type() { return TYPE; }
+    }
+    /** a press at a dock or a wreck */
+    public record DockDo(BlockPos at, int what, String text) implements CustomPacketPayload {
+        public static final Type<DockDo> TYPE = Net.type("dock_do"); static final StreamCodec<RegistryFriendlyByteBuf, DockDo> CODEC = StreamCodec.composite(BlockPos.STREAM_CODEC, DockDo::at, ByteBufCodecs.VAR_INT, DockDo::what, ByteBufCodecs.stringUtf8(64), DockDo::text, DockDo::new);
+        @Override public Type<DockDo> type() { return TYPE; }
+    }
+    public record Place(String name, BlockPos at) { static final StreamCodec<RegistryFriendlyByteBuf, Place> CODEC = StreamCodec.composite(ByteBufCodecs.stringUtf8(128), Place::name, BlockPos.STREAM_CODEC, Place::at, Place::new); }
+    /** opens the window of this ship, with the places the Star Drive can go to */
+    public record ShipInfo(int ship, List<Place> places) implements CustomPacketPayload {
+        public static final Type<ShipInfo> TYPE = Net.type("ship_info"); static final StreamCodec<RegistryFriendlyByteBuf, ShipInfo> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, ShipInfo::ship, Place.CODEC.apply(ByteBufCodecs.list()), ShipInfo::places, ShipInfo::new);
+        @Override public Type<ShipInfo> type() { return TYPE; }
+    }
+    /** how much of the dark disc this player sees */
+    public record Sky(int stage) implements CustomPacketPayload {
+        public static final Type<Sky> TYPE = Net.type("sky"); static final StreamCodec<RegistryFriendlyByteBuf, Sky> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_INT, Sky::stage, Sky::new);
+        @Override public Type<Sky> type() { return TYPE; }
+    }
     public static void register(RegisterPayloadHandlersEvent e) {
-        var r = e.registrar("3");
+        var r = e.registrar("5");
+        r.playToServer(ShipDo.TYPE, ShipDo.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p) com.daworld.ironstar.ship.Dock.asked(p, m.ship, m.what, m.text); });
+        r.playToServer(DockDo.TYPE, DockDo.CODEC, (m, c) -> { if (!(c.player() instanceof ServerPlayer p) || !p.level().isLoaded(m.at) || !p.canInteractWithBlock(m.at, 4)) return; var b = p.level().getBlockEntity(m.at); if (b instanceof com.daworld.ironstar.ship.Dock.DockBE d && p.containerMenu instanceof com.daworld.ironstar.ship.Dock.DockMenu w && w.dock == d) d.press(p, m.what, m.text); else if (b instanceof com.daworld.ironstar.ship.Dock.WreckBE w) w.hand(p); });
+        r.playToClient(ShipInfo.TYPE, ShipInfo.CODEC, (m, c) -> com.daworld.ironstar.client.ShipScreen.open(m));
+        r.playToClient(Sky.TYPE, Sky.CODEC, (m, c) -> com.daworld.ironstar.client.DarkDisc.told(m.stage));
         r.playToServer(Scan.TYPE, Scan.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p) Scans.start(p, m.target); });
         r.playToServer(Craft.TYPE, Craft.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof BenchMenu b) b.craft(p, m.recipe, m.times); });
         r.playToServer(Build.TYPE, Build.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof com.daworld.ironstar.machine.RigMenu b && b.rig.getBlockPos().equals(m.at) && b.stillValid(p)) b.rig.build(p, m.rig); });
@@ -103,6 +134,7 @@ public final class Net {
         r.playToServer(Survey.TYPE, Survey.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.level().isLoaded(m.at) && p.level().getBlockEntity(m.at) instanceof com.daworld.ironstar.machine.StationBE b && b.near(p)) b.survey(p, m.target); });
         r.playToServer(Press.TYPE, Press.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p && p.containerMenu instanceof com.daworld.ironstar.machine.RoomMenu b && b.stillValid(p)) b.press(p, m.at, m.mode); });
         r.playToServer(Suit.TYPE, Suit.CODEC, (m, c) -> { if (c.player() instanceof ServerPlayer p) { if (m.what < 0) com.daworld.ironstar.item.Goliath.scan(p); else com.daworld.ironstar.item.Goliath.flip(p, m.what); } });
+        r.playToClient(Load.TYPE, Load.CODEC, (m, c) -> com.daworld.ironstar.client.Heavy.told(m));
         r.playToClient(Ores.TYPE, Ores.CODEC, (m, c) -> com.daworld.ironstar.client.SuitView.found(m.all));
         r.playToClient(Rows.TYPE, Rows.CODEC, (m, c) -> com.daworld.ironstar.client.RoomScreen.rows(m.all));
         r.playToClient(Began.TYPE, Began.CODEC, (m, c) -> com.daworld.ironstar.client.ScannerScreen.began(m));

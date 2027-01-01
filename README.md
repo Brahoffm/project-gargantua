@@ -4,7 +4,7 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. Version 1.5.0 is out now on CurseForge, with the Assembly Hall and 312 building blocks. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. The newest version is 1.6.0, with the ship Farwake, airtight doors, nine ruins and our quests on one page. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 - **Two more mods of our own**, each in its own file and part of the modpack: [Hungry Mimics](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics) and [Woodworker's Haven](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven).
 
@@ -51,6 +51,17 @@ One tower that all your storage is linked to.
 ![The Nexus: its towers](horizon-mod/page/pictures/18_nexus_towers.png)
 
 New in version 1.2.0 of the mod and 1.4.0 of the modpack. Source in `nexus-mod/`.
+
+### Weight, pressure and ruins
+- **Weight:** every place in the Sundered Belt pulls a little differently. A Gravity Anchor sets the weight around it in any world, down to floating.
+- **Pressure:** the Deep Fault presses harder the deeper you go, and each tier of the Goliath Suit bears more of it. A Pressure Pump fills a closed room with air.
+- **Nine ruins** in the Belt, the Deep Fault and the Hollow, among them a broken station, a stair that falls apart under you, and an archive that opens only in the right order.
+
+### Airtight doors
+Bulkhead Doors for a hole one wide and two high, and square Star Doors for holes of 2x2 and 3x3, with a film that keeps the air in while you walk through. Link two with a Rig Hammer and they are an airlock: never both open.
+
+### The ship
+A ship sleeps in a wreck in the Sundered Belt. Wake it, and it takes up to six people through the Belt with air, weight, a hold and a cabin of your own. At a Ship Dock you change its prow, its heart and what turns around it, its colors and its name. A Star Drive jumps to places you have been to. One of its sockets stays dark, and so does one place in the sky.
 
 ### The Assembly Hall
 
@@ -322,7 +333,7 @@ Our own mod for the weapons you already have.
 - **The Rift Forge:** the black hole aboard fuses a sword, axe, bow or other weapon with a singularity. Each star adds damage and a power, up to five stars. Each of the five kinds of singularity offers four powers, such as Arc, Midas and Starfall. You pick one, and it's stronger the more often the singularity was stepped up. The power you picked most decides how the weapon glows.
 - **Awakening:** at five stars, Oru awakens the weapon with a Black Hole. An awakened weapon can open a black hole of its own.
 
-The later stars need metals from IronStar Industries, Void Ingots and a relic from a Rift boss. The Da World Guide has 13 chapters on it, and the quest book a chapter of its own.
+The later stars need metals from IronStar Industries, Void Ingots and a relic from a Rift boss. The Da World Guide has 13 chapters on it, and its goals are in the quest book.
 
 ![Star Touched: a ship in the Shattered Belt, one in the End, the forge room with Oru, and talking to Oru](images/star_touched.png)
 
@@ -346,7 +357,7 @@ Our own machines mod, part tech and part magic.
 - **Very late game:** the Void Collector, Singularity Press, Soul Lantern, Rift Extractor, Hollow Reactor and Star Forge, singularities up to the Cosmic Black Hole, and cosmic tools and armor. The Hollow Rift's three bosses drop relics for it.
 - **Built with IronStar parts:** from the Meteor Drill on, the bigger machines need drill heads, circuits, pistons and cells from IronStar Industries. In return, the controllers of its three giants need Starwrought alloys.
 
-The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quest book has a section of its own for our mods, Da World Inc.: 52 quests for Starwrought, and chapters for IronStar Industries, Starhold, Hollow Void and Star Touched. Recipes use vanilla items, our own, and those of the other mods in the pack.
+The small machines are single blocks and the big ones are multiblocks. You choose what goes in and out of each side. The Da World Guide explains everything in order, and JEI shows the whole machine on its recipe pages. The quests of all our mods are on one page of the quest book, from left to right in the order you reach them. Recipes use vanilla items, our own, and those of the other mods in the pack.
 
 The first machines: the Star Sieve, Solar Kiln, Meteor Drill and Biodome.
 
@@ -384,7 +395,7 @@ The guide book, the Star Forge, cosmic armor and the quests:
 | `player-pack/` | Source of the one-click installer (the release zip is built from this) |
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
-| `server/config/` | Our own quest chapters, one for each of our mods, and the list of sections with ours in it, for the server's `config` folder (made by `tools/our_quests.py`) |
+| `server/config/` | Our own quest page and the list of sections with it in it, for the server's `config` folder (made by `tools/our_quests.py`) |
 | `mod/`, `vault-mod/`, `machines-mod/`, `ironstar-mod/`, `starhold-mod/`, `startouched-mod/`, `netfix-mod/` | Source of our own mods: Hollow Void, The Vault, Starwrought, IronStar Industries, Starhold, Star Touched and the server-only Join Fix |
 | `tools/` | Python scripts that build the datapacks and villager files |
 | `images/` | Previews of the villager workshops, outfits, spawn and menus |

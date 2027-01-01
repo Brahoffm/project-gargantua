@@ -65,6 +65,23 @@
   "ironstar:well_hatch",
   "ironstar:deep_dock",
   "ironstar:descent_capsule",
-  "ironstar:lake_light"
+  "ironstar:lake_light",
+  "ironstar:hollow_heart",
+  "ironstar:bell_clapper",
+  "ironstar:archive_shelf",
+  "ironstar:archive_seal",
+  "ironstar:hollow_door",
+  "ironstar:star_door",
+  "ironstar:great_star_door",
+  "ironstar:wreck_hull",
+  "ironstar:wreck_gold",
+  "ironstar:wreck_lamp",
+  "ironstar:wreck_heart",
+  "ironstar:cabin_wall",
+  "ironstar:cabin_trim",
+  "ironstar:cabin_floor",
+  "ironstar:cabin_light",
+  "ironstar:cabin_glass",
+  "ironstar:cabin_hatch"
  ]
 }

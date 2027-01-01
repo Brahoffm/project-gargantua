@@ -20,8 +20,8 @@
 			tasks: [
 				{ id: "76B48A9E66C1792B", item: { count: 1, id: "ad_astra:launch_pad" }, type: "item" }
 			]
-			x: 1.77d
-			y: 4.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3DB35D9DE9A94F52"]
@@ -35,8 +35,8 @@
 			tasks: [
 				{ dimension: "ad_astra:earth_orbit", id: "7F9CF498AD17E623", type: "dimension" }
 			]
-			x: -1.23d
-			y: 4.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3D5BE316778616C1"]
@@ -51,8 +51,8 @@
 			tasks: [
 				{ dimension: "ad_astra:moon", id: "7D5AC7BDB85A99BB", type: "dimension" }
 			]
-			x: -1.23d
-			y: 2.4d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1AC61A4059CEA204"]
@@ -64,8 +64,8 @@
 			tasks: [
 				{ biome: "ad_astra:lunar_wastelands", id: "555BD8BFECBA055F", type: "biome" }
 			]
-			x: -7.97d
-			y: 0.8d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1AC61A4059CEA204"]
@@ -77,8 +77,8 @@
 			tasks: [
 				{ structure: "ad_astra:lunarian_village", id: "594E53058205983A", type: "structure" }
 			]
-			x: -6.47d
-			y: 0.8d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1AC61A4059CEA204"]
@@ -90,8 +90,8 @@
 			tasks: [
 				{ structure: "ad_astra:lunar_tower", id: "383B075CF7575036", type: "structure" }
 			]
-			x: -4.97d
-			y: 0.8d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1AC61A4059CEA204"]
@@ -103,8 +103,8 @@
 			tasks: [
 				{ structure: "ad_astra:moon_dungeon", id: "733D83A272A9A13B", type: "structure" }
 			]
-			x: -6.47d
-			y: -0.5d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1AC61A4059CEA204"]
@@ -119,8 +119,8 @@
 			tasks: [
 				{ dimension: "ad_astra:mars", id: "3281F8435CB6E3E5", type: "dimension" }
 			]
-			x: 1.02d
-			y: 0.8d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["19FF2619DCFB1398"]
@@ -132,8 +132,8 @@
 			tasks: [
 				{ biome: "ad_astra:martian_canyon_creek", id: "3FDF0A43A752A62B", type: "biome" }
 			]
-			x: -3.48d
-			y: -0.8d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["19FF2619DCFB1398"]
@@ -145,8 +145,8 @@
 			tasks: [
 				{ biome: "ad_astra:martian_polar_caps", id: "50EE97BAB73F33DE", type: "biome" }
 			]
-			x: -1.98d
-			y: -0.8d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["19FF2619DCFB1398"]
@@ -158,8 +158,8 @@
 			tasks: [
 				{ structure: "ad_astra:mars_temple", id: "368B780CA83E1478", type: "structure" }
 			]
-			x: -0.48d
-			y: -0.8d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["19FF2619DCFB1398"]
@@ -174,8 +174,8 @@
 			tasks: [
 				{ dimension: "ad_astra:venus", id: "31E5ACD0D6437F18", type: "dimension" }
 			]
-			x: 3.27d
-			y: -0.8d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53ECD8E37BF64623"]
@@ -187,8 +187,8 @@
 			tasks: [
 				{ biome: "ad_astra:infernal_venus_barrens", id: "54763DFF569760D6", type: "biome" }
 			]
-			x: 1.02d
-			y: -2.4d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["53ECD8E37BF64623"]
@@ -200,8 +200,8 @@
 			tasks: [
 				{ structure: "ad_astra:pygro_village", id: "55C37744EFFD5D07", type: "structure" }
 			]
-			x: 2.52d
-			y: -2.4d
+			x: 12.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["53ECD8E37BF64623"]
@@ -213,8 +213,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_things_on_venus", id: "123DE0D38224567A", type: "structure" }
 			]
-			x: 4.03d
-			y: -2.4d
+			x: 12.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["53ECD8E37BF64623"]
@@ -226,8 +226,8 @@
 			tasks: [
 				{ dimension: "ad_astra:mercury", id: "5380365479860FE7", type: "dimension" }
 			]
-			x: 2.52d
-			y: -3.7d
+			x: 12.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["53ECD8E37BF64623"]
@@ -242,8 +242,8 @@
 			tasks: [
 				{ dimension: "ad_astra:glacio", id: "5070D1CBE7B3A49C", type: "dimension" }
 			]
-			x: 5.53d
-			y: -2.4d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F0D6580CBDDF780"]
@@ -257,8 +257,8 @@
 			tasks: [
 				{ biome: "ad_astra:glacio_ice_peaks", id: "518BF156681C0FA4", type: "biome" }
 			]
-			x: 5.53d
-			y: -4.0d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3DB35D9DE9A94F52"]
@@ -272,8 +272,8 @@
 			tasks: [
 				{ dimension: "ironstar:shattered_belt", id: "1A7AC38614061A41", type: "dimension" }
 			]
-			x: 4.78d
-			y: 1.75d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3DEB368785037885"]
@@ -285,8 +285,8 @@
 			tasks: [
 				{ biome: "ironstar:lost_meadow", id: "757AA2B774B14964", type: "biome" }
 			]
-			x: 6.38d
-			y: -0.5d
+			x: 17.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3DEB368785037885"]
@@ -298,8 +298,8 @@
 			tasks: [
 				{ biome: "ironstar:lost_depths", id: "74D013E9C1F56FE9", type: "biome" }
 			]
-			x: 6.38d
-			y: 1.0d
+			x: 17.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3DEB368785037885"]
@@ -311,8 +311,8 @@
 			tasks: [
 				{ biome: "ironstar:lost_nether", id: "3AE3B269CC65D3D6", type: "biome" }
 			]
-			x: 6.38d
-			y: 2.5d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3DEB368785037885"]
@@ -324,8 +324,8 @@
 			tasks: [
 				{ biome: "ironstar:lost_end", id: "5CDD60698105E722", type: "biome" }
 			]
-			x: 7.68d
-			y: 1.0d
+			x: 17.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3DEB368785037885"]
@@ -340,8 +340,8 @@
 			tasks: [
 				{ structure: "startouched:ship_belt", id: "5789B6D4F6BA984E", type: "structure" }
 			]
-			x: 6.38d
-			y: 4.0d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["187515647C44CF4E"]
@@ -357,8 +357,8 @@
 			tasks: [
 				{ dimension: "dwquests:the_hollow", id: "3D2B8482AA59AF80", type: "dimension" }
 			]
-			x: 7.97d
-			y: 4.0d
+			x: 19.25d
+			y: 0.0d
 		}
 	]
 }

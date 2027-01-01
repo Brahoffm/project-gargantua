@@ -45,7 +45,7 @@ public final class HeartMenu extends AbstractContainerMenu {
         if (st.isEmpty()) s.setByPlayer(ItemStack.EMPTY); else s.setChanged(); return was;
     }
 
-    @Override public void broadcastChanges() { if (sp != null && ticks++ % 5 == 0) sync(); super.broadcastChanges(); }
+    @Override public void broadcastChanges() { if (sp != null && ticks++ % 5 == 0) { sync(); if (ticks % 20 == 1) Deeds.look(sp, be); } super.broadcastChanges(); }
     private void sync() {
         CompoundTag t = new CompoundTag(); ListTag l = new ListTag(); be.store().forEach((i, n) -> { CompoundTag q = new CompoundTag(); q.putInt("i", Item.getId(i)); q.putLong("n", n); l.add(q); }); t.put("store", l); t.putInt("water", be.water.getFluidAmount()); t.putInt("lava", be.lava.getFluidAmount());
         if (t.equals(sent)) return; sent = t; if (sp.connection.hasChannel(Net.Show.TYPE)) PacketDistributor.sendToPlayer(sp, new Net.Show(containerId, t));
@@ -61,7 +61,7 @@ public final class HeartMenu extends AbstractContainerMenu {
                 else { ItemStack c = getCarried(); if (c.isEmpty()) setCarried(new ItemStack(i, be.take(i, b == 2 ? (most + 1) / 2 : most, false))); else if (ItemStack.isSameItemSameComponents(c, new ItemStack(i)) && c.getCount() < c.getMaxStackSize()) c.grow(be.take(i, Math.min(most, c.getMaxStackSize() - c.getCount()), false)); }
             }
             case "pick" -> { if (a < 0 || a >= HeartBE.STARS) return; Star s = be.star(a); if (s == null || s.binary() || b < 0 || b >= s.a().drops().size() || s.is("wishing")) return; be.stars.setItem(a, Star.stack(s.pick(b))); }
-            case "nova" -> { if (a >= 0 && a < HeartBE.STARS) be.nova(a); }
+            case "nova" -> { if (a >= 0 && a < HeartBE.STARS && be.nova(a)) Deeds.give(sp, "nova"); }
             case "liquid" -> { if (getCarried().isEmpty()) return; FluidTank t = a == 0 ? be.water : be.lava; var r = FluidUtil.tryFillContainerAndStow(getCarried(), t, new PlayerMainInvWrapper(sp.getInventory()), Integer.MAX_VALUE, sp, true); if (r.isSuccess()) setCarried(r.getResult()); }
             default -> { return; }
         }

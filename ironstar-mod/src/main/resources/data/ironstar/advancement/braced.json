@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:pressure_core"
+  },
+  "title": {
+   "translate": "advancement.ironstar.braced"
+  },
+  "description": {
+   "translate": "advancement.ironstar.braced.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:pressure_core"
+}

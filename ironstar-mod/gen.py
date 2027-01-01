@@ -1,6 +1,6 @@
 """IronStar: draws every texture and writes every model, blockstate, name, recipe, loot table, tag and world generation file into src/main/resources.
 usage: python gen.py   (from ironstar-mod; needs Pillow and numpy). Stage 1 machine recipes come from recipes.txt, their amounts from AMOUNT below."""
-import json, math, os, re, shutil, sys, zipfile
+import time, json, math, os, re, shutil, sys, zipfile
 import numpy as np
 from PIL import Image
 ID = 'ironstar'; R = 'src/main/resources/'; A = R + f'assets/{ID}/'; D = R + 'data/'
@@ -8,7 +8,13 @@ JAR = next((p for p in (sys.argv[1:] + [__import__('os').path.expanduser('~/.sta
 VAN = zipfile.ZipFile(JAR)
 def van(p): return json.loads(VAN.read(f'assets/minecraft/{p}.json'))
 for d in (A + 'textures', A + 'models', A + 'blockstates', D + f'{ID}/recipe', D + f'{ID}/loot_table', D + f'{ID}/advancement', D + f'{ID}/damage_type', D + f'{ID}/tags', D + f'{ID}/worldgen', D + f'{ID}/dimension', D + f'{ID}/dimension_type', D + f'{ID}/neoforge', D + 'c', D + 'minecraft'): shutil.rmtree(d, ignore_errors=True)   # only what this script writes itself
-def js(path, o): os.makedirs(os.path.dirname(path), exist_ok=True); open(path, 'w', encoding='utf-8', newline='\n').write(json.dumps(o, indent=1, ensure_ascii=False) + '\n')
+def js(path, o):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    for k in range(9):                                            # Windows now and then holds on to a file for a moment
+        try: open(path, 'w', encoding='utf-8', newline='\n').write(json.dumps(o, indent=1, ensure_ascii=False) + '\n'); return
+        except OSError:
+            if k == 8: raise
+            time.sleep(.25)
 def save(path, a, frames=0, time=2, blend=True):
     os.makedirs(os.path.dirname(path), exist_ok=True); Image.fromarray(np.clip(a, 0, 255).astype('uint8'), 'RGBA').save(path, optimize=True)
     if frames: js(path + '.mcmeta', {'animation': {'frametime': time, 'interpolate': blend}})
@@ -87,6 +93,8 @@ exec(open('stage6.py', encoding='utf-8').read())
 exec(open('stage7.py', encoding='utf-8').read())
 exec(open('stage8.py', encoding='utf-8').read())
 exec(open('stage9.py', encoding='utf-8').read())
+exec(open('stage10.py', encoding='utf-8').read())
+exec(open('stage11.py', encoding='utf-8').read())
 for m in METALS: metal_blocks(m)
 
 # ---------------------------------------------------------------- stone and wood

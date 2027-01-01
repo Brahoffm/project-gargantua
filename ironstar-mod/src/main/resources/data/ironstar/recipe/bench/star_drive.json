@@ -1,0 +1,30 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/umbrite",
+   "count": 8
+  },
+  {
+   "tag": "c:plates/nightsteel",
+   "count": 12
+  },
+  {
+   "item": "ironstar:coreglass",
+   "count": 16
+  },
+  {
+   "item": "ironstar:motor",
+   "count": 6
+  },
+  {
+   "item": "ironstar:abyssal_processor",
+   "count": 2
+  }
+ ],
+ "result": {
+  "id": "ironstar:star_drive",
+  "count": 1
+ }
+}

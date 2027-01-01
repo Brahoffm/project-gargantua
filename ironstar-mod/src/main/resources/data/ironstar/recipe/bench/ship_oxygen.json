@@ -1,0 +1,22 @@
+{
+ "type": "ironstar:bench",
+ "time": 1,
+ "in": [
+  {
+   "tag": "c:plates/beltium",
+   "count": 6
+  },
+  {
+   "item": "ironstar:air_maker",
+   "count": 1
+  },
+  {
+   "item": "ironstar:filter",
+   "count": 4
+  }
+ ],
+ "result": {
+  "id": "ironstar:ship_oxygen",
+  "count": 1
+ }
+}

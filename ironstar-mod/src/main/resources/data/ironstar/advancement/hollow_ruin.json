@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:star_shard"
+  },
+  "title": {
+   "translate": "advancement.ironstar.hollow_ruin"
+  },
+  "description": {
+   "translate": "advancement.ironstar.hollow_ruin.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:belt"
+}

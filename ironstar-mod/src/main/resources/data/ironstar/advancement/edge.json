@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:seam_finder"
+  },
+  "title": {
+   "translate": "advancement.ironstar.edge"
+  },
+  "description": {
+   "translate": "advancement.ironstar.edge.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:radio"
+}

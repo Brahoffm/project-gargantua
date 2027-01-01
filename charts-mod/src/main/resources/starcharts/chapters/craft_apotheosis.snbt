@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "5125A5671A36EE74", item: { count: 1, id: "minecraft:enchanting_table" }, type: "item" }
 			]
-			x: -4.7d
-			y: -0.38d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5796D6DB84D53AC9"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 4L, id: "1F21FFDBDABF8B33", item: { count: 1, id: "apothic_enchanting:hellshelf" }, type: "item" }
 			]
-			x: -1.7d
-			y: -0.38d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["308B724DCF158B81"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ count: 4L, id: "73E61BF161FA1D9B", item: { count: 1, id: "apothic_enchanting:seashelf" }, type: "item" }
 			]
-			x: -0.1d
-			y: -1.12d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["308B724DCF158B81"]
@@ -60,8 +60,8 @@
 			tasks: [
 				{ id: "14E3E2C6523904EE", item: { count: 1, id: "apothic_enchanting:library" }, type: "item" }
 			]
-			x: -0.1d
-			y: 0.38d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["562DADD863A126F0"]
@@ -74,8 +74,8 @@
 			tasks: [
 				{ id: "548809F3D256AAD4", item: { count: 1, id: "apothic_enchanting:ender_library" }, type: "item" }
 			]
-			x: 1.5d
-			y: 0.38d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5796D6DB84D53AC9"]
@@ -88,8 +88,8 @@
 			tasks: [
 				{ id: "57391C768B986D61", item: { count: 1, id: "apotheosis:salvaging_table" }, type: "item" }
 			]
-			x: -3.95d
-			y: -3.38d
+			x: 22.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -100,8 +100,8 @@
 			tasks: [
 				{ count: 4L, id: "511AB71C8F981E4B", item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }, type: "item" }
 			]
-			x: -8.45d
-			y: -4.97d
+			x: 24.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -112,8 +112,8 @@
 			tasks: [
 				{ count: 4L, id: "3D4F2A9D5DEC85F6", item: { count: 1, id: "apotheosis:timeworn_fabric" }, type: "item" }
 			]
-			x: -6.95d
-			y: -4.97d
+			x: 24.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -124,8 +124,8 @@
 			tasks: [
 				{ count: 4L, id: "75BD1A66B331ACE4", item: { count: 1, id: "apotheosis:luminous_crystal_shard" }, type: "item" }
 			]
-			x: -5.45d
-			y: -4.97d
+			x: 24.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -136,8 +136,8 @@
 			tasks: [
 				{ count: 4L, id: "77066579982F8B07", item: { count: 1, id: "apotheosis:arcane_sands" }, type: "item" }
 			]
-			x: -6.95d
-			y: -6.28d
+			x: 24.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -151,8 +151,8 @@
 			tasks: [
 				{ id: "18634C177AB373BC", item: { count: 1, id: "apotheosis:godforged_pearl" }, type: "item" }
 			]
-			x: -9.95d
-			y: -4.97d
+			x: 24.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3AEA697E7B6361D9"]
@@ -163,8 +163,8 @@
 			tasks: [
 				{ count: 4L, id: "16085F0C20435AEB", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }
 			]
-			x: -0.95d
-			y: -4.97d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3BEE4E3758D07C68"]
@@ -179,8 +179,8 @@
 			tasks: [
 				{ id: "12AA4D994F6D180D", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:simple_reforging_table)item(apotheosis:reforging_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -3.95d
-			y: -6.58d
+			x: 26.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1E6BB37313DA10E6"]
@@ -191,8 +191,8 @@
 			tasks: [
 				{ id: "5D4C8C441D7A005B", item: { count: 1, id: "apotheosis:augmenting_table" }, type: "item" }
 			]
-			x: -9.95d
-			y: -6.58d
+			x: 26.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3BEE4E3758D07C68"]
@@ -206,8 +206,8 @@
 			tasks: [
 				{ id: "38644A8C4EBFE963", item: { count: 1, id: "apotheosis:gem_cutting_table" }, type: "item" }
 			]
-			x: 1.3d
-			y: -6.58d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["58B81D54E20F90AD"]
@@ -219,8 +219,8 @@
 			tasks: [
 				{ id: "1513378500D9FD2D", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:gem_case)item(apotheosis:ender_gem_case))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.55d
-			y: -8.18d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3BEE4E3758D07C68"]
@@ -231,8 +231,8 @@
 			tasks: [
 				{ id: "7112CCA1550BA4A1", item: { count: 1, id: "apotheosis:sigil_of_socketing" }, type: "item" }
 			]
-			x: -2.45d
-			y: -6.58d
+			x: 26.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3BEE4E3758D07C68"]
@@ -244,8 +244,8 @@
 			tasks: [
 				{ id: "17BEA4954A779FCF", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:sigil_of_withdrawal)item(apotheosis:sigil_of_rebirth)item(apotheosis:sigil_of_enhancement)item(apotheosis:sigil_of_unnaming)item(apotheosis:sigil_of_malice)item(apotheosis:sigil_of_supremacy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.95d
-			y: -6.58d
+			x: 26.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["58B81D54E20F90AD"]
@@ -258,8 +258,8 @@
 			tasks: [
 				{ id: "1C337FA668B3DF2B", item: { count: 1, id: "apotheosis:potion_charm" }, type: "item" }
 			]
-			x: 2.05d
-			y: -8.18d
+			x: 28.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["308B724DCF158B81"]
@@ -273,8 +273,8 @@
 			tasks: [
 				{ id: "3CAB691429EFF1FF", item: { count: 1, id: "apotheosis:spawner_chain" }, type: "item" }
 			]
-			x: -1.7d
-			y: 2.62d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["10AC356D5BB20513"]
@@ -286,8 +286,8 @@
 			tasks: [
 				{ id: "5032E5943169BB06", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:spawner_rune)item(apotheosis:infused_spawner_rune))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: -0.1d
-			y: 2.62d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["153AB3516B7ADF3E"]
@@ -301,8 +301,8 @@
 			tasks: [
 				{ id: "1266A2F8CA080BE6", item: { components: { "ftbfiltersystem:filter": "or(item(apotheosis:redstone_control_spawner_rune)item(apotheosis:ignore_light_spawner_rune)item(apotheosis:ignore_players_spawner_rune)item(apotheosis:ignore_conditions_spawner_rune)item(apotheosis:no_ai_spawner_rune)item(apotheosis:echoing_spawner_rune))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.5d
-			y: 2.62d
+			x: 8.75d
+			y: 19.799999999999997d
 		}
 		{
 			dependencies: ["308B724DCF158B81"]
@@ -315,8 +315,8 @@
 			tasks: [
 				{ count: 4L, id: "157FD42FF6B664C1", item: { count: 1, id: "apothic_enchanting:infused_hellshelf" }, type: "item" }
 			]
-			x: 3.55d
-			y: -0.38d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53E7C632062FA9CC"]
@@ -327,8 +327,8 @@
 			tasks: [
 				{ count: 4L, id: "78EEB657285320D8", item: { count: 1, id: "apothic_enchanting:infused_seashelf" }, type: "item" }
 			]
-			x: 2.15d
-			y: -2.62d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1FF6E4FA690C7FD1"]
@@ -339,8 +339,8 @@
 			tasks: [
 				{ id: "58A42ABBBEC48540", item: { count: 1, id: "apothic_enchanting:blazing_hellshelf" }, type: "item" }
 			]
-			x: 5.15d
-			y: -4.12d
+			x: 15.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1FF6E4FA690C7FD1"]
@@ -351,8 +351,8 @@
 			tasks: [
 				{ id: "140A0A6B9B874220", item: { count: 1, id: "apothic_enchanting:glowing_hellshelf" }, type: "item" }
 			]
-			x: 5.15d
-			y: -2.62d
+			x: 15.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3433EFE2EC42C824"]
@@ -363,8 +363,8 @@
 			tasks: [
 				{ id: "164B64182C326939", item: { count: 1, id: "apothic_enchanting:crystal_seashelf" }, type: "item" }
 			]
-			x: 1.4d
-			y: -4.22d
+			x: 8.75d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3433EFE2EC42C824"]
@@ -375,8 +375,8 @@
 			tasks: [
 				{ id: "7980FE0A02744E13", item: { count: 1, id: "apothic_enchanting:heart_seashelf" }, type: "item" }
 			]
-			x: 2.9d
-			y: -4.22d
+			x: 8.75d
+			y: 18.15d
 		}
 		{
 			dependencies: ["1FF6E4FA690C7FD1"]
@@ -387,8 +387,8 @@
 			tasks: [
 				{ id: "3EB7A65EA1C0DC0A", item: { count: 1, id: "apothic_enchanting:dormant_deepshelf" }, type: "item" }
 			]
-			x: 5.15d
-			y: 1.12d
+			x: 15.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10DB22C5161A985A"]
@@ -399,8 +399,8 @@
 			tasks: [
 				{ id: "1701CDEF5DFB0D78", item: { count: 1, id: "apothic_enchanting:deepshelf" }, type: "item" }
 			]
-			x: 6.75d
-			y: 1.12d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["370E143C28661EA0"]
@@ -411,8 +411,8 @@
 			tasks: [
 				{ id: "574CAB06E07E7DB5", item: { count: 1, id: "apothic_enchanting:echoing_deepshelf" }, type: "item" }
 			]
-			x: 8.35d
-			y: -1.12d
+			x: 19.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["370E143C28661EA0"]
@@ -423,8 +423,8 @@
 			tasks: [
 				{ id: "349CFCBB777E6DFC", item: { count: 1, id: "apothic_enchanting:soul_touched_deepshelf" }, type: "item" }
 			]
-			x: 8.35d
-			y: 0.38d
+			x: 19.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["79F246CE9EF6FB03"]
@@ -435,8 +435,8 @@
 			tasks: [
 				{ id: "759CAB511D7499EB", item: { count: 1, id: "apothic_enchanting:echoing_sculkshelf" }, type: "item" }
 			]
-			x: 9.95d
-			y: -1.12d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["53ADED3FC4525366"]
@@ -447,8 +447,8 @@
 			tasks: [
 				{ id: "3826CECB8322BE49", item: { count: 1, id: "apothic_enchanting:soul_touched_sculkshelf" }, type: "item" }
 			]
-			x: 9.95d
-			y: 0.38d
+			x: 21.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["370E143C28661EA0"]
@@ -459,8 +459,8 @@
 			tasks: [
 				{ id: "3DEF550648516AD9", item: { count: 1, id: "apothic_enchanting:endshelf" }, type: "item" }
 			]
-			x: 8.35d
-			y: 2.62d
+			x: 19.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5E988DC78BB01EF3"]
@@ -471,8 +471,8 @@
 			tasks: [
 				{ id: "5149099C56309B91", item: { count: 1, id: "apothic_enchanting:pearl_endshelf" }, type: "item" }
 			]
-			x: 9.95d
-			y: 1.88d
+			x: 21.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["5E988DC78BB01EF3"]
@@ -485,11 +485,12 @@
 			tasks: [
 				{ id: "5F2C9919C27E79DD", item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }, type: "item" }
 			]
-			x: 9.95d
-			y: 3.38d
+			x: 21.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["308B724DCF158B81"]
+			hide_dependency_lines: true
 			id: "5C7E8371D6065CAB"
 			rewards: [
 				{ id: "18BE6FDEECA16D25", type: "xp", xp: 100 }
@@ -499,8 +500,8 @@
 			tasks: [
 				{ id: "112EA394815587B7", item: { count: 1, id: "apothic_enchanting:beeshelf" }, type: "item" }
 			]
-			x: -6.2d
-			y: 2.62d
+			x: 14.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -511,8 +512,8 @@
 			tasks: [
 				{ id: "39FB2986790B1FC2", item: { count: 1, id: "apothic_enchanting:melonshelf" }, type: "item" }
 			]
-			x: -7.8d
-			y: 0.38d
+			x: 15.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -523,8 +524,8 @@
 			tasks: [
 				{ id: "554AAB274EF6A55A", item: { count: 1, id: "apothic_enchanting:stoneshelf" }, type: "item" }
 			]
-			x: -7.8d
-			y: 1.88d
+			x: 15.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -535,8 +536,8 @@
 			tasks: [
 				{ id: "1E1C2F2A5E101A2C", item: { count: 1, id: "apothic_enchanting:geode_shelf" }, type: "item" }
 			]
-			x: -7.8d
-			y: 3.38d
+			x: 15.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -547,8 +548,8 @@
 			tasks: [
 				{ id: "7B9BF2EE4C8A75B4", item: { count: 1, id: "apothic_enchanting:sightshelf" }, type: "item" }
 			]
-			x: -7.8d
-			y: 4.88d
+			x: 15.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1CB27F626C3D8518"]
@@ -559,8 +560,8 @@
 			tasks: [
 				{ id: "18C77132176B38E6", item: { count: 1, id: "apothic_enchanting:sightshelf_t2" }, type: "item" }
 			]
-			x: -9.4d
-			y: 4.88d
+			x: 17.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -571,8 +572,8 @@
 			tasks: [
 				{ id: "1F650AEECD26EB15", item: { count: 1, id: "apothic_enchanting:filtering_shelf" }, type: "item" }
 			]
-			x: -9.1d
-			y: 1.12d
+			x: 15.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["5C7E8371D6065CAB"]
@@ -588,8 +589,8 @@
 			tasks: [
 				{ id: "5AE0D2A20E315151", item: { count: 1, id: "apothic_enchanting:treasure_shelf" }, type: "item" }
 			]
-			x: -9.1d
-			y: 2.62d
+			x: 15.75d
+			y: 13.2d
 		}
 		{
 			dependencies: ["562DADD863A126F0"]
@@ -602,8 +603,8 @@
 			tasks: [
 				{ id: "7CC01E63AED28A38", item: { count: 1, id: "apothic_enchanting:helmet_tome" }, type: "item" }
 			]
-			x: 3.65d
-			y: 3.38d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -614,8 +615,8 @@
 			tasks: [
 				{ id: "3089B2D978724C80", item: { count: 1, id: "apothic_enchanting:chestplate_tome" }, type: "item" }
 			]
-			x: 0.65d
-			y: 4.97d
+			x: 8.75d
+			y: 3.3d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -626,8 +627,8 @@
 			tasks: [
 				{ id: "5DD92EBD587E25D7", item: { count: 1, id: "apothic_enchanting:leggings_tome" }, type: "item" }
 			]
-			x: 2.15d
-			y: 4.97d
+			x: 8.75d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -638,8 +639,8 @@
 			tasks: [
 				{ id: "7372D548D1621370", item: { count: 1, id: "apothic_enchanting:boots_tome" }, type: "item" }
 			]
-			x: 3.65d
-			y: 4.97d
+			x: 8.75d
+			y: 6.6d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -650,8 +651,8 @@
 			tasks: [
 				{ id: "1F696EFAE76F0842", item: { count: 1, id: "apothic_enchanting:weapon_tome" }, type: "item" }
 			]
-			x: 5.15d
-			y: 4.97d
+			x: 8.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -662,8 +663,8 @@
 			tasks: [
 				{ id: "34C1DEB6FECD3C36", item: { count: 1, id: "apothic_enchanting:bow_tome" }, type: "item" }
 			]
-			x: 0.65d
-			y: 6.28d
+			x: 8.75d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -674,8 +675,8 @@
 			tasks: [
 				{ id: "391B32BBF31CAD29", item: { count: 1, id: "apothic_enchanting:pickaxe_tome" }, type: "item" }
 			]
-			x: 2.15d
-			y: 6.28d
+			x: 8.75d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -686,8 +687,8 @@
 			tasks: [
 				{ id: "5DC50419F92FCA35", item: { count: 1, id: "apothic_enchanting:fishing_tome" }, type: "item" }
 			]
-			x: 3.65d
-			y: 6.28d
+			x: 8.75d
+			y: 13.2d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -698,8 +699,8 @@
 			tasks: [
 				{ id: "16BD9746C3B39722", item: { count: 1, id: "apothic_enchanting:other_tome" }, type: "item" }
 			]
-			x: 5.15d
-			y: 6.28d
+			x: 8.75d
+			y: 14.85d
 		}
 		{
 			dependencies: ["360DF4B4F0C3FC3E"]
@@ -710,8 +711,8 @@
 			tasks: [
 				{ id: "70B56DCE772820A9", item: { count: 1, id: "apothic_enchanting:scrap_tome" }, type: "item" }
 			]
-			x: 6.65d
-			y: 4.97d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["10577B2B2E89318F"]
@@ -722,8 +723,8 @@
 			tasks: [
 				{ id: "1B0006AE4F8E6DB1", item: { count: 1, id: "apothic_enchanting:improved_scrap_tome" }, type: "item" }
 			]
-			x: 6.65d
-			y: 6.58d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["31CCA8BD1A81753E"]
@@ -739,8 +740,8 @@
 			tasks: [
 				{ id: "5EFE004F785BEF4D", item: { count: 1, id: "apothic_enchanting:extraction_tome" }, type: "item" }
 			]
-			x: 6.65d
-			y: 8.18d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5796D6DB84D53AC9"]
@@ -753,8 +754,8 @@
 			tasks: [
 				{ id: "77A13DB8E9B4E97F", item: { count: 1, id: "apothic_enchanting:prismatic_web" }, type: "item" }
 			]
-			x: -3.95d
-			y: 3.38d
+			x: 29.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -765,8 +766,8 @@
 			tasks: [
 				{ id: "3A1113494E0B981A", item: { count: 1, id: "apothic_enchanting:inert_trident" }, type: "item" }
 			]
-			x: -5.45d
-			y: 4.97d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -777,8 +778,8 @@
 			tasks: [
 				{ count: 3L, id: "30B26829760B084C", item: { count: 1, id: "apothic_enchanting:infused_breath" }, type: "item" }
 			]
-			x: -3.95d
-			y: 4.97d
+			x: 31.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -789,8 +790,8 @@
 			tasks: [
 				{ id: "155EEDCADBE7215E", item: { count: 1, id: "apothic_enchanting:warden_tendril" }, type: "item" }
 			]
-			x: -2.45d
-			y: 4.97d
+			x: 31.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -801,8 +802,8 @@
 			tasks: [
 				{ id: "157D921C4D5DDD3C", item: { count: 1, id: "apothic_enchanting:flimsy_ender_lead" }, type: "item" }
 			]
-			x: -5.45d
-			y: 6.28d
+			x: 31.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -813,8 +814,8 @@
 			tasks: [
 				{ id: "7C9129691157BD94", item: { count: 1, id: "apothic_enchanting:ender_lead" }, type: "item" }
 			]
-			x: -3.95d
-			y: 6.28d
+			x: 31.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["1A0E3C686DAC771D"]
@@ -830,8 +831,8 @@
 			tasks: [
 				{ id: "5B9BE60F594B5FFF", item: { count: 1, id: "apothic_enchanting:occult_ender_lead" }, type: "item" }
 			]
-			x: -2.45d
-			y: 6.28d
+			x: 31.5d
+			y: 8.25d
 		}
 	]
 }

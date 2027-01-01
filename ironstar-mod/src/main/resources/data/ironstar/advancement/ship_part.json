@@ -1,0 +1,20 @@
+{
+ "display": {
+  "icon": {
+   "id": "ironstar:sky_rings"
+  },
+  "title": {
+   "translate": "advancement.ironstar.ship_part"
+  },
+  "description": {
+   "translate": "advancement.ironstar.ship_part.text"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "ironstar:ship_dock"
+}

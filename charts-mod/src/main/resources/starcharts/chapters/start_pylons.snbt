@@ -20,8 +20,8 @@
 			tasks: [
 				{ count: 8L, id: "34FE4D0CFAC39EC1", item: { count: 1, id: "minecraft:polished_blackstone" }, type: "item" }
 			]
-			x: -1.87d
-			y: 0.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["38D8CB369FE18C1E"]
@@ -35,8 +35,8 @@
 			tasks: [
 				{ id: "5D6DA9ABD20F9403", item: { count: 1, id: "pylons:infusion_pylon" }, type: "item" }
 			]
-			x: 1.13d
-			y: 0.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1F5D129CA4BFF58A"]
@@ -47,8 +47,8 @@
 			tasks: [
 				{ id: "7C063DCD3EEA8EAF", item: { count: 1, id: "pylons:potion_filter" }, type: "item" }
 			]
-			x: 2.73d
-			y: -0.75d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["1F5D129CA4BFF58A"]
@@ -61,8 +61,8 @@
 			tasks: [
 				{ id: "32AE601D5EFB30E1", type: "checkmark" }
 			]
-			x: 2.73d
-			y: 0.75d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["38D8CB369FE18C1E"]
@@ -76,8 +76,8 @@
 			tasks: [
 				{ id: "1DBA14FC331D5339", item: { count: 1, id: "pylons:expulsion_pylon" }, type: "item" }
 			]
-			x: -4.88d
-			y: 0.0d
+			x: 3.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["10C297271D852435"]
@@ -88,8 +88,8 @@
 			tasks: [
 				{ id: "70930A8D56522E26", item: { count: 1, id: "pylons:player_filter" }, type: "item" }
 			]
-			x: -6.47d
-			y: -1.5d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["10C297271D852435"]
@@ -103,8 +103,8 @@
 			tasks: [
 				{ id: "18823532D2359AC1", item: { count: 1, id: "pylons:interdiction_pylon" }, type: "item" }
 			]
-			x: -6.47d
-			y: 0.75d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3C3DED7592C7C99E"]
@@ -115,8 +115,8 @@
 			tasks: [
 				{ id: "5812019E40D20177", item: { count: 1, id: "pylons:mob_filter" }, type: "item" }
 			]
-			x: -8.07d
-			y: 0.0d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3C3DED7592C7C99E"]
@@ -132,8 +132,8 @@
 			tasks: [
 				{ id: "5B3C3E484E62BB16", item: { count: 1, id: "pylons:lifeless_filter" }, type: "item" }
 			]
-			x: -8.07d
-			y: 1.5d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["1F5D129CA4BFF58A"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "5A934B0A402F92EF", item: { count: 1, id: "pylons:harvester_pylon" }, type: "item" }
 			]
-			x: 4.88d
-			y: 0.0d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["791D7CBD1A0B40BF"]
@@ -160,8 +160,8 @@
 			tasks: [
 				{ id: "1E6D856DECB5A453", type: "checkmark" }
 			]
-			x: 6.47d
-			y: -0.75d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["791D7CBD1A0B40BF"]
@@ -175,8 +175,8 @@
 			tasks: [
 				{ id: "3B28404FB03C9CDA", item: { count: 1, id: "pylons:protection_pylon" }, type: "item" }
 			]
-			x: 6.47d
-			y: 0.75d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3F8B476DE296D9B2"]
@@ -189,8 +189,8 @@
 			tasks: [
 				{ id: "5B7EFE6FE2241028", item: { count: 1, id: "pylons:block_filter" }, type: "item" }
 			]
-			x: 8.07d
-			y: 0.75d
+			x: 8.75d
+			y: 1.65d
 		}
 	]
 }

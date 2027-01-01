@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "top": "ironstar:block/cabin_trim",
+  "side": "ironstar:block/cabin_wall",
+  "front": "ironstar:block/cabin_hatch"
+ }
+}

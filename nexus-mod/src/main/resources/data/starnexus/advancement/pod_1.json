@@ -1,0 +1,20 @@
+{
+ "parent": "starnexus:hall_1",
+ "display": {
+  "icon": {
+   "id": "minecraft:amethyst_cluster"
+  },
+  "title": {
+   "translate": "advancement.starnexus.pod_1"
+  },
+  "description": {
+   "translate": "advancement.starnexus.pod_1.text"
+  },
+  "frame": "goal"
+ },
+ "criteria": {
+  "opened": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

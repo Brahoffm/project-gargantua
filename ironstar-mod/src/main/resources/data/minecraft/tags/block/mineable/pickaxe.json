@@ -412,6 +412,14 @@
   "ironstar:oxygen_station",
   "ironstar:descent_capsule",
   "ironstar:fault_vein",
-  "ironstar:umbrite_ore"
+  "ironstar:umbrite_ore",
+  "ironstar:gravity_core",
+  "ironstar:gravity_anchor",
+  "ironstar:pressure_pump",
+  "ironstar:loose_hushstone",
+  "ironstar:bulkhead_door",
+  "ironstar:star_door",
+  "ironstar:great_star_door",
+  "ironstar:ship_dock"
  ]
 }

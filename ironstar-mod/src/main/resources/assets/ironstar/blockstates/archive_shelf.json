@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "mark=1,lit=true": {
+   "model": "ironstar:block/archive_shelf_1_on"
+  },
+  "mark=1,lit=false": {
+   "model": "ironstar:block/archive_shelf_1"
+  },
+  "mark=2,lit=true": {
+   "model": "ironstar:block/archive_shelf_2_on"
+  },
+  "mark=2,lit=false": {
+   "model": "ironstar:block/archive_shelf_2"
+  },
+  "mark=3,lit=true": {
+   "model": "ironstar:block/archive_shelf_3_on"
+  },
+  "mark=3,lit=false": {
+   "model": "ironstar:block/archive_shelf_3"
+  },
+  "mark=4,lit=true": {
+   "model": "ironstar:block/archive_shelf_4_on"
+  },
+  "mark=4,lit=false": {
+   "model": "ironstar:block/archive_shelf_4"
+  }
+ }
+}

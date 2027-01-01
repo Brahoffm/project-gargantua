@@ -21,8 +21,8 @@
 			tasks: [
 				{ dimension: "minecraft:the_end", id: "189C63F8966B2A4C", type: "dimension" }
 			]
-			x: 0.8d
-			y: 0.0d
+			x: 0.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["522F3A275FAEA673"]
@@ -36,8 +36,8 @@
 			tasks: [
 				{ biome: "minecraft:end_highlands", id: "339B2273E9564498", type: "biome" }
 			]
-			x: 3.8d
-			y: 0.0d
+			x: 3.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["37438CEF030B258D"]
@@ -49,8 +49,8 @@
 			tasks: [
 				{ biome: "minecraft:small_end_islands", id: "7DE82DD95DBC9891", type: "biome" }
 			]
-			x: 5.4d
-			y: -1.5d
+			x: 5.25d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["37438CEF030B258D"]
@@ -62,8 +62,8 @@
 			tasks: [
 				{ biome: "nullscape:crystal_peaks", id: "356F8CABE50416E6", type: "biome" }
 			]
-			x: 5.4d
-			y: 0.0d
+			x: 5.25d
+			y: 6.6d
 		}
 		{
 			dependencies: ["37438CEF030B258D"]
@@ -75,8 +75,8 @@
 			tasks: [
 				{ biome: "nullscape:shadowlands", id: "1CD9645E6E6C27FA", type: "biome" }
 			]
-			x: 5.4d
-			y: 1.5d
+			x: 5.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["37438CEF030B258D"]
@@ -90,8 +90,8 @@
 			tasks: [
 				{ biome: "nullscape:void_barrens", id: "352C1FDA754EE6D4", type: "biome" }
 			]
-			x: 6.7d
-			y: 0.0d
+			x: 5.25d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["522F3A275FAEA673"]
@@ -105,8 +105,8 @@
 			tasks: [
 				{ structure: "minecraft:end_city", id: "3A45A6182F95A388", type: "structure" }
 			]
-			x: -2.2d
-			y: 0.0d
+			x: 3.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7635A19596E6775B"]
@@ -118,8 +118,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_wrecked", id: "3D112329DF79EECB", type: "structure" }
 			]
-			x: -3.8d
-			y: -2.25d
+			x: 5.25d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7635A19596E6775B"]
@@ -134,8 +134,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_mega_ship", id: "1C354F0E646E0033", type: "structure" }
 			]
-			x: -3.8d
-			y: 0.75d
+			x: 5.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3857E2606ABCDE3D"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ structure: "mes:starlight_voyager", id: "7B0C732E6021DF3E", type: "structure" }
 			]
-			x: -5.4d
-			y: -0.75d
+			x: 7.0d
+			y: 1.65d
 		}
 		{
 			dependencies: ["3857E2606ABCDE3D"]
@@ -160,8 +160,8 @@
 			tasks: [
 				{ structure: "mes:phantom_citadel", id: "5FC9572A84372F03", type: "structure" }
 			]
-			x: -5.4d
-			y: 0.75d
+			x: 7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["3857E2606ABCDE3D"]
@@ -173,8 +173,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_enderkeep", id: "5C9B34891A398111", type: "structure" }
 			]
-			x: -5.4d
-			y: 2.25d
+			x: 7.0d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["3857E2606ABCDE3D"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ structure: "structory_towers:end/end_tower", id: "5077CAA9479A564F", type: "structure" }
 			]
-			x: -6.7d
-			y: 0.0d
+			x: 7.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["3857E2606ABCDE3D"]
@@ -201,8 +201,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:ancient_city_end", id: "372821DBA7B92E51", type: "structure" }
 			]
-			x: -6.7d
-			y: 1.5d
+			x: 7.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["522F3A275FAEA673"]
@@ -216,8 +216,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_gardens", id: "7061CACC155B3E95", type: "structure" }
 			]
-			x: 0.8d
-			y: -3.0d
+			x: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7F2ACD49CC462D43"]
@@ -229,8 +229,8 @@
 			tasks: [
 				{ structure: "mes:monolith", id: "3B61FC4A29E53044", type: "structure" }
 			]
-			x: -2.2d
-			y: -4.6d
+			x: 10.5d
+			y: 1.65d
 		}
 		{
 			dependencies: ["7F2ACD49CC462D43"]
@@ -242,8 +242,8 @@
 			tasks: [
 				{ structure: "mes:mystical_archway", id: "7EC9618E86795A79", type: "structure" }
 			]
-			x: -0.7d
-			y: -4.6d
+			x: 10.5d
+			y: 3.3d
 		}
 		{
 			dependencies: ["7F2ACD49CC462D43"]
@@ -255,8 +255,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_astral_finds", id: "154E1C49854ADCFA", type: "structure" }
 			]
-			x: 0.8d
-			y: -4.6d
+			x: 10.5d
+			y: 4.949999999999999d
 		}
 		{
 			dependencies: ["7F2ACD49CC462D43"]
@@ -268,8 +268,8 @@
 			tasks: [
 				{ structure: "mes:manuscript_shrine", id: "33A1A976987FDE21", type: "structure" }
 			]
-			x: -0.7d
-			y: -5.9d
+			x: 10.5d
+			y: 6.6d
 		}
 		{
 			dependencies: ["7F2ACD49CC462D43"]
@@ -284,8 +284,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_leftovers", id: "781A0FA090AF5657", type: "structure" }
 			]
-			x: 3.05d
-			y: -4.6d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F763B01F72F671B"]
@@ -297,8 +297,8 @@
 			tasks: [
 				{ structure: "nullscape:dragon_skeleton", id: "7B6E875FB23C9834", type: "structure" }
 			]
-			x: 2.3d
-			y: -6.2d
+			x: 12.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1F763B01F72F671B"]
@@ -312,11 +312,12 @@
 			tasks: [
 				{ structure: "nullscape:rift", id: "72DF6EBDD3982571", type: "structure" }
 			]
-			x: 3.8d
-			y: -6.2d
+			x: 12.25d
+			y: 1.65d
 		}
 		{
 			dependencies: ["522F3A275FAEA673"]
+			hide_dependency_lines: true
 			icon: { id: "minecraft:end_stone_brick_stairs" }
 			id: "5DDD8EBD83AEAD44"
 			rewards: [
@@ -327,8 +328,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:pyramid_end", id: "1755964CD9560D3E", type: "structure" }
 			]
-			x: 0.8d
-			y: 3.0d
+			x: 8.75d
+			y: 1.65d
 		}
 		{
 			dependencies: ["5DDD8EBD83AEAD44"]
@@ -340,8 +341,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:stronghold_end", id: "180DFEB19BBFC907", type: "structure" }
 			]
-			x: -1.45d
-			y: 4.6d
+			x: 10.5d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["5DDD8EBD83AEAD44"]
@@ -353,8 +354,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:outpost_end", id: "7E9E2C59B46A9E12", type: "structure" }
 			]
-			x: 0.05d
-			y: 4.6d
+			x: 10.5d
+			y: 11.549999999999999d
 		}
 		{
 			dependencies: ["5DDD8EBD83AEAD44"]
@@ -366,8 +367,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:mineshaft_end", id: "14A4F56C346EBD89", type: "structure" }
 			]
-			x: 1.55d
-			y: 4.6d
+			x: 10.5d
+			y: 13.2d
 		}
 		{
 			dependencies: ["5DDD8EBD83AEAD44"]
@@ -382,8 +383,8 @@
 			tasks: [
 				{ structure: "cataclysm:ruined_citadel", id: "53723F4F102F0EB2", type: "structure" }
 			]
-			x: 3.05d
-			y: 4.6d
+			x: 10.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["538E03EE900FD646"]
@@ -397,8 +398,8 @@
 			tasks: [
 				{ structure: "startouched:ship_end", id: "5669A99DB17AC6A9", type: "structure" }
 			]
-			x: 3.05d
-			y: 6.2d
+			x: 12.25d
+			y: 8.25d
 		}
 	]
 }
