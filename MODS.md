@@ -7,7 +7,7 @@ The server runs the **[Project Gargantua modpack](https://www.curseforge.com/min
 3. Give the game about 8 GB of memory.
 4. Press **Play**, then the gold **Join Da World** button on the main menu.
 
-The server runs version 1.5.0, which adds the Assembly Hall and 312 building blocks. Update Project Gargantua in the CurseForge app to the same version. With an older version you can't join.
+The server runs version 1.6.0, which adds the ship Farwake, airtight doors and nine ruins. Update Project Gargantua in the CurseForge app to the same version. With an older version you can't join.
 
 Played with our older pack? That profile can't join any more. You can keep it or delete it; the new one doesn't need anything from it.
 
