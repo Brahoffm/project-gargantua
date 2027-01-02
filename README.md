@@ -392,7 +392,7 @@ The guide book, the Star Forge, cosmic armor and the quests:
 | Folder | What's in it |
 | --- | --- |
 | `player/` | Files players install |
-| `player-pack/` | Source of the one-click installer (the release zip is built from this) |
+| `player-pack/` | Artwork and menu layouts of the older player pack, which our drawing tools still use. The installer is retired |
 | `server/datapacks/` | Datapacks in the server's `datapacks` folder |
 | `server/kubejs/` | Scripts in the server's `kubejs` folder |
 | `server/config/` | Our own quest page and the list of sections with it in it, for the server's `config` folder (made by `tools/our_quests.py`) |
