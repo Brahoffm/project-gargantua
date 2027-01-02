@@ -7,6 +7,18 @@
 	group: "538559BEC52CED6F"
 	icon: { id: "cookingforblockheads:cooking_table" }
 	id: "1C83D1A39657BC46"
+	images: [
+		{
+			height: 4.2d
+			id: "1EA3BF9CBCB78B7A"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.2d
+			x: 6.82d
+			y: -3.8d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -21,7 +33,7 @@
 				{ id: "174A5DCF6B9D8EE7", item: { count: 1, id: "cookingforblockheads:recipe_book" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7A8A4FDBB2CF7B1F"]
@@ -34,8 +46,8 @@
 			tasks: [
 				{ id: "1222CD3D5800C912", item: { count: 1, id: "cookingforblockheads:crafting_book" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["36F3482CD156423A"]
@@ -49,8 +61,8 @@
 			tasks: [
 				{ id: "59E9D86910D7A5C9", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 3.7d
+			y: -1.81d
 		}
 		{
 			dependencies: ["116DB6D66FD144E3"]
@@ -62,8 +74,8 @@
 			tasks: [
 				{ id: "3981001A9F50AF9C", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_fridge)item_tag(cookingforblockheads:fridges))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 2.03d
+			y: -2.34d
 		}
 		{
 			dependencies: ["116DB6D66FD144E3"]
@@ -75,8 +87,8 @@
 			tasks: [
 				{ id: "3C83AA4E27E3BA15", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_counter)item(cookingforblockheads:gray_counter)item(cookingforblockheads:black_counter)item(cookingforblockheads:brown_counter)item(cookingforblockheads:red_counter)item(cookingforblockheads:blue_counter)item(cookingforblockheads:green_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 3.47d
+			y: -3.55d
 		}
 		{
 			dependencies: ["116DB6D66FD144E3"]
@@ -88,8 +100,8 @@
 			tasks: [
 				{ id: "152CDD32DC3748C1", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_cabinet)item(cookingforblockheads:gray_cabinet)item(cookingforblockheads:black_cabinet)item(cookingforblockheads:brown_cabinet)item(cookingforblockheads:red_cabinet)item(cookingforblockheads:blue_cabinet)item(cookingforblockheads:green_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 5.17d
+			y: -0.87d
 		}
 		{
 			dependencies: ["116DB6D66FD144E3"]
@@ -104,8 +116,8 @@
 			tasks: [
 				{ id: "30CBB7446C895D42", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_oven)item_tag(cookingforblockheads:ovens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 5.26d
+			y: -2.81d
 		}
 		{
 			dependencies: ["36F3482CD156423A"]
@@ -118,8 +130,8 @@
 			tasks: [
 				{ id: "7947C05587E26562", item: { count: 1, id: "cookingforblockheads:no_filter_edition" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.65d
+			y: 1.72d
 		}
 		{
 			dependencies: ["7A8A4FDBB2CF7B1F"]
@@ -134,8 +146,8 @@
 			tasks: [
 				{ id: "5EB656099FFA92AD", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:sink)item(cookingforblockheads:white_sink)item(cookingforblockheads:gray_sink)item(cookingforblockheads:black_sink)item(cookingforblockheads:brown_sink)item(cookingforblockheads:red_sink)item(cookingforblockheads:blue_sink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -2.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["1034D36BB29882A6"]
@@ -146,8 +158,8 @@
 			tasks: [
 				{ id: "5243A69DB4A1C63B", item: { count: 1, id: "cookingforblockheads:milk_jar" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -3.73d
+			y: -1.35d
 		}
 		{
 			dependencies: ["1034D36BB29882A6"]
@@ -161,8 +173,8 @@
 			tasks: [
 				{ id: "79591B1666095627", item: { count: 1, id: "cookingforblockheads:cow_jar" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -3.1d
+			y: 1.81d
 		}
 		{
 			dependencies: ["1034D36BB29882A6"]
@@ -173,8 +185,8 @@
 			tasks: [
 				{ id: "1EDE7ECA60EDBC3F", item: { count: 1, id: "cookingforblockheads:tool_rack" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: -4.41d
+			y: 0.38d
 		}
 		{
 			dependencies: ["3232552BEF7A0BCD"]
@@ -186,8 +198,8 @@
 			tasks: [
 				{ id: "71FC49EBBFC874DD", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:spice_rack)item(cookingforblockheads:fruit_basket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -1.71d
+			y: 2.87d
 		}
 		{
 			dependencies: ["3232552BEF7A0BCD"]
@@ -198,8 +210,8 @@
 			tasks: [
 				{ id: "3741C497F7FD2723", item: { count: 1, id: "cookingforblockheads:cutting_board" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: -4.81d
+			y: 2.18d
 		}
 		{
 			dependencies: ["1034D36BB29882A6"]
@@ -212,8 +224,8 @@
 			tasks: [
 				{ id: "3D3E0BEB31E63CA2", item: { count: 1, id: "cookingforblockheads:toaster" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: -1.89d
+			y: -1.55d
 		}
 		{
 			dependencies: ["56BBE8A72C283DB7"]
@@ -227,8 +239,8 @@
 			tasks: [
 				{ id: "59DC2996D571CE66", item: { count: 1, id: "cookingforblockheads:heating_unit" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 6.82d
+			y: -3.8d
 		}
 		{
 			dependencies: ["549CF5A5305DC8A6"]
@@ -239,8 +251,8 @@
 			tasks: [
 				{ id: "128A113CE98FC011", item: { count: 1, id: "cookingforblockheads:ice_unit" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 5.69d
+			y: -5.14d
 		}
 		{
 			dependencies: ["549CF5A5305DC8A6"]
@@ -251,8 +263,8 @@
 			tasks: [
 				{ id: "1D3FB31FD486C139", item: { count: 1, id: "cookingforblockheads:preservation_chamber" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 7.56d
+			y: -5.39d
 		}
 		{
 			dependencies: ["549CF5A5305DC8A6"]
@@ -264,8 +276,8 @@
 			tasks: [
 				{ id: "1DB03293A5DA4425", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:white_connector)item(cookingforblockheads:connector)item(cookingforblockheads:gray_connector)item(cookingforblockheads:black_connector)item(cookingforblockheads:brown_connector)item(cookingforblockheads:red_connector)item(cookingforblockheads:blue_connector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 8.57d
+			y: -3.8d
 		}
 		{
 			dependencies: ["549CF5A5305DC8A6"]
@@ -279,8 +291,8 @@
 			tasks: [
 				{ id: "769A7FED0D51EDE2", item: { components: { "ftbfiltersystem:filter": "or(item(cookingforblockheads:black_kitchen_floor)item(cookingforblockheads:white_kitchen_floor)item(cookingforblockheads:gray_kitchen_floor)item(cookingforblockheads:brown_kitchen_floor)item(cookingforblockheads:red_kitchen_floor)item(cookingforblockheads:blue_kitchen_floor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 6.6d
+			x: 7.56d
+			y: -2.21d
 		}
 		{
 			dependencies: ["1304B1AFFCEFDA56"]
@@ -294,8 +306,8 @@
 			tasks: [
 				{ id: "74079D67C88F0B4F", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_drawer)item(storagedelight:spruce_drawer)item(storagedelight:birch_drawer)item(storagedelight:dark_oak_drawer)item(storagedelight:cherry_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -4.86d
+			y: -2.82d
 		}
 		{
 			dependencies: ["5727B87CF75DF4EC"]
@@ -307,8 +319,8 @@
 			tasks: [
 				{ id: "7EB7E1260942738B", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_drawer_with_books)item(storagedelight:spruce_drawer_with_books)item(storagedelight:birch_drawer_with_books)item(storagedelight:dark_oak_drawer_with_books)item(storagedelight:cherry_drawer_with_books))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: -6.43d
+			y: -1.75d
 		}
 		{
 			dependencies: ["5727B87CF75DF4EC"]
@@ -323,8 +335,8 @@
 			tasks: [
 				{ id: "73E5AC11E34C7678", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_cabinet_with_glass_doors)item(storagedelight:spruce_cabinet_with_glass_doors)item(storagedelight:birch_cabinet_with_glass_doors)item(storagedelight:dark_oak_cabinet_with_glass_doors)item(storagedelight:cherry_cabinet_with_glass_doors))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -6.08d
+			y: -4.4d
 		}
 		{
 			dependencies: ["10CBF8850DE28D28"]
@@ -336,8 +348,8 @@
 			tasks: [
 				{ id: "3AD25E51C8E7E130", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_single_door_cabinet)item(storagedelight:spruce_single_door_cabinet)item(storagedelight:birch_single_door_cabinet)item(storagedelight:dark_oak_single_door_cabinet)item(storagedelight:cherry_single_door_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -7.11d
+			y: -5.75d
 		}
 		{
 			dependencies: ["5727B87CF75DF4EC"]
@@ -351,8 +363,8 @@
 			tasks: [
 				{ id: "3CA06ADC381CB155", item: { components: { "ftbfiltersystem:filter": "or(item(storagedelight:oak_cabinet_with_stone_bricks_countertop)item(storagedelight:spruce_cabinet_with_stone_bricks_countertop)item(storagedelight:birch_cabinet_with_stone_bricks_countertop)item(storagedelight:dark_oak_cabinet_with_stone_bricks_countertop)item(storagedelight:cherry_cabinet_with_stone_bricks_countertop)item(storagedelight:oak_cabinet_with_polished_andesite_countertop)item(storagedelight:spruce_cabinet_with_polished_andesite_countertop)item(storagedelight:birch_cabinet_with_polished_andesite_countertop)item(storagedelight:dark_oak_cabinet_with_polished_andesite_countertop)item(storagedelight:cherry_cabinet_with_polished_andesite_countertop))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: -3.42d
+			y: -4.06d
 		}
 	]
 }

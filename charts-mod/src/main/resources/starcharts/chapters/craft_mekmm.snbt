@@ -20,7 +20,7 @@
 				{ id: "55650B1B79D7AD53", item: { count: 1, id: "mekanism:steel_casing" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["72A52CC6ABCDA919"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ id: "7CC32605E7CAEC4E", item: { count: 1, id: "mekmm:cnc_stamper" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.53d
+			y: 1.32d
 		}
 		{
 			dependencies: ["5035E1C2E9CBA288"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ id: "35522E3205CAECFD", item: { count: 1, id: "mekmm:presser" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.01d
+			y: -0.67d
 		}
 		{
 			dependencies: ["5035E1C2E9CBA288"]
@@ -58,8 +58,8 @@
 			tasks: [
 				{ id: "1102818AA3339D11", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:basic_oxidizing_factory)item(mekmm:basic_dissolving_factory)item(mekmm:basic_washing_factory)item(mekmm:basic_crystallizing_factory)item(mekmm:basic_centrifuging_factory)item(mekmm:basic_pressurised_reacting_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 4.34d
+			y: 2.27d
 		}
 		{
 			dependencies: ["5035E1C2E9CBA288"]
@@ -76,8 +76,8 @@
 			tasks: [
 				{ id: "736AD6E214BFE7FF", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:elite_oxidizing_factory)item(mekmm:elite_dissolving_factory)item(mekmm:elite_washing_factory)item(mekmm:elite_crystallizing_factory)item(mekmm:ultimate_oxidizing_factory)item(mekmm:ultimate_dissolving_factory)item(mekmm:ultimate_washing_factory)item(mekmm:ultimate_crystallizing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 1.16d
+			y: 2.85d
 		}
 		{
 			dependencies: ["72A52CC6ABCDA919"]
@@ -90,8 +90,8 @@
 			tasks: [
 				{ id: "30AE4D4B049D64FA", item: { count: 1, id: "mekmm:basic_mid_chemical_tank" }, type: "item" }
 			]
-			x: 3.5d
-			y: 3.3d
+			x: -2.53d
+			y: -1.32d
 		}
 		{
 			dependencies: ["521DF3119CC95748"]
@@ -103,8 +103,8 @@
 			tasks: [
 				{ id: "38C104CA3DCD73B5", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:advanced_mid_chemical_tank)item(mekmm:elite_mid_chemical_tank)item(mekmm:ultimate_mid_chemical_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: -2.44d
+			y: -3.17d
 		}
 		{
 			dependencies: ["1FCFFB1F0CDEE98E"]
@@ -121,8 +121,8 @@
 			tasks: [
 				{ id: "5AF77759154C3F26", item: { components: { "ftbfiltersystem:filter": "or(item(mekmm:basic_max_chemical_tank)item(mekmm:advanced_max_chemical_tank)item(mekmm:elite_max_chemical_tank)item(mekmm:ultimate_max_chemical_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: -2.36d
+			y: -4.87d
 		}
 		{
 			dependencies: ["5035E1C2E9CBA288"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ id: "73DBEE1D80ED1F7E", item: { count: 1, id: "mekmm:large_rotary_condensentrator" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 5.39d
+			y: 0.02d
 		}
 		{
 			dependencies: ["317CACBCEE478513"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "7E71CA9639850FD1", item: { count: 1, id: "mekmm:large_electrolytic_separator" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 4.39d
+			y: -1.59d
 		}
 		{
 			dependencies: ["317CACBCEE478513"]
@@ -159,8 +159,8 @@
 			tasks: [
 				{ id: "1BB2674CFAF7EEFE", item: { count: 1, id: "mekmm:large_chemical_infuser" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 6.43d
+			y: -1.57d
 		}
 		{
 			dependencies: ["317CACBCEE478513"]
@@ -171,8 +171,8 @@
 			tasks: [
 				{ id: "1E38EB4464286421", item: { count: 1, id: "mekmm:large_pigment_mixer" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 5.95d
+			y: 1.84d
 		}
 		{
 			dependencies: ["317CACBCEE478513"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ id: "7A31FA16E5320F86", item: { count: 1, id: "mekmm:large_solar_neutron_activator" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 7.37d
+			y: 0.3d
 		}
 		{
 			dependencies: ["569D4E50C17BA7E7"]
@@ -203,8 +203,8 @@
 			tasks: [
 				{ id: "31591B12FA4CD8EC", item: { count: 1, id: "mekmm:large_antiprotonic_nucleosynthesizer" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 9.21d
+			y: 0.56d
 		}
 		{
 			dependencies: ["5035E1C2E9CBA288"]
@@ -217,8 +217,8 @@
 			tasks: [
 				{ id: "14F07EAF71AE3D8F", item: { count: 1, id: "mekmm:large_heat_generator" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 2.91d
+			y: 3.44d
 		}
 		{
 			dependencies: ["53917B2F6EBAB08A"]
@@ -229,8 +229,8 @@
 			tasks: [
 				{ id: "77F09D9A547FB288", item: { count: 1, id: "mekmm:large_gas_burning_generator" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 1.36d
+			y: 4.54d
 		}
 		{
 			dependencies: ["53917B2F6EBAB08A"]
@@ -244,8 +244,8 @@
 			tasks: [
 				{ id: "188226064E9E8910", item: { count: 1, id: "mekmm:large_wind_generator" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 4.85d
+			y: 3.94d
 		}
 		{
 			dependencies: ["5CA1980D8936A299"]
@@ -259,8 +259,8 @@
 			tasks: [
 				{ id: "37F4855B3CEF0116", item: { count: 1, id: "mekmm:wireless_transmission_station" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 6.64d
+			y: 4.41d
 		}
 		{
 			dependencies: ["74DCA068B4DD0058"]
@@ -273,8 +273,8 @@
 			tasks: [
 				{ id: "52FB8FAA762FD6B2", item: { count: 1, id: "mekmm:wireless_charging_station" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 8.28d
+			y: 4.84d
 		}
 	]
 }

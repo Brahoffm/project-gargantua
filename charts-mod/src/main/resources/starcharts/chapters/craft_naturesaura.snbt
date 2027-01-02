@@ -6,6 +6,68 @@
 	group: "357BB426A4371FCE"
 	icon: { id: "naturesaura:token_joy" }
 	id: "53762801CECF5515"
+	images: [
+		{
+			height: 5.833333333333334d
+			id: "137E8968554E251E"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: -2.29d
+			y: -6.16d
+		}
+		{
+			height: 4.433333333333334d
+			id: "3608C347DA165CE7"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -0.45d
+			y: -12.16d
+		}
+		{
+			height: 9.566666666666666d
+			id: "3E1E4F6AD3D6C00F"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 9.566666666666666d
+			x: -16.76d
+			y: -5.34d
+		}
+		{
+			height: 4.2d
+			id: "7C8D2939955BA7DE"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.2d
+			x: -14.7d
+			y: 0.19d
+		}
+		{
+			height: 6.766666666666667d
+			id: "79233E890D1E5E32"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.766666666666667d
+			x: -12.54d
+			y: -9.16d
+		}
+		{
+			height: 7.7d
+			id: "34AA7D6C7CD9DCC2"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.7d
+			x: -9.87d
+			y: -11.93d
+		}
+	]
 	order_index: 6
 	quest_links: [ ]
 	quests: [
@@ -20,7 +82,7 @@
 				{ count: 4L, id: "55A6FCDA2EC07DC3", item: { count: 1, id: "naturesaura:gold_fiber" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1BD04EB79255EB97"]
@@ -34,8 +96,8 @@
 			tasks: [
 				{ id: "5B61A004CF5923C6", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:ancient_log)item(naturesaura:ancient_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["352CE78E127D1460"]
@@ -46,8 +108,8 @@
 			tasks: [
 				{ count: 4L, id: "3572BB1F15D282E4", item: { count: 1, id: "naturesaura:gold_leaf" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -5.66d
+			y: -1.82d
 		}
 		{
 			dependencies: ["157D4963712DFEB8"]
@@ -58,8 +120,8 @@
 			tasks: [
 				{ count: 8L, id: "1E22DE4A1D5B1C39", item: { count: 1, id: "naturesaura:gold_powder" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -7.26d
+			y: -1.84d
 		}
 		{
 			dependencies: ["157D4963712DFEB8"]
@@ -70,8 +132,8 @@
 			tasks: [
 				{ count: 8L, id: "1AD10CA010FBDB31", item: { count: 1, id: "naturesaura:wood_stand" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: -4.62d
+			y: -3.04d
 		}
 		{
 			dependencies: ["157D4963712DFEB8"]
@@ -85,8 +147,8 @@
 			tasks: [
 				{ id: "736175A10B166B14", item: { count: 1, id: "naturesaura:nature_altar" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: -7.19d
+			y: -5.19d
 		}
 		{
 			dependencies: ["7FD0105CCC529AB7"]
@@ -97,8 +159,8 @@
 			tasks: [
 				{ count: 4L, id: "36009DF5077A0134", item: { count: 1, id: "naturesaura:infused_iron" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -15.29d
+			y: -6.47d
 		}
 		{
 			dependencies: ["7FD0105CCC529AB7"]
@@ -109,12 +171,11 @@
 			tasks: [
 				{ count: 8L, id: "3D081A53166BAFEF", item: { count: 1, id: "naturesaura:infused_stone" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -8.12d
+			y: -3.76d
 		}
 		{
 			dependencies: ["157D4963712DFEB8"]
-			hide_dependency_lines: true
 			id: "7A2F9817E35EB716"
 			rewards: [
 				{ id: "37BFB4FC08B64A62", type: "xp", xp: 50 }
@@ -125,8 +186,8 @@
 			tasks: [
 				{ id: "761DC2CE08C4B53A", item: { count: 1, id: "naturesaura:eye" }, type: "item" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: -6.39d
+			y: -0.29d
 		}
 		{
 			dependencies: ["7A2F9817E35EB716"]
@@ -137,8 +198,8 @@
 			tasks: [
 				{ id: "79A042F07C2C9A05", item: { count: 1, id: "naturesaura:eye_improved" }, type: "item" }
 			]
-			x: 49.0d
-			y: 0.0d
+			x: -4.66d
+			y: -0.02d
 		}
 		{
 			dependencies: ["7A2F9817E35EB716"]
@@ -149,8 +210,8 @@
 			tasks: [
 				{ id: "590B1231E079CACA", item: { count: 1, id: "naturesaura:bottle_two_the_rebottling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 1.65d
+			x: -6.56d
+			y: 1.45d
 		}
 		{
 			dependencies: ["37C770F605AA6DDA"]
@@ -161,8 +222,8 @@
 			tasks: [
 				{ id: "1B613CD772B097D8", item: { count: 1, id: "naturesaura:aura_cache" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -8.96d
+			y: -2.46d
 		}
 		{
 			dependencies: ["3BE2191FC8F75E68"]
@@ -173,8 +234,8 @@
 			tasks: [
 				{ id: "7DD016333A997C90", item: { count: 1, id: "naturesaura:aura_trove" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: -9.8d
+			y: -1.16d
 		}
 		{
 			dependencies: ["1C9C4F95D20ECB06"]
@@ -185,8 +246,8 @@
 			tasks: [
 				{ id: "553F463119E8C053", item: { count: 1, id: "naturesaura:range_visualizer" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -16.34d
+			y: -7.67d
 		}
 		{
 			dependencies: ["7A2F9817E35EB716"]
@@ -199,12 +260,11 @@
 			tasks: [
 				{ id: "1AD18E42D9DFBC4A", item: { count: 1, id: "naturesaura:aura_detector" }, type: "item" }
 			]
-			x: 49.0d
-			y: 3.3d
+			x: -8.14d
+			y: -0.36d
 		}
 		{
 			dependencies: ["7FD0105CCC529AB7"]
-			hide_dependency_lines: true
 			id: "748916D70D34760A"
 			rewards: [
 				{ id: "3AF46C0E3134618F", type: "xp", xp: 100 }
@@ -214,8 +274,8 @@
 			tasks: [
 				{ id: "7497F85B48DD51D3", item: { count: 1, id: "naturesaura:flower_generator" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -2.29d
+			y: -6.16d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -226,8 +286,8 @@
 			tasks: [
 				{ id: "789FB848EF739F9E", item: { count: 1, id: "naturesaura:oak_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: -1.03d
+			y: -8.26d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -238,8 +298,8 @@
 			tasks: [
 				{ id: "53C7FD0A6FCDADA2", item: { count: 1, id: "naturesaura:moss_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 4.949999999999999d
+			x: -0.06d
+			y: -7.2d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -250,8 +310,8 @@
 			tasks: [
 				{ id: "1A4CBE0CC027775E", item: { count: 1, id: "naturesaura:firework_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 6.6d
+			x: 0.14d
+			y: -5.77d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -262,8 +322,8 @@
 			tasks: [
 				{ id: "7939F2B196907192", item: { count: 1, id: "naturesaura:projectile_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 8.25d
+			x: -2.66d
+			y: -3.73d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -274,8 +334,8 @@
 			tasks: [
 				{ id: "5B6CA925267D86AD", item: { count: 1, id: "naturesaura:slime_split_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 9.899999999999999d
+			x: -3.96d
+			y: -4.36d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -286,8 +346,8 @@
 			tasks: [
 				{ id: "79A2CFB743FDC0EB", item: { count: 1, id: "naturesaura:chorus_generator" }, type: "item" }
 			]
-			x: 33.25d
-			y: 11.549999999999999d
+			x: -4.68d
+			y: -5.6d
 		}
 		{
 			dependencies: ["748916D70D34760A"]
@@ -301,8 +361,8 @@
 			tasks: [
 				{ id: "3DE1FC68BD1B8474", item: { count: 1, id: "naturesaura:generator_limit_remover" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -0.81d
+			y: -4.14d
 		}
 		{
 			dependencies: ["3B1137E8DC01F765"]
@@ -313,8 +373,8 @@
 			tasks: [
 				{ id: "12E52B9B38A76C2C", item: { count: 1, id: "naturesaura:lower_limiter" }, type: "item" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: 0.9d
+			y: -4.48d
 		}
 		{
 			dependencies: ["3B1137E8DC01F765"]
@@ -327,8 +387,8 @@
 			tasks: [
 				{ id: "3EBCA97356C77BE0", item: { count: 1, id: "naturesaura:field_creator" }, type: "item" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: -1.66d
+			y: -2.61d
 		}
 		{
 			dependencies: ["7FD0105CCC529AB7"]
@@ -341,8 +401,8 @@
 			tasks: [
 				{ id: "534D6A8C206BE8F6", item: { count: 1, id: "naturesaura:token_joy" }, type: "item" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: -5.0d
+			y: -13.4d
 		}
 		{
 			dependencies: ["3B148A9D965F09FF"]
@@ -353,8 +413,8 @@
 			tasks: [
 				{ id: "5639A61106307534", item: { count: 1, id: "naturesaura:token_anger" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: -4.4d
+			y: -15.21d
 		}
 		{
 			dependencies: ["3B148A9D965F09FF"]
@@ -365,8 +425,8 @@
 			tasks: [
 				{ id: "7F0E82E148A231AE", item: { count: 1, id: "naturesaura:token_fear" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.3d
+			x: -5.38d
+			y: -11.54d
 		}
 		{
 			dependencies: ["3B148A9D965F09FF"]
@@ -377,8 +437,8 @@
 			tasks: [
 				{ id: "71716B9DBBB21467", item: { count: 1, id: "naturesaura:token_sorrow" }, type: "item" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: -3.21d
+			y: -12.93d
 		}
 		{
 			dependencies: ["7E449866BA2C5003"]
@@ -392,8 +452,8 @@
 			tasks: [
 				{ id: "5BE1613D9523B19A", item: { count: 1, id: "naturesaura:offering_table" }, type: "item" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: -2.07d
+			y: -11.66d
 		}
 		{
 			dependencies: ["16617AAEF0363602"]
@@ -404,8 +464,8 @@
 			tasks: [
 				{ count: 4L, id: "5DA27F8B6CB59EA9", item: { count: 1, id: "naturesaura:calling_spirit" }, type: "item" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: -0.45d
+			y: -12.16d
 		}
 		{
 			dependencies: ["16617AAEF0363602"]
@@ -416,8 +476,8 @@
 			tasks: [
 				{ count: 4L, id: "5382726271F526C4", item: { count: 1, id: "naturesaura:tainted_gold" }, type: "item" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: -2.74d
+			y: -10.1d
 		}
 		{
 			dependencies: ["5195848A3AEFFE9B"]
@@ -431,8 +491,8 @@
 			tasks: [
 				{ count: 2L, id: "11BFCE27EC80E9B9", item: { count: 1, id: "naturesaura:sky_ingot" }, type: "item" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: -3.4d
+			y: -8.53d
 		}
 		{
 			dependencies: ["18E8C7630F960445"]
@@ -443,8 +503,8 @@
 			tasks: [
 				{ id: "7DD2BA5BB74DEF30", item: { count: 1, id: "naturesaura:token_euphoria" }, type: "item" }
 			]
-			x: 43.75d
-			y: 1.65d
+			x: -1.43d
+			y: -13.8d
 		}
 		{
 			dependencies: ["18E8C7630F960445"]
@@ -455,8 +515,8 @@
 			tasks: [
 				{ id: "1D473E9B5E8D4D44", item: { count: 1, id: "naturesaura:token_rage" }, type: "item" }
 			]
-			x: 43.75d
-			y: 3.3d
+			x: 0.23d
+			y: -13.94d
 		}
 		{
 			dependencies: ["18E8C7630F960445"]
@@ -467,8 +527,8 @@
 			tasks: [
 				{ id: "32CA6CFF09E02767", item: { count: 1, id: "naturesaura:token_terror" }, type: "item" }
 			]
-			x: 43.75d
-			y: 4.949999999999999d
+			x: 1.37d
+			y: -12.72d
 		}
 		{
 			dependencies: ["18E8C7630F960445"]
@@ -482,8 +542,8 @@
 			tasks: [
 				{ id: "3C2810CEFD5E8A43", item: { count: 1, id: "naturesaura:token_grief" }, type: "item" }
 			]
-			x: 43.75d
-			y: 6.6d
+			x: 1.11d
+			y: -11.07d
 		}
 		{
 			dependencies: ["7D6F78E1A797CDD3"]
@@ -494,8 +554,8 @@
 			tasks: [
 				{ count: 2L, id: "730B23753567DF81", item: { count: 1, id: "naturesaura:depth_ingot" }, type: "item" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: -4.06d
+			y: -6.97d
 		}
 		{
 			dependencies: ["18E8C7630F960445"]
@@ -511,8 +571,8 @@
 			tasks: [
 				{ id: "70A94F33F2B8061F", item: { count: 1, id: "naturesaura:clock_hand" }, type: "item" }
 			]
-			x: 43.75d
-			y: 8.25d
+			x: -0.35d
+			y: -10.26d
 		}
 		{
 			dependencies: ["1C9C4F95D20ECB06"]
@@ -525,8 +585,8 @@
 			tasks: [
 				{ id: "7C2B9623DBACC576", item: { count: 1, id: "naturesaura:crushing_catalyst" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -16.76d
+			y: -5.34d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -537,8 +597,8 @@
 			tasks: [
 				{ id: "749B82CC2BD60724", item: { count: 1, id: "naturesaura:conversion_catalyst" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -15.94d
+			y: -3.13d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -549,8 +609,8 @@
 			tasks: [
 				{ id: "3249D13B5409EF82", item: { count: 1, id: "naturesaura:furnace_heater" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -18.5d
+			y: -5.96d
 		}
 		{
 			dependencies: ["13D7C682FAFF4152"]
@@ -561,8 +621,8 @@
 			tasks: [
 				{ id: "1044626015C6D7E3", item: { count: 1, id: "naturesaura:blast_furnace_booster" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: -19.96d
+			y: -6.48d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -573,8 +633,8 @@
 			tasks: [
 				{ id: "79A9469620DB1A79", item: { count: 1, id: "naturesaura:placer" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: -12.7d
+			y: -5.15d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -585,8 +645,8 @@
 			tasks: [
 				{ id: "71E347FC46FA6BAF", item: { count: 1, id: "naturesaura:hopper_upgrade" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: -13.02d
+			y: -3.74d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -597,8 +657,8 @@
 			tasks: [
 				{ id: "5B9297C3C456E669", item: { count: 1, id: "naturesaura:grated_chute" }, type: "item" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: -18.54d
+			y: -1.69d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -609,8 +669,8 @@
 			tasks: [
 				{ id: "7E779A66D1D7C31A", item: { count: 1, id: "naturesaura:pickup_stopper" }, type: "item" }
 			]
-			x: 15.75d
-			y: 8.25d
+			x: -19.71d
+			y: -2.55d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -621,8 +681,8 @@
 			tasks: [
 				{ id: "75BAF56DD2C77392", item: { count: 1, id: "naturesaura:item_distributor" }, type: "item" }
 			]
-			x: 15.75d
-			y: 9.899999999999999d
+			x: -20.5d
+			y: -3.76d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -633,8 +693,8 @@
 			tasks: [
 				{ id: "3C0C03BD44D439DA", item: { count: 1, id: "naturesaura:ender_crate" }, type: "item" }
 			]
-			x: 15.75d
-			y: 11.549999999999999d
+			x: -20.81d
+			y: -5.18d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -645,8 +705,8 @@
 			tasks: [
 				{ id: "1C9CB4CC684EEB02", item: { count: 1, id: "naturesaura:auto_crafter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 13.2d
+			x: -19.8d
+			y: -8.02d
 		}
 		{
 			dependencies: ["5C9FB51DEE548816"]
@@ -660,8 +720,8 @@
 			tasks: [
 				{ id: "78B73EA00C9AC40E", item: { count: 1, id: "naturesaura:rf_converter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -15.35d
+			y: -1.54d
 		}
 		{
 			dependencies: ["58D7EC1311FF94F8"]
@@ -672,8 +732,8 @@
 			tasks: [
 				{ id: "573FADFD3C035FB9", item: { count: 1, id: "naturesaura:powder_placer" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -13.87d
+			y: -2.48d
 		}
 		{
 			dependencies: ["58D7EC1311FF94F8"]
@@ -684,8 +744,8 @@
 			tasks: [
 				{ id: "56CBC6FDBAE6F23A", item: { count: 1, id: "naturesaura:aura_timer" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -17.08d
+			y: -1.28d
 		}
 		{
 			dependencies: ["1CB81B62695F0E5E"]
@@ -696,8 +756,8 @@
 			tasks: [
 				{ id: "35661D3231FA6B99", item: { count: 1, id: "naturesaura:spawn_lamp" }, type: "item" }
 			]
-			x: 15.75d
-			y: 14.85d
+			x: -18.66d
+			y: -8.92d
 		}
 		{
 			dependencies: ["58D7EC1311FF94F8"]
@@ -711,8 +771,8 @@
 			tasks: [
 				{ id: "1B46CE6880BF1D87", item: { count: 1, id: "naturesaura:animal_spawner" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -14.7d
+			y: 0.19d
 		}
 		{
 			dependencies: ["5532AE162B21A07C"]
@@ -723,8 +783,8 @@
 			tasks: [
 				{ id: "7060B185D406B06A", item: { count: 1, id: "naturesaura:animal_container" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -13.26d
+			y: -0.79d
 		}
 		{
 			dependencies: ["5532AE162B21A07C"]
@@ -735,8 +795,8 @@
 			tasks: [
 				{ id: "3A26EBEEAB6059FC", item: { count: 1, id: "naturesaura:chunk_loader" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: -13.03d
+			y: 0.72d
 		}
 		{
 			dependencies: ["5532AE162B21A07C"]
@@ -747,8 +807,8 @@
 			tasks: [
 				{ id: "133A63FC588C6790", item: { count: 1, id: "naturesaura:snow_creator" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: -14.09d
+			y: 1.84d
 		}
 		{
 			dependencies: ["5532AE162B21A07C"]
@@ -759,8 +819,8 @@
 			tasks: [
 				{ id: "31ABD22A063615D9", item: { count: 1, id: "naturesaura:weather_changer" }, type: "item" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: -15.62d
+			y: 1.69d
 		}
 		{
 			dependencies: ["5532AE162B21A07C"]
@@ -774,8 +834,8 @@
 			tasks: [
 				{ id: "1813CDD6F2848493", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:dimension_rail_overworld)item(naturesaura:dimension_rail_nether)item(naturesaura:dimension_rail_end))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: -16.44d
+			y: 0.39d
 		}
 		{
 			dependencies: ["1C9C4F95D20ECB06"]
@@ -789,8 +849,8 @@
 			tasks: [
 				{ id: "1C5B9ED0CCF258AD", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:infused_iron_pickaxe)item(naturesaura:infused_iron_axe)item(naturesaura:infused_iron_shovel)item(naturesaura:infused_iron_sword)item(naturesaura:infused_iron_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -12.54d
+			y: -9.16d
 		}
 		{
 			dependencies: ["5CB3E586BE58B670"]
@@ -802,8 +862,8 @@
 			tasks: [
 				{ id: "7D2097F3A8C7D383", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:infused_iron_helmet)item(naturesaura:infused_iron_chest)item(naturesaura:infused_iron_pants)item(naturesaura:infused_iron_shoes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -15.3d
+			y: -10.16d
 		}
 		{
 			dependencies: ["5CB3E586BE58B670"]
@@ -815,8 +875,8 @@
 			tasks: [
 				{ id: "7F1FDA54220CF85B", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:sky_pickaxe)item(naturesaura:sky_axe)item(naturesaura:sky_shovel)item(naturesaura:sky_sword)item(naturesaura:sky_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: -14.49d
+			y: -11.35d
 		}
 		{
 			dependencies: ["5CB3E586BE58B670"]
@@ -831,8 +891,8 @@
 			tasks: [
 				{ id: "3F0388F8CDA76D9F", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:sky_helmet)item(naturesaura:sky_chest)item(naturesaura:sky_pants)item(naturesaura:sky_shoes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -11.11d
+			y: -10.56d
 		}
 		{
 			dependencies: ["10C7C471B3630B90"]
@@ -844,8 +904,8 @@
 			tasks: [
 				{ id: "72ED4469573A683D", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:depth_pickaxe)item(naturesaura:depth_axe)item(naturesaura:depth_shovel)item(naturesaura:depth_sword)item(naturesaura:depth_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -10.87d
+			y: -8.78d
 		}
 		{
 			dependencies: ["10C7C471B3630B90"]
@@ -860,8 +920,8 @@
 			tasks: [
 				{ id: "357A6CB64F7B9E63", item: { components: { "ftbfiltersystem:filter": "or(item(naturesaura:depth_helmet)item(naturesaura:depth_chest)item(naturesaura:depth_pants)item(naturesaura:depth_shoes))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: -9.87d
+			y: -11.93d
 		}
 		{
 			dependencies: ["5CB3E586BE58B670"]
@@ -872,8 +932,8 @@
 			tasks: [
 				{ id: "3F6EF62865EA7E0A", item: { count: 1, id: "naturesaura:color_changer" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: -10.39d
+			y: -7.17d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -884,8 +944,8 @@
 			tasks: [
 				{ id: "3771E75ADDEC3545", item: { count: 1, id: "naturesaura:shockwave_creator" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: -13.01d
+			y: -12.78d
 		}
 		{
 			dependencies: ["5CB3E586BE58B670"]
@@ -896,8 +956,8 @@
 			tasks: [
 				{ id: "151AC643FFBFF73E", item: { count: 1, id: "naturesaura:farming_stencil" }, type: "item" }
 			]
-			x: 24.5d
-			y: 6.6d
+			x: -11.61d
+			y: -6.38d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -908,8 +968,8 @@
 			tasks: [
 				{ id: "11C4F14A5EFDA504", item: { count: 1, id: "naturesaura:cave_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: -12.33d
+			y: -14.05d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -920,8 +980,8 @@
 			tasks: [
 				{ id: "7C76BC09B7B5734D", item: { count: 1, id: "naturesaura:loot_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: -11.16d
+			y: -14.91d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -932,8 +992,8 @@
 			tasks: [
 				{ id: "572BE4C4FE03E44F", item: { count: 1, id: "naturesaura:netherite_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: -9.74d
+			y: -15.18d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -944,8 +1004,8 @@
 			tasks: [
 				{ id: "141C814EAAF64CCA", item: { count: 1, id: "naturesaura:light_staff" }, type: "item" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: -7.15d
+			y: -13.71d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -956,8 +1016,8 @@
 			tasks: [
 				{ id: "3A1E6D3836C13F03", item: { count: 1, id: "naturesaura:fortress_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 9.899999999999999d
+			x: -6.64d
+			y: -12.36d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -968,8 +1028,8 @@
 			tasks: [
 				{ id: "58773811A483E36E", item: { count: 1, id: "naturesaura:end_city_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 11.549999999999999d
+			x: -6.78d
+			y: -10.92d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -980,8 +1040,8 @@
 			tasks: [
 				{ id: "7013033F6E6B08B4", item: { count: 1, id: "naturesaura:outpost_finder" }, type: "item" }
 			]
-			x: 28.0d
-			y: 13.2d
+			x: -7.52d
+			y: -9.68d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -992,8 +1052,8 @@
 			tasks: [
 				{ id: "10983CF0F4771605", item: { count: 1, id: "naturesaura:break_prevention" }, type: "item" }
 			]
-			x: 28.0d
-			y: 14.85d
+			x: -8.73d
+			y: -8.88d
 		}
 		{
 			dependencies: ["1AB725A3F5EDBF56"]
@@ -1007,8 +1067,8 @@
 			tasks: [
 				{ id: "742CA6AEDD36C5F4", item: { count: 1, id: "naturesaura:death_ring" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -8.96d
+			y: -13.54d
 		}
 		{
 			dependencies: ["527FE8E9DC7A86FF"]
@@ -1021,8 +1081,8 @@
 			tasks: [
 				{ id: "347BDB4DAFA03C36", item: { count: 1, id: "naturesaura:pet_reviver" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -8.12d
+			y: -15.02d
 		}
 	]
 }

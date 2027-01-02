@@ -6,6 +6,38 @@
 	group: "357BB426A4371FCE"
 	icon: { id: "theurgy:mercury_crystal" }
 	id: "1E95941459AD0867"
+	images: [
+		{
+			height: 10.266666666666667d
+			id: "787BF8FA3792D18C"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.266666666666667d
+			x: 7.18d
+			y: 4.09d
+		}
+		{
+			height: 6.066666666666667d
+			id: "34EC322BAB3D6882"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.066666666666667d
+			x: 13.38d
+			y: 4.49d
+		}
+		{
+			height: 6.300000000000001d
+			id: "5A270144F3D6D86B"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.300000000000001d
+			x: 12.37d
+			y: 8.65d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -20,7 +52,7 @@
 				{ count: 8L, id: "5CAF314E551612D1", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["361CCA66A96E7186"]
@@ -33,8 +65,8 @@
 			tasks: [
 				{ id: "3DFD2F89EB950D34", item: { count: 1, id: "theurgy:divination_rod_t1" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -1.95d
+			y: -2.08d
 		}
 		{
 			dependencies: ["56F3BFA317BB4B46"]
@@ -45,8 +77,8 @@
 			tasks: [
 				{ id: "3A1FD374409490B2", item: { count: 1, id: "theurgy:divination_rod_t2" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -3.41d
+			y: -0.86d
 		}
 		{
 			dependencies: ["56F3BFA317BB4B46"]
@@ -57,8 +89,8 @@
 			tasks: [
 				{ id: "1A104DA04C2E26A3", item: { count: 1, id: "theurgy:divination_rod_t3" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: -0.65d
+			y: -3.46d
 		}
 		{
 			dependencies: ["56F3BFA317BB4B46"]
@@ -72,8 +104,8 @@
 			tasks: [
 				{ id: "55BFD7B0173CE8DD", item: { count: 1, id: "theurgy:divination_rod_t4" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -3.32d
+			y: -3.53d
 		}
 		{
 			dependencies: ["514E6C01870D7A72"]
@@ -87,8 +119,8 @@
 			tasks: [
 				{ id: "7858175CF37BE55F", item: { components: { "ftbfiltersystem:filter": "or(item(theurgy:sulfur_attuned_divination_rod_abundant)item(theurgy:sulfur_attuned_divination_rod_common)item(theurgy:sulfur_attuned_divination_rod_rare)item(theurgy:sulfur_attuned_divination_rod_precious)item(theurgy:amethyst_divination_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -4.49d
+			y: -4.77d
 		}
 		{
 			dependencies: ["361CCA66A96E7186"]
@@ -101,8 +133,8 @@
 			tasks: [
 				{ count: 3L, id: "10AF68EF4DBF01F0", item: { count: 1, id: "theurgy:pyromantic_brazier" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 1.95d
+			y: 2.08d
 		}
 		{
 			dependencies: ["12A8939C5AE1CCC4"]
@@ -116,8 +148,8 @@
 			tasks: [
 				{ id: "15B93298A173BAA1", item: { count: 1, id: "theurgy:calcination_oven" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 3.62d
+			y: 3.19d
 		}
 		{
 			dependencies: ["30A4639A1A05858F"]
@@ -131,8 +163,8 @@
 			tasks: [
 				{ id: "726AC9C6A1B91F92", item: { count: 1, id: "theurgy:liquefaction_cauldron" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 5.35d
+			y: 3.84d
 		}
 		{
 			dependencies: ["7F41C26303DCB12E"]
@@ -146,8 +178,8 @@
 			tasks: [
 				{ id: "7C1D207AC6B25CEF", item: { count: 1, id: "theurgy:distiller" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 7.18d
+			y: 4.09d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
@@ -158,8 +190,8 @@
 			tasks: [
 				{ id: "5C445E68522D46B2", item: { count: 1, id: "theurgy:sal_ammoniac_tank" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 5.64d
+			y: 0.01d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
@@ -170,8 +202,8 @@
 			tasks: [
 				{ id: "511F578B3D751E42", item: { count: 1, id: "theurgy:sal_ammoniac_accumulator" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 7.37d
+			y: -0.26d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
@@ -182,8 +214,8 @@
 			tasks: [
 				{ count: 4L, id: "5CA6F23BB3801F03", item: { count: 1, id: "theurgy:sal_ammoniac_crystal" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 9.07d
+			y: 0.17d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
@@ -194,8 +226,8 @@
 			tasks: [
 				{ count: 8L, id: "1C1B4270219BB062", item: { count: 1, id: "theurgy:mercury_shard" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 10.47d
+			y: 1.23d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
@@ -206,12 +238,11 @@
 			tasks: [
 				{ id: "5EFC4B2C2F49A57B", item: { count: 1, id: "theurgy:incubator" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 12.09d
+			y: 5.81d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
-			hide_dependency_lines: true
 			id: "7BCB6EE5EF43BD9D"
 			rewards: [
 				{ id: "3C5C2E0E47C2E4B9", type: "xp", xp: 100 }
@@ -219,12 +250,11 @@
 			tasks: [
 				{ id: "1FAF4FC4E4D25639", item: { count: 1, id: "theurgy:incubator_mercury_vessel" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 7.96d
+			y: 8.38d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
-			hide_dependency_lines: true
 			id: "3B3CC3713763C03B"
 			rewards: [
 				{ id: "5043183D8B610908", type: "xp", xp: 100 }
@@ -232,12 +262,11 @@
 			tasks: [
 				{ id: "79A75F1D928A14D6", item: { count: 1, id: "theurgy:incubator_salt_vessel" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: 6.2d
+			y: 8.34d
 		}
 		{
 			dependencies: ["1154904A4C98DEA2"]
-			hide_dependency_lines: true
 			id: "7F5B80EB4D502AC8"
 			rewards: [
 				{ count: 4, id: "788B44C8623F87C2", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }
@@ -250,8 +279,8 @@
 			tasks: [
 				{ id: "56C815A8AC55E99C", item: { count: 1, id: "theurgy:incubator_sulfur_vessel" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: 4.61d
+			y: 7.61d
 		}
 		{
 			dependencies: ["38A0EE543CA004CC"]
@@ -264,8 +293,8 @@
 			tasks: [
 				{ id: "5A815D07D326C2ED", item: { count: 1, id: "theurgy:fermentation_vat" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 13.38d
+			y: 4.49d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -276,8 +305,8 @@
 			tasks: [
 				{ id: "1A6D3B8708A3F2D3", item: { count: 1, id: "theurgy:fermentation_starter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 10.92d
+			y: 3.58d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -288,8 +317,8 @@
 			tasks: [
 				{ id: "3B411B73925543B4", item: { count: 1, id: "theurgy:digestion_vat" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 11.77d
+			y: 2.42d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -300,8 +329,8 @@
 			tasks: [
 				{ count: 2L, id: "58E45EAB24D909BB", item: { count: 1, id: "theurgy:purified_gold" }, type: "item" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 13.1d
+			y: 1.88d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -312,8 +341,8 @@
 			tasks: [
 				{ id: "5770BCB9853F2A84", item: { count: 1, id: "theurgy:reformation_source_pedestal" }, type: "item" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: 16.0d
+			y: 4.71d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -324,8 +353,8 @@
 			tasks: [
 				{ id: "3D9E7D4E0EC14C3A", item: { count: 1, id: "theurgy:reformation_target_pedestal" }, type: "item" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: 15.49d
+			y: 6.06d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -339,8 +368,8 @@
 			tasks: [
 				{ id: "7E744EC463C4176D", item: { count: 1, id: "theurgy:reformation_result_pedestal" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 15.13d
+			y: 2.7d
 		}
 		{
 			dependencies: ["73444649E7FC220E"]
@@ -351,8 +380,8 @@
 			tasks: [
 				{ id: "541E992B59754F71", item: { count: 1, id: "theurgy:sulfuric_flux_emitter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 16.78d
+			y: 3.28d
 		}
 		{
 			dependencies: ["7ABD239192CD026C"]
@@ -363,8 +392,8 @@
 			tasks: [
 				{ id: "56006AD3FE75F26A", item: { count: 1, id: "theurgy:mercury_catalyst" }, type: "item" }
 			]
-			x: 21.0d
-			y: 9.899999999999999d
+			x: 14.34d
+			y: 6.93d
 		}
 		{
 			dependencies: ["73444649E7FC220E"]
@@ -378,8 +407,8 @@
 			tasks: [
 				{ id: "114392295A1D0E1A", item: { count: 1, id: "theurgy:caloric_flux_emitter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 14.47d
+			y: 0.97d
 		}
 		{
 			dependencies: ["7A7B9C683BDA13BB"]
@@ -392,8 +421,8 @@
 			tasks: [
 				{ count: 2L, id: "1EAF9EB96E1E9C13", item: { count: 1, id: "theurgy:mercury_crystal" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 13.87d
+			y: -0.62d
 		}
 		{
 			dependencies: ["38A0EE543CA004CC"]
@@ -406,8 +435,8 @@
 			tasks: [
 				{ id: "7FC3504F553586F2", item: { count: 1, id: "theurgy:mercurial_wand" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 12.37d
+			y: 8.65d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -419,8 +448,8 @@
 			tasks: [
 				{ count: 8L, id: "13BC21D7B23A3B6F", item: { components: { "ftbfiltersystem:filter": "item_tag(c:wires/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 15.01d
+			y: 8.32d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -431,8 +460,8 @@
 			tasks: [
 				{ count: 2L, id: "7D62AAAB73E6C697", item: { count: 1, id: "theurgy:logistics_connector_node" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 14.68d
+			y: 9.99d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -443,8 +472,8 @@
 			tasks: [
 				{ id: "557AF22D84B14EC9", item: { count: 1, id: "theurgy:logistics_item_extractor" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 11.91d
+			y: 10.44d
 		}
 		{
 			dependencies: ["3751C6D882ECC212"]
@@ -455,8 +484,8 @@
 			tasks: [
 				{ id: "16DFB4B71B6150B0", item: { count: 1, id: "theurgy:logistics_item_inserter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 11.52d
+			y: 11.94d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -467,8 +496,8 @@
 			tasks: [
 				{ id: "34A99B35B836123A", item: { count: 1, id: "theurgy:logistics_fluid_extractor" }, type: "item" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: 13.4d
+			y: 11.11d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -479,8 +508,8 @@
 			tasks: [
 				{ id: "13FA71E1CB7EE68B", item: { count: 1, id: "theurgy:logistics_fluid_inserter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: 10.28d
+			y: 10.31d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -491,8 +520,8 @@
 			tasks: [
 				{ id: "52DD8D0E8FE8BFD7", item: { count: 1, id: "theurgy:list_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: 9.7d
+			y: 8.71d
 		}
 		{
 			dependencies: ["15CD353B39BD322E"]
@@ -508,8 +537,8 @@
 			tasks: [
 				{ id: "1B3A2C61D40699AF", item: { count: 1, id: "theurgy:attribute_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 9.899999999999999d
+			x: 10.2d
+			y: 7.09d
 		}
 	]
 }

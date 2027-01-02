@@ -20,7 +20,7 @@
 				{ count: 16L, id: "37AD70517FDBF9EE", item: { count: 1, id: "minecraft:redstone" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3653438A244DDA2A"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ id: "5D55089969398102", item: { components: { "ftbfiltersystem:filter": "or(item(redstonepen:quill)item(redstonepen:pen))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D4E3F1D42C3643F"]
@@ -47,8 +47,8 @@
 			tasks: [
 				{ id: "3B1867C9AA4A9497", item: { components: { "ftbfiltersystem:filter": "or(item(redstonepen:relay)item(redstonepen:inverted_relay)item(redstonepen:bistable_relay)item(redstonepen:pulse_relay)item(redstonepen:bridge_relay))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 4.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D4E3F1D42C3643F"]
@@ -62,8 +62,8 @@
 			tasks: [
 				{ id: "7743695B477686E5", item: { count: 1, id: "redstonepen:control_box" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 2.97d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5813473BB438B33F"]
@@ -74,8 +74,8 @@
 			tasks: [
 				{ id: "3671D897E176A031", item: { count: 1, id: "redstonepen:remote" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 3.07d
+			y: 3.69d
 		}
 		{
 			dependencies: ["5D4E3F1D42C3643F"]
@@ -89,8 +89,8 @@
 			tasks: [
 				{ id: "760AF4057533F8B4", item: { count: 1, id: "little_big_redstone:redstone_circuit_board" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 2.97d
+			y: -2.0d
 		}
 		{
 			dependencies: ["50CB37C5133A0D24"]
@@ -101,8 +101,8 @@
 			tasks: [
 				{ count: 4L, id: "55F176A2A63A95C7", item: { count: 1, id: "little_big_redstone:redstone_bit" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 3.07d
+			y: -3.69d
 		}
 		{
 			dependencies: ["3E573136AA511995"]
@@ -114,8 +114,8 @@
 			tasks: [
 				{ id: "354505C060BE7961", item: { components: { "ftbfiltersystem:filter": "or(item(little_big_redstone:and_gate)item(little_big_redstone:or_gate)item(little_big_redstone:not_gate)item(little_big_redstone:xor_gate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 1.66d
+			y: -4.45d
 		}
 		{
 			dependencies: ["3E573136AA511995"]
@@ -129,8 +129,8 @@
 			tasks: [
 				{ id: "3F72858DD2FCD053", item: { components: { "ftbfiltersystem:filter": "or(item(little_big_redstone:sequencer)item(little_big_redstone:selector)item(little_big_redstone:comparator)item(little_big_redstone:calculator)item(little_big_redstone:randomizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 4.55d
+			y: -4.28d
 		}
 		{
 			dependencies: ["3653438A244DDA2A"]
@@ -144,8 +144,8 @@
 			tasks: [
 				{ id: "3315C4A1EF3EDFB3", item: { count: 1, id: "morered:soldering_table" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -2.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["7039DD0722DC4675"]
@@ -156,8 +156,8 @@
 			tasks: [
 				{ count: 4L, id: "7ED724554B188F73", item: { count: 1, id: "morered:stone_plate" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -4.13d
+			y: -0.91d
 		}
 		{
 			dependencies: ["169726F0BB931885"]
@@ -169,8 +169,8 @@
 			tasks: [
 				{ id: "7E9BB948A7B72C71", item: { components: { "ftbfiltersystem:filter": "or(item(morered:and_gate)item(morered:or_gate)item(morered:nor_gate)item(morered:xor_gate)item(morered:latch)item(morered:pulse_gate)item(morered:diode))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -5.48d
+			y: -0.05d
 		}
 		{
 			dependencies: ["7039DD0722DC4675"]
@@ -181,8 +181,8 @@
 			tasks: [
 				{ count: 2L, id: "3C53518F9B56D529", item: { count: 1, id: "morered:redwire_post" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -2.47d
+			y: 1.74d
 		}
 		{
 			dependencies: ["7039DD0722DC4675"]
@@ -193,8 +193,8 @@
 			tasks: [
 				{ id: "5A78A829D4787537", item: { count: 1, id: "morered:redwire_spool" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -4.18d
+			y: 0.94d
 		}
 		{
 			dependencies: ["7039DD0722DC4675"]
@@ -206,8 +206,8 @@
 			tasks: [
 				{ count: 4L, id: "76F19262828DE8C7", item: { components: { "ftbfiltersystem:filter": "or(item(morered:bundled_network_cable)item(morered:bundled_cable_post))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: -2.47d
+			y: -1.74d
 		}
 		{
 			dependencies: ["169726F0BB931885"]
@@ -220,8 +220,8 @@
 			tasks: [
 				{ id: "1D196A7FA67D4E46", item: { count: 1, id: "morered:hexidecrubrometer" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -3.92d
+			y: -2.5d
 		}
 	]
 }

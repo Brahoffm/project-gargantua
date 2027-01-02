@@ -6,6 +6,88 @@
 	group: "77784ED5E07714B9"
 	icon: { id: "draconicevolution:awakened_draconium_ingot" }
 	id: "1EF838A37E99907E"
+	images: [
+		{
+			height: 8.4d
+			id: "1C75A6139DE35F34"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 8.4d
+			x: -1.13d
+			y: -6.48d
+		}
+		{
+			height: 4.433333333333334d
+			id: "57751B1CE849D0F8"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 10.42d
+			y: -8.58d
+		}
+		{
+			height: 9.566666666666666d
+			id: "7878FCB4390D9FD8"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 9.566666666666666d
+			x: 17.85d
+			y: -8.55d
+		}
+		{
+			height: 13.066666666666666d
+			id: "1AE18A27B844BDBE"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 13.066666666666666d
+			x: 17.85d
+			y: -8.55d
+		}
+		{
+			height: 7.466666666666668d
+			id: "10813B054F812381"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.466666666666668d
+			x: 18.1d
+			y: -0.67d
+		}
+		{
+			height: 10.966666666666669d
+			id: "380CED22568774F7"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.966666666666669d
+			x: 18.1d
+			y: -0.67d
+		}
+		{
+			height: 6.533333333333333d
+			id: "324038152D5EDB24"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: 13.36d
+			y: 2.81d
+		}
+		{
+			height: 10.033333333333333d
+			id: "3998D726638EFAFE"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.033333333333333d
+			x: 13.36d
+			y: 2.81d
+		}
+	]
 	order_index: 16
 	quest_links: [ ]
 	quests: [
@@ -20,7 +102,7 @@
 				{ count: 8L, id: "78DFF44C5EE3464D", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5B1C5DB082D6B1D1"]
@@ -33,8 +115,8 @@
 			tasks: [
 				{ count: 8L, id: "3EE2259123A68277", item: { count: 1, id: "draconicevolution:draconium_ingot" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["77A92CA9454F57AE"]
@@ -45,8 +127,8 @@
 			tasks: [
 				{ count: 4L, id: "5A207E6521D0AF91", item: { count: 1, id: "draconicevolution:draconium_core" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 3.27d
+			y: -4.83d
 		}
 		{
 			dependencies: ["7E18EF577A63591E"]
@@ -60,8 +142,8 @@
 			tasks: [
 				{ id: "380EA28595C1ADBF", item: { count: 1, id: "draconicevolution:crafting_core" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -0.56d
+			y: -12.12d
 		}
 		{
 			dependencies: ["7E18EF577A63591E"]
@@ -72,8 +154,8 @@
 			tasks: [
 				{ count: 4L, id: "3B298E4FA8534863", item: { count: 1, id: "draconicevolution:basic_crafting_injector" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 7.53d
+			y: 2.22d
 		}
 		{
 			dependencies: ["7E18EF577A63591E"]
@@ -87,8 +169,8 @@
 			tasks: [
 				{ count: 2L, id: "5DD0168A86B7C85A", item: { count: 1, id: "draconicevolution:wyvern_core" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 7.37d
+			y: -7.14d
 		}
 		{
 			dependencies: ["5A7FA93AB44296F0"]
@@ -99,8 +181,8 @@
 			tasks: [
 				{ count: 4L, id: "776CE511D1048590", item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 6.22d
+			y: -5.89d
 		}
 		{
 			dependencies: ["5A7FA93AB44296F0"]
@@ -114,8 +196,8 @@
 			tasks: [
 				{ id: "569E990B03AB27DB", item: { count: 1, id: "draconicevolution:dragon_heart" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 7.44d
+			y: -9.99d
 		}
 		{
 			dependencies: ["386A9FE5F46303D5"]
@@ -129,8 +211,8 @@
 			tasks: [
 				{ count: 4L, id: "3846122E31DA54F4", item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 5.78d
+			y: -10.81d
 		}
 		{
 			dependencies: ["79BDA903E8009709"]
@@ -141,8 +223,8 @@
 			tasks: [
 				{ id: "509E9D7470EE5207", item: { count: 1, id: "draconicevolution:awakened_core" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 5.83d
+			y: -12.56d
 		}
 		{
 			dependencies: ["718056C93ED0D782"]
@@ -153,8 +235,8 @@
 			tasks: [
 				{ count: 4L, id: "3C4653967FEDC7F3", item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 5.17d
+			y: -4.75d
 		}
 		{
 			dependencies: ["79BDA903E8009709"]
@@ -169,8 +251,8 @@
 			tasks: [
 				{ id: "5E286027109A86CD", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:small_chaos_frag)item(draconicevolution:medium_chaos_frag)item(draconicevolution:large_chaos_frag)item(draconicevolution:chaos_shard))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 4.34d
+			y: -9.66d
 		}
 		{
 			dependencies: ["125747D572859411"]
@@ -184,8 +266,8 @@
 			tasks: [
 				{ id: "5F5BC189A5806470", item: { count: 1, id: "draconicevolution:chaotic_core" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 4.78d
+			y: -7.81d
 		}
 		{
 			dependencies: ["125747D572859411"]
@@ -198,8 +280,8 @@
 			tasks: [
 				{ count: 4L, id: "712E522B0E7DDD14", item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 2.64d
+			y: -10.51d
 		}
 		{
 			dependencies: ["5A7FA93AB44296F0"]
@@ -212,8 +294,8 @@
 			tasks: [
 				{ count: 4L, id: "301527C8E6AF6982", item: { count: 1, id: "draconicevolution:module_core" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 10.71d
+			y: -4.94d
 		}
 		{
 			dependencies: ["5AF2E8C1455D4BD2"]
@@ -225,8 +307,8 @@
 			tasks: [
 				{ id: "363DB4138870D996", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:wyvern_sword)item(draconicevolution:wyvern_pickaxe)item(draconicevolution:wyvern_axe)item(draconicevolution:wyvern_shovel)item(draconicevolution:wyvern_hoe)item(draconicevolution:wyvern_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 9.41d
+			y: -3.62d
 		}
 		{
 			dependencies: ["5AF2E8C1455D4BD2"]
@@ -240,8 +322,8 @@
 			tasks: [
 				{ id: "3E75719DA9C7B640", item: { count: 1, id: "draconicevolution:wyvern_chestpiece" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 12.49d
+			y: -4.04d
 		}
 		{
 			dependencies: ["722581998C3B7640"]
@@ -252,8 +334,8 @@
 			tasks: [
 				{ id: "1A86C0B9DA2B786D", item: { count: 1, id: "draconicevolution:wyvern_capacitor" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 11.33d
+			y: -2.81d
 		}
 		{
 			dependencies: ["5864A5E6339347BE"]
@@ -268,8 +350,8 @@
 			tasks: [
 				{ id: "30FB6787D18154DD", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:draconic_sword)item(draconicevolution:draconic_pickaxe)item(draconicevolution:draconic_axe)item(draconicevolution:draconic_shovel)item(draconicevolution:draconic_hoe)item(draconicevolution:draconic_bow)item(draconicevolution:draconic_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 7.88d
+			y: -2.89d
 		}
 		{
 			dependencies: ["722581998C3B7640"]
@@ -283,8 +365,8 @@
 			tasks: [
 				{ id: "72A2004876CEAF59", item: { count: 1, id: "draconicevolution:draconic_chestpiece" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 16.17d
+			y: -0.16d
 		}
 		{
 			dependencies: ["3D8223C6566A88CF"]
@@ -295,8 +377,8 @@
 			tasks: [
 				{ id: "5F6C7D82E33A9DC7", item: { count: 1, id: "draconicevolution:draconic_capacitor" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 9.94d
+			y: -2.11d
 		}
 		{
 			dependencies: ["35B040D85C974D81"]
@@ -311,8 +393,8 @@
 			tasks: [
 				{ id: "735BE82B2E9DD7E8", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:chaotic_sword)item(draconicevolution:chaotic_pickaxe)item(draconicevolution:chaotic_axe)item(draconicevolution:chaotic_shovel)item(draconicevolution:chaotic_hoe)item(draconicevolution:chaotic_bow)item(draconicevolution:chaotic_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 6.21d
+			y: -2.09d
 		}
 		{
 			dependencies: ["5D7B5131BBC8B6D3"]
@@ -326,8 +408,8 @@
 			tasks: [
 				{ id: "3959C0D4B7DBA778", item: { count: 1, id: "draconicevolution:chaotic_chestpiece" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 15.17d
+			y: 1.97d
 		}
 		{
 			dependencies: ["7063A04FB02006D9"]
@@ -340,12 +422,11 @@
 			tasks: [
 				{ id: "309597654CF39455", item: { count: 1, id: "draconicevolution:chaotic_capacitor" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 8.56d
+			y: -1.41d
 		}
 		{
 			dependencies: ["7E18EF577A63591E"]
-			hide_dependency_lines: true
 			id: "15044AA8E276D714"
 			rewards: [
 				{ id: "1702507DB49A36F2", type: "xp", xp: 500 }
@@ -356,8 +437,8 @@
 			tasks: [
 				{ id: "36FA72B47E947FB5", item: { count: 1, id: "draconicevolution:energy_core" }, type: "item" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: -1.13d
+			y: -6.48d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -368,8 +449,8 @@
 			tasks: [
 				{ count: 4L, id: "750CA7CBDF1EDDC6", item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }, type: "item" }
 			]
-			x: 49.0d
-			y: 4.949999999999999d
+			x: 1.57d
+			y: -4.05d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -380,8 +461,8 @@
 			tasks: [
 				{ id: "13DD2905975EAB93", item: { count: 1, id: "draconicevolution:energy_pylon" }, type: "item" }
 			]
-			x: 49.0d
-			y: 6.6d
+			x: -3.51d
+			y: -3.73d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -392,8 +473,8 @@
 			tasks: [
 				{ id: "7CC3193E8AF97C0D", item: { count: 1, id: "draconicevolution:particle_generator" }, type: "item" }
 			]
-			x: 49.0d
-			y: 0.0d
+			x: -1.57d
+			y: -8.12d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -404,8 +485,8 @@
 			tasks: [
 				{ id: "5606CD8B3B94DB63", item: { count: 1, id: "draconicevolution:crystal_binder" }, type: "item" }
 			]
-			x: 49.0d
-			y: 8.25d
+			x: -3.45d
+			y: -9.29d
 		}
 		{
 			dependencies: ["34B770E21D1CAEAA"]
@@ -417,8 +498,8 @@
 			tasks: [
 				{ id: "53E9FA92A54171D3", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:basic_relay_crystal)item(draconicevolution:basic_io_crystal)item(draconicevolution:basic_wireless_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 0.0d
+			x: -1.98d
+			y: -9.62d
 		}
 		{
 			dependencies: ["730AD30D7ED5543D"]
@@ -430,8 +511,8 @@
 			tasks: [
 				{ id: "7FE2E8372A659884", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:wyvern_relay_crystal)item(draconicevolution:wyvern_io_crystal)item(draconicevolution:wyvern_wireless_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 0.0d
+			x: -2.39d
+			y: -11.11d
 		}
 		{
 			dependencies: ["343383A8F5C91507"]
@@ -443,8 +524,8 @@
 			tasks: [
 				{ id: "7205998B789682AF", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:draconic_relay_crystal)item(draconicevolution:draconic_io_crystal)item(draconicevolution:draconic_wireless_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 54.25d
-			y: 0.0d
+			x: -2.8d
+			y: -12.61d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -455,8 +536,8 @@
 			tasks: [
 				{ count: 2L, id: "54F3778F07BD72F3", item: { count: 1, id: "draconicevolution:flux_gate" }, type: "item" }
 			]
-			x: 49.0d
-			y: 9.899999999999999d
+			x: -0.55d
+			y: -10.08d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -467,8 +548,8 @@
 			tasks: [
 				{ id: "30E5DB318EAB0A4E", item: { count: 1, id: "draconicevolution:reactor_prt_stab_frame" }, type: "item" }
 			]
-			x: 49.0d
-			y: 1.65d
+			x: -1.02d
+			y: -4.79d
 		}
 		{
 			dependencies: ["5A4FB0245CC274F9"]
@@ -482,8 +563,8 @@
 			tasks: [
 				{ count: 4L, id: "7A5010F5C79F6198", item: { count: 1, id: "draconicevolution:reactor_stabilizer" }, type: "item" }
 			]
-			x: 50.75d
-			y: 1.65d
+			x: -0.92d
+			y: -3.09d
 		}
 		{
 			dependencies: ["12CE6816DFF4755B"]
@@ -494,8 +575,8 @@
 			tasks: [
 				{ id: "7EFAB94E1E3CAC1C", item: { count: 1, id: "draconicevolution:reactor_injector" }, type: "item" }
 			]
-			x: 52.5d
-			y: 1.65d
+			x: 0.85d
+			y: -2.39d
 		}
 		{
 			dependencies: ["12CE6816DFF4755B"]
@@ -511,12 +592,11 @@
 			tasks: [
 				{ id: "1656612BD7BE503A", item: { count: 1, id: "draconicevolution:reactor_core" }, type: "item" }
 			]
-			x: 52.5d
-			y: 3.3d
+			x: -2.59d
+			y: -2.18d
 		}
 		{
 			dependencies: ["77A92CA9454F57AE"]
-			hide_dependency_lines: true
 			id: "1588C35FD157FC53"
 			rewards: [
 				{ id: "3ED558683A0B03B2", type: "xp", xp: 100 }
@@ -526,8 +606,8 @@
 			tasks: [
 				{ id: "7EE0B3BE19504F9D", item: { count: 1, id: "draconicevolution:dislocator" }, type: "item" }
 			]
-			x: 56.0d
-			y: 0.0d
+			x: 14.27d
+			y: 11.42d
 		}
 		{
 			dependencies: ["1588C35FD157FC53"]
@@ -541,8 +621,8 @@
 			tasks: [
 				{ id: "72F31BB43C4C92EA", item: { count: 1, id: "draconicevolution:advanced_dislocator" }, type: "item" }
 			]
-			x: 57.75d
-			y: 0.0d
+			x: 12.94d
+			y: 9.93d
 		}
 		{
 			dependencies: ["1588C35FD157FC53"]
@@ -554,8 +634,8 @@
 			tasks: [
 				{ id: "5947001A2A664943", item: { components: { "ftbfiltersystem:filter": "or(item(draconicevolution:player_dislocator_unbound)item(draconicevolution:p2p_dislocator_unbound))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 57.75d
-			y: 3.3d
+			x: 15.61d
+			y: 10.08d
 		}
 		{
 			dependencies: ["38160CB4DCBB2895"]
@@ -566,8 +646,8 @@
 			tasks: [
 				{ id: "7FB243A713B60128", item: { count: 1, id: "draconicevolution:dislocator_pedestal" }, type: "item" }
 			]
-			x: 59.5d
-			y: 1.65d
+			x: 14.43d
+			y: 8.57d
 		}
 		{
 			dependencies: ["38160CB4DCBB2895"]
@@ -581,8 +661,8 @@
 			tasks: [
 				{ id: "13ECA355C2936499", item: { count: 1, id: "draconicevolution:dislocator_receptacle" }, type: "item" }
 			]
-			x: 59.5d
-			y: 0.0d
+			x: 11.11d
+			y: 9.68d
 		}
 		{
 			dependencies: ["1588C35FD157FC53"]
@@ -593,8 +673,8 @@
 			tasks: [
 				{ id: "75E868A30DB0AFF7", item: { count: 1, id: "draconicevolution:magnet" }, type: "item" }
 			]
-			x: 57.75d
-			y: 1.65d
+			x: 15.65d
+			y: 12.65d
 		}
 		{
 			dependencies: ["141477054BFABB10"]
@@ -605,8 +685,8 @@
 			tasks: [
 				{ id: "3AFD1D5B75744F5A", item: { count: 1, id: "draconicevolution:advanced_magnet" }, type: "item" }
 			]
-			x: 59.5d
-			y: 3.3d
+			x: 16.81d
+			y: 13.68d
 		}
 		{
 			dependencies: ["54231B77AC2AF565"]
@@ -617,8 +697,8 @@
 			tasks: [
 				{ id: "71DFBC7A50AB20BE", item: { count: 1, id: "draconicevolution:draconium_chest" }, type: "item" }
 			]
-			x: 61.25d
-			y: 1.65d
+			x: 11.18d
+			y: 7.93d
 		}
 		{
 			dependencies: ["54231B77AC2AF565"]
@@ -632,8 +712,8 @@
 			tasks: [
 				{ id: "16C2773994157BD0", item: { count: 1, id: "draconicevolution:grinder" }, type: "item" }
 			]
-			x: 61.25d
-			y: 0.0d
+			x: 9.64d
+			y: 10.81d
 		}
 		{
 			dependencies: ["50099C9B82428325"]
@@ -644,8 +724,8 @@
 			tasks: [
 				{ id: "74CFDA7B6D81BFC3", item: { count: 1, id: "draconicevolution:disenchanter" }, type: "item" }
 			]
-			x: 63.0d
-			y: 1.65d
+			x: 7.9d
+			y: 10.58d
 		}
 		{
 			dependencies: ["50099C9B82428325"]
@@ -659,8 +739,8 @@
 			tasks: [
 				{ id: "5B0975D38427501B", item: { count: 1, id: "draconicevolution:celestial_manipulator" }, type: "item" }
 			]
-			x: 63.0d
-			y: 0.0d
+			x: 10.63d
+			y: 12.37d
 		}
 		{
 			dependencies: ["3A6233D14D075B90"]
@@ -671,8 +751,8 @@
 			tasks: [
 				{ id: "5710D2484309EC6A", item: { count: 1, id: "draconicevolution:entity_detector" }, type: "item" }
 			]
-			x: 64.75d
-			y: 1.65d
+			x: 11.84d
+			y: 11.1d
 		}
 		{
 			dependencies: ["3A6233D14D075B90"]
@@ -683,8 +763,8 @@
 			tasks: [
 				{ id: "3BF5F6B706837E5A", item: { count: 1, id: "draconicevolution:rain_sensor" }, type: "item" }
 			]
-			x: 64.75d
-			y: 3.3d
+			x: 12.37d
+			y: 12.54d
 		}
 		{
 			dependencies: ["3A6233D14D075B90"]
@@ -695,8 +775,8 @@
 			tasks: [
 				{ id: "774981AF804B9400", item: { count: 1, id: "draconicevolution:potentiometer" }, type: "item" }
 			]
-			x: 64.75d
-			y: 0.0d
+			x: 11.54d
+			y: 13.8d
 		}
 		{
 			dependencies: ["54A7C3E3A5C34A51"]
@@ -707,8 +787,8 @@
 			tasks: [
 				{ id: "36BB760984B33634", item: { count: 1, id: "draconicevolution:fluid_gate" }, type: "item" }
 			]
-			x: 66.5d
-			y: 0.0d
+			x: 12.37d
+			y: 15.11d
 		}
 		{
 			dependencies: ["3A6233D14D075B90"]
@@ -719,8 +799,8 @@
 			tasks: [
 				{ id: "13E4AF9F0CF87A91", item: { count: 1, id: "draconicevolution:infused_obsidian" }, type: "item" }
 			]
-			x: 64.75d
-			y: 4.949999999999999d
+			x: 10.04d
+			y: 14.02d
 		}
 		{
 			dependencies: ["3A6233D14D075B90"]
@@ -733,8 +813,8 @@
 			tasks: [
 				{ id: "3802AE96D614BC6C", item: { count: 1, id: "draconicevolution:energy_transfuser" }, type: "item" }
 			]
-			x: 64.75d
-			y: 6.6d
+			x: 8.97d
+			y: 12.92d
 		}
 		{
 			dependencies: ["5AF2E8C1455D4BD2"]
@@ -747,8 +827,8 @@
 			tasks: [
 				{ id: "10A0ED4032744860", item: { count: 1, id: "draconicevolution:item_draconium_energy" }, type: "item" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: 10.42d
+			y: -8.58d
 		}
 		{
 			dependencies: ["11F36BECB7D6F32F"]
@@ -759,8 +839,8 @@
 			tasks: [
 				{ id: "58979CE04D887281", item: { count: 1, id: "draconicevolution:item_draconium_damage" }, type: "item" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: 11.02d
+			y: -6.78d
 		}
 		{
 			dependencies: ["11F36BECB7D6F32F"]
@@ -771,8 +851,8 @@
 			tasks: [
 				{ id: "19F1317DB1F99A2B", item: { count: 1, id: "draconicevolution:item_draconium_speed" }, type: "item" }
 			]
-			x: 45.5d
-			y: 1.65d
+			x: 9.37d
+			y: -6.99d
 		}
 		{
 			dependencies: ["11F36BECB7D6F32F"]
@@ -783,8 +863,8 @@
 			tasks: [
 				{ id: "53DD24ADB9A32120", item: { count: 1, id: "draconicevolution:item_draconium_aoe" }, type: "item" }
 			]
-			x: 45.5d
-			y: 3.3d
+			x: 8.53d
+			y: -8.43d
 		}
 		{
 			dependencies: ["11F36BECB7D6F32F"]
@@ -795,8 +875,8 @@
 			tasks: [
 				{ id: "5FDC4B7C50A4417E", item: { count: 1, id: "draconicevolution:item_draconium_jump" }, type: "item" }
 			]
-			x: 45.5d
-			y: 4.949999999999999d
+			x: 9.14d
+			y: -9.98d
 		}
 		{
 			dependencies: ["11F36BECB7D6F32F"]
@@ -809,8 +889,8 @@
 			tasks: [
 				{ id: "58B71CAD6FC9DBFA", item: { count: 1, id: "draconicevolution:item_draconium_auto_feed" }, type: "item" }
 			]
-			x: 45.5d
-			y: 6.6d
+			x: 10.74d
+			y: -10.45d
 		}
 		{
 			dependencies: ["722581998C3B7640"]
@@ -823,8 +903,8 @@
 			tasks: [
 				{ id: "3819DE3C2B758E85", item: { count: 1, id: "draconicevolution:item_wyvern_energy" }, type: "item" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: 17.85d
+			y: -8.55d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -835,8 +915,8 @@
 			tasks: [
 				{ id: "7C8577D5F2728B6F", item: { count: 1, id: "draconicevolution:item_wyvern_damage" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: 14.0d
+			y: -7.14d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -847,8 +927,8 @@
 			tasks: [
 				{ id: "1CB2945ADBF4C908", item: { count: 1, id: "draconicevolution:item_wyvern_speed" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.3d
+			x: 13.75d
+			y: -8.54d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -859,8 +939,8 @@
 			tasks: [
 				{ id: "78F9834A5FC036FC", item: { count: 1, id: "draconicevolution:item_wyvern_aoe" }, type: "item" }
 			]
-			x: 38.5d
-			y: 4.949999999999999d
+			x: 14.0d
+			y: -9.95d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -871,8 +951,8 @@
 			tasks: [
 				{ id: "3CD1C20F677A7A2D", item: { count: 1, id: "draconicevolution:item_wyvern_jump" }, type: "item" }
 			]
-			x: 38.5d
-			y: 6.6d
+			x: 14.71d
+			y: -11.18d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -883,8 +963,8 @@
 			tasks: [
 				{ id: "79B2E9E92B79C7F9", item: { count: 1, id: "draconicevolution:item_wyvern_shield_control" }, type: "item" }
 			]
-			x: 38.5d
-			y: 8.25d
+			x: 15.8d
+			y: -12.09d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -895,8 +975,8 @@
 			tasks: [
 				{ id: "1F583873016195F2", item: { count: 1, id: "draconicevolution:item_wyvern_shield_capacity" }, type: "item" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: 18.26d
+			y: -10.86d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -907,8 +987,8 @@
 			tasks: [
 				{ id: "19E9189F812CDCCE", item: { count: 1, id: "draconicevolution:item_wyvern_large_shield_capacity" }, type: "item" }
 			]
-			x: 38.5d
-			y: 9.899999999999999d
+			x: 17.13d
+			y: -12.58d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -919,8 +999,8 @@
 			tasks: [
 				{ id: "380B0624A637F82F", item: { count: 1, id: "draconicevolution:item_wyvern_shield_recovery" }, type: "item" }
 			]
-			x: 38.5d
-			y: 11.549999999999999d
+			x: 19.89d
+			y: -12.1d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -931,8 +1011,8 @@
 			tasks: [
 				{ id: "7077CF38A6F85498", item: { count: 1, id: "draconicevolution:item_wyvern_flight" }, type: "item" }
 			]
-			x: 38.5d
-			y: 13.2d
+			x: 20.99d
+			y: -11.19d
 		}
 		{
 			dependencies: ["379DC4792ED94F9F"]
@@ -943,8 +1023,8 @@
 			tasks: [
 				{ id: "1B59646EC2DEDC4A", item: { count: 1, id: "draconicevolution:item_wyvern_undying" }, type: "item" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: 18.52d
+			y: -12.39d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -955,8 +1035,8 @@
 			tasks: [
 				{ id: "73CCD22A9DA23ED3", item: { count: 1, id: "draconicevolution:item_wyvern_auto_feed" }, type: "item" }
 			]
-			x: 38.5d
-			y: 14.85d
+			x: 21.7d
+			y: -9.96d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -967,8 +1047,8 @@
 			tasks: [
 				{ id: "16B5222304F30188", item: { count: 1, id: "draconicevolution:item_wyvern_mining_stability" }, type: "item" }
 			]
-			x: 38.5d
-			y: 16.5d
+			x: 21.95d
+			y: -8.55d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -979,8 +1059,8 @@
 			tasks: [
 				{ id: "55A8E87947329824", item: { count: 1, id: "draconicevolution:item_wyvern_junk_filter" }, type: "item" }
 			]
-			x: 38.5d
-			y: 18.15d
+			x: 21.7d
+			y: -7.15d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -991,12 +1071,11 @@
 			tasks: [
 				{ id: "3C31B127423F34B8", item: { count: 1, id: "draconicevolution:item_wyvern_ender_collection" }, type: "item" }
 			]
-			x: 38.5d
-			y: 19.799999999999997d
+			x: 20.99d
+			y: -5.92d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "56FA45E8F6B8B397"
 			rewards: [
 				{ id: "5BE2AA74D3E661A0", type: "xp", xp: 250 }
@@ -1004,12 +1083,11 @@
 			tasks: [
 				{ id: "33B511B2456F420E", item: { count: 1, id: "draconicevolution:item_wyvern_tree_harvest" }, type: "item" }
 			]
-			x: 38.5d
-			y: 21.45d
+			x: 12.59d
+			y: -6.63d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "5A791B65C05B481A"
 			rewards: [
 				{ id: "33220B23F95FEDBE", type: "xp", xp: 250 }
@@ -1017,12 +1095,11 @@
 			tasks: [
 				{ id: "3999CBC2B5393FAF", item: { count: 1, id: "draconicevolution:item_wyvern_auto_fire" }, type: "item" }
 			]
-			x: 38.5d
-			y: 23.099999999999998d
+			x: 12.25d
+			y: -8.54d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "59BEDAA4CC829852"
 			rewards: [
 				{ id: "33C2652501219619", type: "xp", xp: 250 }
@@ -1030,12 +1107,11 @@
 			tasks: [
 				{ id: "5D0F16603D08CC02", item: { count: 1, id: "draconicevolution:item_wyvern_night_vision" }, type: "item" }
 			]
-			x: 38.5d
-			y: 24.75d
+			x: 12.59d
+			y: -10.46d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "501A9DB92F98DCF3"
 			rewards: [
 				{ id: "3A81FCA6908E2003", type: "xp", xp: 250 }
@@ -1043,12 +1119,11 @@
 			tasks: [
 				{ id: "5D62AC89458D5942", item: { count: 1, id: "draconicevolution:item_wyvern_aqua_adapt" }, type: "item" }
 			]
-			x: 38.5d
-			y: 26.4d
+			x: 13.56d
+			y: -12.14d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "786330CCE6244B02"
 			rewards: [
 				{ id: "3C2628DAFB73C314", type: "xp", xp: 250 }
@@ -1056,12 +1131,11 @@
 			tasks: [
 				{ id: "1CA2FDE121B6CE46", item: { count: 1, id: "draconicevolution:item_wyvern_hill_step" }, type: "item" }
 			]
-			x: 38.5d
-			y: 28.049999999999997d
+			x: 15.05d
+			y: -13.39d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "765C722587DD7319"
 			rewards: [
 				{ id: "115B02BB397D1A94", type: "xp", xp: 250 }
@@ -1069,12 +1143,11 @@
 			tasks: [
 				{ id: "1F9C5E1A732866F3", item: { count: 1, id: "draconicevolution:item_wyvern_energy_link" }, type: "item" }
 			]
-			x: 38.5d
-			y: 29.7d
+			x: 20.64d
+			y: -13.4d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "10951F282D69ADE9"
 			rewards: [
 				{ id: "31F5BB48635D2107", type: "xp", xp: 250 }
@@ -1082,12 +1155,11 @@
 			tasks: [
 				{ id: "53904CE4645B6CF0", item: { count: 1, id: "draconicevolution:item_wyvern_proj_velocity" }, type: "item" }
 			]
-			x: 38.5d
-			y: 31.349999999999998d
+			x: 22.13d
+			y: -12.15d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "77B45F7DA530725C"
 			rewards: [
 				{ id: "3C953F173678FE55", type: "xp", xp: 250 }
@@ -1095,8 +1167,8 @@
 			tasks: [
 				{ id: "5D890BB802D97C72", item: { count: 1, id: "draconicevolution:item_wyvern_proj_accuracy" }, type: "item" }
 			]
-			x: 38.5d
-			y: 33.0d
+			x: 23.11d
+			y: -10.47d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
@@ -1107,12 +1179,11 @@
 			tasks: [
 				{ id: "5C925648A6323A83", item: { count: 1, id: "draconicevolution:item_wyvern_proj_grav_comp" }, type: "item" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: 23.45d
+			y: -8.56d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "5C9FE5DCCE88B74E"
 			rewards: [
 				{ id: "3D8FB08E9A49202A", type: "xp", xp: 250 }
@@ -1120,12 +1191,11 @@
 			tasks: [
 				{ id: "3C4063CCFB9B3687", item: { count: 1, id: "draconicevolution:item_wyvern_proj_penetration" }, type: "item" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: 23.11d
+			y: -6.64d
 		}
 		{
 			dependencies: ["3EB7DF5FCF762C90"]
-			hide_dependency_lines: true
 			id: "70F9C07446579E07"
 			rewards: [
 				{ count: 16, id: "51773C209AD0DB9A", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
@@ -1135,8 +1205,8 @@
 			tasks: [
 				{ id: "79B3FC1C1F3FE1E6", item: { count: 1, id: "draconicevolution:item_wyvern_proj_damage" }, type: "item" }
 			]
-			x: 42.0d
-			y: 3.3d
+			x: 22.14d
+			y: -4.96d
 		}
 		{
 			dependencies: ["5D7B5131BBC8B6D3"]
@@ -1149,8 +1219,8 @@
 			tasks: [
 				{ id: "70F12B9DFDBABBA7", item: { count: 1, id: "draconicevolution:item_draconic_energy" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: 18.1d
+			y: -0.67d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1161,8 +1231,8 @@
 			tasks: [
 				{ id: "5E1657A66717CF43", item: { count: 1, id: "draconicevolution:item_draconic_damage" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: 16.0d
+			y: -3.02d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1173,8 +1243,8 @@
 			tasks: [
 				{ id: "18F7899984A4127A", item: { count: 1, id: "draconicevolution:item_draconic_speed" }, type: "item" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: 17.24d
+			y: -3.7d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1185,8 +1255,8 @@
 			tasks: [
 				{ id: "1BCECFEBED92AB75", item: { count: 1, id: "draconicevolution:item_draconic_aoe" }, type: "item" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: 18.66d
+			y: -3.77d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1197,8 +1267,8 @@
 			tasks: [
 				{ id: "352A7E78C3517D5C", item: { count: 1, id: "draconicevolution:item_draconic_jump" }, type: "item" }
 			]
-			x: 35.0d
-			y: 4.949999999999999d
+			x: 19.96d
+			y: -3.22d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1209,8 +1279,8 @@
 			tasks: [
 				{ id: "1FC81A18FF5E1B10", item: { count: 1, id: "draconicevolution:item_draconic_shield_control" }, type: "item" }
 			]
-			x: 35.0d
-			y: 6.6d
+			x: 20.89d
+			y: -2.14d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1221,8 +1291,8 @@
 			tasks: [
 				{ id: "553F562A7FB20DB0", item: { count: 1, id: "draconicevolution:item_draconic_shield_capacity" }, type: "item" }
 			]
-			x: 35.0d
-			y: 8.25d
+			x: 21.25d
+			y: -0.77d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1233,8 +1303,8 @@
 			tasks: [
 				{ id: "30118E0D5F90D5D9", item: { count: 1, id: "draconicevolution:item_draconic_large_shield_capacity" }, type: "item" }
 			]
-			x: 35.0d
-			y: 9.899999999999999d
+			x: 20.98d
+			y: 0.62d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1245,8 +1315,8 @@
 			tasks: [
 				{ id: "19A78DF7259A9FE5", item: { count: 1, id: "draconicevolution:item_draconic_shield_recovery" }, type: "item" }
 			]
-			x: 35.0d
-			y: 11.549999999999999d
+			x: 20.12d
+			y: 1.75d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1257,8 +1327,8 @@
 			tasks: [
 				{ id: "5C16B9D33F92E5CB", item: { count: 1, id: "draconicevolution:item_draconic_flight" }, type: "item" }
 			]
-			x: 35.0d
-			y: 13.2d
+			x: 18.86d
+			y: 2.39d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1269,8 +1339,8 @@
 			tasks: [
 				{ id: "7A62069769CEA46B", item: { count: 1, id: "draconicevolution:item_draconic_undying" }, type: "item" }
 			]
-			x: 35.0d
-			y: 14.85d
+			x: 17.44d
+			y: 2.41d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1281,8 +1351,8 @@
 			tasks: [
 				{ id: "181CF2413C21257A", item: { count: 1, id: "draconicevolution:item_draconic_auto_feed" }, type: "item" }
 			]
-			x: 35.0d
-			y: 16.5d
+			x: 15.0d
+			y: -4.13d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1293,8 +1363,8 @@
 			tasks: [
 				{ id: "7F4D87C6DF6177E1", item: { count: 1, id: "draconicevolution:item_draconic_ender_collection" }, type: "item" }
 			]
-			x: 35.0d
-			y: 18.15d
+			x: 16.83d
+			y: -5.14d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
@@ -1305,12 +1375,11 @@
 			tasks: [
 				{ id: "598AE49E35103BFD", item: { count: 1, id: "draconicevolution:item_draconic_tree_harvest" }, type: "item" }
 			]
-			x: 35.0d
-			y: 19.799999999999997d
+			x: 18.92d
+			y: -5.25d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "1C93B0F4856E2ECF"
 			rewards: [
 				{ id: "12FD8E1E074DC76F", type: "xp", xp: 500 }
@@ -1318,12 +1387,11 @@
 			tasks: [
 				{ id: "7A0115664AC2D946", item: { count: 1, id: "draconicevolution:item_draconic_energy_link" }, type: "item" }
 			]
-			x: 35.0d
-			y: 21.45d
+			x: 20.84d
+			y: -4.43d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "36D722FF54F42F1A"
 			rewards: [
 				{ id: "36D099EB13E9A41B", type: "xp", xp: 500 }
@@ -1331,12 +1399,11 @@
 			tasks: [
 				{ id: "1EBA5229CFC9A390", item: { count: 1, id: "draconicevolution:item_draconic_proj_velocity" }, type: "item" }
 			]
-			x: 35.0d
-			y: 23.099999999999998d
+			x: 22.21d
+			y: -2.85d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "349BD013AAE9E630"
 			rewards: [
 				{ id: "3BE4439A36196244", type: "xp", xp: 500 }
@@ -1344,12 +1411,11 @@
 			tasks: [
 				{ id: "723A95684F71102E", item: { count: 1, id: "draconicevolution:item_draconic_proj_accuracy" }, type: "item" }
 			]
-			x: 35.0d
-			y: 24.75d
+			x: 22.75d
+			y: -0.82d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "1FA86E983BD4F05A"
 			rewards: [
 				{ id: "1DA5446222326559", type: "xp", xp: 500 }
@@ -1357,12 +1423,11 @@
 			tasks: [
 				{ id: "34B351B6EB17E5F5", item: { count: 1, id: "draconicevolution:item_draconic_proj_grav_comp" }, type: "item" }
 			]
-			x: 35.0d
-			y: 26.4d
+			x: 22.35d
+			y: 1.23d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "75A2D4FF5445D4B0"
 			rewards: [
 				{ id: "57020D6107334550", type: "xp", xp: 500 }
@@ -1370,12 +1435,11 @@
 			tasks: [
 				{ id: "37009549C4A5DDA0", item: { count: 1, id: "draconicevolution:item_draconic_proj_penetration" }, type: "item" }
 			]
-			x: 35.0d
-			y: 28.049999999999997d
+			x: 21.09d
+			y: 2.9d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "7A753F0097230955"
 			rewards: [
 				{ id: "12444F4EC2B5FA3A", type: "xp", xp: 500 }
@@ -1383,12 +1447,11 @@
 			tasks: [
 				{ id: "31816196D4585411", item: { count: 1, id: "draconicevolution:item_draconic_proj_damage" }, type: "item" }
 			]
-			x: 35.0d
-			y: 29.7d
+			x: 19.22d
+			y: 3.85d
 		}
 		{
 			dependencies: ["786E9F59DF98C14D"]
-			hide_dependency_lines: true
 			id: "34713B5C310EE06A"
 			rewards: [
 				{ count: 16, id: "15A6970B40E14FDD", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
@@ -1398,8 +1461,8 @@
 			tasks: [
 				{ id: "1B672431A1D6FDF3", item: { count: 1, id: "draconicevolution:item_draconic_proj_anti_immune" }, type: "item" }
 			]
-			x: 35.0d
-			y: 31.349999999999998d
+			x: 17.13d
+			y: 3.88d
 		}
 		{
 			dependencies: ["3F4D73F7945FACD3"]
@@ -1412,8 +1475,8 @@
 			tasks: [
 				{ id: "1D5AD468A8C2F8D5", item: { count: 1, id: "draconicevolution:item_chaotic_energy" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 13.36d
+			y: 2.81d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1424,8 +1487,8 @@
 			tasks: [
 				{ id: "1976621029B05744", item: { count: 1, id: "draconicevolution:item_chaotic_damage" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: 15.55d
+			y: 4.62d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1436,8 +1499,8 @@
 			tasks: [
 				{ id: "78E37523AEAB6872", item: { count: 1, id: "draconicevolution:item_chaotic_speed" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: 14.4d
+			y: 5.45d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1448,8 +1511,8 @@
 			tasks: [
 				{ id: "7B3056C50023FBA5", item: { count: 1, id: "draconicevolution:item_chaotic_aoe" }, type: "item" }
 			]
-			x: 31.5d
-			y: 3.3d
+			x: 13.0d
+			y: 5.63d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1460,8 +1523,8 @@
 			tasks: [
 				{ id: "5C0FEBADE0154D6E", item: { count: 1, id: "draconicevolution:item_chaotic_jump" }, type: "item" }
 			]
-			x: 31.5d
-			y: 4.949999999999999d
+			x: 11.68d
+			y: 5.1d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1472,8 +1535,8 @@
 			tasks: [
 				{ id: "5684D77F28E937F0", item: { count: 1, id: "draconicevolution:item_chaotic_shield_control" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.6d
+			x: 10.79d
+			y: 4.01d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1484,8 +1547,8 @@
 			tasks: [
 				{ id: "38CEC63E32A48128", item: { count: 1, id: "draconicevolution:item_chaotic_shield_capacity" }, type: "item" }
 			]
-			x: 31.5d
-			y: 8.25d
+			x: 10.53d
+			y: 2.62d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1496,8 +1559,8 @@
 			tasks: [
 				{ id: "11B8174A24BD514E", item: { count: 1, id: "draconicevolution:item_chaotic_large_shield_capacity" }, type: "item" }
 			]
-			x: 31.5d
-			y: 9.899999999999999d
+			x: 10.98d
+			y: 1.27d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1508,8 +1571,8 @@
 			tasks: [
 				{ id: "1CEE9D249FFF48E1", item: { count: 1, id: "draconicevolution:item_chaotic_shield_recovery" }, type: "item" }
 			]
-			x: 31.5d
-			y: 11.549999999999999d
+			x: 12.02d
+			y: 0.31d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1520,8 +1583,8 @@
 			tasks: [
 				{ id: "52C51FB538250DE8", item: { count: 1, id: "draconicevolution:item_chaotic_flight" }, type: "item" }
 			]
-			x: 31.5d
-			y: 13.2d
+			x: 13.39d
+			y: -0.02d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1532,8 +1595,8 @@
 			tasks: [
 				{ id: "77CFFAB0B18D86A9", item: { count: 1, id: "draconicevolution:item_chaotic_undying" }, type: "item" }
 			]
-			x: 31.5d
-			y: 14.85d
+			x: 16.7d
+			y: 5.57d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1544,8 +1607,8 @@
 			tasks: [
 				{ id: "3F7AE5DCEA536AFC", item: { count: 1, id: "draconicevolution:item_chaotic_tree_harvest" }, type: "item" }
 			]
-			x: 31.5d
-			y: 16.5d
+			x: 14.95d
+			y: 6.85d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1556,8 +1619,8 @@
 			tasks: [
 				{ id: "5AA13D8F9C6ECF07", item: { count: 1, id: "draconicevolution:item_chaotic_energy_link" }, type: "item" }
 			]
-			x: 31.5d
-			y: 18.15d
+			x: 12.8d
+			y: 7.11d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
@@ -1568,12 +1631,11 @@
 			tasks: [
 				{ id: "3E6F9B78CB779937", item: { count: 1, id: "draconicevolution:item_chaotic_proj_velocity" }, type: "item" }
 			]
-			x: 31.5d
-			y: 19.799999999999997d
+			x: 10.8d
+			y: 6.31d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
-			hide_dependency_lines: true
 			id: "19424C24E31F539C"
 			rewards: [
 				{ id: "1C452898DEFA20DD", type: "xp", xp: 1000 }
@@ -1581,12 +1643,11 @@
 			tasks: [
 				{ id: "5B744F9E3D56FA68", item: { count: 1, id: "draconicevolution:item_chaotic_proj_accuracy" }, type: "item" }
 			]
-			x: 31.5d
-			y: 21.45d
+			x: 9.03d
+			y: 2.51d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
-			hide_dependency_lines: true
 			id: "7D44DD91FF2D610C"
 			rewards: [
 				{ id: "1A286FF61C4F1319", type: "xp", xp: 1000 }
@@ -1594,12 +1655,11 @@
 			tasks: [
 				{ id: "590757140A61646B", item: { count: 1, id: "draconicevolution:item_chaotic_proj_grav_comp" }, type: "item" }
 			]
-			x: 31.5d
-			y: 23.099999999999998d
+			x: 9.72d
+			y: 0.46d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
-			hide_dependency_lines: true
 			id: "7EAD1306282103E9"
 			rewards: [
 				{ id: "1EC1DB817E2238CC", type: "xp", xp: 1000 }
@@ -1607,12 +1667,11 @@
 			tasks: [
 				{ id: "7125D1333BBB29DC", item: { count: 1, id: "draconicevolution:item_chaotic_proj_penetration" }, type: "item" }
 			]
-			x: 31.5d
-			y: 24.75d
+			x: 11.31d
+			y: -1.01d
 		}
 		{
 			dependencies: ["157B2A31B8266CE3"]
-			hide_dependency_lines: true
 			id: "7B4C369A65F96AD9"
 			rewards: [
 				{ count: 16, id: "76BFB86DDEE80395", item: { count: 1, id: "draconicevolution:draconium_dust" }, type: "item" }
@@ -1622,8 +1681,8 @@
 			tasks: [
 				{ id: "764E47D42BF403AF", item: { count: 1, id: "draconicevolution:item_chaotic_proj_damage" }, type: "item" }
 			]
-			x: 31.5d
-			y: 26.4d
+			x: 13.41d
+			y: -1.52d
 		}
 		{
 			dependencies: ["15044AA8E276D714"]
@@ -1636,8 +1695,8 @@
 			tasks: [
 				{ id: "57C12A3D71B26E90", item: { count: 1, id: "draconicevolution:wyvern_energy_core" }, type: "item" }
 			]
-			x: 49.0d
-			y: 3.3d
+			x: -4.63d
+			y: -6.52d
 		}
 		{
 			dependencies: ["7DCF9EDD3AEC8030"]
@@ -1648,8 +1707,8 @@
 			tasks: [
 				{ id: "16DD77F35105003B", item: { count: 1, id: "draconicevolution:draconic_energy_core" }, type: "item" }
 			]
-			x: 50.75d
-			y: 4.949999999999999d
+			x: -4.77d
+			y: -8.42d
 		}
 		{
 			dependencies: ["7DCF9EDD3AEC8030"]
@@ -1663,8 +1722,8 @@
 			tasks: [
 				{ id: "5B55C4A5103D631E", item: { count: 1, id: "draconicevolution:chaotic_energy_core" }, type: "item" }
 			]
-			x: 50.75d
-			y: 3.3d
+			x: -6.06d
+			y: -5.13d
 		}
 		{
 			dependencies: ["7AA93E88424F1228"]
@@ -1675,8 +1734,8 @@
 			tasks: [
 				{ id: "5A9BA7507866F1CE", item: { count: 1, id: "draconicevolution:dislocation_inhibitor" }, type: "item" }
 			]
-			x: 52.5d
-			y: 4.949999999999999d
+			x: -4.91d
+			y: -3.81d
 		}
 		{
 			dependencies: ["7AA93E88424F1228"]
@@ -1687,8 +1746,8 @@
 			tasks: [
 				{ id: "1DC6891224503205", item: { count: 1, id: "draconicevolution:entity_detector_advanced" }, type: "item" }
 			]
-			x: 52.5d
-			y: 6.6d
+			x: -7.31d
+			y: -3.9d
 		}
 		{
 			dependencies: ["7AA93E88424F1228"]
@@ -1701,12 +1760,11 @@
 			tasks: [
 				{ id: "3CE10C0CFEB132C2", item: { count: 1, id: "draconicevolution:generator" }, type: "item" }
 			]
-			x: 52.5d
-			y: 8.25d
+			x: -7.35d
+			y: -6.31d
 		}
 		{
 			dependencies: ["5B1C5DB082D6B1D1"]
-			hide_dependency_lines: true
 			icon: { id: "draconicevolution:dragon_heart" }
 			id: "7F870E5925057C3B"
 			rewards: [
@@ -1717,8 +1775,8 @@
 			tasks: [
 				{ entity: "minecraft:ender_dragon", id: "3C2D8AC963793770", type: "kill", value: 3L }
 			]
-			x: 68.25d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["7F870E5925057C3B"]
@@ -1735,8 +1793,8 @@
 			tasks: [
 				{ entity: "draconicevolution:draconic_guardian", id: "5979BC90A8F20836", type: "kill", value: 1L }
 			]
-			x: 70.0d
-			y: 0.0d
+			x: -4.85d
+			y: -0.0d
 		}
 	]
 }

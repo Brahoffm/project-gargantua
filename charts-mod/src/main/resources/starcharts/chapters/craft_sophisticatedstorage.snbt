@@ -6,6 +6,18 @@
 	group: "384B5A5873057F20"
 	icon: { id: "sophisticatedstorage:diamond_barrel" }
 	id: "34BF6FF260C7A812"
+	images: [
+		{
+			height: 5.366666666666666d
+			id: "355B6F0EE41D560B"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: 0.55d
+			y: -6.86d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "1F118C42166F572E", item: { count: 1, id: "minecraft:chest" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5464DA34DA42E015"]
@@ -34,8 +46,8 @@
 			tasks: [
 				{ id: "3870A884EDECF91D", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:chest)item(sophisticatedstorage:barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 3.35d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5611B7159935D4AD"]
@@ -47,8 +59,8 @@
 			tasks: [
 				{ id: "785A162AFD4F5B40", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_chest)item(sophisticatedstorage:copper_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 5.2d
+			y: -0.0d
 		}
 		{
 			dependencies: ["3142B06B7FE38808"]
@@ -60,8 +72,8 @@
 			tasks: [
 				{ id: "1D6F73A2F8A89849", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_chest)item(sophisticatedstorage:iron_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 4.85d
+			y: -1.51d
 		}
 		{
 			dependencies: ["3D901770F806B16D"]
@@ -73,8 +85,8 @@
 			tasks: [
 				{ id: "12247E1CD001F85A", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:gold_chest)item(sophisticatedstorage:gold_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 4.17d
+			y: -2.9d
 		}
 		{
 			dependencies: ["3420C562C5B4C47D"]
@@ -89,8 +101,8 @@
 			tasks: [
 				{ id: "33876B9C555F3114", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:diamond_chest)item(sophisticatedstorage:diamond_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 3.1d
+			y: -4.22d
 		}
 		{
 			dependencies: ["1987E96C5C29BEF1"]
@@ -105,8 +117,8 @@
 			tasks: [
 				{ id: "7F2F00E2E7037C41", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:netherite_chest)item(sophisticatedstorage:netherite_barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 1.64d
+			y: -5.36d
 		}
 		{
 			dependencies: ["5611B7159935D4AD"]
@@ -118,8 +130,8 @@
 			tasks: [
 				{ id: "3DC4EE5D9DA1DDDC", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:basic_to_iron_tier_upgrade)item(sophisticatedstorage:basic_to_gold_tier_upgrade)item(sophisticatedstorage:basic_to_diamond_tier_upgrade)item(sophisticatedstorage:iron_to_diamond_tier_upgrade)item(sophisticatedstorage:basic_tier_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 2.13d
+			y: 1.46d
 		}
 		{
 			dependencies: ["112DA423CA34C72A"]
@@ -131,8 +143,8 @@
 			tasks: [
 				{ id: "71A16CB57BB8C996", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:limited_barrel_1)item(sophisticatedstorage:limited_barrel_2)item(sophisticatedstorage:limited_barrel_3)item(sophisticatedstorage:limited_barrel_4)item(sophisticatedstorage:limited_iron_barrel_1))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 1.01d
+			y: -2.79d
 		}
 		{
 			dependencies: ["112DA423CA34C72A"]
@@ -144,8 +156,8 @@
 			tasks: [
 				{ id: "744F29FFB4587CC1", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:shulker_box)item(sophisticatedstorage:iron_shulker_box)item(sophisticatedstorage:diamond_shulker_box)item(sophisticatedstorage:netherite_shulker_box))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: -0.24d
+			y: -3.5d
 		}
 		{
 			dependencies: ["112DA423CA34C72A"]
@@ -156,8 +168,8 @@
 			tasks: [
 				{ id: "399F6C4B99551596", item: { count: 1, id: "sophisticatedstorage:packing_tape" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 3.99d
+			y: -6.6d
 		}
 		{
 			dependencies: ["112DA423CA34C72A"]
@@ -171,8 +183,8 @@
 			tasks: [
 				{ id: "737DB7453895840C", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 0.55d
+			y: -6.86d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -184,8 +196,8 @@
 			tasks: [
 				{ id: "770D5F121BD39E5B", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:storage_input)item(sophisticatedstorage:storage_output)item(sophisticatedstorage:storage_io))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: -0.78d
+			y: -4.99d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -197,8 +209,8 @@
 			tasks: [
 				{ id: "3B6A624993549A02", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:tank)item(sophisticatedstorage:iron_tank)item(sophisticatedstorage:diamond_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: -1.39d
+			y: -8.07d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -210,8 +222,8 @@
 			tasks: [
 				{ id: "1B93CA6CA2B92A2C", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:pickup_upgrade)item(sophisticatedstorage:filter_upgrade)item(sophisticatedstorage:void_upgrade)item(sophisticatedstorage:compacting_upgrade)item(sophisticatedstorage:magnet_upgrade)item(sophisticatedstorage:hopper_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: -0.02d
+			y: -9.07d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -228,8 +240,8 @@
 			tasks: [
 				{ id: "77A8FB1542E946A6", item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:stack_upgrade_tier_1)item(sophisticatedstorage:stack_upgrade_tier_2)item(sophisticatedstorage:stack_upgrade_tier_3)item(sophisticatedstorage:stack_upgrade_tier_4)item(sophisticatedstorage:stack_upgrade_tier_5))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 8.25d
+			x: 2.73d
+			y: -7.56d
 		}
 		{
 			dependencies: ["5464DA34DA42E015"]
@@ -243,8 +255,8 @@
 			tasks: [
 				{ id: "1E4733782A01482F", type: "checkmark" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -2.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["34FBBB6A92F9FB32"]
@@ -256,8 +268,8 @@
 			tasks: [
 				{ id: "358CACC1CB3E894F", type: "checkmark" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -3.39d
+			y: 1.61d
 		}
 		{
 			dependencies: ["34FBBB6A92F9FB32"]
@@ -269,8 +281,8 @@
 			tasks: [
 				{ id: "3884E412F86C5926", type: "checkmark" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -4.34d
+			y: -0.6d
 		}
 		{
 			dependencies: ["34FBBB6A92F9FB32"]
@@ -283,8 +295,8 @@
 			tasks: [
 				{ id: "57259DE9C50F0CFA", type: "checkmark" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: -2.2d
+			y: -1.68d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -298,8 +310,8 @@
 			tasks: [
 				{ id: "1CBF9A5F413010D4", item: { count: 1, id: "pocketstorage:psu_1" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 2.16d
+			y: -9.79d
 		}
 		{
 			dependencies: ["32F4D6DE6404BABE"]
@@ -310,8 +322,8 @@
 			tasks: [
 				{ id: "17CD9FEF8AAE7478", item: { count: 1, id: "pocketstorage:psu_2" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: 0.56d
+			y: -10.8d
 		}
 		{
 			dependencies: ["32F4D6DE6404BABE"]
@@ -322,8 +334,8 @@
 			tasks: [
 				{ id: "7602CF70AA7ED436", item: { count: 1, id: "pocketstorage:psu_3" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 3.08d
+			y: -11.46d
 		}
 		{
 			dependencies: ["32F4D6DE6404BABE"]
@@ -339,8 +351,8 @@
 			tasks: [
 				{ id: "1B6F363ADA58D939", item: { count: 1, id: "pocketstorage:psu_4" }, type: "item" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: 3.88d
+			y: -8.98d
 		}
 		{
 			dependencies: ["5566D0AE19753A46"]
@@ -353,8 +365,8 @@
 			tasks: [
 				{ id: "718E9826AB82FB86", item: { count: 1, id: "dimstorage:dim_core" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -1.9d
+			y: -6.37d
 		}
 		{
 			dependencies: ["1E59A839BE623D2B"]
@@ -365,8 +377,8 @@
 			tasks: [
 				{ id: "10C7CAB59FA8C579", item: { count: 1, id: "dimstorage:solid_dim_core" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -2.34d
+			y: -4.57d
 		}
 		{
 			dependencies: ["1E59A839BE623D2B"]
@@ -380,8 +392,8 @@
 			tasks: [
 				{ id: "5A2A75D29A822048", item: { count: 1, id: "dimstorage:dimensional_chest" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -3.08d
+			y: -7.98d
 		}
 		{
 			dependencies: ["147ADB5A25AA5AAA"]
@@ -392,8 +404,8 @@
 			tasks: [
 				{ id: "35359FBE8CC124E9", item: { count: 1, id: "dimstorage:dimensional_tank" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: -4.09d
+			y: -9.36d
 		}
 		{
 			dependencies: ["3592BE774C96C8FF"]
@@ -406,8 +418,8 @@
 			tasks: [
 				{ id: "1AFC202AA71C564C", item: { count: 1, id: "dimstorage:dimensional_tablet" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -2.71d
+			y: -3.07d
 		}
 	]
 }

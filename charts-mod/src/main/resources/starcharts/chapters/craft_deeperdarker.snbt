@@ -6,6 +6,18 @@
 	group: "119CCB87A5BD723B"
 	icon: { id: "deeperdarker:heart_of_the_deep" }
 	id: "344CF9DBC25109D2"
+	images: [
+		{
+			height: 6.766666666666667d
+			id: "183BB074378723EC"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.766666666666667d
+			x: 2.85d
+			y: 0.0d
+		}
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "5830AFAF692E17A2", item: { count: 1, id: "deeperdarker:heart_of_the_deep" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5DD816CC07DDE93E"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ count: 8L, id: "70461226DE4CBC09", item: { count: 1, id: "deeperdarker:echo_soil" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -46,8 +58,8 @@
 			tasks: [
 				{ count: 8L, id: "152B842179E4317E", item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:echo_log)item(deeperdarker:blooming_stem))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 1.58d
+			y: -2.64d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -58,8 +70,8 @@
 			tasks: [
 				{ count: 16L, id: "54D206775B646F23", item: { count: 1, id: "deeperdarker:gloomslate" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 2.99d
+			y: -2.93d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -70,8 +82,8 @@
 			tasks: [
 				{ count: 4L, id: "387B0004A6E3EEAE", item: { count: 1, id: "deeperdarker:sculk_bone" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 4.37d
+			y: -2.51d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -82,8 +94,8 @@
 			tasks: [
 				{ count: 4L, id: "131C7148E84A9405", item: { count: 1, id: "deeperdarker:grime_ball" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 5.38d
+			y: -1.48d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -94,8 +106,8 @@
 			tasks: [
 				{ id: "57D0CA87BD61323C", item: { count: 1, id: "deeperdarker:bloom_berries" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 4.37d
+			y: 2.51d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -106,8 +118,8 @@
 			tasks: [
 				{ id: "53EE9536D0CF389C", item: { count: 1, id: "deeperdarker:gleam_gel" }, type: "item" }
 			]
-			x: 5.25d
-			y: 11.549999999999999d
+			x: 2.99d
+			y: 2.93d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -118,8 +130,8 @@
 			tasks: [
 				{ count: 4L, id: "325F98080CC475F7", item: { count: 1, id: "deeperdarker:lite" }, type: "item" }
 			]
-			x: 5.25d
-			y: 13.2d
+			x: 1.58d
+			y: 2.64d
 		}
 		{
 			dependencies: ["586D3FAE29E5A621"]
@@ -130,8 +142,8 @@
 			tasks: [
 				{ count: 4L, id: "52C772B9F1CD9A78", item: { count: 1, id: "deeperdarker:resonarium" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 5.61d
+			y: 0.7d
 		}
 		{
 			dependencies: ["57650AD1122809DE"]
@@ -142,8 +154,8 @@
 			tasks: [
 				{ id: "7C37B2A99E454053", item: { count: 1, id: "deeperdarker:resonarium_plate" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 5.91d
+			y: 2.27d
 		}
 		{
 			dependencies: ["57650AD1122809DE"]
@@ -157,8 +169,8 @@
 			tasks: [
 				{ id: "7CA12697968ED9E6", item: { count: 1, id: "deeperdarker:resonarium_upgrade_smithing_template" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 6.69d
+			y: -0.62d
 		}
 		{
 			dependencies: ["185D0AEC8E1596F7"]
@@ -172,8 +184,8 @@
 			tasks: [
 				{ id: "35E5D1B0A386D907", item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:resonarium_pickaxe)item(deeperdarker:resonarium_axe)item(deeperdarker:resonarium_shovel)item(deeperdarker:resonarium_sword)item(deeperdarker:resonarium_hoe)item(deeperdarker:resonarium_helmet)item(deeperdarker:resonarium_chestplate)item(deeperdarker:resonarium_leggings)item(deeperdarker:resonarium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 7.76d
+			y: -1.93d
 		}
 		{
 			dependencies: ["5DD816CC07DDE93E"]
@@ -187,8 +199,8 @@
 			tasks: [
 				{ count: 4L, id: "318E886B4E221029", item: { count: 1, id: "deeperdarker:warden_carapace" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -2.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["51B97DB765A6C940"]
@@ -199,8 +211,8 @@
 			tasks: [
 				{ count: 2L, id: "11D48AB9C86E91DF", item: { count: 1, id: "deeperdarker:reinforced_echo_shard" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -1.99d
+			y: 1.96d
 		}
 		{
 			dependencies: ["51B97DB765A6C940"]
@@ -211,8 +223,8 @@
 			tasks: [
 				{ id: "1F1D94C798F13C72", item: { count: 1, id: "deeperdarker:warden_upgrade_smithing_template" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -4.9d
+			y: -0.0d
 		}
 		{
 			dependencies: ["1CCF1CC2EEC9C004"]
@@ -227,8 +239,8 @@
 			tasks: [
 				{ id: "1027A1D5AA4411EC", item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:warden_helmet)item(deeperdarker:warden_chestplate)item(deeperdarker:warden_leggings)item(deeperdarker:warden_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -6.6d
+			y: -0.0d
 		}
 		{
 			dependencies: ["1CCF1CC2EEC9C004"]
@@ -240,8 +252,8 @@
 			tasks: [
 				{ id: "59926EF6A3B429E2", item: { components: { "ftbfiltersystem:filter": "or(item(deeperdarker:warden_pickaxe)item(deeperdarker:warden_axe)item(deeperdarker:warden_shovel)item(deeperdarker:warden_sword)item(deeperdarker:warden_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -3.87d
+			y: -1.23d
 		}
 		{
 			dependencies: ["3A17992B8A1E5D72"]
@@ -252,8 +264,8 @@
 			tasks: [
 				{ count: 4L, id: "74BD128BAACE2291", item: { count: 1, id: "deeperdarker:soul_dust" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -7.34d
+			y: -1.59d
 		}
 		{
 			dependencies: ["3A17992B8A1E5D72"]
@@ -264,8 +276,8 @@
 			tasks: [
 				{ id: "194B5F6933121275", item: { count: 1, id: "deeperdarker:soul_crystal" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -7.32d
+			y: 1.54d
 		}
 		{
 			dependencies: ["3D5B7D4686331E2A"]
@@ -279,8 +291,8 @@
 			tasks: [
 				{ id: "1142D330905EE614", item: { count: 1, id: "deeperdarker:soul_elytra" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -5.64d
+			y: 1.84d
 		}
 		{
 			dependencies: ["52EE72C8130C4FED"]
@@ -291,8 +303,8 @@
 			tasks: [
 				{ id: "55EBC1A31C13BA61", item: { count: 1, id: "deeperdarker:sculk_transmitter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -3.97d
+			y: 2.13d
 		}
 		{
 			dependencies: ["3D5B7D4686331E2A"]
@@ -306,8 +318,8 @@
 			tasks: [
 				{ id: "3B13473F5A48B9CA", item: { count: 1, id: "deeperdarker:sonorous_staff" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: -8.66d
+			y: 2.67d
 		}
 		{
 			dependencies: ["51B97DB765A6C940"]
@@ -320,8 +332,8 @@
 			tasks: [
 				{ id: "5F35715E2B5B74C0", item: { count: 1, id: "deeperdarker:ancient_compass" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -1.99d
+			y: -1.96d
 		}
 	]
 }

@@ -21,7 +21,7 @@
 				{ id: "10D9270E997E47E3", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:oak_1)item(functionalstorage:spruce_1)item(functionalstorage:birch_1)item(functionalstorage:jungle_1)item(functionalstorage:acacia_1)item(functionalstorage:dark_oak_1)item(functionalstorage:mangrove_1)item(functionalstorage:cherry_1)item(functionalstorage:crimson_1)item(functionalstorage:warped_1))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E06892575C3A8D0"]
@@ -35,8 +35,8 @@
 			tasks: [
 				{ id: "37A4E0170ACE1F2E", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:oak_2)item(functionalstorage:spruce_2)item(functionalstorage:birch_2)item(functionalstorage:jungle_2)item(functionalstorage:acacia_2)item(functionalstorage:dark_oak_2)item(functionalstorage:mangrove_2)item(functionalstorage:cherry_2)item(functionalstorage:crimson_2)item(functionalstorage:warped_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["11AF4756FF19E02A"]
@@ -48,8 +48,8 @@
 			tasks: [
 				{ id: "31FEF56494C776A4", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:oak_4)item(functionalstorage:spruce_4)item(functionalstorage:birch_4)item(functionalstorage:jungle_4)item(functionalstorage:acacia_4)item(functionalstorage:dark_oak_4)item(functionalstorage:mangrove_4)item(functionalstorage:cherry_4)item(functionalstorage:crimson_4)item(functionalstorage:warped_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.6d
+			y: -1.74d
 		}
 		{
 			dependencies: ["11AF4756FF19E02A"]
@@ -61,8 +61,8 @@
 			tasks: [
 				{ id: "30BFC5B5D004B3F3", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:framed_1)item(functionalstorage:framed_2)item(functionalstorage:framed_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 2.31d
+			y: 1.82d
 		}
 		{
 			dependencies: ["11AF4756FF19E02A"]
@@ -77,8 +77,8 @@
 			tasks: [
 				{ id: "1F2BE45C3678C9B8", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:compacting_drawer)item(functionalstorage:simple_compacting_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.73d
+			y: 0.68d
 		}
 		{
 			dependencies: ["58A54E3913583DFA"]
@@ -89,8 +89,8 @@
 			tasks: [
 				{ id: "103F4CF9FDBE3286", item: { count: 1, id: "functionalstorage:ender_drawer" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 5.42d
+			y: -0.92d
 		}
 		{
 			dependencies: ["58A54E3913583DFA"]
@@ -102,8 +102,8 @@
 			tasks: [
 				{ id: "3F021F3977AE9BE4", item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:fluid_1)item(functionalstorage:fluid_2)item(functionalstorage:fluid_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 4.23d
+			y: 2.36d
 		}
 		{
 			dependencies: ["58A54E3913583DFA"]
@@ -117,8 +117,8 @@
 			tasks: [
 				{ id: "7D1C0775FAAE1A84", item: { count: 1, id: "functionalstorage:armory_cabinet" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 6.47d
+			y: 1.32d
 		}
 		{
 			dependencies: ["57900008F6DBBB77"]
@@ -132,8 +132,8 @@
 			tasks: [
 				{ id: "7DA44C0A23E90846", item: { count: 1, id: "functionalstorage:storage_controller" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 8.21d
+			y: 1.95d
 		}
 		{
 			dependencies: ["71C7E1B91ADAC479"]
@@ -144,8 +144,8 @@
 			tasks: [
 				{ id: "380FD7CA957A68DE", item: { count: 1, id: "functionalstorage:controller_extension" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 8.9d
+			y: 0.34d
 		}
 		{
 			dependencies: ["71C7E1B91ADAC479"]
@@ -156,8 +156,8 @@
 			tasks: [
 				{ id: "50D759A6328B46AE", item: { count: 1, id: "functionalstorage:linking_tool" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 9.85d
+			y: 2.55d
 		}
 		{
 			dependencies: ["71C7E1B91ADAC479"]
@@ -170,8 +170,8 @@
 			tasks: [
 				{ id: "5B9221EFB3D27EB0", item: { count: 1, id: "functionalstorage:configuration_tool" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 7.7d
+			y: 3.63d
 		}
 		{
 			dependencies: ["3E06892575C3A8D0"]
@@ -184,8 +184,8 @@
 			tasks: [
 				{ id: "3E458D3B7D3E1804", item: { count: 1, id: "functionalstorage:copper_upgrade" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["5139EE86CE339C68"]
@@ -196,8 +196,8 @@
 			tasks: [
 				{ id: "7D2F63DA9320D229", item: { count: 1, id: "functionalstorage:gold_upgrade" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -2.43d
+			y: -1.8d
 		}
 		{
 			dependencies: ["344973A3172A842E"]
@@ -208,8 +208,8 @@
 			tasks: [
 				{ id: "1442CEB06BF38F70", item: { count: 1, id: "functionalstorage:diamond_upgrade" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -1.75d
+			y: -3.2d
 		}
 		{
 			dependencies: ["7A83E0822480A62D"]
@@ -223,8 +223,8 @@
 			tasks: [
 				{ id: "739436DDD7BBB43D", item: { count: 1, id: "functionalstorage:netherite_upgrade" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -1.01d
+			y: -4.72d
 		}
 		{
 			dependencies: ["3BA0F23C6D79BD86"]
@@ -235,8 +235,8 @@
 			tasks: [
 				{ id: "31E69ADCDB4435DA", item: { count: 1, id: "functionalstorage:void_upgrade" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -2.68d
+			y: -5.25d
 		}
 		{
 			dependencies: ["3BA0F23C6D79BD86"]
@@ -247,8 +247,8 @@
 			tasks: [
 				{ id: "77580EBBF82B30F8", item: { count: 1, id: "functionalstorage:redstone_upgrade" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -1.29d
+			y: -6.45d
 		}
 		{
 			dependencies: ["3BA0F23C6D79BD86"]
@@ -259,8 +259,8 @@
 			tasks: [
 				{ id: "353F6C68EA02D972", item: { count: 1, id: "functionalstorage:collector_upgrade" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 0.43d
+			y: -3.73d
 		}
 		{
 			dependencies: ["3BA0F23C6D79BD86"]
@@ -271,8 +271,8 @@
 			tasks: [
 				{ id: "3E0A5776EBDEB92D", item: { count: 1, id: "functionalstorage:puller_upgrade" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 0.43d
+			y: -5.64d
 		}
 		{
 			dependencies: ["31D8298EBAACC6EE"]
@@ -285,8 +285,8 @@
 			tasks: [
 				{ id: "796F2078133D7ED8", item: { count: 1, id: "functionalstorage:pusher_upgrade" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 1.73d
+			y: -6.47d
 		}
 	]
 }

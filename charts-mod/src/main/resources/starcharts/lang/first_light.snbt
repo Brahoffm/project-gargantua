@@ -2,18 +2,18 @@
 	chapter.75A950A027D5C810.title: "&aChapter 1&r: &bFirst Light"
 	quest.107716E46BBF8E48.quest_desc: ["Press B to open it while you wear it. It grows with better metals, and takes upgrades."]
 	quest.107716E46BBF8E48.title: "Carry more"
-	quest.128E67AF6A18549C.quest_desc: ["Ten obsidian make a gate, flint and steel opens it. Wear a piece of gold, and the piglins leave you alone."]
+	quest.128E67AF6A18549C.quest_desc: ["Ten {*:obsidian} make a gate, {*:flint and steel} opens it. Wear a piece of gold, and the piglins leave you alone."]
 	quest.128E67AF6A18549C.title: "&cDeeper"
 	quest.129CE1E30E0C3745.quest_desc: ["No monsters appear anywhere near it. The end of a thousand torches."]
-	quest.12C5468AB8B90254.quest_desc: ["Start with water, a blaze rod and nether wart."]
+	quest.12C5468AB8B90254.quest_desc: ["Start with water, a {*:blaze rod} and {*:nether wart}."]
 	quest.12C5468AB8B90254.title: "Something bubbling"
-	quest.1337C6A8878F3472.quest_desc: ["Turn anything made of diamond into netherite, on a smithing table."]
+	quest.1337C6A8878F3472.quest_desc: ["Turn anything made of {*:diamond} into netherite, on a {*:smithing table}."]
 	quest.1337C6A8878F3472.title: "Made to last"
 	quest.13D591A2889CBFFD.quest_desc: ["Any kind of cable. Do not mix two kinds in one line."]
 	quest.13D591A2889CBFFD.title: "A line to somewhere"
 	quest.1572B09C9F9F95FF.quest_desc: ["One finds the kind of land you name, the other finds buildings and ruins."]
 	quest.1572B09C9F9F95FF.title: "Where to?"
-	quest.15C7845CF7165689.quest_desc: ["Any generator that burns something will do. Our own Burner Generator comes with the first machines of IronStar Industries."]
+	quest.15C7845CF7165689.quest_desc: ["Any generator that burns something will do. Our own {*:Burner Generator} comes with the first machines of IronStar Industries."]
 	quest.15C7845CF7165689.title: "&eFirst power"
 	quest.161189562DFCC19D.quest_desc: ["Quests, claims and the vault are shared with your party. Make one with &6/ftbteams party create&r. Tick this once you have one, or if you walk alone."]
 	quest.161189562DFCC19D.title: "&bBetter together"
@@ -46,14 +46,14 @@
 	quest.33D543D2137F321A.quest_desc: ["Eight cobblestone."]
 	quest.3614CCAA5EA14D7E.quest_desc: ["Carries items from one block to the next. Sneak and right-click an end with a wrench to make it pull."]
 	quest.3614CCAA5EA14D7E.title: "Hands free"
-	quest.3958CEEDE0C850CA.quest_desc: ["A crafting table you can use from your hand."]
+	quest.3958CEEDE0C850CA.quest_desc: ["A {*:crafting table} you can use from your hand."]
 	quest.3958CEEDE0C850CA.title: "Workshop to go"
 	quest.3D706864901F12F6.quest_desc: ["Brush sand and gravel that looks odd, near ruins and wells."]
 	quest.3E336987A70897BB.quest_desc: ["Whatever lies on the ground comes to you."]
 	quest.505E0BE9714DF648.quest_desc: ["Only in the chests of an Ancient City. Lay wool where you walk."]
 	quest.507493EA61E8C26B.quest_desc: ["Sculk grows in the deep dark. Do not let it hear you."]
 	quest.507493EA61E8C26B.title: "&3Hush"
-	quest.51219510CDE1FFA2.quest_desc: ["Any piece of diamond armour."]
+	quest.51219510CDE1FFA2.quest_desc: ["Any piece of {*:diamond} armour."]
 	quest.51219510CDE1FFA2.title: "Shiny"
 	quest.52ABAD9BBA274D7F.quest_desc: ["Do it far from home, or deep below."]
 	quest.52ABAD9BBA274D7F.title: "&8Three heads"
@@ -74,11 +74,11 @@
 	quest.5BCA12527C65FBB8.title: "Islands beyond"
 	quest.5C2F84D143D0D0BE.quest_desc: ["A pattern for your armour. Every kind of ruin hides another."]
 	quest.5C2F84D143D0D0BE.title: "Dressed up"
-	quest.5D0B0E28954A7F2A.quest_desc: ["Cutting tall grass with it gives straw."]
+	quest.5D0B0E28954A7F2A.quest_desc: ["Cutting {*:tall grass} with it gives straw."]
 	quest.5D5804A1A6731B84.quest_desc: ["Keep a few. Rifts, cores and reactors all ask for them."]
 	quest.5DBD88D24CD1BC2D.quest_desc: ["Break grass for seeds, and plant them near water."]
 	quest.5DBD88D24CD1BC2D.title: "A seedy place"
-	quest.5E5D38459AB59DAB.quest_desc: ["The &6Gargantua Guide&r explains all we have built. Craft it from a book and an iron nugget, and go on to &5Chapter 2&r. You need not wait for the dragon to do that."]
+	quest.5E5D38459AB59DAB.quest_desc: ["The &6{*:Gargantua Guide}&r explains all we have built. Craft it from a book and an {*:iron nugget}, and go on to &5Chapter 2&r. You need not wait for the dragon to do that."]
 	quest.5E5D38459AB59DAB.title: "&6What comes next"
 	quest.5E7925DA6EDA8DE2.quest_desc: ["One drawer holds a great deal of one thing. The front shows what is inside."]
 	quest.5E7925DA6EDA8DE2.title: "Everything in its place"
@@ -90,7 +90,7 @@
 	quest.7434EC823AF15785.title: "&bProject Gargantua"
 	quest.757973A9248884DA.quest_desc: ["A cutting board cuts more out of what you have."]
 	quest.757973A9248884DA.title: "In the kitchen"
-	quest.75CE2D734706BD0D.quest_desc: ["In the chests of a bastion. Seven diamonds and one netherrack copy it, so copy it before you use it."]
+	quest.75CE2D734706BD0D.quest_desc: ["In the chests of a bastion. Seven {*:diamonds} and one netherrack copy it, so copy it before you use it."]
 	quest.75D1D3687F8F4B2B.quest_desc: ["Most of them lie near the bottom of the world."]
 	quest.7703B7690D9357F8.quest_desc: ["You will need far more than this. Much of what we build begins with a sieve and a pile of cobblestone."]
 	quest.7703B7690D9357F8.title: "Something solid"
@@ -99,5 +99,5 @@
 	quest.7830AE2361F9ADCB.quest_desc: ["The tall black skeletons in the fortress drop them, now and then. Looting helps."]
 	quest.785FE727D67A1054.quest_desc: ["Look for a dark fortress over the lava."]
 	quest.78A1F21957B520C1.quest_desc: ["Dig deep. Every machine wants some."]
-	quest.7DF3CB0D7ED4DFB3.quest_desc: ["Now gold, redstone and diamonds will not break to dust."]
+	quest.7DF3CB0D7ED4DFB3.quest_desc: ["Now gold, redstone and {*:diamonds} will not break to dust."]
 }

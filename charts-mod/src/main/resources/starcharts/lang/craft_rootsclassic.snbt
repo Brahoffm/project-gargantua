@@ -9,7 +9,7 @@
 	quest.3639B67572C916A3.quest_desc: ["Throw it, or bind it."]
 	quest.3C7A464A78AD23AC.quest_desc: ["It helps."]
 	quest.3C7A464A78AD23AC.title: "For you"
-	quest.3FFD6A0E481EFA2C.quest_desc: ["Grass, leaves, chorus and Nether wart give them."]
+	quest.3FFD6A0E481EFA2C.quest_desc: ["Grass, leaves, chorus and {*:Nether wart} give them."]
 	quest.3FFD6A0E481EFA2C.title: "&2From the woods"
 	quest.57A5E7F528154B50.quest_desc: ["Pull, push, heal, grow."]
 	quest.57A5E7F528154B50.title: "Standing stones"

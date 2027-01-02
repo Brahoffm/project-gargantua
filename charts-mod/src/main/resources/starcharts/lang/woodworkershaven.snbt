@@ -3,7 +3,7 @@
 	quest.12B7E61D713EBE1E.quest_desc: ["This is where planks become parts."]
 	quest.1BD0DE7148BBCEE2.quest_desc: ["Furnish a bedroom, a living room, a kitchen and a bathroom. Then invite someone over. Tick this when you are happy with it."]
 	quest.1BD0DE7148BBCEE2.title: "&dHome, sweet home"
-	quest.1FE384A2319B20C9.quest_desc: ["Clockworks and enamel go into stoves, fridges and tubs."]
+	quest.1FE384A2319B20C9.quest_desc: ["{*:Clockworks} and enamel go into stoves, fridges and tubs."]
 	quest.1FE384A2319B20C9.title: "For the kitchen"
 	quest.330B7C4A0F792076.quest_desc: ["The plane makes boards, the chisel turns legs, and the mallet joins boards into fronts."]
 	quest.330B7C4A0F792076.title: "A full toolbox"
@@ -13,11 +13,11 @@
 	quest.50DB1EDE47A590FF.quest_desc: ["Choose a piece, then use the book on the ground. A see-through outline shows where it will stand."]
 	quest.53407B33943FCD67.quest_desc: ["For cushions and covers, in 16 colors. Use it on finished furniture to change the color."]
 	quest.54E2186DA93DFC64.quest_desc: ["Marble or stone, for counters and tables."]
-	quest.556BABB05660026E.quest_desc: ["142 pieces of furniture, all built by hand. It begins with a Hand Saw and a Sawhorse."]
+	quest.556BABB05660026E.quest_desc: ["142 pieces of furniture, all built by hand. It begins with a {*:Hand Saw} and a {*:Sawhorse}."]
 	quest.556BABB05660026E.title: "&6Woodworker's Haven"
 	quest.5B36FBC7FF3AE1FD.quest_desc: ["Handles, feet and frames, in five metals."]
 	quest.7516A9A9F512909C.quest_desc: ["Fit the parts into the outline, then tap it three times with the mallet. Your first piece of furniture stands. Tick this once it does."]
 	quest.7516A9A9F512909C.title: "&6Three taps"
-	quest.7B2CFE04DEA9B92E.quest_desc: ["Put a log on the Sawhorse and use the saw. One log gives 8 planks, in the look of that wood."]
+	quest.7B2CFE04DEA9B92E.quest_desc: ["Put a log on the {*:Sawhorse} and use the saw. One log gives 8 planks, in the look of that wood."]
 	quest.7B2CFE04DEA9B92E.title: "Sawing"
 }

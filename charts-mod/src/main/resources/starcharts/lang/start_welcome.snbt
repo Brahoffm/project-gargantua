@@ -6,13 +6,13 @@
 	quest.10491F8E4396BA75.title: "I like to build"
 	quest.10814AD592DDC2C7.quest_desc: ["Silos as tall as houses, and shuttles that carry between them."]
 	quest.10814AD592DDC2C7.title: "Starhold"
-	quest.1196D1F3F181BE6D.quest_desc: ["One Cosmic Black Hole, one creative item. Take your time."]
+	quest.1196D1F3F181BE6D.quest_desc: ["One {*:Cosmic Black Hole}, one creative item. Take your time."]
 	quest.1196D1F3F181BE6D.title: "Chapter 4"
 	quest.18DC1DE5AAD5E96C.quest_desc: ["You do not need every mod. Take one for power, one for storage and one for fun, and let the rest wait."]
 	quest.18DC1DE5AAD5E96C.title: "&bPick a road"
 	quest.18FEE25F45EE6E84.quest_desc: ["A wreck that is not from here, and a forge that takes the weapon you already have."]
 	quest.18FEE25F45EE6E84.title: "Star Touched"
-	quest.1E3E61EECFE0B178.quest_desc: ["From wood to diamonds, and through the first gate."]
+	quest.1E3E61EECFE0B178.quest_desc: ["From wood to {*:diamonds}, and through the first gate."]
 	quest.1E3E61EECFE0B178.title: "Chapter 1"
 	quest.1E78AF4B9265A9B9.quest_desc: ["Pin a quest from its own page, and it stays on your screen while you work."]
 	quest.1E78AF4B9265A9B9.title: "Pin it"
@@ -30,7 +30,7 @@
 	quest.3BDD3B2724CFD2F6.title: "Play together"
 	quest.3C43B61671B82DF2.quest_desc: ["Four chapters, one road. The Main Story, at the top of the list on the left, has them all."]
 	quest.3C43B61671B82DF2.title: "&bWhere it all leads"
-	quest.3C788D8273B48893.quest_desc: ["One book for all of them. A book and an iron nugget make it."]
+	quest.3C788D8273B48893.quest_desc: ["One book for all of them. A book and an {*:iron nugget} make it."]
 	quest.3C788D8273B48893.title: "The Gargantua Guide"
 	quest.50E88C8C7F8B4437.quest_desc: ["Real power, real storage, and the End."]
 	quest.50E88C8C7F8B4437.title: "Chapter 2"
@@ -56,9 +56,9 @@
 	quest.78A6D50DFA7418E7.title: "IronStar Industries"
 	quest.79646422BB575EA7.quest_desc: ["Click a square to read it. The line shows what comes before. Finished ones turn bright."]
 	quest.79646422BB575EA7.title: "&bThis book"
-	quest.79E220C01CCCDD55.quest_desc: ["Mystical Agriculture, Productive Bees, Productive Trees. Sooner or later all of them grow diamonds."]
+	quest.79E220C01CCCDD55.quest_desc: ["Mystical Agriculture, Productive Bees, Productive Trees. Sooner or later all of them grow {*:diamonds}."]
 	quest.79E220C01CCCDD55.title: "I like a quiet farm"
-	quest.79EE34B6E9EB11C5.quest_desc: ["Our own road through the stars. At its end is a Cosmic Black Hole, and nothing in this world is harder to make."]
+	quest.79EE34B6E9EB11C5.quest_desc: ["Our own road through the stars. At its end is a {*:Cosmic Black Hole}, and nothing in this world is harder to make."]
 	quest.79EE34B6E9EB11C5.title: "Chapter 3"
 	quest.7BF9A7B9992E46C9.quest_desc: ["A Rift, three weekly bosses, and a Merchant who winks."]
 	quest.7BF9A7B9992E46C9.title: "Hollow Void"

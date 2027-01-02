@@ -146,7 +146,7 @@
 	quest.5CE08DD801533CD9.title: "Witch Tower"
 	quest.5D612977BD634DAD.quest_desc: ["Follow the map to the cross, then dig."]
 	quest.5D612977BD634DAD.title: "X marks the spot"
-	quest.5DD997F0DD96D20F.quest_desc: ["Throw an Eye of Ender and follow it. The library alone is worth it."]
+	quest.5DD997F0DD96D20F.quest_desc: ["Throw an {*:Eye of Ender} and follow it. The library alone is worth it."]
 	quest.5DD997F0DD96D20F.title: "Stronghold"
 	quest.5E6577D9396BB10E.quest_desc: ["A hole, a nest, and then a bigger nest."]
 	quest.5E6577D9396BB10E.title: "Spider Dungeon"

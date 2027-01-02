@@ -7,6 +7,108 @@
 	group: "1D4B5A6E983D3482"
 	icon: { id: "explorerscompass:explorerscompass" }
 	id: "37AE80A35296416E"
+	images: [
+		{
+			height: 6.533333333333333d
+			id: "709C72FA2EF8604A"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: 7.99d
+			y: 5.76d
+		}
+		{
+			height: 5.133333333333334d
+			id: "1FA86CB11BEE7F57"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.133333333333334d
+			x: 6.49d
+			y: 0.37d
+		}
+		{
+			height: 5.366666666666666d
+			id: "156BA56D35661820"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: 3.83d
+			y: -5.07d
+		}
+		{
+			height: 4.2d
+			id: "35D78FECA81B3A05"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.2d
+			x: 3.7d
+			y: -7.56d
+		}
+		{
+			height: 6.066666666666667d
+			id: "198447A2B3C623AE"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.066666666666667d
+			x: 0.79d
+			y: 4.78d
+		}
+		{
+			height: 5.133333333333334d
+			id: "123DB507A2A8FCD2"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.133333333333334d
+			x: 1.2d
+			y: 7.25d
+		}
+		{
+			height: 6.300000000000001d
+			id: "37C7144A0D31A8E4"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.300000000000001d
+			x: -3.85d
+			y: 5.67d
+		}
+		{
+			height: 5.366666666666666d
+			id: "78D6B8D5B59AA168"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: -2.26d
+			y: -9.29d
+		}
+		{
+			height: 4.433333333333334d
+			id: "1D0808D0510C5688"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -6.56d
+			y: 1.98d
+		}
+		{
+			height: 5.133333333333334d
+			id: "3F589539C9C3F0CD"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.133333333333334d
+			x: -10.12d
+			y: -10.3d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -21,7 +123,7 @@
 				{ id: "59C5AACCB6993A5D", item: { count: 1, id: "explorerscompass:explorerscompass" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -35,8 +137,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_villages", id: "3FB7A494D9BD1569", type: "structure" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 7.99d
+			y: 5.76d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -48,8 +150,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_sand", id: "16EAB0A67FC41CF1", type: "structure" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 10.66d
+			y: 5.09d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -61,8 +163,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_snow", id: "7624C4E5F21F5229", type: "structure" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 10.63d
+			y: 6.53d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -74,8 +176,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_jungle", id: "7CC92A9DFB1FBBF0", type: "structure" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 5.5d
+			y: 6.93d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -88,7 +190,7 @@
 				{ structure: "#starcharts:find_in_the_badlands", id: "710468CB09EF8B76", type: "structure" }
 			]
 			x: 5.25d
-			y: 8.25d
+			y: 5.51d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -100,8 +202,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_mountains", id: "18401E7B59431229", type: "structure" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 5.75d
+			y: 4.16d
 		}
 		{
 			dependencies: ["351E6C1C212FF1F9"]
@@ -116,8 +218,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_swamp", id: "39077FC797CBC4F1", type: "structure" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 8.18d
+			y: 8.25d
 		}
 		{
 			dependencies: ["751B833A7FAD4ADE"]
@@ -129,8 +231,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_by_the_sea", id: "11856425EAC94EAB", type: "structure" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 9.84d
+			y: 7.7d
 		}
 		{
 			dependencies: ["751B833A7FAD4ADE"]
@@ -142,8 +244,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_among_mushrooms", id: "1450C1AEAECB7A83", type: "structure" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 9.64d
+			y: 9.22d
 		}
 		{
 			dependencies: ["751B833A7FAD4ADE"]
@@ -155,8 +257,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_dark_forest", id: "3AC8B3BF69591267", type: "structure" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 6.89d
+			y: 9.43d
 		}
 		{
 			dependencies: ["751B833A7FAD4ADE"]
@@ -168,8 +270,8 @@
 			tasks: [
 				{ structure: "underground_villages:underground_village", id: "57841BB2232DBAA2", type: "structure" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: 6.46d
+			y: 7.96d
 		}
 		{
 			dependencies: ["751B833A7FAD4ADE"]
@@ -184,8 +286,8 @@
 			tasks: [
 				{ structure: "towns_and_towers:exclusives/village_wandering_trader_camp", id: "37D498D4F2359522", type: "structure" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 8.36d
+			y: 10.6d
 		}
 		{
 			dependencies: ["51724A4B14B3C261"]
@@ -197,8 +299,8 @@
 			tasks: [
 				{ structure: "mostructures:villager_market", id: "1D70638EB247DDEB", type: "structure" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 10.11d
+			y: 10.56d
 		}
 		{
 			dependencies: ["51724A4B14B3C261"]
@@ -210,8 +312,8 @@
 			tasks: [
 				{ structure: "mostructures:villager_tower", id: "58B00438BD2D7E4D", type: "structure" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 8.5d
+			y: 12.34d
 		}
 		{
 			dependencies: ["51724A4B14B3C261"]
@@ -225,8 +327,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_out_of_the_way", id: "3044674FD91B745E", type: "structure" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 6.63d
+			y: 10.83d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -240,8 +342,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_ruins", id: "183566F1188EADE7", type: "structure" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 4.28d
+			y: -0.79d
 		}
 		{
 			dependencies: ["1FFD1D39A624B913"]
@@ -253,8 +355,8 @@
 			tasks: [
 				{ structure: "minecraft:trail_ruins", id: "107773DF7F3C5D67", type: "structure" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 3.8d
+			y: -3.02d
 		}
 		{
 			dependencies: ["1FFD1D39A624B913"]
@@ -266,8 +368,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_ruined_gate", id: "7780916BC419562F", type: "structure" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 5.22d
+			y: -2.87d
 		}
 		{
 			dependencies: ["1FFD1D39A624B913"]
@@ -279,8 +381,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_old_foundations", id: "51E439BD833B96B2", type: "structure" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 3.1d
+			y: 1.16d
 		}
 		{
 			dependencies: ["1FFD1D39A624B913"]
@@ -295,8 +397,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_graves", id: "1708058DA528EC33", type: "structure" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 6.49d
+			y: 0.37d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -308,8 +410,8 @@
 			tasks: [
 				{ structure: "structory:old_manor", id: "5DF077ED35B9CFD0", type: "structure" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 6.73d
+			y: -1.82d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -321,8 +423,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_empty_pews", id: "5B2B13E94F938FF4", type: "structure" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 8.01d
+			y: -1.23d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -334,8 +436,8 @@
 			tasks: [
 				{ structure: "mvs:cathedral", id: "58C355441CDE79A0", type: "structure" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 8.66d
+			y: 0.02d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -347,8 +449,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_castle_ruins", id: "59B96B9E4583FD89", type: "structure" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 7.42d
+			y: 2.37d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -360,8 +462,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_camp", id: "3C33FE42B7856EBA", type: "structure" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: 6.02d
+			y: 2.53d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -373,8 +475,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_outcast", id: "5B342BF29802ABBD", type: "structure" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: 4.82d
+			y: 1.81d
 		}
 		{
 			dependencies: ["5EF65311F4A58F90"]
@@ -389,8 +491,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_farms", id: "7147A397287147DC", type: "structure" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 9.45d
+			y: 1.94d
 		}
 		{
 			dependencies: ["53934595DFDF619F"]
@@ -402,8 +504,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_tavern", id: "32DEEDF4AA4079D3", type: "structure" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 10.06d
+			y: 0.3d
 		}
 		{
 			dependencies: ["53934595DFDF619F"]
@@ -415,8 +517,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_aspen_manor", id: "334E4615C833CA6F", type: "structure" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 11.19d
+			y: 1.8d
 		}
 		{
 			dependencies: ["53934595DFDF619F"]
@@ -428,8 +530,8 @@
 			tasks: [
 				{ structure: "mvs:windmill", id: "554ABA6E96EA27D8", type: "structure" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 10.32d
+			y: 3.46d
 		}
 		{
 			dependencies: ["53934595DFDF619F"]
@@ -443,8 +545,8 @@
 			tasks: [
 				{ structure: "mvs:railway", id: "1CD5CDF308C55F0E", type: "structure" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 8.44d
+			y: 3.37d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -458,8 +560,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_towers", id: "55A4E39DB6311C88", type: "structure" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 3.83d
+			y: -5.07d
 		}
 		{
 			dependencies: ["73874F73682D6A67"]
@@ -471,8 +573,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_lighthouse", id: "338D9E7BAB00D8A7", type: "structure" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 1.72d
+			y: -4.09d
 		}
 		{
 			dependencies: ["73874F73682D6A67"]
@@ -484,8 +586,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_fire_tower", id: "53AED894B6F60157", type: "structure" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: 1.55d
+			y: -5.51d
 		}
 		{
 			dependencies: ["73874F73682D6A67"]
@@ -497,8 +599,8 @@
 			tasks: [
 				{ structure: "structory_towers:engineer_tower", id: "33592E6B07E51F17", type: "structure" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 6.05d
+			y: -5.74d
 		}
 		{
 			dependencies: ["73874F73682D6A67"]
@@ -510,8 +612,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_great_toadstool", id: "78C49C78556FC628", type: "structure" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: 6.02d
+			y: -4.31d
 		}
 		{
 			dependencies: ["73874F73682D6A67"]
@@ -526,8 +628,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_watchtower", id: "3CA9188AF130A393", type: "structure" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 3.7d
+			y: -7.56d
 		}
 		{
 			dependencies: ["3943BAC0D048F4F9"]
@@ -539,8 +641,8 @@
 			tasks: [
 				{ structure: "mostructures:ice_tower", id: "3F9BD51F7B164615", type: "structure" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 2.02d
+			y: -7.05d
 		}
 		{
 			dependencies: ["3943BAC0D048F4F9"]
@@ -552,8 +654,8 @@
 			tasks: [
 				{ structure: "mvs:cartographer_tower", id: "16560DF510433C13", type: "structure" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 2.27d
+			y: -8.57d
 		}
 		{
 			dependencies: ["3943BAC0D048F4F9"]
@@ -565,8 +667,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_three_towers", id: "7311FF7BEEBD3BD9", type: "structure" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 5.02d
+			y: -8.71d
 		}
 		{
 			dependencies: ["3943BAC0D048F4F9"]
@@ -578,8 +680,8 @@
 			tasks: [
 				{ structure: "formationsoverworld:witch_tower", id: "78C792CF267D79C7", type: "structure" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: 5.42d
+			y: -7.23d
 		}
 		{
 			dependencies: ["3943BAC0D048F4F9"]
@@ -594,8 +696,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:mountain_tower", id: "382830C2CEF8B642", type: "structure" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 3.6d
+			y: -9.41d
 		}
 		{
 			dependencies: ["70BCA4965D8206D2"]
@@ -607,8 +709,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:pyromancer_tower", id: "5CE8A03F529B4202", type: "structure" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 1.98d
+			y: -10.07d
 		}
 		{
 			dependencies: ["70BCA4965D8206D2"]
@@ -622,8 +724,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_tower_of_something", id: "12EF05BF8A419420", type: "structure" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 5.15d
+			y: -10.23d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -637,8 +739,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_below", id: "5BE2A1241676B6E8", type: "structure" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 0.79d
+			y: 4.78d
 		}
 		{
 			dependencies: ["13907F272C202FA5"]
@@ -650,8 +752,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_dungeons", id: "76B28F3EDFFE54B5", type: "structure" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 2.96d
+			y: 3.36d
 		}
 		{
 			dependencies: ["13907F272C202FA5"]
@@ -663,8 +765,8 @@
 			tasks: [
 				{ structure: "betterdungeons:zombie_dungeon", id: "32727ED6985DA3D2", type: "structure" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: 3.39d
+			y: 4.73d
 		}
 		{
 			dependencies: ["13907F272C202FA5"]
@@ -676,8 +778,8 @@
 			tasks: [
 				{ structure: "betterdungeons:skeleton_dungeon", id: "318F7FBAAAD66707", type: "structure" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: -1.69d
+			y: 5.57d
 		}
 		{
 			dependencies: ["13907F272C202FA5"]
@@ -689,8 +791,8 @@
 			tasks: [
 				{ structure: "betterdungeons:spider_dungeon", id: "594D322EE6A4500B", type: "structure" }
 			]
-			x: 26.25d
-			y: 6.6d
+			x: -1.72d
+			y: 4.13d
 		}
 		{
 			dependencies: ["13907F272C202FA5"]
@@ -705,8 +807,8 @@
 			tasks: [
 				{ structure: "dungeoncrawl:dungeon", id: "7CEA2926AE5EEEB7", type: "structure" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 1.2d
+			y: 7.25d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -718,8 +820,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_stronghold", id: "5E99CFA7384D86F4", type: "structure" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 3.1d
+			y: 6.12d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -731,8 +833,8 @@
 			tasks: [
 				{ structure: "minecraft:trial_chambers", id: "583D3EC86DFD91D5", type: "structure" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 3.39d
+			y: 7.49d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -744,8 +846,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:catacombs", id: "7FD34CD44624365F", type: "structure" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: 2.8d
+			y: 8.77d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -757,8 +859,8 @@
 			tasks: [
 				{ structure: "ars_additions:arcane_library", id: "15CFFE9966858971", type: "structure" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: 0.17d
+			y: 9.2d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -770,8 +872,8 @@
 			tasks: [
 				{ structure: "ars_additions:nexus_tower", id: "3E675C72F751F198", type: "structure" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: -0.8d
+			y: 8.19d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -783,8 +885,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_wilden_den", id: "15E588DE76421A5F", type: "structure" }
 			]
-			x: 28.0d
-			y: 9.899999999999999d
+			x: -0.96d
+			y: 6.79d
 		}
 		{
 			dependencies: ["754F2CA6285B13B3"]
@@ -799,8 +901,8 @@
 			tasks: [
 				{ structure: "minecraft:ancient_city", id: "11BCDFE98666BBF1", type: "structure" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 1.67d
+			y: 10.06d
 		}
 		{
 			dependencies: ["78AC8E5DFCC4B89D"]
@@ -812,8 +914,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:bastion_underground", id: "1D0D8147B30AA31A", type: "structure" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 3.35d
+			y: 10.53d
 		}
 		{
 			dependencies: ["78AC8E5DFCC4B89D"]
@@ -827,8 +929,8 @@
 			tasks: [
 				{ structure: "railcraft:geode", id: "5EBDFBA23C17535C", type: "structure" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 0.22d
+			y: 11.05d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -842,8 +944,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_temples", id: "1AAB929E15CF0444", type: "structure" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -3.85d
+			y: 5.67d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -855,8 +957,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_jungle_temple", id: "7F2B36335CC2C545", type: "structure" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -2.11d
+			y: 7.72d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -868,8 +970,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_pyramids_elsewhere", id: "58997B979A5447CD", type: "structure" }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: -3.42d
+			y: 8.32d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -881,8 +983,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_great_pyramid", id: "17CD30AD15F55D76", type: "structure" }
 			]
-			x: 33.25d
-			y: 4.949999999999999d
+			x: -6.01d
+			y: 4.06d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -894,8 +996,8 @@
 			tasks: [
 				{ structure: "mostructures:sphinx", id: "14723BCF46316F6E", type: "structure" }
 			]
-			x: 33.25d
-			y: 6.6d
+			x: -4.88d
+			y: 3.18d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -907,8 +1009,8 @@
 			tasks: [
 				{ structure: "mostructures:moai", id: "31CF6CF5F4C4AA14", type: "structure" }
 			]
-			x: 33.25d
-			y: 8.25d
+			x: -3.44d
+			y: 3.01d
 		}
 		{
 			dependencies: ["34703E8D6F61A9E5"]
@@ -923,8 +1025,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_lost_temples", id: "1E3A384A3E0FA704", type: "structure" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -5.99d
+			y: 6.97d
 		}
 		{
 			dependencies: ["7073C61EE43C9582"]
@@ -936,8 +1038,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_relic_temple", id: "1B3F0642DEE2A4C0", type: "structure" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: -4.89d
+			y: 8.33d
 		}
 		{
 			dependencies: ["7073C61EE43C9582"]
@@ -949,8 +1051,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_stepped_temples", id: "1B1BCA64AAA4584D", type: "structure" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: -6.76d
+			y: 8.54d
 		}
 		{
 			dependencies: ["7073C61EE43C9582"]
@@ -962,8 +1064,8 @@
 			tasks: [
 				{ structure: "explorify:desert_shrine", id: "520C021502602556", type: "structure" }
 			]
-			x: 35.0d
-			y: 4.949999999999999d
+			x: -6.69d
+			y: 5.36d
 		}
 		{
 			dependencies: ["7073C61EE43C9582"]
@@ -978,8 +1080,8 @@
 			tasks: [
 				{ structure: "cataclysm:cursed_pyramid", id: "76644E9DA0E72BAA", type: "structure" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: -7.84d
+			y: 6.93d
 		}
 		{
 			dependencies: ["1DDE8C8370CBD129"]
@@ -993,12 +1095,11 @@
 			tasks: [
 				{ structure: "evilcraft:dark_temple", id: "184AB6C81AF4503B", type: "structure" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: -9.54d
+			y: 6.89d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
-			hide_dependency_lines: true
 			icon: { id: "minecraft:oak_boat" }
 			id: "303DBFCCB6F6841E"
 			rewards: [
@@ -1009,8 +1110,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_at_sea", id: "53921060E64E7D84", type: "structure" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -0.26d
+			y: -9.35d
 		}
 		{
 			dependencies: ["303DBFCCB6F6841E"]
@@ -1022,8 +1123,8 @@
 			tasks: [
 				{ structure: "minecraft:buried_treasure", id: "3DDDB53195E4E884", type: "structure" }
 			]
-			x: 33.25d
-			y: 11.549999999999999d
+			x: 0.45d
+			y: -7.48d
 		}
 		{
 			dependencies: ["303DBFCCB6F6841E"]
@@ -1035,8 +1136,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_sunken_ruins", id: "121917547BE71A4B", type: "structure" }
 			]
-			x: 33.25d
-			y: 13.2d
+			x: 0.34d
+			y: -11.25d
 		}
 		{
 			dependencies: ["303DBFCCB6F6841E"]
@@ -1051,8 +1152,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_ocean_monument", id: "56CB144FE413C53A", type: "structure" }
 			]
-			x: 33.25d
-			y: 9.899999999999999d
+			x: -2.26d
+			y: -9.29d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1064,8 +1165,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_monuments_on_land", id: "7E1E4CF90BFAB51C", type: "structure" }
 			]
-			x: 35.0d
-			y: 11.549999999999999d
+			x: -1.35d
+			y: -7.19d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1077,8 +1178,8 @@
 			tasks: [
 				{ structure: "mostructures:pirate_ship", id: "5CBFB47949AE9FF7", type: "structure" }
 			]
-			x: 35.0d
-			y: 13.2d
+			x: -2.78d
+			y: -7.06d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1090,8 +1191,8 @@
 			tasks: [
 				{ structure: "supplementaries:galleon", id: "7DED785F987A1854", type: "structure" }
 			]
-			x: 35.0d
-			y: 14.85d
+			x: -4.0d
+			y: -7.81d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1103,8 +1204,8 @@
 			tasks: [
 				{ structure: "minecolonies:ship", id: "34B3028AEC18BCF5", type: "structure" }
 			]
-			x: 35.0d
-			y: 16.5d
+			x: -4.08d
+			y: -10.67d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1116,8 +1217,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:impaled_icebreaker", id: "13EC650CE9969A2C", type: "structure" }
 			]
-			x: 35.0d
-			y: 18.15d
+			x: -2.9d
+			y: -11.49d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1129,8 +1230,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_pillar_in_the_sea", id: "36E86D778C5FC20B", type: "structure" }
 			]
-			x: 35.0d
-			y: 19.799999999999997d
+			x: -1.47d
+			y: -11.44d
 		}
 		{
 			dependencies: ["7000D072D265C4F0"]
@@ -1145,8 +1246,8 @@
 			tasks: [
 				{ structure: "repurposed_structures:ancient_city_ocean", id: "7A6C8F2FDDE6ED32", type: "structure" }
 			]
-			x: 35.0d
-			y: 9.899999999999999d
+			x: -4.61d
+			y: -9.23d
 		}
 		{
 			dependencies: ["305B37A4B764F21A"]
@@ -1160,8 +1261,8 @@
 			tasks: [
 				{ structure: "cataclysm:sunken_city", id: "5B1804878B3CE5D9", type: "structure" }
 			]
-			x: 36.75d
-			y: 9.899999999999999d
+			x: -6.31d
+			y: -9.18d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
@@ -1175,8 +1276,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_raiders", id: "511EB64B2C8627EC", type: "structure" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: -6.56d
+			y: 1.98d
 		}
 		{
 			dependencies: ["147AA1A3151C312D"]
@@ -1188,8 +1289,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_lookout", id: "366EDFBD63F872F5", type: "structure" }
 			]
-			x: 40.25d
-			y: 1.65d
+			x: -7.62d
+			y: 3.56d
 		}
 		{
 			dependencies: ["147AA1A3151C312D"]
@@ -1201,8 +1302,8 @@
 			tasks: [
 				{ structure: "mostructures:pillager_mines", id: "527D9680273623FB", type: "structure" }
 			]
-			x: 40.25d
-			y: 3.3d
+			x: -8.45d
+			y: 2.11d
 		}
 		{
 			dependencies: ["147AA1A3151C312D"]
@@ -1214,8 +1315,8 @@
 			tasks: [
 				{ structure: "mostructures:pillager_factory", id: "336F8CEF67320AB5", type: "structure" }
 			]
-			x: 40.25d
-			y: 4.949999999999999d
+			x: -6.22d
+			y: 0.11d
 		}
 		{
 			dependencies: ["147AA1A3151C312D"]
@@ -1227,8 +1328,8 @@
 			tasks: [
 				{ structure: "illagerwarship:warship", id: "1F4B9C6C924FF110", type: "structure" }
 			]
-			x: 40.25d
-			y: 6.6d
+			x: -4.88d
+			y: 1.1d
 		}
 		{
 			dependencies: ["147AA1A3151C312D"]
@@ -1243,8 +1344,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:evoker_fort", id: "719A4C3E3D729B16", type: "structure" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: -8.22d
+			y: 0.12d
 		}
 		{
 			dependencies: ["78426305461B69BB"]
@@ -1256,8 +1357,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_woodland_mansion", id: "18EC14A9E204B29C", type: "structure" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: -9.59d
+			y: 1.21d
 		}
 		{
 			dependencies: ["78426305461B69BB"]
@@ -1269,8 +1370,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_raider_camp", id: "1EF315B12FC508C4", type: "structure" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: -9.39d
+			y: -1.18d
 		}
 		{
 			dependencies: ["78426305461B69BB"]
@@ -1284,12 +1385,11 @@
 			tasks: [
 				{ structure: "#starcharts:find_nobody_home", id: "53ED9B1C28ABCFB6", type: "structure" }
 			]
-			x: 42.0d
-			y: 3.3d
+			x: -6.99d
+			y: -1.12d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
-			hide_dependency_lines: true
 			icon: { id: "minecraft:feather" }
 			id: "790CFEE14894CFC8"
 			rewards: [
@@ -1300,8 +1400,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_in_the_air", id: "5731C5729C1105A9", type: "structure" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: -8.15d
+			y: -9.93d
 		}
 		{
 			dependencies: ["790CFEE14894CFC8"]
@@ -1313,8 +1413,8 @@
 			tasks: [
 				{ structure: "mostructures:the_castle_in_the_sky", id: "76C1C4398A12DDAD", type: "structure" }
 			]
-			x: 40.25d
-			y: 9.899999999999999d
+			x: -8.0d
+			y: -8.04d
 		}
 		{
 			dependencies: ["790CFEE14894CFC8"]
@@ -1326,8 +1426,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_floating_islands", id: "7D22F5283BF48218", type: "structure" }
 			]
-			x: 40.25d
-			y: 11.549999999999999d
+			x: -7.33d
+			y: -11.64d
 		}
 		{
 			dependencies: ["790CFEE14894CFC8"]
@@ -1342,8 +1442,8 @@
 			tasks: [
 				{ structure: "ae2:meteorite", id: "17FAFBEE6CE03BCF", type: "structure" }
 			]
-			x: 40.25d
-			y: 8.25d
+			x: -10.12d
+			y: -10.3d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1355,8 +1455,8 @@
 			tasks: [
 				{ structure: "formationsoverworld:meteor", id: "72A5F48FC33E6236", type: "structure" }
 			]
-			x: 42.0d
-			y: 8.25d
+			x: -9.71d
+			y: -8.13d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1368,8 +1468,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_marble_in_the_wild", id: "13541E1DF3C1F3CD", type: "structure" }
 			]
-			x: 42.0d
-			y: 9.899999999999999d
+			x: -11.1d
+			y: -8.32d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1381,8 +1481,8 @@
 			tasks: [
 				{ structure: "astralsorcery:obliteration", id: "5B853A9CA47F2F43", type: "structure" }
 			]
-			x: 42.0d
-			y: 11.549999999999999d
+			x: -12.09d
+			y: -9.31d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1394,8 +1494,8 @@
 			tasks: [
 				{ structure: "astralsorcery:moon_dial", id: "1CD7C6D29975AAC8", type: "structure" }
 			]
-			x: 42.0d
-			y: 13.2d
+			x: -12.29d
+			y: -10.71d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1407,8 +1507,8 @@
 			tasks: [
 				{ structure: "ars_elemental:starbuncle_shrine", id: "33BF782A65B1724D", type: "structure" }
 			]
-			x: 42.0d
-			y: 14.85d
+			x: -11.6d
+			y: -11.93d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1420,8 +1520,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_starlit_gate", id: "796AE20EBA5E2E78", type: "structure" }
 			]
-			x: 42.0d
-			y: 16.5d
+			x: -10.32d
+			y: -12.5d
 		}
 		{
 			dependencies: ["1897CB9BE69F3304"]
@@ -1435,12 +1535,11 @@
 			tasks: [
 				{ structure: "#starcharts:find_geyser", id: "5D5272860036B54A", type: "structure" }
 			]
-			x: 42.0d
-			y: 18.15d
+			x: -8.95d
+			y: -12.17d
 		}
 		{
 			dependencies: ["33FFA4E4874AA82C"]
-			hide_dependency_lines: true
 			icon: { id: "cataclysm:ancient_metal_ingot" }
 			id: "512D367E49FD2D44"
 			rewards: [
@@ -1451,8 +1550,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_where_the_great_ones_sleep", id: "5EA24705C2D9BE26", type: "structure" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: -9.95d
+			y: -2.85d
 		}
 		{
 			dependencies: ["512D367E49FD2D44"]
@@ -1464,8 +1563,8 @@
 			tasks: [
 				{ structure: "cataclysm:ancient_factory", id: "7B1A6A39BA8F9F4B", type: "structure" }
 			]
-			x: 45.5d
-			y: 1.65d
+			x: -8.97d
+			y: -4.48d
 		}
 		{
 			dependencies: ["512D367E49FD2D44"]
@@ -1480,8 +1579,8 @@
 			tasks: [
 				{ structure: "cataclysm:frosted_prison", id: "5530EF2F88A5C0FF", type: "structure" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: -11.92d
+			y: -2.54d
 		}
 		{
 			dependencies: ["7D8BA841F008D187"]
@@ -1493,8 +1592,8 @@
 			tasks: [
 				{ structure: "cataclysm:acropolis", id: "3719F61AC68F7597", type: "structure" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: -11.24d
+			y: -0.93d
 		}
 		{
 			dependencies: ["7D8BA841F008D187"]
@@ -1506,8 +1605,8 @@
 			tasks: [
 				{ structure: "cataclysm:amethyst_nest", id: "12159C7D551FABCA", type: "structure" }
 			]
-			x: 47.25d
-			y: 1.65d
+			x: -12.77d
+			y: -1.01d
 		}
 		{
 			dependencies: ["7D8BA841F008D187"]
@@ -1519,8 +1618,8 @@
 			tasks: [
 				{ structure: "irons_spellbooks:ice_spider_den", id: "3C397A498F9B5BE7", type: "structure" }
 			]
-			x: 47.25d
-			y: 3.3d
+			x: -13.65d
+			y: -2.27d
 		}
 		{
 			dependencies: ["7D8BA841F008D187"]
@@ -1532,8 +1631,8 @@
 			tasks: [
 				{ structure: "structory_towers:warped_greatsword", id: "70A0C4CB491B6734", type: "structure" }
 			]
-			x: 47.25d
-			y: 4.949999999999999d
+			x: -13.2d
+			y: -3.73d
 		}
 		{
 			dependencies: ["7D8BA841F008D187"]
@@ -1547,8 +1646,8 @@
 			tasks: [
 				{ structure: "mostructures:killer_bunny_castle", id: "79FC9A8F2FF269E7", type: "structure" }
 			]
-			x: 47.25d
-			y: 6.6d
+			x: -11.77d
+			y: -4.28d
 		}
 	]
 }

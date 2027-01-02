@@ -7,6 +7,38 @@
 	group: "538559BEC52CED6F"
 	icon: { id: "tombstone:decorative_tombstone" }
 	id: "16983F2E4F4136C0"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "7C1CAEAB95F77B86"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 8.01d
+			y: 2.11d
+		}
+		{
+			height: 4.433333333333334d
+			id: "5AE07C9BA4BE2B0F"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 4.44d
+			y: -0.57d
+		}
+		{
+			height: 4.433333333333334d
+			id: "7F26A5C6F2528371"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 0.93d
+			y: 4.17d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -22,7 +54,7 @@
 				{ id: "5A433DC0841904F5", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["15B9D26A205910D6"]
@@ -36,8 +68,8 @@
 			tasks: [
 				{ id: "54C14359F5AD6EFA", type: "checkmark" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -2.13d
+			y: -1.66d
 		}
 		{
 			dependencies: ["34B8D411948E6637"]
@@ -49,8 +81,8 @@
 			tasks: [
 				{ id: "5D86737EFA5C770A", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -3.28d
+			y: -0.35d
 		}
 		{
 			dependencies: ["34B8D411948E6637"]
@@ -62,8 +94,8 @@
 			tasks: [
 				{ id: "7EE178C62F3BBAA7", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -3.5d
+			y: -2.74d
 		}
 		{
 			dependencies: ["34B8D411948E6637"]
@@ -76,8 +108,8 @@
 			tasks: [
 				{ id: "11DB523EE4987C5E", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: -1.13d
+			y: -3.1d
 		}
 		{
 			dependencies: ["15B9D26A205910D6"]
@@ -91,8 +123,8 @@
 			tasks: [
 				{ count: 8L, id: "1A5AF315184121B0", item: { count: 1, id: "tombstone:grave_dust" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 3.31d
+			y: 2.59d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
@@ -104,8 +136,8 @@
 			tasks: [
 				{ count: 4L, id: "130833C9DAA51565", item: { components: { "ftbfiltersystem:filter": "or(item(tombstone:dark_marble)item(tombstone:white_marble)item(tombstone:blue_marble)item(tombstone:green_marble)item(tombstone:carmin_marble))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 4.99d
+			y: 1.73d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
@@ -120,8 +152,8 @@
 			tasks: [
 				{ id: "549EBDD563A84B68", item: { components: { "ftbfiltersystem:filter": "or(item(tombstone:decorative_grave_simple)item(tombstone:decorative_grave_normal)item(tombstone:decorative_grave_cross)item(tombstone:decorative_tombstone)item(tombstone:decorative_grave_original))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 7.96d
+			y: 3.96d
 		}
 		{
 			dependencies: ["5D8B0FC94DF26B8A"]
@@ -133,8 +165,8 @@
 			tasks: [
 				{ id: "35ABE2934DC16AFE", type: "checkmark" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 9.27d
+			y: 5.11d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
@@ -147,8 +179,8 @@
 			tasks: [
 				{ id: "35AB7666E3BBE1BA", item: { count: 1, id: "tombstone:grave_plate" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 2.88d
+			y: 4.43d
 		}
 		{
 			dependencies: ["5D8B0FC94DF26B8A"]
@@ -162,8 +194,8 @@
 			tasks: [
 				{ id: "130FE05FCC206BDE", item: { count: 1, id: "tombstone:strange_tablet" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 8.01d
+			y: 2.11d
 		}
 		{
 			dependencies: ["3A6FED355579DB79"]
@@ -174,8 +206,8 @@
 			tasks: [
 				{ id: "13A20AEDF9DF34D9", item: { count: 1, id: "tombstone:tablet_of_home" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 6.15d
+			y: 2.52d
 		}
 		{
 			dependencies: ["3A6FED355579DB79"]
@@ -189,8 +221,8 @@
 			tasks: [
 				{ id: "1D5ABF159A3E2711", item: { count: 1, id: "tombstone:tablet_of_recall" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 6.53d
+			y: 0.9d
 		}
 		{
 			dependencies: ["3A6FED355579DB79"]
@@ -201,8 +233,8 @@
 			tasks: [
 				{ id: "5B4332F09F44D3BE", item: { count: 1, id: "tombstone:tablet_of_assistance" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 8.05d
+			y: 0.2d
 		}
 		{
 			dependencies: ["3A6FED355579DB79"]
@@ -213,8 +245,8 @@
 			tasks: [
 				{ id: "1B0F14EBBCE5D7D2", item: { count: 1, id: "tombstone:tablet_of_guard" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 9.54d
+			y: 0.97d
 		}
 		{
 			dependencies: ["3A6FED355579DB79"]
@@ -227,8 +259,8 @@
 			tasks: [
 				{ id: "1649DCD6491F9F1C", item: { count: 1, id: "tombstone:tablet_of_cupidity" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 9.84d
+			y: 2.61d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
@@ -242,8 +274,8 @@
 			tasks: [
 				{ id: "588379612606D2A0", item: { count: 1, id: "tombstone:strange_scroll" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 5.25d
+			y: 5.91d
 		}
 		{
 			dependencies: ["523B3E1C9F9BE5A8"]
@@ -257,8 +289,8 @@
 			tasks: [
 				{ id: "33B4CE5427D2BCC2", item: { count: 1, id: "tombstone:scroll_of_knowledge" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 6.69d
+			y: 8.37d
 		}
 		{
 			dependencies: ["505EE21C64E58FBB"]
@@ -269,8 +301,8 @@
 			tasks: [
 				{ id: "5C3C2F596B276C38", item: { count: 1, id: "tombstone:scroll_of_preservation" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 8.07d
+			y: 7.3d
 		}
 		{
 			dependencies: ["523B3E1C9F9BE5A8"]
@@ -281,8 +313,8 @@
 			tasks: [
 				{ id: "5C0697B533527276", item: { count: 1, id: "tombstone:scroll_of_feather_fall" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 6.5d
+			y: 4.69d
 		}
 		{
 			dependencies: ["505EE21C64E58FBB"]
@@ -293,8 +325,8 @@
 			tasks: [
 				{ id: "7526FA6880B85003", item: { count: 1, id: "tombstone:scroll_of_aquatic_life" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 8.24d
+			y: 9.17d
 		}
 		{
 			dependencies: ["523B3E1C9F9BE5A8"]
@@ -305,8 +337,8 @@
 			tasks: [
 				{ id: "1B3BB9485B1257AD", item: { count: 1, id: "tombstone:scroll_of_true_sight" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 6.98d
+			y: 6.15d
 		}
 		{
 			dependencies: ["505EE21C64E58FBB"]
@@ -317,8 +349,8 @@
 			tasks: [
 				{ id: "38853759A68C2B6F", item: { count: 1, id: "tombstone:scroll_of_reach" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: 6.62d
+			y: 10.12d
 		}
 		{
 			dependencies: ["523B3E1C9F9BE5A8"]
@@ -329,8 +361,8 @@
 			tasks: [
 				{ id: "7B6245883EE1C9EF", item: { count: 1, id: "tombstone:scroll_of_purification" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 4.6d
+			y: 7.54d
 		}
 		{
 			dependencies: ["505EE21C64E58FBB"]
@@ -344,8 +376,8 @@
 			tasks: [
 				{ id: "12C41FBB4DCBFF5A", item: { components: { "ftbfiltersystem:filter": "or(item(tombstone:scroll_of_frost_resistance)item(tombstone:scroll_of_lightning_resistance)item(tombstone:scroll_of_mercy)item(tombstone:scroll_of_unstable_intangibility))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: 5.07d
+			y: 9.05d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
@@ -359,8 +391,8 @@
 			tasks: [
 				{ id: "17BB2ED21FBDD3B8", item: { count: 1, id: "tombstone:book_of_repairing" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 4.44d
+			y: -0.57d
 		}
 		{
 			dependencies: ["76CD937E3227A77A"]
@@ -374,8 +406,8 @@
 			tasks: [
 				{ id: "3D000949655B75F2", item: { count: 1, id: "tombstone:book_of_disenchantment" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 2.76d
+			y: 0.32d
 		}
 		{
 			dependencies: ["76CD937E3227A77A"]
@@ -386,8 +418,8 @@
 			tasks: [
 				{ id: "1DFCFB7EF28885DE", item: { count: 1, id: "tombstone:book_of_recycling" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 2.92d
+			y: -1.71d
 		}
 		{
 			dependencies: ["76CD937E3227A77A"]
@@ -398,8 +430,8 @@
 			tasks: [
 				{ id: "52DD85C374960247", item: { count: 1, id: "tombstone:book_of_magic_impregnation" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 4.84d
+			y: -2.42d
 		}
 		{
 			dependencies: ["76CD937E3227A77A"]
@@ -413,8 +445,8 @@
 			tasks: [
 				{ id: "5BC7A9F6A3FDAF99", item: { count: 1, id: "tombstone:book_of_soulbound" }, type: "item" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 6.29d
+			y: -0.99d
 		}
 		{
 			dependencies: ["523B3E1C9F9BE5A8"]
@@ -427,12 +459,11 @@
 			tasks: [
 				{ id: "17793E325E9B618B", item: { count: 1, id: "tombstone:book_of_scribe" }, type: "item" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: 3.57d
+			y: 6.4d
 		}
 		{
 			dependencies: ["3F57B78266898C0D"]
-			hide_dependency_lines: true
 			id: "3F1DE4E25CF4470E"
 			rewards: [
 				{ id: "3AFB098FFAD68214", type: "xp", xp: 250 }
@@ -443,8 +474,8 @@
 			tasks: [
 				{ id: "5F4881633058FDEA", item: { count: 1, id: "tombstone:voodoo_poppet" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 0.93d
+			y: 4.17d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -455,8 +486,8 @@
 			tasks: [
 				{ id: "38DD5EFFDE6D0B1E", item: { count: 1, id: "tombstone:ankh_of_prayer" }, type: "item" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: 1.93d
+			y: 5.77d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -467,8 +498,8 @@
 			tasks: [
 				{ id: "59E1C031C8A67D07", item: { count: 1, id: "tombstone:book_of_oblivion" }, type: "item" }
 			]
-			x: 21.0d
-			y: 9.899999999999999d
+			x: 0.56d
+			y: 6.02d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -480,8 +511,8 @@
 			tasks: [
 				{ id: "310E183DE84840A7", item: { components: { "ftbfiltersystem:filter": "or(item(tombstone:dust_of_vanishing)item(tombstone:dust_of_frost)item(tombstone:smoke_ball))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 11.549999999999999d
+			x: -0.94d
+			y: 3.9d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -492,8 +523,8 @@
 			tasks: [
 				{ id: "31C8AAE8F2222C1C", item: { count: 1, id: "tombstone:fishing_rod_of_misadventure" }, type: "item" }
 			]
-			x: 21.0d
-			y: 13.2d
+			x: -0.25d
+			y: 2.69d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -504,8 +535,8 @@
 			tasks: [
 				{ id: "7AB538500DAD19A3", item: { count: 1, id: "tombstone:impregnated_diamond" }, type: "item" }
 			]
-			x: 21.0d
-			y: 14.85d
+			x: 1.09d
+			y: 2.28d
 		}
 		{
 			dependencies: ["3F1DE4E25CF4470E"]
@@ -519,8 +550,8 @@
 			tasks: [
 				{ id: "3A5F9CB2C5937691", item: { count: 1, id: "tombstone:receptacle_of_familiar" }, type: "item" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: -0.98d
+			y: 5.52d
 		}
 		{
 			dependencies: ["53A4C6031BF14413"]
@@ -533,8 +564,8 @@
 			tasks: [
 				{ id: "1234E7CD4F7844F0", item: { count: 1, id: "tombstone:bone_needle" }, type: "item" }
 			]
-			x: 22.75d
-			y: 6.6d
+			x: -2.37d
+			y: 6.51d
 		}
 	]
 }

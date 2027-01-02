@@ -87,7 +87,8 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Good to know
 - **One file, several entries:** the mod list shows the parts (Starwrought, IronStar Industries, Conjunction, Drifter Packs, The Nexus and so on). They always come together.
-- **Quests:** our quests are on one page, from left to right in the order you reach them.
+- **Recipes at a click:** names of items in the guide and in our quests are underlined. Click one to see how it is made, what it makes and what it is used in. Our machines have a button for it too.
+- **Quests:** our quests are on one page, grouped around a black hole, one group for each part of the mod.
 - **FTB Quests:** if it is installed and your quest book is empty, the mod fills it with its own quests. A book that already has quests is left alone.
 - **JEI:** the mod moves its recipe tabs up next to crafting once. You can move or hide them afterwards.
 - **Recipe changes for other mods** were made for our own pack. They are off, and can be turned on in `config/starlinks.toml`.
@@ -97,6 +98,20 @@ Project Gargantua is one long tech and magic progression, from a handful of star
 
 ### Credits
 Made by the Project Gargantua team: code, models, textures and texts. Animations use GeckoLib, which is a separate mod by its own authors.
+
+---
+
+## Changelog for 1.6.0
+
+Click any of our items by name to see how it is made, and quest pages laid out like star systems.
+
+- New: items, blocks and machines named in the Gargantua Guide are underlined. Point at one for a short note, click it to open its recipes
+- New: our own recipe window, with how to make a thing, what it makes and what it is used in. Click any item in it to go on to that one. With JEI installed it lists the recipes of other mods too
+- New: a recipes button in our machines that shows what can be made in them
+- New: names in our quest texts can be clicked too, and open the same window
+- Changed: every quest page has a new layout, like stars and their planets. Our own quests circle a black hole
+- Changed: where many quests lead to one, those lines are hidden so the page stays easy to read
+- Your worlds and your quest progress stay as they are
 
 ---
 

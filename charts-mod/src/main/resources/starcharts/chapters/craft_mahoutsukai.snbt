@@ -6,6 +6,18 @@
 	group: "357BB426A4371FCE"
 	icon: { id: "mahoutsukai:attuned_diamond" }
 	id: "7A6975B2F43CA81F"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "5F1B6249BF74C8CE"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -4.92d
+			y: -2.7d
+		}
+	]
 	order_index: 10
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "37DDAB8864827D0D", item: { count: 1, id: "mahoutsukai:guidebook" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A2939C4B8A56DF0"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ id: "3429173FED99CC83", item: { count: 1, id: "mahoutsukai:hammer" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["7E686A1ABE13760F"]
@@ -45,8 +57,8 @@
 			tasks: [
 				{ count: 4L, id: "56C7E98B5B2994D3", item: { count: 1, id: "mahoutsukai:powdered_iron" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -3.26d
+			y: 1.85d
 		}
 		{
 			dependencies: ["7E686A1ABE13760F"]
@@ -57,8 +69,8 @@
 			tasks: [
 				{ count: 4L, id: "1C2BAEDDB5D30C4E", item: { count: 1, id: "mahoutsukai:powdered_quartz" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: -4.7d
+			y: 0.41d
 		}
 		{
 			dependencies: ["7E686A1ABE13760F"]
@@ -69,8 +81,8 @@
 			tasks: [
 				{ id: "5EF92154C52EE7C9", item: { count: 1, id: "mahoutsukai:pestle" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: -1.97d
+			y: -1.69d
 		}
 		{
 			dependencies: ["7E686A1ABE13760F"]
@@ -81,8 +93,8 @@
 			tasks: [
 				{ id: "769F81CEEFA2D22E", item: { count: 1, id: "mahoutsukai:mortar" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -3.98d
+			y: -1.47d
 		}
 		{
 			dependencies: ["1D618CDE2DFCEDE8"]
@@ -93,8 +105,8 @@
 			tasks: [
 				{ id: "7D3ABD585C4AA419", item: { count: 1, id: "mahoutsukai:mortar_and_pestle" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -4.92d
+			y: -2.7d
 		}
 		{
 			dependencies: ["1083C7C1F9520FC8"]
@@ -105,8 +117,8 @@
 			tasks: [
 				{ count: 4L, id: "3BABD0CB35E18007", item: { count: 1, id: "mahoutsukai:powdered_gold" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: -6.11d
+			y: -1.21d
 		}
 		{
 			dependencies: ["1083C7C1F9520FC8"]
@@ -117,8 +129,8 @@
 			tasks: [
 				{ count: 4L, id: "777B68A8D4E90660", item: { count: 1, id: "mahoutsukai:powdered_ender" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: -6.83d
+			y: -2.71d
 		}
 		{
 			dependencies: ["1083C7C1F9520FC8"]
@@ -129,8 +141,8 @@
 			tasks: [
 				{ count: 4L, id: "7AA88C59A93252B8", item: { count: 1, id: "mahoutsukai:powdered_emerald" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: -6.08d
+			y: -4.21d
 		}
 		{
 			dependencies: ["1083C7C1F9520FC8"]
@@ -141,8 +153,8 @@
 			tasks: [
 				{ count: 4L, id: "18DA84BBA49F92FE", item: { count: 1, id: "mahoutsukai:powdered_diamond" }, type: "item" }
 			]
-			x: 8.75d
-			y: 6.6d
+			x: -4.44d
+			y: -4.54d
 		}
 		{
 			dependencies: ["1083C7C1F9520FC8"]
@@ -158,8 +170,8 @@
 			tasks: [
 				{ count: 4L, id: "17D739A570724A66", item: { count: 1, id: "mahoutsukai:powdered_eye" }, type: "item" }
 			]
-			x: 8.75d
-			y: 8.25d
+			x: -3.17d
+			y: -3.46d
 		}
 		{
 			dependencies: ["1A2939C4B8A56DF0"]
@@ -172,7 +184,7 @@
 			tasks: [
 				{ id: "71E11C780BC8113F", item: { count: 1, id: "mahoutsukai:dagger" }, type: "item" }
 			]
-			x: 10.5d
+			x: 3.85d
 			y: 0.0d
 		}
 		{
@@ -184,8 +196,8 @@
 			tasks: [
 				{ count: 4L, id: "129AF73DB107C5AD", item: { count: 1, id: "mahoutsukai:spell_cloth" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 3.99d
+			y: -2.35d
 		}
 		{
 			dependencies: ["1DC3D232C501D15D"]
@@ -196,8 +208,8 @@
 			tasks: [
 				{ id: "3F895D0AEA3CAFB0", item: { count: 1, id: "mahoutsukai:attuner" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 3.96d
+			y: 1.85d
 		}
 		{
 			dependencies: ["1897641E50E6FA22"]
@@ -208,8 +220,8 @@
 			tasks: [
 				{ id: "789E59C593B2ADE7", item: { count: 1, id: "mahoutsukai:attuned_diamond" }, type: "item" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: 5.15d
+			y: 2.91d
 		}
 		{
 			dependencies: ["1897641E50E6FA22"]
@@ -220,8 +232,8 @@
 			tasks: [
 				{ id: "142650159D7B76B0", item: { count: 1, id: "mahoutsukai:attuned_emerald" }, type: "item" }
 			]
-			x: 14.0d
-			y: 11.549999999999999d
+			x: 2.37d
+			y: 2.08d
 		}
 		{
 			dependencies: ["1DC3D232C501D15D"]
@@ -232,7 +244,7 @@
 			tasks: [
 				{ id: "36D0A1F1086CBEAC", item: { count: 1, id: "mahoutsukai:fae_essence" }, type: "item" }
 			]
-			x: 12.25d
+			x: 5.7d
 			y: 0.0d
 		}
 		{
@@ -244,8 +256,8 @@
 			tasks: [
 				{ id: "555EB0C8A1BE7C9E", item: { count: 1, id: "mahoutsukai:faecake" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 5.79d
+			y: -1.6d
 		}
 		{
 			dependencies: ["7F0E551A1EEFD907"]
@@ -259,7 +271,7 @@
 			tasks: [
 				{ id: "1683499943F75ADA", item: { count: 1, id: "mahoutsukai:mana_circuit" }, type: "item" }
 			]
-			x: 14.0d
+			x: 7.4d
 			y: 0.0d
 		}
 		{
@@ -271,8 +283,8 @@
 			tasks: [
 				{ id: "7E424ABCA846192E", item: { count: 1, id: "mahoutsukai:mana_circuit_magitech" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 8.14d
+			y: -1.59d
 		}
 		{
 			dependencies: ["1A8556DD1CA75BF4"]
@@ -283,8 +295,8 @@
 			tasks: [
 				{ id: "55D7C3AAE0D1DAF1", item: { count: 1, id: "mahoutsukai:kodoku" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 8.14d
+			y: 1.59d
 		}
 		{
 			dependencies: ["5D697DB53AC615DF"]
@@ -298,8 +310,8 @@
 			tasks: [
 				{ id: "1ECA41EBCEA227F2", item: { count: 1, id: "mahoutsukai:mystic_code" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 2.52d
+			y: -1.38d
 		}
 		{
 			dependencies: ["7F0E551A1EEFD907"]
@@ -310,8 +322,8 @@
 			tasks: [
 				{ id: "5FE9C1ED95008D78", item: { count: 1, id: "mahoutsukai:mystic_code_first_sorcery" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 5.79d
+			y: 1.6d
 		}
 		{
 			dependencies: ["5D697DB53AC615DF"]
@@ -322,8 +334,8 @@
 			tasks: [
 				{ id: "7C98F52273086F2A", item: { count: 1, id: "mahoutsukai:fog_projector" }, type: "item" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 2.94d
+			y: -3.75d
 		}
 		{
 			dependencies: ["5D697DB53AC615DF"]
@@ -336,8 +348,8 @@
 			tasks: [
 				{ id: "3112B3FCD6C9CAA4", item: { count: 1, id: "mahoutsukai:mahoujin_projector" }, type: "item" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: 5.33d
+			y: -3.47d
 		}
 	]
 }

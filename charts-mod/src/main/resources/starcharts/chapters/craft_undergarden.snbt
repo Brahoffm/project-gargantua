@@ -6,6 +6,48 @@
 	group: "119CCB87A5BD723B"
 	icon: { id: "undergarden:utherium_crystal" }
 	id: "59BDE9D200782B3B"
+	images: [
+		{
+			height: 6.533333333333333d
+			id: "7CE07657C657C962"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: 2.8d
+			y: -6.25d
+		}
+		{
+			height: 5.833333333333334d
+			id: "152239C63538B5BB"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: -7.6d
+			y: 3.46d
+		}
+		{
+			height: 4.433333333333334d
+			id: "762422857FA69247"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 6.13d
+			y: -3.69d
+		}
+		{
+			height: 7.933333333333334d
+			id: "3D73336F07C01D41"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: -3.64d
+			y: -5.2d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -20,7 +62,7 @@
 				{ id: "56FDCF15412A2DBD", item: { count: 1, id: "undergarden:catalyst" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
@@ -33,8 +75,8 @@
 			tasks: [
 				{ count: 16L, id: "3C43C54570694C2F", item: { count: 1, id: "undergarden:depthrock" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: -0.09d
 		}
 		{
 			dependencies: ["119A87DD50F781D8"]
@@ -46,8 +88,8 @@
 			tasks: [
 				{ count: 4L, id: "5B100E35C2EBE413", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:underbeans)item(undergarden:droopvine_item)item(undergarden:blisterberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 2.98d
+			y: -1.99d
 		}
 		{
 			dependencies: ["119A87DD50F781D8"]
@@ -58,8 +100,8 @@
 			tasks: [
 				{ id: "52AD9AFB4DBE2749", item: { count: 1, id: "undergarden:ditchbulb" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.48d
+			y: 1.65d
 		}
 		{
 			dependencies: ["1CD8FCEAD53CF05D"]
@@ -70,8 +112,8 @@
 			tasks: [
 				{ id: "1AB9DFB870401E45", item: { count: 1, id: "undergarden:ditchbulb_paste" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 4.0d
+			y: 3.1d
 		}
 		{
 			dependencies: ["119A87DD50F781D8"]
@@ -82,8 +124,8 @@
 			tasks: [
 				{ count: 4L, id: "7C98A8C8A3652420", item: { count: 1, id: "undergarden:shard_torch" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 4.65d
+			y: 0.5d
 		}
 		{
 			dependencies: ["119A87DD50F781D8"]
@@ -95,8 +137,8 @@
 			tasks: [
 				{ count: 8L, id: "3F26E9434A957625", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:smogstem_log)item(undergarden:wigglewood_log)item(undergarden:grongle_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.38d
+			y: -1.13d
 		}
 		{
 			dependencies: ["119A87DD50F781D8"]
@@ -108,8 +150,8 @@
 			tasks: [
 				{ id: "3A146068D633AC6B", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:blood_mushroom)item(undergarden:ink_mushroom)item(undergarden:indigo_mushroom)item(undergarden:veil_mushroom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 1.84d
+			y: 1.52d
 		}
 		{
 			dependencies: ["759BB88EB595D79B"]
@@ -120,8 +162,8 @@
 			tasks: [
 				{ id: "3DA5E59397A53029", item: { count: 1, id: "undergarden:twistytwig" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 7.18d
+			y: -1.17d
 		}
 		{
 			dependencies: ["14D3A014160E276A"]
@@ -135,8 +177,8 @@
 			tasks: [
 				{ id: "35D465726A93B0C5", item: { count: 1, id: "undergarden:slingshot" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 7.88d
+			y: -2.72d
 		}
 		{
 			dependencies: ["14D3A014160E276A"]
@@ -147,8 +189,8 @@
 			tasks: [
 				{ id: "57E8244164D714FE", item: { count: 1, id: "undergarden:blisterbomb" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 7.88d
+			y: 0.27d
 		}
 		{
 			dependencies: ["11E8924A1BCF8149"]
@@ -164,8 +206,8 @@
 			tasks: [
 				{ id: "1092507EEB42FE46", item: { count: 1, id: "undergarden:infuser" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 9.65d
+			y: -3.4d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
@@ -178,8 +220,8 @@
 			tasks: [
 				{ count: 4L, id: "197BD4C248E9D11A", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 0.61d
+			y: 4.81d
 		}
 		{
 			dependencies: ["562BA5D6642BF5EA"]
@@ -191,8 +233,8 @@
 			tasks: [
 				{ id: "5C77FAF7740D3D68", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_pickaxe)item(undergarden:cloggrum_axe)item(undergarden:cloggrum_shovel)item(undergarden:cloggrum_sword)item(undergarden:cloggrum_hoe)item(undergarden:cloggrum_battleaxe)item(undergarden:cloggrum_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 2.34d
+			y: 7.13d
 		}
 		{
 			dependencies: ["562BA5D6642BF5EA"]
@@ -204,8 +246,8 @@
 			tasks: [
 				{ id: "702C6BB03C009892", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_helmet)item(undergarden:cloggrum_chestplate)item(undergarden:cloggrum_leggings)item(undergarden:cloggrum_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: -0.91d
+			y: 2.35d
 		}
 		{
 			dependencies: ["562BA5D6642BF5EA"]
@@ -216,8 +258,8 @@
 			tasks: [
 				{ count: 4L, id: "5BEEE3EE5B3C86D1", item: { count: 1, id: "undergarden:froststeel_ingot" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 2.39d
+			y: 5.32d
 		}
 		{
 			dependencies: ["7AED87A427BAF063"]
@@ -229,8 +271,8 @@
 			tasks: [
 				{ id: "1C67777D6F7805A0", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:froststeel_pickaxe)item(undergarden:froststeel_axe)item(undergarden:froststeel_shovel)item(undergarden:froststeel_sword)item(undergarden:froststeel_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: 2.41d
+			y: 3.72d
 		}
 		{
 			dependencies: ["7AED87A427BAF063"]
@@ -242,8 +284,8 @@
 			tasks: [
 				{ id: "71D9590476F3DE47", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:froststeel_helmet)item(undergarden:froststeel_chestplate)item(undergarden:froststeel_leggings)item(undergarden:froststeel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 8.25d
+			x: 3.6d
+			y: 6.36d
 		}
 		{
 			dependencies: ["562BA5D6642BF5EA"]
@@ -257,8 +299,8 @@
 			tasks: [
 				{ count: 4L, id: "1CD23F385123F25C", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -1.05d
+			y: 5.94d
 		}
 		{
 			dependencies: ["1DB62B6414DDC0BC"]
@@ -270,8 +312,8 @@
 			tasks: [
 				{ id: "3965E26FE80DC788", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:utherium_pickaxe)item(undergarden:utherium_axe)item(undergarden:utherium_shovel)item(undergarden:utherium_sword)item(undergarden:utherium_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 0.12d
+			y: 7.24d
 		}
 		{
 			dependencies: ["1DB62B6414DDC0BC"]
@@ -283,8 +325,8 @@
 			tasks: [
 				{ id: "17EAF7F0FF87DCF7", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:utherium_helmet)item(undergarden:utherium_chestplate)item(undergarden:utherium_leggings)item(undergarden:utherium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: -1.74d
+			y: 7.54d
 		}
 		{
 			dependencies: ["1DB62B6414DDC0BC"]
@@ -297,8 +339,8 @@
 			tasks: [
 				{ count: 2L, id: "35118F1110C5B3BB", item: { count: 1, id: "undergarden:regalium_crystal" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: -1.83d
+			y: 4.37d
 		}
 		{
 			dependencies: ["1DB62B6414DDC0BC"]
@@ -312,8 +354,8 @@
 			tasks: [
 				{ count: 2L, id: "7BB3CFCAE550F1C1", item: { count: 1, id: "undergarden:forgotten_ingot" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -2.9d
+			y: 5.99d
 		}
 		{
 			dependencies: ["51BB2678AF8F2380"]
@@ -324,8 +366,8 @@
 			tasks: [
 				{ id: "32A582D011FAC9E9", item: { count: 1, id: "undergarden:forgotten_upgrade_smithing_template" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -4.6d
+			y: 6.04d
 		}
 		{
 			dependencies: ["12B29CC451F192C2"]
@@ -340,8 +382,8 @@
 			tasks: [
 				{ id: "3165F5420E3BDE2A", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:forgotten_pickaxe)item(undergarden:forgotten_axe)item(undergarden:forgotten_shovel)item(undergarden:forgotten_sword)item(undergarden:forgotten_hoe)item(undergarden:forgotten_battleaxe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -6.29d
+			y: 6.09d
 		}
 		{
 			dependencies: ["1377BABD35BCD814"]
@@ -353,8 +395,8 @@
 			tasks: [
 				{ id: "3C09F9B1C804DAE2", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:denizen_mask)item(undergarden:ancient_helmet)item(undergarden:ancient_chestplate)item(undergarden:ancient_leggings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -6.01d
+			y: 7.82d
 		}
 		{
 			dependencies: ["1377BABD35BCD814"]
@@ -365,8 +407,8 @@
 			tasks: [
 				{ id: "1BA6998C5A4EE4B6", item: { count: 1, id: "undergarden:rogdorium" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: -7.74d
+			y: 7.08d
 		}
 		{
 			dependencies: ["1377BABD35BCD814"]
@@ -377,8 +419,8 @@
 			tasks: [
 				{ id: "306E96C90AA0F75B", item: { count: 1, id: "undergarden:mogmoss" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: -7.8d
+			y: 5.2d
 		}
 		{
 			dependencies: ["1377BABD35BCD814"]
@@ -391,8 +433,8 @@
 			tasks: [
 				{ id: "3FF1159657DF2B49", item: { count: 1, id: "undergarden:gloomper_leg" }, type: "item" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: -6.12d
+			y: 4.35d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
@@ -405,8 +447,8 @@
 			tasks: [
 				{ id: "3EC5EE63EF576518", item: { count: 1, id: "undergarden:gloomgourd_seeds" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 2.8d
+			y: -6.25d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -417,8 +459,8 @@
 			tasks: [
 				{ id: "5C6C89E9AE077C34", item: { count: 1, id: "undergarden:carved_gloomgourd" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 1.67d
+			y: -3.65d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -429,8 +471,8 @@
 			tasks: [
 				{ id: "110B9F6F2DF2A129", item: { count: 1, id: "undergarden:gloomgourd_pie" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 0.55d
+			y: -4.52d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -441,8 +483,8 @@
 			tasks: [
 				{ id: "54F43F8D2A8D5DA2", item: { count: 1, id: "undergarden:roasted_underbeans" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: -0.0d
+			y: -5.83d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -454,8 +496,8 @@
 			tasks: [
 				{ id: "3096FBD3F82B6DF7", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:bloody_stew)item(undergarden:inky_stew)item(undergarden:indigo_stew)item(undergarden:veiled_stew))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: 0.14d
+			y: -7.23d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -466,8 +508,8 @@
 			tasks: [
 				{ id: "3AFBAD01D4BC5767", item: { count: 1, id: "undergarden:cooked_gwibling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 6.6d
+			x: 0.95d
+			y: -8.4d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -478,8 +520,8 @@
 			tasks: [
 				{ id: "5243F6E25A230831", item: { count: 1, id: "undergarden:dweller_steak" }, type: "item" }
 			]
-			x: 26.25d
-			y: 8.25d
+			x: 2.22d
+			y: -9.02d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -490,8 +532,8 @@
 			tasks: [
 				{ id: "5F6E1FE2DA42FCFE", item: { count: 1, id: "undergarden:slop_bowl" }, type: "item" }
 			]
-			x: 26.25d
-			y: 9.899999999999999d
+			x: 3.63d
+			y: -8.96d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -502,8 +544,8 @@
 			tasks: [
 				{ id: "16F35956A1AB8DAA", item: { count: 1, id: "undergarden:glitterkelp" }, type: "item" }
 			]
-			x: 26.25d
-			y: 11.549999999999999d
+			x: 4.84d
+			y: -8.23d
 		}
 		{
 			dependencies: ["74DB664376AE6C06"]
@@ -516,8 +558,8 @@
 			tasks: [
 				{ id: "1F04DEA6B5B48A14", item: { count: 1, id: "undergarden:underbean_on_a_stick" }, type: "item" }
 			]
-			x: 26.25d
-			y: 13.2d
+			x: 5.54d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
@@ -531,8 +573,8 @@
 			tasks: [
 				{ count: 8L, id: "1B045958F6ACDF54", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:raw_cloggrum)item(undergarden:raw_froststeel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -7.6d
+			y: 3.46d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -543,8 +585,8 @@
 			tasks: [
 				{ id: "5C4756F2C196199C", item: { count: 1, id: "undergarden:regalium_block" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -9.28d
+			y: 5.34d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -555,8 +597,8 @@
 			tasks: [
 				{ id: "1CF74F83E2D5D8C2", item: { count: 1, id: "undergarden:rogdorium_block" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: -10.03d
+			y: 4.14d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -567,8 +609,8 @@
 			tasks: [
 				{ id: "565197498741C99E", item: { count: 1, id: "undergarden:utherium_block" }, type: "item" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: -10.01d
+			y: 2.73d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -580,8 +622,8 @@
 			tasks: [
 				{ id: "1DD54ED29F28BC5C", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:cloggrum_lantern)item(undergarden:gloom_o_lantern)item(undergarden:shard_o_lantern))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: -9.24d
+			y: 1.55d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -592,8 +634,8 @@
 			tasks: [
 				{ count: 4L, id: "33425260BADDA329", item: { count: 1, id: "undergarden:sediment_glass" }, type: "item" }
 			]
-			x: 29.75d
-			y: 6.6d
+			x: -7.96d
+			y: 0.96d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -604,8 +646,8 @@
 			tasks: [
 				{ count: 4L, id: "3698A34B9CEB4D47", item: { count: 1, id: "undergarden:goo_ball" }, type: "item" }
 			]
-			x: 29.75d
-			y: 8.25d
+			x: -6.56d
+			y: 1.16d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -616,8 +658,8 @@
 			tasks: [
 				{ id: "5EC3002111B41BF8", item: { count: 1, id: "undergarden:depthrock_bed" }, type: "item" }
 			]
-			x: 29.75d
-			y: 9.899999999999999d
+			x: -5.49d
+			y: 2.08d
 		}
 		{
 			dependencies: ["757AEFB0DE90934F"]
@@ -631,8 +673,8 @@
 			tasks: [
 				{ id: "5E60F9CEF4FCF0BC", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:mogmoss_rug)item(undergarden:blue_mogmoss_rug))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 11.549999999999999d
+			x: -5.08d
+			y: 3.43d
 		}
 		{
 			dependencies: ["11E8924A1BCF8149"]
@@ -645,8 +687,8 @@
 			tasks: [
 				{ count: 16L, id: "30BC7D84718D807D", item: { count: 1, id: "undergarden:depthrock_pebble" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 6.13d
+			y: -3.69d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -657,8 +699,8 @@
 			tasks: [
 				{ count: 4L, id: "5B2C1C5D650855D9", item: { count: 1, id: "undergarden:gronglet" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 5.78d
+			y: -1.83d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -669,8 +711,8 @@
 			tasks: [
 				{ count: 4L, id: "1E3291E2B19E219B", item: { count: 1, id: "undergarden:rotten_blisterberry" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 4.59d
+			y: -2.58d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -681,8 +723,8 @@
 			tasks: [
 				{ id: "57DE9E70478293D3", item: { count: 1, id: "undergarden:utheric_gronglet" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 4.25d
+			y: -3.94d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -693,8 +735,8 @@
 			tasks: [
 				{ id: "5D66F74A18251DF1", item: { count: 1, id: "undergarden:rogdoric_gronglet" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 4.93d
+			y: -5.17d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -705,8 +747,8 @@
 			tasks: [
 				{ id: "369FF0FA45CDB8DD", item: { count: 1, id: "undergarden:boomgourd" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: 6.27d
+			y: -5.59d
 		}
 		{
 			dependencies: ["55CA9BE3F75D6623"]
@@ -719,8 +761,8 @@
 			tasks: [
 				{ id: "12508B318BFC1FDC", item: { count: 1, id: "undergarden:spear" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: 7.53d
+			y: -4.98d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
@@ -734,8 +776,8 @@
 			tasks: [
 				{ entity: "undergarden:rotling", id: "3267C78DADC3AC82", type: "kill", value: 10L }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -3.64d
+			y: -5.2d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -747,8 +789,8 @@
 			tasks: [
 				{ entity: "undergarden:rotwalker", id: "1B33AA06F63F6BE0", type: "kill", value: 10L }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -3.01d
+			y: -1.83d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -760,8 +802,8 @@
 			tasks: [
 				{ entity: "undergarden:rotbeast", id: "398219E2137A5333", type: "kill", value: 5L }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -4.72d
+			y: -1.94d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -773,8 +815,8 @@
 			tasks: [
 				{ entity: "undergarden:rotbelcher", id: "11E4D96DACF6D65E", type: "kill", value: 3L }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: -6.16d
+			y: -2.87d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -786,8 +828,8 @@
 			tasks: [
 				{ entity: "undergarden:nargoyle", id: "1453D26F37F910C3", type: "kill", value: 5L }
 			]
-			x: 33.25d
-			y: 4.949999999999999d
+			x: -6.97d
+			y: -4.38d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -799,8 +841,8 @@
 			tasks: [
 				{ entity: "undergarden:muncher", id: "77D9A2A81C0A0CFB", type: "kill", value: 5L }
 			]
-			x: 33.25d
-			y: 6.6d
+			x: -6.96d
+			y: -6.09d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -812,8 +854,8 @@
 			tasks: [
 				{ entity: "undergarden:brute", id: "18371A7A15A7449F", type: "kill", value: 5L }
 			]
-			x: 33.25d
-			y: 8.25d
+			x: -6.11d
+			y: -7.58d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -825,8 +867,8 @@
 			tasks: [
 				{ entity: "undergarden:gloomper", id: "5BE73DC1E5A24298", type: "kill", value: 3L }
 			]
-			x: 33.25d
-			y: 9.899999999999999d
+			x: -4.66d
+			y: -8.48d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -838,8 +880,8 @@
 			tasks: [
 				{ entity: "undergarden:forgotten", id: "1922EC1BB57E7BB3", type: "kill", value: 10L }
 			]
-			x: 33.25d
-			y: 11.549999999999999d
+			x: -2.95d
+			y: -8.56d
 		}
 		{
 			dependencies: ["34A2794BF6AB781F"]
@@ -856,12 +898,11 @@
 			tasks: [
 				{ entity: "undergarden:forgotten_guardian", id: "377F008AAF135D95", type: "kill", value: 1L }
 			]
-			x: 33.25d
-			y: 13.2d
+			x: -1.41d
+			y: -7.81d
 		}
 		{
 			dependencies: ["3BD94A5C84049E9E"]
-			hide_dependency_lines: true
 			icon: { id: "undergarden:music_disc_mammoth" }
 			id: "7286D6D4E8B0613B"
 			rewards: [
@@ -872,8 +913,8 @@
 			tasks: [
 				{ id: "7A897AC793A81DC1", item: { components: { "ftbfiltersystem:filter": "or(item(undergarden:music_disc_mammoth)item(undergarden:music_disc_limax_maximus)item(undergarden:music_disc_relict)item(undergarden:music_disc_gloomper_anthem)item(undergarden:music_disc_gloomper_secret))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -7.2d
+			y: -1.49d
 		}
 		{
 			dependencies: ["7286D6D4E8B0613B"]
@@ -884,8 +925,8 @@
 			tasks: [
 				{ id: "58477A89C0A985FA", item: { count: 1, id: "undergarden:denizen_totem" }, type: "item" }
 			]
-			x: 33.25d
-			y: 14.85d
+			x: -5.67d
+			y: -0.35d
 		}
 		{
 			dependencies: ["7286D6D4E8B0613B"]
@@ -898,8 +939,8 @@
 			tasks: [
 				{ id: "3A9EC34369FDF56F", item: { count: 1, id: "undergarden:crumbling_catalyst" }, type: "item" }
 			]
-			x: 33.25d
-			y: 16.5d
+			x: -9.05d
+			y: -1.05d
 		}
 	]
 }

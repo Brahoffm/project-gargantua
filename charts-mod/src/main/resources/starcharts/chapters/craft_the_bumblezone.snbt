@@ -6,6 +6,48 @@
 	group: "119CCB87A5BD723B"
 	icon: { id: "the_bumblezone:essence_of_the_bees" }
 	id: "1EF9C7C914D940B3"
+	images: [
+		{
+			height: 5.833333333333334d
+			id: "3F97D626A46FFA19"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: 2.82d
+			y: -0.44d
+		}
+		{
+			height: 5.366666666666666d
+			id: "5C1128C799602FE7"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: -1.71d
+			y: 4.23d
+		}
+		{
+			height: 5.833333333333334d
+			id: "39BF112128EB15EC"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: -1.73d
+			y: -5.59d
+		}
+		{
+			height: 4.433333333333334d
+			id: "7EC7D1B5A04510C8"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -5.8d
+			y: 2.58d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -20,7 +62,7 @@
 				{ id: "3844B35DD3A3E760", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["195AEAC726F82C93"]
@@ -34,8 +76,8 @@
 			tasks: [
 				{ count: 8L, id: "3CCBC06A7CA9026E", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:porous_honeycomb_block)item(the_bumblezone:filled_porous_honeycomb_block))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.82d
+			y: -0.44d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -46,8 +88,8 @@
 			tasks: [
 				{ count: 8L, id: "7A516B07C13F2B85", item: { count: 1, id: "the_bumblezone:pollen_puff" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 2.81d
+			y: -3.79d
 		}
 		{
 			dependencies: ["7290C1D1D1D2B27A"]
@@ -58,8 +100,8 @@
 			tasks: [
 				{ id: "1CE8E94F773E42A8", item: { count: 1, id: "the_bumblezone:pile_of_pollen" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 4.26d
+			y: -4.46d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -70,8 +112,8 @@
 			tasks: [
 				{ id: "36C8CB9C0EF71F2B", item: { count: 1, id: "the_bumblezone:sugar_water_bottle" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 1.46d
+			y: -2.56d
 		}
 		{
 			dependencies: ["7290C1D1D1D2B27A"]
@@ -82,8 +124,8 @@
 			tasks: [
 				{ id: "17C3D82A2C450739", item: { count: 1, id: "the_bumblezone:bee_bread" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 1.41d
+			y: -4.44d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -94,8 +136,8 @@
 			tasks: [
 				{ count: 4L, id: "32417D309D5ACCDD", item: { count: 1, id: "the_bumblezone:honey_crystal" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 4.17d
+			y: -2.56d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -106,8 +148,8 @@
 			tasks: [
 				{ count: 4L, id: "382CC027CBBD01D4", item: { count: 1, id: "the_bumblezone:honey_crystal_shards" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 3.37d
+			y: 1.33d
 		}
 		{
 			dependencies: ["163915FDCA8D2616"]
@@ -118,8 +160,8 @@
 			tasks: [
 				{ id: "55958FC76195137F", item: { count: 1, id: "the_bumblezone:honey_crystal_shield" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 3.84d
+			y: 2.81d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -130,8 +172,8 @@
 			tasks: [
 				{ id: "1FBA07DA1F937EF9", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.65d
+			y: -0.19d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -142,8 +184,8 @@
 			tasks: [
 				{ id: "501D24B777E75F5B", item: { count: 1, id: "the_bumblezone:honey_cocoon" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 5.1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -154,8 +196,8 @@
 			tasks: [
 				{ id: "532D711A96513106", item: { count: 1, id: "the_bumblezone:super_candle" }, type: "item" }
 			]
-			x: 5.25d
-			y: 11.549999999999999d
+			x: 4.75d
+			y: 1.18d
 		}
 		{
 			dependencies: ["3B9C80C2A65E3861"]
@@ -166,8 +208,8 @@
 			tasks: [
 				{ id: "33B77FDCFBCE37DE", item: { count: 1, id: "the_bumblezone:potion_candle" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 2.17d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7EE459C5DA84BF56"]
@@ -180,8 +222,8 @@
 			tasks: [
 				{ id: "58308D8DA41E1DBF", item: { count: 1, id: "the_bumblezone:bee_soup" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 0.0d
+			y: -5.09d
 		}
 		{
 			dependencies: ["195AEAC726F82C93"]
@@ -194,8 +236,8 @@
 			tasks: [
 				{ count: 4L, id: "515F6AA5ECFC7961", item: { count: 1, id: "the_bumblezone:bee_stinger" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -0.28d
+			y: 2.84d
 		}
 		{
 			dependencies: ["3C1BB4E127A1DA3E"]
@@ -209,8 +251,8 @@
 			tasks: [
 				{ id: "34B9A7FF4147B127", item: { count: 1, id: "the_bumblezone:stinger_spear" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -1.71d
+			y: 4.23d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -221,8 +263,8 @@
 			tasks: [
 				{ id: "50B0E175BDC50748", item: { count: 1, id: "the_bumblezone:bee_cannon" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -2.93d
+			y: 5.42d
 		}
 		{
 			dependencies: ["152564DB0E05F2B6"]
@@ -233,8 +275,8 @@
 			tasks: [
 				{ id: "73131C5062089A40", item: { count: 1, id: "the_bumblezone:crystal_cannon" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -4.03d
+			y: 6.51d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -245,8 +287,8 @@
 			tasks: [
 				{ id: "5A24F25D4FC592ED", item: { count: 1, id: "the_bumblezone:flower_headwear" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 0.38d
+			y: 5.16d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -258,8 +300,8 @@
 			tasks: [
 				{ id: "37731943A71B6892", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:stingless_bee_helmet_1)item(the_bumblezone:stingless_bee_helmet_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: -0.58d
+			y: 6.22d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -271,8 +313,8 @@
 			tasks: [
 				{ id: "771FD71EEAA8373E", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:bumble_bee_chestplate_1)item(the_bumblezone:bumble_bee_chestplate_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: -1.99d
+			y: 6.51d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -284,8 +326,8 @@
 			tasks: [
 				{ id: "79232922500DC79D", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:honey_bee_leggings_1)item(the_bumblezone:honey_bee_leggings_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: -3.99d
+			y: 4.46d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -297,8 +339,8 @@
 			tasks: [
 				{ id: "55409AE6F0FC3886", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:carpenter_bee_boots_1)item(the_bumblezone:carpenter_bee_boots_2))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: -3.67d
+			y: 3.06d
 		}
 		{
 			dependencies: ["70E96DDE5C78F0A0"]
@@ -311,8 +353,8 @@
 			tasks: [
 				{ id: "1C2CED5281ACE3DC", item: { count: 1, id: "the_bumblezone:buzzing_briefcase" }, type: "item" }
 			]
-			x: 21.0d
-			y: 9.899999999999999d
+			x: -2.59d
+			y: 2.12d
 		}
 		{
 			dependencies: ["7900E5875D315CA4"]
@@ -326,8 +368,8 @@
 			tasks: [
 				{ id: "77C3741864E11F73", item: { count: 1, id: "the_bumblezone:honey_compass" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 6.34d
+			y: -0.36d
 		}
 		{
 			dependencies: ["787BE17D2537FC78"]
@@ -338,8 +380,8 @@
 			tasks: [
 				{ id: "3B2E625B30CC11DE", item: { count: 1, id: "the_bumblezone:crystalline_flower" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 7.23d
+			y: 1.15d
 		}
 		{
 			dependencies: ["787BE17D2537FC78"]
@@ -353,8 +395,8 @@
 			tasks: [
 				{ id: "1034FD17D3963278", item: { count: 1, id: "the_bumblezone:essence_of_the_bees" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 6.96d
+			y: -2.1d
 		}
 		{
 			dependencies: ["1D1E4131C6D4EA61"]
@@ -371,8 +413,8 @@
 			tasks: [
 				{ id: "160D4E437E89DE13", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:essence_raging)item(the_bumblezone:essence_knowing)item(the_bumblezone:essence_calming)item(the_bumblezone:essence_life)item(the_bumblezone:essence_radiance)item(the_bumblezone:essence_continuity))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 7.58d
+			y: -3.85d
 		}
 		{
 			dependencies: ["195AEAC726F82C93"]
@@ -386,8 +428,8 @@
 			tasks: [
 				{ count: 4L, id: "7CDF2265FB06F612", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:super_candle)item(the_bumblezone:super_candle_black)item(the_bumblezone:super_candle_blue)item(the_bumblezone:super_candle_brown)item(the_bumblezone:super_candle_cyan)item(the_bumblezone:super_candle_gray)item(the_bumblezone:super_candle_green)item(the_bumblezone:super_candle_light_blue)item(the_bumblezone:super_candle_light_gray)item(the_bumblezone:super_candle_lime)item(the_bumblezone:super_candle_magenta)item(the_bumblezone:super_candle_orange)item(the_bumblezone:super_candle_pink)item(the_bumblezone:super_candle_purple)item(the_bumblezone:super_candle_red)item(the_bumblezone:super_candle_white)item(the_bumblezone:super_candle_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -1.73d
+			y: -5.59d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -398,8 +440,8 @@
 			tasks: [
 				{ count: 8L, id: "1D186E581D76E53F", item: { count: 1, id: "the_bumblezone:carvable_wax" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: -2.13d
+			y: -3.1d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -410,8 +452,8 @@
 			tasks: [
 				{ id: "1C95EB852F496069", item: { count: 1, id: "the_bumblezone:ancient_wax_diamond" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -3.4d
+			y: -3.7d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -422,8 +464,8 @@
 			tasks: [
 				{ id: "5390FA1D8DFC0913", item: { count: 1, id: "the_bumblezone:luminescent_wax_channel" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: -4.16d
+			y: -4.89d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -434,8 +476,8 @@
 			tasks: [
 				{ id: "33F7A432925FDABC", item: { count: 1, id: "the_bumblezone:luminescent_wax_corner" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: -4.15d
+			y: -6.3d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -446,8 +488,8 @@
 			tasks: [
 				{ id: "32CF521E79708DFD", item: { count: 1, id: "the_bumblezone:luminescent_wax_node" }, type: "item" }
 			]
-			x: 26.25d
-			y: 6.6d
+			x: -3.39d
+			y: -7.49d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -459,8 +501,8 @@
 			tasks: [
 				{ id: "52BEFFCB0A58850F", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:string_curtain_black)item(the_bumblezone:string_curtain_blue)item(the_bumblezone:string_curtain_brown)item(the_bumblezone:string_curtain_cyan)item(the_bumblezone:string_curtain_gray)item(the_bumblezone:string_curtain_green)item(the_bumblezone:string_curtain_light_blue)item(the_bumblezone:string_curtain_light_gray)item(the_bumblezone:string_curtain_lime)item(the_bumblezone:string_curtain_magenta)item(the_bumblezone:string_curtain_orange)item(the_bumblezone:string_curtain_pink)item(the_bumblezone:string_curtain_purple)item(the_bumblezone:string_curtain_red)item(the_bumblezone:string_curtain_white)item(the_bumblezone:string_curtain_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 8.25d
+			x: -2.1d
+			y: -8.08d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -471,8 +513,8 @@
 			tasks: [
 				{ id: "5C125A0A8CD2A73C", item: { count: 1, id: "the_bumblezone:royal_jelly_block" }, type: "item" }
 			]
-			x: 26.25d
-			y: 9.899999999999999d
+			x: -0.71d
+			y: -7.89d
 		}
 		{
 			dependencies: ["313F298D1C263EA6"]
@@ -485,8 +527,8 @@
 			tasks: [
 				{ id: "74949F500A52C0B9", item: { count: 1, id: "the_bumblezone:glistering_honey_crystal" }, type: "item" }
 			]
-			x: 26.25d
-			y: 11.549999999999999d
+			x: 0.37d
+			y: -6.98d
 		}
 		{
 			dependencies: ["195AEAC726F82C93"]
@@ -499,8 +541,8 @@
 			tasks: [
 				{ id: "307C2AA91D2DB7DC", item: { count: 1, id: "the_bumblezone:sticky_honey_residue" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -5.8d
+			y: 2.58d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -511,8 +553,8 @@
 			tasks: [
 				{ id: "7633ACCA3882D8CC", item: { count: 1, id: "the_bumblezone:sticky_honey_redstone" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -5.73d
+			y: 4.48d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -523,8 +565,8 @@
 			tasks: [
 				{ id: "5B4057753067AA07", item: { count: 1, id: "the_bumblezone:honey_web" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: -7.05d
+			y: 4.01d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -535,8 +577,8 @@
 			tasks: [
 				{ id: "56015B483AC367C0", item: { count: 1, id: "the_bumblezone:redstone_honey_web" }, type: "item" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: -7.69d
+			y: 2.77d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -548,8 +590,8 @@
 			tasks: [
 				{ count: 8L, id: "78E3FC400AA7700A", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:sugar_infused_stone)item(the_bumblezone:sugar_infused_cobblestone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: -7.31d
+			y: 1.42d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -560,8 +602,8 @@
 			tasks: [
 				{ count: 8L, id: "54F14E8C6A58F943", item: { count: 1, id: "the_bumblezone:dirt_pellet" }, type: "item" }
 			]
-			x: 29.75d
-			y: 6.6d
+			x: -6.1d
+			y: 0.7d
 		}
 		{
 			dependencies: ["7243DE1C224E2A50"]
@@ -574,12 +616,11 @@
 			tasks: [
 				{ id: "70868BD60E5AA7AD", item: { count: 1, id: "the_bumblezone:pile_of_pollen_suspicious" }, type: "item" }
 			]
-			x: 29.75d
-			y: 8.25d
+			x: -4.73d
+			y: 1.01d
 		}
 		{
 			dependencies: ["195AEAC726F82C93"]
-			hide_dependency_lines: true
 			icon: { id: "the_bumblezone:music_disc_la_bee_da_loca" }
 			id: "1AD2303A06C81BEB"
 			rewards: [
@@ -590,8 +631,8 @@
 			tasks: [
 				{ id: "3CB64DB563643923", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:music_disc_honey_bee_rat_faced_boy)item(the_bumblezone:music_disc_bee_laxing_with_the_hom_bees)item(the_bumblezone:music_disc_la_bee_da_loca)item(the_bumblezone:music_disc_bee_ware_of_the_temple)item(the_bumblezone:music_disc_rivers_of_honey_moserao)item(the_bumblezone:music_disc_string_like_a_bee)item(the_bumblezone:music_disc_hive_speed_beepop)item(the_bumblezone:music_disc_beenna_box)item(the_bumblezone:music_disc_perzzona_hive))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: -4.06d
+			y: -1.57d
 		}
 		{
 			dependencies: ["1AD2303A06C81BEB"]
@@ -603,8 +644,8 @@
 			tasks: [
 				{ id: "31F0425C47180CE5", item: { components: { "ftbfiltersystem:filter": "or(item(the_bumblezone:banner_pattern_arrows)item(the_bumblezone:banner_pattern_bee)item(the_bumblezone:banner_pattern_eyes)item(the_bumblezone:banner_pattern_honeycombs)item(the_bumblezone:banner_pattern_peace)item(the_bumblezone:banner_pattern_pluses)item(the_bumblezone:banner_pattern_sun)item(the_bumblezone:banner_pattern_swords))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 9.899999999999999d
+			x: -3.55d
+			y: 0.26d
 		}
 		{
 			dependencies: ["1AD2303A06C81BEB"]
@@ -616,8 +657,8 @@
 			tasks: [
 				{ entity: "the_bumblezone:honey_slime", id: "7828BFCBF3A2B8A3", type: "kill", value: 5L }
 			]
-			x: 29.75d
-			y: 11.549999999999999d
+			x: -5.85d
+			y: -0.96d
 		}
 		{
 			dependencies: ["1AD2303A06C81BEB"]
@@ -631,8 +672,8 @@
 			tasks: [
 				{ entity: "the_bumblezone:rootmin", id: "3F1975FA3BC9DA22", type: "kill", value: 3L }
 			]
-			x: 29.75d
-			y: 13.2d
+			x: -4.77d
+			y: -3.33d
 		}
 		{
 			dependencies: ["3C68F292E9A8E949"]
@@ -645,8 +686,8 @@
 			tasks: [
 				{ id: "317F4DDC89535078", item: { count: 1, id: "the_bumblezone:essence_raging" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 8.24d
+			y: -5.73d
 		}
 		{
 			dependencies: ["326402639DCC57F7"]
@@ -657,8 +698,8 @@
 			tasks: [
 				{ id: "14DAC88310C4AF72", item: { count: 1, id: "the_bumblezone:essence_knowing" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 6.2d
+			y: -5.93d
 		}
 		{
 			dependencies: ["326402639DCC57F7"]
@@ -669,8 +710,8 @@
 			tasks: [
 				{ id: "7B12257207FFF421", item: { count: 1, id: "the_bumblezone:essence_calming" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 7.14d
+			y: -7.46d
 		}
 		{
 			dependencies: ["326402639DCC57F7"]
@@ -681,8 +722,8 @@
 			tasks: [
 				{ id: "3C49CD054E5B2A10", item: { count: 1, id: "the_bumblezone:essence_life" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 8.93d
+			y: -7.67d
 		}
 		{
 			dependencies: ["326402639DCC57F7"]
@@ -693,8 +734,8 @@
 			tasks: [
 				{ id: "3F84975E3EF8E2CC", item: { count: 1, id: "the_bumblezone:essence_radiance" }, type: "item" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 10.19d
+			y: -6.38d
 		}
 		{
 			dependencies: ["326402639DCC57F7"]
@@ -710,8 +751,8 @@
 			tasks: [
 				{ id: "12D09EF9495CEE79", item: { count: 1, id: "the_bumblezone:essence_continuity" }, type: "item" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: 9.95d
+			y: -4.6d
 		}
 	]
 }

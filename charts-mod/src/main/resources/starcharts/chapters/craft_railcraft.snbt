@@ -6,6 +6,28 @@
 	group: "3C8A87CDD4B78339"
 	icon: { id: "railcraft:steam_locomotive" }
 	id: "1D96678F12002792"
+	images: [
+		{
+			height: 5.6000000000000005d
+			id: "37887E591C0A6B70"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.6000000000000005d
+			x: -3.1d
+			y: -3.05d
+		}
+		{
+			height: 4.433333333333334d
+			id: "32D8D14A59F5A2E0"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 7.55d
+			y: -5.25d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -21,7 +43,7 @@
 				{ count: 4L, id: "5B188370E188827B", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:steel_ingot)item_tag(c:ingots/steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7AE9D6A78AD77D3E"]
@@ -35,8 +57,8 @@
 			tasks: [
 				{ id: "37A91EC77E387D4F", item: { count: 1, id: "railcraft:manual_rolling_machine" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -0.5d
+			y: 2.65d
 		}
 		{
 			dependencies: ["512E0E7F272C7054"]
@@ -47,8 +69,8 @@
 			tasks: [
 				{ count: 8L, id: "51B5E4AB21A4B1F1", item: { count: 1, id: "railcraft:standard_rail" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -1.36d
+			y: 4.12d
 		}
 		{
 			dependencies: ["512E0E7F272C7054"]
@@ -59,8 +81,8 @@
 			tasks: [
 				{ count: 4L, id: "1DF97D1638470343", item: { count: 1, id: "railcraft:wooden_tie" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -1.89d
+			y: 1.68d
 		}
 		{
 			dependencies: ["34925009781080E0"]
@@ -71,8 +93,8 @@
 			tasks: [
 				{ count: 4L, id: "30E869233B4D76A4", item: { count: 1, id: "railcraft:wooden_railbed" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: -3.16d
+			y: 0.79d
 		}
 		{
 			dependencies: ["10D8770F79CCB26A"]
@@ -84,8 +106,8 @@
 			tasks: [
 				{ count: 16L, id: "7554FDEC69A4F164", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:strap_iron_track)item(railcraft:iron_booster_track))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 8.25d
+			x: -4.15d
+			y: 2.05d
 		}
 		{
 			dependencies: ["512E0E7F272C7054"]
@@ -96,8 +118,8 @@
 			tasks: [
 				{ count: 16L, id: "3512F76589851428", item: { count: 1, id: "railcraft:reinforced_track" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 1.95d
+			y: 5.68d
 		}
 		{
 			dependencies: ["512E0E7F272C7054"]
@@ -111,8 +133,8 @@
 			tasks: [
 				{ count: 16L, id: "3FC1787A96D0F0EB", item: { count: 1, id: "railcraft:high_speed_track" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 2.73d
+			y: 3.55d
 		}
 		{
 			dependencies: ["1A662F62B0DDDEA5"]
@@ -123,8 +145,8 @@
 			tasks: [
 				{ count: 16L, id: "54D9CA0C9E7548E7", item: { count: 1, id: "railcraft:electric_track" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 1.26d
+			y: 2.59d
 		}
 		{
 			dependencies: ["1A662F62B0DDDEA5"]
@@ -135,8 +157,8 @@
 			tasks: [
 				{ id: "1FE071EBB33690FF", item: { count: 1, id: "railcraft:track_parts" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 2.97d
+			y: 1.81d
 		}
 		{
 			dependencies: ["10D8770F79CCB26A"]
@@ -148,8 +170,8 @@
 			tasks: [
 				{ id: "7E13A74CB691804C", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:iron_coupler_track)item(railcraft:iron_launcher_track)item(railcraft:iron_detector_track)item(railcraft:iron_locking_track)item(railcraft:iron_gated_track)item(railcraft:iron_one_way_track)item(railcraft:iron_embarking_track)item(railcraft:iron_disembarking_track)item(railcraft:iron_junction_track)item(railcraft:iron_whistle_track))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 9.899999999999999d
+			x: -4.47d
+			y: -0.13d
 		}
 		{
 			dependencies: ["10D8770F79CCB26A"]
@@ -161,8 +183,8 @@
 			tasks: [
 				{ id: "5E137A5E7B2E580F", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:iron_turnout_track)item(railcraft:iron_wye_track))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 11.549999999999999d
+			x: -2.32d
+			y: -0.57d
 		}
 		{
 			dependencies: ["1A662F62B0DDDEA5"]
@@ -174,8 +196,8 @@
 			tasks: [
 				{ id: "1611B9D256EADEF2", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:switch_track_lever)item(railcraft:switch_track_motor)item(railcraft:switch_track_router))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 4.4d
+			y: 3.03d
 		}
 		{
 			dependencies: ["7E2AB7922D8AFB75"]
@@ -186,8 +208,8 @@
 			tasks: [
 				{ id: "13A6B3B23B0F453A", item: { count: 1, id: "railcraft:elevator_track" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: -2.48d
+			y: 2.98d
 		}
 		{
 			dependencies: ["1A662F62B0DDDEA5"]
@@ -200,8 +222,8 @@
 			tasks: [
 				{ id: "7946F07431FF0ACE", item: { count: 1, id: "railcraft:iron_spike_maul" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 3.9d
+			y: 4.85d
 		}
 		{
 			dependencies: ["7AE9D6A78AD77D3E"]
@@ -214,8 +236,8 @@
 			tasks: [
 				{ count: 26L, id: "7E37A79EB2EA40F6", item: { count: 1, id: "railcraft:coke_oven_bricks" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 2.75d
+			y: -1.91d
 		}
 		{
 			dependencies: ["3B58A4ABB509D88B"]
@@ -227,8 +249,8 @@
 			tasks: [
 				{ count: 4L, id: "560AA14D7FAB7915", item: { components: { "ftbfiltersystem:filter": "item_tag(c:coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 2.58d
+			y: -0.02d
 		}
 		{
 			dependencies: ["3B58A4ABB509D88B"]
@@ -242,8 +264,8 @@
 			tasks: [
 				{ count: 34L, id: "5C5A743637EE7E56", item: { count: 1, id: "railcraft:blast_furnace_bricks" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 4.39d
+			y: -3.06d
 		}
 		{
 			dependencies: ["19F05585E3170361"]
@@ -254,8 +276,8 @@
 			tasks: [
 				{ id: "5F85600DCD286300", item: { count: 1, id: "railcraft:crusher" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 3.48d
+			y: -4.55d
 		}
 		{
 			dependencies: ["19F05585E3170361"]
@@ -266,8 +288,8 @@
 			tasks: [
 				{ id: "74A4675B02C21C12", item: { count: 1, id: "railcraft:powered_rolling_machine" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 5.47d
+			y: -1.68d
 		}
 		{
 			dependencies: ["19F05585E3170361"]
@@ -281,8 +303,8 @@
 			tasks: [
 				{ id: "173FD530F96DA6B2", item: { count: 1, id: "railcraft:steam_oven" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 5.91d
+			y: -4.11d
 		}
 		{
 			dependencies: ["7E4363D2075BC684"]
@@ -294,8 +316,8 @@
 			tasks: [
 				{ id: "5937A7B11B97D6D4", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:steel_helmet)item(railcraft:steel_chestplate)item(railcraft:steel_leggings)item(railcraft:steel_boots)item(railcraft:steel_sword)item(railcraft:steel_pickaxe)item(railcraft:steel_axe)item(railcraft:steel_shovel)item(railcraft:steel_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 5.0d
+			y: -5.6d
 		}
 		{
 			dependencies: ["7E4363D2075BC684"]
@@ -309,8 +331,8 @@
 			tasks: [
 				{ id: "5C2625E6710AF3AF", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:iron_crowbar)item(railcraft:steel_crowbar)item(railcraft:diamond_crowbar))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: 6.99d
+			y: -2.74d
 		}
 		{
 			dependencies: ["7E2AB7922D8AFB75"]
@@ -324,8 +346,8 @@
 			tasks: [
 				{ id: "592F3C4A3287C6CC", item: { count: 1, id: "railcraft:steam_locomotive" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -1.53d
+			y: 5.81d
 		}
 		{
 			dependencies: ["3E6BB069A9EF50F8"]
@@ -336,8 +358,8 @@
 			tasks: [
 				{ id: "7BC2F4D7508EA2BA", item: { count: 1, id: "railcraft:electric_locomotive" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 0.33d
+			y: 5.4d
 		}
 		{
 			dependencies: ["3E6BB069A9EF50F8"]
@@ -348,8 +370,8 @@
 			tasks: [
 				{ id: "599502AAD0381448", item: { count: 1, id: "railcraft:goggles" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 0.1d
+			y: 6.8d
 		}
 		{
 			dependencies: ["3E6BB069A9EF50F8"]
@@ -361,8 +383,8 @@
 			tasks: [
 				{ id: "377CA1E7786A5D7D", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:tank_minecart)item(railcraft:energy_minecart)item(railcraft:world_spike_minecart)item(railcraft:void_chest_minecart))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 6.6d
+			x: -3.27d
+			y: 5.05d
 		}
 		{
 			dependencies: ["3E6BB069A9EF50F8"]
@@ -376,8 +398,8 @@
 			tasks: [
 				{ id: "53856786A4E8E99A", item: { count: 1, id: "railcraft:track_layer" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: -2.38d
+			y: 7.45d
 		}
 		{
 			dependencies: ["7E34B1082931E23D"]
@@ -388,8 +410,8 @@
 			tasks: [
 				{ id: "3B32BDB37369A901", item: { count: 1, id: "railcraft:track_remover" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: -0.88d
+			y: 8.35d
 		}
 		{
 			dependencies: ["7E34B1082931E23D"]
@@ -400,8 +422,8 @@
 			tasks: [
 				{ id: "537936174338AB78", item: { count: 1, id: "railcraft:track_relayer" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: -3.98d
+			y: 6.74d
 		}
 		{
 			dependencies: ["7E34B1082931E23D"]
@@ -415,8 +437,8 @@
 			tasks: [
 				{ id: "10B165A34BFA8A85", item: { count: 1, id: "railcraft:tunnel_bore" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: -3.23d
+			y: 9.09d
 		}
 		{
 			dependencies: ["5B70E7EC392DF830"]
@@ -427,8 +449,8 @@
 			tasks: [
 				{ id: "3BC6994A02CD34CB", item: { count: 1, id: "railcraft:iron_tunnel_bore_head" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -2.17d
+			y: 10.48d
 		}
 		{
 			dependencies: ["5B70E7EC392DF830"]
@@ -441,8 +463,8 @@
 			tasks: [
 				{ id: "714A0226E7C4F83D", item: { count: 1, id: "railcraft:overalls" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -4.98d
+			y: 9.02d
 		}
 		{
 			dependencies: ["7AE9D6A78AD77D3E"]
@@ -455,8 +477,8 @@
 			tasks: [
 				{ id: "5D5B2C2055F07C0E", item: { count: 1, id: "railcraft:signal_lamp" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -3.1d
+			y: -3.05d
 		}
 		{
 			dependencies: ["31A1FB9CE3A2E720"]
@@ -467,8 +489,8 @@
 			tasks: [
 				{ count: 2L, id: "739A22CF93FD651B", item: { count: 1, id: "railcraft:block_signal" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -5.24d
+			y: -1.9d
 		}
 		{
 			dependencies: ["31A1FB9CE3A2E720"]
@@ -479,8 +501,8 @@
 			tasks: [
 				{ id: "1A0D77598E28665F", item: { count: 1, id: "railcraft:signal_tuner" }, type: "item" }
 			]
-			x: 31.5d
-			y: 3.3d
+			x: -5.52d
+			y: -3.31d
 		}
 		{
 			dependencies: ["31A1FB9CE3A2E720"]
@@ -491,8 +513,8 @@
 			tasks: [
 				{ id: "762ABDDC5A7DC2B6", item: { count: 1, id: "railcraft:signal_block_surveyor" }, type: "item" }
 			]
-			x: 31.5d
-			y: 4.949999999999999d
+			x: -0.78d
+			y: -3.76d
 		}
 		{
 			dependencies: ["31A1FB9CE3A2E720"]
@@ -506,8 +528,8 @@
 			tasks: [
 				{ id: "1B58E593A511135D", item: { count: 1, id: "railcraft:distant_signal" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -3.29d
+			y: -5.04d
 		}
 		{
 			dependencies: ["31A1FB9CE3A2E720"]
@@ -519,8 +541,8 @@
 			tasks: [
 				{ id: "1B358CB05812B4D7", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:dual_block_signal)item(railcraft:dual_distant_signal)item(railcraft:token_signal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.6d
+			x: -0.78d
+			y: -2.33d
 		}
 		{
 			dependencies: ["7EC102151D7F684B"]
@@ -531,8 +553,8 @@
 			tasks: [
 				{ id: "1784006DDBA92A80", item: { count: 1, id: "railcraft:signal_controller_box" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -5.04d
+			y: -4.98d
 		}
 		{
 			dependencies: ["7EC102151D7F684B"]
@@ -543,8 +565,8 @@
 			tasks: [
 				{ id: "55DDA53CAEAA53AF", item: { count: 1, id: "railcraft:signal_receiver_box" }, type: "item" }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: -1.56d
+			y: -5.31d
 		}
 		{
 			dependencies: ["7EC102151D7F684B"]
@@ -559,8 +581,8 @@
 			tasks: [
 				{ id: "7682FBD695317783", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:item_loader)item(railcraft:fluid_loader))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -3.47d
+			y: -6.88d
 		}
 		{
 			dependencies: ["106B70AC2418419C"]
@@ -572,8 +594,8 @@
 			tasks: [
 				{ id: "1DD0A74733DE14E2", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:item_unloader)item(railcraft:fluid_unloader))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: -5.22d
+			y: -6.82d
 		}
 		{
 			dependencies: ["106B70AC2418419C"]
@@ -585,8 +607,8 @@
 			tasks: [
 				{ id: "115393A2A45E8897", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:item_detector)item(railcraft:train_detector)item(railcraft:tank_detector)item(railcraft:player_detector)item(railcraft:locomotive_detector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: -3.64d
+			y: -8.62d
 		}
 		{
 			dependencies: ["106B70AC2418419C"]
@@ -599,8 +621,8 @@
 			tasks: [
 				{ id: "16FAEFFB8A244531", item: { count: 1, id: "railcraft:cart_dispenser" }, type: "item" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: -1.74d
+			y: -7.15d
 		}
 		{
 			dependencies: ["7E4363D2075BC684"]
@@ -614,8 +636,8 @@
 			tasks: [
 				{ count: 4L, id: "52CA9A049AF05CFE", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:solid_fueled_firebox)item(railcraft:fluid_fueled_firebox))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 7.55d
+			y: -5.25d
 		}
 		{
 			dependencies: ["7381C7BE2A52CAC2"]
@@ -626,8 +648,8 @@
 			tasks: [
 				{ count: 4L, id: "3FFDC8134DBAD795", item: { count: 1, id: "railcraft:low_pressure_steam_boiler_tank" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: 6.12d
+			y: -6.51d
 		}
 		{
 			dependencies: ["7381C7BE2A52CAC2"]
@@ -638,8 +660,8 @@
 			tasks: [
 				{ count: 4L, id: "730D092489E70A11", item: { count: 1, id: "railcraft:high_pressure_steam_boiler_tank" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: 7.66d
+			y: -7.15d
 		}
 		{
 			dependencies: ["7381C7BE2A52CAC2"]
@@ -650,8 +672,8 @@
 			tasks: [
 				{ id: "775D850C0918C18D", item: { count: 1, id: "railcraft:hobbyist_steam_engine" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: 9.37d
+			y: -4.69d
 		}
 		{
 			dependencies: ["7381C7BE2A52CAC2"]
@@ -662,8 +684,8 @@
 			tasks: [
 				{ id: "33AD637060ACE096", item: { count: 1, id: "railcraft:commercial_steam_engine" }, type: "item" }
 			]
-			x: 24.5d
-			y: 6.6d
+			x: 8.23d
+			y: -3.48d
 		}
 		{
 			dependencies: ["7381C7BE2A52CAC2"]
@@ -677,8 +699,8 @@
 			tasks: [
 				{ id: "1FD61131CF57FB95", item: { count: 1, id: "railcraft:industrial_steam_engine" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 9.19d
+			y: -6.4d
 		}
 		{
 			dependencies: ["58CE58A4F4CF8482"]
@@ -692,8 +714,8 @@
 			tasks: [
 				{ id: "588D2D17F1B35C8B", item: { count: 1, id: "railcraft:steam_turbine" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 10.71d
+			y: -7.45d
 		}
 		{
 			dependencies: ["306059B9478DABB6"]
@@ -704,8 +726,8 @@
 			tasks: [
 				{ id: "59FDCEA67C11DF0C", item: { count: 1, id: "railcraft:turbine_rotor" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 9.8d
+			y: -8.95d
 		}
 		{
 			dependencies: ["306059B9478DABB6"]
@@ -716,8 +738,8 @@
 			tasks: [
 				{ count: 26L, id: "1BCF391873D8F66C", item: { count: 1, id: "railcraft:water_tank_siding" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 12.15d
+			y: -8.45d
 		}
 		{
 			dependencies: ["306059B9478DABB6"]
@@ -731,8 +753,8 @@
 			tasks: [
 				{ id: "1F2CBB9CCE890B09", item: { components: { "ftbfiltersystem:filter": "or(item(railcraft:world_spike)item(railcraft:personal_world_spike))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 11.79d
+			y: -6.08d
 		}
 	]
 }

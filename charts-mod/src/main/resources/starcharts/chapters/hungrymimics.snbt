@@ -34,8 +34,8 @@
 			tasks: [
 				{ id: "3F1B59B69339631D", item: { count: 1, id: "hungrymimics:garden_pouch" }, type: "item" }
 			]
-			x: 1.75d
-			y: 3.3d
+			x: -1.03d
+			y: -1.78d
 		}
 		{
 			dependencies: ["5FD393C1B1A26F35"]
@@ -50,8 +50,8 @@
 				{ id: "5409272A0648B9CE", item: { count: 1, id: "hungrymimics:mug" }, type: "item" }
 				{ id: "574625CC069E9FD6", item: { count: 1, id: "hungrymimics:jar" }, type: "item" }
 			]
-			x: 1.75d
-			y: 0.0d
+			x: 0.93d
+			y: 1.6d
 		}
 		{
 			dependencies: ["7D2E6F5A47DC070B"]
@@ -66,8 +66,8 @@
 				{ id: "55610A7E7423142A", item: { count: 1, id: "hungrymimics:tomato_sauce" }, type: "item" }
 				{ id: "3570617BA1674D82", item: { count: 1, id: "hungrymimics:oil" }, type: "item" }
 			]
-			x: 3.5d
-			y: 0.0d
+			x: 2.46d
+			y: 1.79d
 		}
 		{
 			dependencies: ["5FD393C1B1A26F35"]
@@ -82,8 +82,8 @@
 			tasks: [
 				{ id: "512A246E15106023", item: { count: 1, id: "hungrymimics:beef_stew" }, type: "item" }
 			]
-			x: 1.75d
-			y: 4.949999999999999d
+			x: 2.05d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5FD393C1B1A26F35"]
@@ -94,8 +94,8 @@
 			tasks: [
 				{ id: "13000DA0D2EEE6BB", item: { count: 1, id: "hungrymimics:mystery_slop" }, type: "item" }
 			]
-			x: 1.75d
-			y: 6.6d
+			x: -1.03d
+			y: 1.78d
 		}
 		{
 			dependencies: ["34FAB377A97BB2B0" "1521FE2B849A60F1"]
@@ -112,8 +112,8 @@
 			tasks: [
 				{ id: "18BE3F7BFC214D09", item: { components: {"hungrymimics:quality": 4}, count: 1, id: "hungrymimics:beef_stew" }, match_components: "fuzzy", type: "item" }
 			]
-			x: 5.25d
-			y: 0.0d
+			x: 4.3d
+			y: 2.02d
 		}
 		{
 			dependencies: ["731F2E4E50C978DB"]
@@ -138,8 +138,8 @@
 				{ id: "5DCAAE1B81CB83B6", item: { count: 1, id: "hungrymimics:honey_pot" }, type: "item" }
 				{ id: "19BE23521A0AFDFC", item: { count: 1, id: "hungrymimics:cloud_pot" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 6.28d
+			y: 2.26d
 		}
 		{
 			dependencies: ["5F68DA42863B5364"]
@@ -157,8 +157,8 @@
 				{ id: "111BA5B419A86D6E", item: { count: 1, id: "hungrymimics:honeybell_glazed_chicken" }, type: "item" }
 				{ id: "1B14EE4E3E18F5B6", item: { count: 1, id: "hungrymimics:cloudcap_risotto" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 7.37d
+			y: 0.52d
 		}
 		{
 			dependencies: ["5F68DA42863B5364"]
@@ -181,8 +181,8 @@
 				{ id: "1660642141D25D62", item: { count: 1, id: "hungrymimics:strawberry_shortcake" }, type: "item" }
 				{ id: "1A877C8797FCD7E5", item: { count: 1, id: "hungrymimics:hot_chocolate" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 6.92d
+			y: 4.21d
 		}
 		{
 			dependencies: ["5FD393C1B1A26F35"]
@@ -197,8 +197,8 @@
 			tasks: [
 				{ id: "19C0845164E80C87", item: { count: 1, id: "hungrymimics:blaze_brewer" }, type: "item" }
 			]
-			x: 1.75d
-			y: 1.65d
+			x: 1.32d
+			y: -2.29d
 		}
 		{
 			dependencies: ["35B593B2AEEF0815"]
@@ -210,8 +210,8 @@
 			tasks: [
 				{ id: "7F319DD2633CE88B", item: { count: 1, id: "hungrymimics:big_flask" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -0.39d
+			y: -3.42d
 		}
 		{
 			dependencies: ["35B593B2AEEF0815"]
@@ -228,8 +228,8 @@
 			tasks: [
 				{ id: "7EC68569EBCF6CF8", item: { components: {"hungrymimics:brew": "miners_brew"}, count: 1, id: "minecraft:potion" }, match_components: "fuzzy", type: "item" }
 			]
-			x: 3.5d
-			y: 3.3d
+			x: 2.35d
+			y: -4.07d
 		}
 		{
 			dependencies: ["35B593B2AEEF0815"]
@@ -246,8 +246,8 @@
 			tasks: [
 				{ id: "7029C274274B8630", item: { components: {"hungrymimics:brew": "second_wind"}, count: 1, id: "minecraft:potion" }, match_components: "fuzzy", type: "item" }
 			]
-			x: 3.5d
-			y: 4.949999999999999d
+			x: 3.16d
+			y: -1.37d
 		}
 		{
 			dependencies: ["5FD393C1B1A26F35"]
@@ -263,8 +263,8 @@
 			tasks: [
 				{ id: "116E202DEE70CC95", item: { count: 1, id: "hungrymimics:spellbook" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -2.15d
+			y: -0.0d
 		}
 		{
 			dependencies: ["362212A2169C93A0"]
@@ -275,8 +275,8 @@
 			tasks: [
 				{ id: "74C0864A76FC709D", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -4.0d
+			y: -0.0d
 		}
 		{
 			dependencies: ["526ABDA1B4BEBAD7"]
@@ -287,8 +287,8 @@
 			tasks: [
 				{ id: "58101FBA0FBAB9ED", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -4.74d
+			y: 1.59d
 		}
 		{
 			dependencies: ["526ABDA1B4BEBAD7"]
@@ -301,8 +301,8 @@
 			tasks: [
 				{ id: "31480DA32D483F50", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -4.74d
+			y: -1.59d
 		}
 	]
 }

@@ -2,7 +2,7 @@
 	chapter.36A899E1DEB7A1E9.title: "&5Mystical Agriculture: more"
 	quest.138A7C3FA0356358.quest_desc: ["A piece of a star."]
 	quest.138A7C3FA0356358.title: "&5Odds and ends"
-	quest.139B3D51B6B08DCD.quest_desc: ["Under a plant that gives Nether Stars."]
+	quest.139B3D51B6B08DCD.quest_desc: ["Under a plant that gives {*:Nether Stars}."]
 	quest.1E04B60996298954.quest_desc: ["Under one that gives eggs."]
 	quest.314EFDE0A74E8C4F.quest_desc: ["Good for you."]
 	quest.314EFDE0A74E8C4F.title: "Essence apples"

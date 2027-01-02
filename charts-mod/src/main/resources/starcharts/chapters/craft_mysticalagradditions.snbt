@@ -6,6 +6,18 @@
 	group: "1D3B51E0C0F93158"
 	icon: { id: "mysticalagradditions:insanium_essence" }
 	id: "36A899E1DEB7A1E9"
+	images: [
+		{
+			height: 5.366666666666666d
+			id: "16F0A5BC86940483"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: 2.7d
+			y: 0.0d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ count: 4L, id: "17E44E29F4F8CB4D", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3CE5E91A19D0ACE0"]
@@ -34,8 +46,8 @@
 			tasks: [
 				{ count: 4L, id: "33A2428F33D4AB9F", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.7d
+			y: 0.0d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -46,8 +58,8 @@
 			tasks: [
 				{ id: "73DAE951F31D5F9A", item: { count: 1, id: "mysticalagradditions:insanium_ingot" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 1.98d
+			y: -2.17d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -58,8 +70,8 @@
 			tasks: [
 				{ id: "7B22CFDF44F735A1", item: { count: 1, id: "mysticalagradditions:insanium_gemstone" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.67d
+			y: -2.07d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -70,8 +82,8 @@
 			tasks: [
 				{ id: "3AA3EA7F0105699D", item: { count: 1, id: "mysticalagradditions:insanium_farmland" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 4.83d
+			y: -0.84d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -85,8 +97,8 @@
 			tasks: [
 				{ id: "7765428913D50EEC", item: { count: 1, id: "mysticalagradditions:nether_star_crux" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 4.83d
+			y: 0.84d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -97,8 +109,8 @@
 			tasks: [
 				{ id: "7D27043D149943CC", item: { count: 1, id: "mysticalagradditions:dragon_egg_crux" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 3.67d
+			y: 2.07d
 		}
 		{
 			dependencies: ["59086C0B29C370BC"]
@@ -112,8 +124,8 @@
 			tasks: [
 				{ id: "582C1A3BEC92A717", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:nitro_crystal_crux)item(mysticalagradditions:awakened_draconium_crux)item(mysticalagradditions:neutronium_crux))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 1.98d
+			y: 2.17d
 		}
 		{
 			dependencies: ["3CE5E91A19D0ACE0"]
@@ -126,8 +138,8 @@
 			tasks: [
 				{ count: 3L, id: "19CCA142E495F583", item: { count: 1, id: "mysticalagradditions:nether_star_shard" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["138A7C3FA0356358"]
@@ -138,8 +150,8 @@
 			tasks: [
 				{ id: "7A46BCC32B7BA463", item: { count: 1, id: "mysticalagradditions:withering_soul" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: -2.58d
+			y: 2.03d
 		}
 		{
 			dependencies: ["138A7C3FA0356358"]
@@ -151,8 +163,8 @@
 			tasks: [
 				{ id: "14406CD483C241DF", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_coal)item(mysticalagradditions:prudentium_coal)item(mysticalagradditions:tertium_coal)item(mysticalagradditions:imperium_coal)item(mysticalagradditions:supremium_coal)item(mysticalagradditions:insanium_coal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: -4.58d
+			y: 1.1d
 		}
 		{
 			dependencies: ["138A7C3FA0356358"]
@@ -164,8 +176,8 @@
 			tasks: [
 				{ id: "5B94868B00FAECFB", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_apple)item(mysticalagradditions:prudentium_apple)item(mysticalagradditions:tertium_apple)item(mysticalagradditions:imperium_apple)item(mysticalagradditions:supremium_apple)item(mysticalagradditions:insanium_apple))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: -4.58d
+			y: -1.1d
 		}
 		{
 			dependencies: ["138A7C3FA0356358"]
@@ -182,8 +194,8 @@
 			tasks: [
 				{ id: "7EC80BEA359396B2", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagradditions:inferium_paxel)item(mysticalagradditions:prudentium_paxel)item(mysticalagradditions:tertium_paxel)item(mysticalagradditions:imperium_paxel)item(mysticalagradditions:supremium_paxel)item(mysticalagradditions:awakened_supremium_paxel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: -2.58d
+			y: -2.03d
 		}
 	]
 }

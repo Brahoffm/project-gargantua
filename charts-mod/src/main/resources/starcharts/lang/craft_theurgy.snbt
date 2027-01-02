@@ -24,7 +24,7 @@
 	quest.39D29AEE69874F79.quest_desc: ["Finds a kind you do not have, from its sulfur."]
 	quest.39D29AEE69874F79.title: "Tuned rods"
 	quest.3B3CC3713763C03B.quest_desc: ["Two beside it."]
-	quest.3F399A166F7914C0.quest_desc: ["For diamonds and such."]
+	quest.3F399A166F7914C0.quest_desc: ["For {*:diamonds} and such."]
 	quest.3F3EB05958A3305A.quest_desc: ["And in again."]
 	quest.50ECD2CF8CFA3691.quest_desc: ["Out of any stone."]
 	quest.514E6C01870D7A72.quest_desc: ["For all of them."]
@@ -40,7 +40,7 @@
 	quest.730E44FDCD53DEFA.quest_desc: ["Turns niter to another sulfur."]
 	quest.73444649E7FC220E.quest_desc: ["And there it is. Iron to copper, or better."]
 	quest.7554BB7D0842604D.quest_desc: ["Only these."]
-	quest.7A7B9C683BDA13BB.quest_desc: ["And flux becomes heat. No more coal."]
+	quest.7A7B9C683BDA13BB.quest_desc: ["And flux becomes heat. No more {*:coal}."]
 	quest.7ABD239192CD026C.quest_desc: ["Turns sulfur to niter."]
 	quest.7ABD239192CD026C.title: "&6One into another"
 	quest.7BCB6EE5EF43BD9D.quest_desc: ["One beside it."]

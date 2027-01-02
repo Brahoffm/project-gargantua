@@ -15,7 +15,7 @@
 	quest.134878E7BD2B4FD5.title: "&eFrom further worlds"
 	quest.142641CB67902BD1.quest_desc: ["The best of the four."]
 	quest.1538C1F4470ABC42.quest_desc: ["Ice."]
-	quest.154F208807BF08F7.quest_desc: ["Gets you diamonds."]
+	quest.154F208807BF08F7.quest_desc: ["Gets you {*:diamonds}."]
 	quest.170F44E1BC2E212F.quest_desc: ["Modern Industrialization."]
 	quest.189AA87156609453.quest_desc: ["Fire."]
 	quest.18A6CBFAA921D169.quest_desc: ["Immersive Engineering. Give it a head and some biodiesel."]
@@ -32,7 +32,7 @@
 	quest.1C928E505E770E19.title: "&eTools that learn"
 	quest.1CC08E0BF9F01700.quest_desc: ["Fuel it. It takes three by three."]
 	quest.1CEA45E444599185.quest_desc: ["IronStar's own."]
-	quest.1D5CABA1ADB82198.quest_desc: ["Water, coal and noise."]
+	quest.1D5CABA1ADB82198.quest_desc: ["Water, {*:coal} and noise."]
 	quest.1D5CABA1ADB82198.title: "&eDrills"
 	quest.1D5E2EA427555F20.quest_desc: ["It never breaks."]
 	quest.1DC27CDB45B71FF7.quest_desc: ["The one you keep longer."]
@@ -90,7 +90,7 @@
 	quest.5EA0E1A17164AB1B.quest_desc: ["XyCraft."]
 	quest.5F2F73162AA67105.quest_desc: ["The fifth."]
 	quest.5F325B5E81AC3FFA.quest_desc: ["The middle one."]
-	quest.705F03481D99F69C.quest_desc: ["Gets you obsidian."]
+	quest.705F03481D99F69C.quest_desc: ["Gets you {*:obsidian}."]
 	quest.70B65B52CEC78C54.quest_desc: ["Mekanism. Decides which side does what."]
 	quest.70B65B52CEC78C54.title: "Configurator"
 	quest.70E9F5B9A8775390.quest_desc: ["The one you keep."]

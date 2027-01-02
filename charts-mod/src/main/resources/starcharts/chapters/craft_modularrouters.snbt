@@ -6,6 +6,48 @@
 	group: "384B5A5873057F20"
 	icon: { id: "modularrouters:modular_router" }
 	id: "5E06596C36B436E1"
+	images: [
+		{
+			height: 6.300000000000001d
+			id: "158BD545E7B7D087"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.300000000000001d
+			x: 3.67d
+			y: -5.31d
+		}
+		{
+			height: 7.466666666666668d
+			id: "3B12914566758011"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.466666666666668d
+			x: 4.21d
+			y: 4.67d
+		}
+		{
+			height: 4.433333333333334d
+			id: "76D9F061CAE7EFE0"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 7.23d
+			y: 7.06d
+		}
+		{
+			height: 4.433333333333334d
+			id: "5E65D3299D413F49"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -2.7d
+			y: -0.0d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -20,7 +62,7 @@
 				{ id: "166B10E21B0AE35A", item: { count: 1, id: "minecraft:hopper" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["376337E7D9B5BB88"]
@@ -33,8 +75,8 @@
 			tasks: [
 				{ id: "5900BC873E111D58", item: { count: 1, id: "modularrouters:modular_router" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.17d
+			y: -3.77d
 		}
 		{
 			dependencies: ["598A0E51644FC5D3"]
@@ -45,8 +87,8 @@
 			tasks: [
 				{ count: 2L, id: "5F102777032E056F", item: { count: 1, id: "modularrouters:blank_module" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -0.46d
+			y: -4.85d
 		}
 		{
 			dependencies: ["598A0E51644FC5D3"]
@@ -57,8 +99,8 @@
 			tasks: [
 				{ count: 2L, id: "12340BB7306F1684", item: { count: 1, id: "modularrouters:blank_upgrade" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.75d
+			y: -2.79d
 		}
 		{
 			dependencies: ["17E0FDF6CB2A5BB6"]
@@ -70,8 +112,8 @@
 			tasks: [
 				{ id: "7524828513514E15", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:puller_module_1)item(modularrouters:puller_module_2)item(modularrouters:vacuum_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -1.75d
+			y: -5.71d
 		}
 		{
 			dependencies: ["362F7E3E799B2042"]
@@ -86,8 +128,8 @@
 			tasks: [
 				{ id: "76EC58B9D84B15B8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:sender_module_1)item(modularrouters:sender_module_2)item(modularrouters:sender_module_3)item(modularrouters:distributor_module)item(modularrouters:player_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: -3.16d
+			y: -6.66d
 		}
 		{
 			dependencies: ["17E0FDF6CB2A5BB6"]
@@ -99,8 +141,8 @@
 			tasks: [
 				{ id: "5627007D673081B3", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:breaker_module)item(modularrouters:placer_module)item(modularrouters:extruder_module_1)item(modularrouters:activator_module)item(modularrouters:flinger_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: -0.29d
+			y: -3.26d
 		}
 		{
 			dependencies: ["17E0FDF6CB2A5BB6"]
@@ -112,8 +154,8 @@
 			tasks: [
 				{ id: "7679082B903F51A8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:fluid_module)item(modularrouters:energy_output_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: -1.8d
+			y: -3.98d
 		}
 		{
 			dependencies: ["110A5C0795B1D97D"]
@@ -125,8 +167,8 @@
 			tasks: [
 				{ id: "3D2DC7A313B52B2D", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:speed_upgrade)item(modularrouters:stack_upgrade)item(modularrouters:redstone_augment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: 5.06d
+			y: -1.97d
 		}
 		{
 			dependencies: ["17E0FDF6CB2A5BB6"]
@@ -140,8 +182,8 @@
 			tasks: [
 				{ id: "304AF08136D08AC8", item: { components: { "ftbfiltersystem:filter": "or(item(modularrouters:bulk_item_filter)item(modularrouters:mod_filter)item(modularrouters:tag_filter)item(modularrouters:regex_filter)item(modularrouters:inspection_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: -0.16d
+			y: -6.42d
 		}
 		{
 			dependencies: ["376337E7D9B5BB88"]
@@ -155,8 +197,8 @@
 			tasks: [
 				{ count: 8L, id: "788116440FD6CA6C", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:item_pipe)item(pipez:fluid_pipe)item(pipez:energy_pipe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 1.43d
+			y: 2.47d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
@@ -167,8 +209,8 @@
 			tasks: [
 				{ count: 4L, id: "54582DBB0ADA4736", item: { count: 1, id: "pipez:universal_pipe" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 2.88d
+			y: 3.62d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
@@ -179,8 +221,8 @@
 			tasks: [
 				{ id: "764055C788ABA87C", item: { count: 1, id: "pipez:wrench" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 3.32d
+			y: 2.3d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
@@ -192,12 +234,11 @@
 			tasks: [
 				{ id: "3048D62B0B79D081", item: { components: { "ftbfiltersystem:filter": "or(item(pipez:basic_upgrade)item(pipez:improved_upgrade)item(pipez:advanced_upgrade)item(pipez:ultimate_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 1.7d
+			y: 4.35d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
-			hide_dependency_lines: true
 			id: "3E12EF6C08A0C049"
 			rewards: [
 				{ id: "57CC58D529CC0C8A", type: "xp", xp: 50 }
@@ -208,12 +249,11 @@
 			tasks: [
 				{ id: "730E143BF339D62D", item: { count: 1, id: "pipez:infinity_upgrade" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -0.58d
+			y: 5.34d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
-			hide_dependency_lines: true
 			icon: { id: "moderndynamics:fluid_pipe" }
 			id: "3E707FBB113BD062"
 			rewards: [
@@ -222,8 +262,8 @@
 			tasks: [
 				{ count: 8L, id: "1CC713B04FE38DC6", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:item_pipe)item(moderndynamics:fluid_pipe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: -0.44d
+			y: 2.85d
 		}
 		{
 			dependencies: ["3E12EF6C08A0C049"]
@@ -235,8 +275,8 @@
 			tasks: [
 				{ id: "7E5BDADAF714CE31", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:extractor)item(moderndynamics:attractor)item(moderndynamics:filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -0.28d
+			y: 7.06d
 		}
 		{
 			dependencies: ["3E12EF6C08A0C049"]
@@ -250,8 +290,8 @@
 			tasks: [
 				{ id: "3D125A75B4172203", item: { components: { "ftbfiltersystem:filter": "or(item(moderndynamics:lv_cable)item(moderndynamics:mv_cable)item(moderndynamics:hv_cable))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: -2.1d
+			y: 4.46d
 		}
 		{
 			dependencies: ["598A0E51644FC5D3"]
@@ -264,8 +304,8 @@
 			tasks: [
 				{ count: 4L, id: "5B947B214ACFAEF8", item: { count: 1, id: "laserio:logic_chip" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 3.67d
+			y: -5.31d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -276,8 +316,8 @@
 			tasks: [
 				{ id: "3C4242B15E6C9B01", item: { count: 1, id: "laserio:laser_wrench" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 1.01d
+			y: -5.44d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -291,8 +331,8 @@
 			tasks: [
 				{ count: 2L, id: "56F928A37A311EA7", item: { count: 1, id: "laserio:laser_node" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 3.07d
+			y: -7.91d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -303,8 +343,8 @@
 			tasks: [
 				{ id: "7C888541EB839CE8", item: { count: 1, id: "laserio:laser_connector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 2.25d
+			y: -6.5d
 		}
 		{
 			dependencies: ["57FADE4F33548C18"]
@@ -315,8 +355,8 @@
 			tasks: [
 				{ id: "322DD3B52D59E52C", item: { count: 1, id: "laserio:laser_connector_advanced" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 1.06d
+			y: -7.49d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -328,8 +368,8 @@
 			tasks: [
 				{ count: 2L, id: "5450D65F244BEBC2", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:card_item)item(laserio:card_fluid)item(laserio:card_energy)item(laserio:card_redstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 4.76d
+			y: -7.75d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -341,8 +381,8 @@
 			tasks: [
 				{ id: "3AD6C9B6308B5A03", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:filter_basic)item(laserio:filter_count)item(laserio:filter_tag)item(laserio:filter_mod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: 6.01d
+			y: -6.59d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -356,8 +396,8 @@
 			tasks: [
 				{ id: "326CD09A047CCF90", item: { components: { "ftbfiltersystem:filter": "or(item(laserio:overclocker_card)item(laserio:overclocker_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: 5.54d
+			y: -3.41d
 		}
 		{
 			dependencies: ["18C2ED2695D7329C"]
@@ -371,8 +411,8 @@
 			tasks: [
 				{ id: "52160B0E7382E5DC", item: { count: 1, id: "xnet:controller" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 4.21d
+			y: 4.67d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -384,8 +424,8 @@
 			tasks: [
 				{ count: 8L, id: "7F35F1100E247DAF", item: { components: { "ftbfiltersystem:filter": "or(item(xnet:netcable_blue)item(xnet:netcable_red)item(xnet:netcable_green)item(xnet:netcable_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 4.99d
+			y: 1.54d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -397,8 +437,8 @@
 			tasks: [
 				{ count: 2L, id: "7DB9AE64F1B55512", item: { components: { "ftbfiltersystem:filter": "or(item(xnet:connector_blue)item(xnet:connector_red)item(xnet:connector_green)item(xnet:connector_yellow)item(xnet:advanced_connector_blue))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 6.5d
+			y: 2.41d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -409,8 +449,8 @@
 			tasks: [
 				{ id: "5FAB82F585F5197A", item: { count: 1, id: "xnet:router" }, type: "item" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 7.35d
+			y: 3.93d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -421,8 +461,8 @@
 			tasks: [
 				{ id: "54BCB57126618747", item: { count: 1, id: "xnet:antenna" }, type: "item" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: 4.22d
+			y: 7.89d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -436,8 +476,8 @@
 			tasks: [
 				{ id: "1D53CB1F1DB34039", item: { count: 1, id: "sfm:manager" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 7.23d
+			y: 7.06d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -448,8 +488,8 @@
 			tasks: [
 				{ count: 8L, id: "7A03EFA3EF7AC2E2", item: { count: 1, id: "sfm:cable" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 7.88d
+			y: 5.28d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -460,8 +500,8 @@
 			tasks: [
 				{ id: "58E3FE82E02C9A5F", item: { count: 1, id: "sfm:labelgun" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 8.92d
+			y: 6.21d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -472,8 +512,8 @@
 			tasks: [
 				{ id: "1909131E32F81928", item: { count: 1, id: "sfm:disk" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: 9.04d
+			y: 7.6d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -484,8 +524,8 @@
 			tasks: [
 				{ count: 2L, id: "121B3CEE3050911B", item: { count: 1, id: "logisticsnetworks:logistics_node" }, type: "item" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: 2.54d
+			y: 7.42d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -496,8 +536,8 @@
 			tasks: [
 				{ id: "30F9AA3B6E3259BF", item: { count: 1, id: "logisticsnetworks:wrench" }, type: "item" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: 8.18d
+			y: 8.7d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -509,8 +549,8 @@
 			tasks: [
 				{ id: "394F51500A6A4955", item: { components: { "ftbfiltersystem:filter": "or(item(logisticsnetworks:small_filter)item(logisticsnetworks:medium_filter)item(logisticsnetworks:big_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 6.6d
+			x: 6.79d
+			y: 8.9d
 		}
 		{
 			dependencies: ["7F3A84BB2D99C50B"]
@@ -522,8 +562,8 @@
 			tasks: [
 				{ id: "7E896A8C4CB4125D", item: { components: { "ftbfiltersystem:filter": "or(item(logisticsnetworks:iron_upgrade)item(logisticsnetworks:gold_upgrade)item(logisticsnetworks:diamond_upgrade)item(logisticsnetworks:netherite_upgrade)item(logisticsnetworks:dimensional_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 8.25d
+			x: 5.65d
+			y: 8.1d
 		}
 		{
 			dependencies: ["7E24F433D84AAD8A"]
@@ -540,8 +580,8 @@
 			tasks: [
 				{ id: "72B4CEA2EC87704A", item: { components: { "ftbfiltersystem:filter": "or(item(enderstorage:ender_chest)item(enderstorage:ender_tank)item(enderstorage:ender_pouch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 9.899999999999999d
+			x: 1.35d
+			y: 6.15d
 		}
 		{
 			dependencies: ["376337E7D9B5BB88"]
@@ -555,8 +595,8 @@
 			tasks: [
 				{ id: "7C3FE745D6B177F0", type: "checkmark" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -2.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["114FD81781867876"]
@@ -568,8 +608,8 @@
 			tasks: [
 				{ id: "3F466B3D0A19B0D4", type: "checkmark" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -2.45d
+			y: 1.88d
 		}
 		{
 			dependencies: ["114FD81781867876"]
@@ -581,8 +621,8 @@
 			tasks: [
 				{ id: "747B90210C6DD260", type: "checkmark" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: -4.3d
+			y: 1.02d
 		}
 		{
 			dependencies: ["114FD81781867876"]
@@ -594,8 +634,8 @@
 			tasks: [
 				{ id: "5877ECF03928B520", type: "checkmark" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: -4.3d
+			y: -1.02d
 		}
 		{
 			dependencies: ["114FD81781867876"]
@@ -610,12 +650,11 @@
 			tasks: [
 				{ id: "301DC03D78F034D6", type: "checkmark" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: -2.45d
+			y: -1.88d
 		}
 		{
 			dependencies: ["1CDC983AB382C93F"]
-			hide_dependency_lines: true
 			icon: { id: "pipez:gas_pipe" }
 			id: "7BBF0797B279D20B"
 			rewards: [
@@ -627,8 +666,8 @@
 			tasks: [
 				{ id: "7C48B2CDDD87A154", item: { components: { "ftbfiltersystem:filter": "item(pipez:gas_pipe)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: 3.09d
+			y: 0.6d
 		}
 		{
 			dependencies: ["7BBF0797B279D20B"]
@@ -641,8 +680,8 @@
 			tasks: [
 				{ id: "5E28D337CCADA063", item: { count: 1, id: "pipez:filter_destination_tool" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: 4.22d
+			y: -0.67d
 		}
 		{
 			dependencies: ["10AD02F41A0B5DE3"]
@@ -656,8 +695,8 @@
 			tasks: [
 				{ id: "54225DECAC795A89", item: { count: 1, id: "laserio:card_holder" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 7.13d
+			y: -4.8d
 		}
 		{
 			dependencies: ["1AF030610238C795"]
@@ -668,8 +707,8 @@
 			tasks: [
 				{ id: "523C37BB2FC3BFF9", item: { count: 1, id: "laserio:card_cloner" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 7.49d
+			y: -6.51d
 		}
 		{
 			dependencies: ["1AF030610238C795"]
@@ -680,8 +719,8 @@
 			tasks: [
 				{ id: "58719EA41BAF290E", item: { count: 1, id: "laserio:card_chemical" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 8.87d
+			y: -4.54d
 		}
 		{
 			dependencies: ["1AF030610238C795"]
@@ -694,8 +733,8 @@
 			tasks: [
 				{ id: "7BDD6FB12A54E972", item: { count: 1, id: "laserio:filter_nbt" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 6.98d
+			y: -3.06d
 		}
 	]
 }

@@ -116,7 +116,7 @@
 	quest.3B0002F59402F03C.title: "Fungal Fen"
 	quest.3B860A48B2D98979.quest_desc: ["The darkest wood there is."]
 	quest.3B860A48B2D98979.title: "Ebony Woods"
-	quest.3D81DD1C27F1BF88.quest_desc: ["Orange trees in the cold."]
+	quest.3D81DD1C27F1BF88.quest_desc: ["{*:Orange trees} in the cold."]
 	quest.3D81DD1C27F1BF88.title: "Cika Woods"
 	quest.3E04B16F867D0D5F.quest_desc: ["Look up. Keep looking up."]
 	quest.3E04B16F867D0D5F.title: "Redwoods"
@@ -148,7 +148,7 @@
 	quest.54BF2E11E88043F6.title: "Bioshroom Caves"
 	quest.54E2930EE039AE45.quest_desc: ["It glows red when you touch the walls."]
 	quest.54E2930EE039AE45.title: "Redstone Caves"
-	quest.5527A31B42227DB7.quest_desc: ["Emeralds in the stone, llamas on top."]
+	quest.5527A31B42227DB7.quest_desc: ["{*:Emeralds} in the stone, llamas on top."]
 	quest.5527A31B42227DB7.title: "&aHigh ground"
 	quest.55BE1F41CE3C56D0.quest_desc: ["Bare old rock between the trees."]
 	quest.55BE1F41CE3C56D0.title: "Canadian Shield"
@@ -230,7 +230,7 @@
 	quest.7C617FECE4E6D10E.title: "Atacama Outback"
 	quest.7CA29C40F53610E6.quest_desc: ["Only the purple ones. Your hair stands up."]
 	quest.7CA29C40F53610E6.title: "Flashing Forest"
-	quest.7CE8B19C473A76A2.quest_desc: ["Leather boots keep you from sinking."]
+	quest.7CE8B19C473A76A2.quest_desc: ["{*:Leather boots} keep you from sinking."]
 	quest.7CE8B19C473A76A2.title: "Snow"
 	quest.7CEC1FD39D8F5FCB.quest_desc: ["Nobody sowed it."]
 	quest.7CEC1FD39D8F5FCB.title: "Barley Fields"

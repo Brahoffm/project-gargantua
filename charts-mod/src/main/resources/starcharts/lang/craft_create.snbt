@@ -17,8 +17,8 @@
 	quest.16280AFD9CA8C997.quest_desc: ["Use it on a blaze to catch one."]
 	quest.163306100DA401DC.quest_desc: ["Sits on a boiler and sings. Make it longer for a deeper note."]
 	quest.16D80D5083477064.quest_desc: ["Grows a tree where there is hardly any room for it."]
-	quest.16E5CBFC6E6475D3.quest_desc: ["Give it a plan, gunpowder and the blocks, and it shoots the whole building into place."]
-	quest.1799D22748F6AFF9.quest_desc: ["A real lift with floors. Set a Redstone Contact at each stop."]
+	quest.16E5CBFC6E6475D3.quest_desc: ["Give it a plan, {*:gunpowder} and the blocks, and it shoots the whole building into place."]
+	quest.1799D22748F6AFF9.quest_desc: ["A real lift with floors. Set a {*:Redstone Contact} at each stop."]
 	quest.179E0F83CB756996.quest_desc: ["Seat someone beside it, and order anything you own from the list."]
 	quest.17D11C42D9BBCD52.quest_desc: ["Set out your goods and name a price."]
 	quest.17D11C42D9BBCD52.title: "Open for business"
@@ -42,8 +42,8 @@
 	quest.1B320BF4E1DFA853.quest_desc: ["Ding."]
 	quest.1B77506D33645E84.quest_desc: ["Holds on to a row of blocks, without glue."]
 	quest.1BBB1953C6BFFBAF.quest_desc: ["A signal again and again, as often as you set."]
-	quest.1BD0581628BAB421.quest_desc: ["Set the exact speed you want for the large cogwheel on top. Needs a Precision Mechanism."]
-	quest.1C8FD48535F817BC.quest_desc: ["Empties buckets and bottles into the tank beside it."]
+	quest.1BD0581628BAB421.quest_desc: ["Set the exact speed you want for the large cogwheel on top. Needs a {*:Precision Mechanism}."]
+	quest.1C8FD48535F817BC.quest_desc: ["Empties {*:buckets} and bottles into the tank beside it."]
 	quest.1D0DF71DFBD1F7A4.quest_desc: ["Andesite with a little zinc or iron. Nearly everything in Create starts here, and nothing in it needs cables: it all runs on things that turn. Hold W over any part to see it at work."]
 	quest.1D0DF71DFBD1F7A4.title: "&6Create"
 	quest.1D2096F6843F588A.quest_desc: ["Shoots what you grew. Every vegetable flies in its own way."]
@@ -63,7 +63,7 @@
 	quest.322DA299AD6C1F21.quest_desc: ["For liquids on a contraption."]
 	quest.32487FBDC6150073.quest_desc: ["Goes by what a thing is like: can be eaten, is enchanted, comes from this mod."]
 	quest.329CEDBF6A6CD497.quest_desc: ["Blocks of this in a row all turn together."]
-	quest.329FB284A7F38467.quest_desc: ["Rose Quartz, polished with Sand Paper."]
+	quest.329FB284A7F38467.quest_desc: ["{*:Rose Quartz}, polished with {*:Sand Paper}."]
 	quest.32FC8DA78AFD9F04.quest_desc: ["Use it on two carts to join them."]
 	quest.33CA527B55BC92D0.quest_desc: ["Sit behind them and drive."]
 	quest.3447A3EA7AC42412.quest_desc: ["Set it over a belt. Side by side they share things out."]
@@ -75,13 +75,13 @@
 	quest.37D82A0BB3594BBB.quest_desc: ["Sorts and splits a belt by filters."]
 	quest.383E06ACB2F81CB8.quest_desc: ["Hurts nobody, but sends them flying."]
 	quest.384230B935B10BD4.quest_desc: ["Berries under a spout of chocolate."]
-	quest.3922F23AB495F0D9.quest_desc: ["Netherite, on a smithing table."]
+	quest.3922F23AB495F0D9.quest_desc: ["Netherite, on a {*:smithing table}."]
 	quest.393D3FBF1CEFD708.quest_desc: ["Half a radio."]
 	quest.39BAEB94BAF64E11.quest_desc: ["Puts an order back together when it comes in several parcels."]
 	quest.39C579065B8F29E4.quest_desc: ["Give it to whoever sits in front, a blaze or a villager, and he drives for you."]
 	quest.39DB2393D745E8AC.quest_desc: ["A large one beside a small one doubles the speed, or halves it."]
 	quest.39FFFC67E452FA4B.quest_desc: ["A little program: turn so far, wait, turn back."]
-	quest.3A24608BE2BDF50D.quest_desc: ["Blow through water to wash, through fire to smoke, through lava to smelt, through soul fire to haunt."]
+	quest.3A24608BE2BDF50D.quest_desc: ["Blow through water to wash, through fire to smoke, through lava to smelt, through {*:soul fire} to haunt."]
 	quest.3A639C143A552A18.quest_desc: ["Tills, and clears snow and rails out of the way."]
 	quest.3B5BED1F37925099.quest_desc: ["A little wheel for a little turn."]
 	quest.3B5BED1F37925099.title: "By hand"
@@ -89,7 +89,7 @@
 	quest.3B6BE91957920C7B.title: "&eFor yourself"
 	quest.3BB7F42E5D0A6A3B.quest_desc: ["Sorts parcels by the name on them."]
 	quest.3BDAA967CF7FC816.quest_desc: ["Gives a signal when the right thing passes."]
-	quest.3C0730B40D2D6B19.quest_desc: ["Powdered Obsidian, filled with lava and pressed. For trains, which must not bend."]
+	quest.3C0730B40D2D6B19.quest_desc: ["Powdered {*:Obsidian}, filled with lava and pressed. For trains, which must not bend."]
 	quest.3C51D424D24BED54.quest_desc: ["Carries rotation in a straight line. Sneak and use a wrench to pick parts up again."]
 	quest.3C51D424D24BED54.title: "&eThings that turn"
 	quest.3C78EB0AE416177B.quest_desc: ["Copper and zinc, mixed hot. The second half of Create is made of brass. Any mod's will do."]
@@ -99,7 +99,7 @@
 	quest.3D71FFFB122BF8BB.quest_desc: ["Flowing water turns it. Any planks change its look."]
 	quest.3DF6B6B7E6992E67.quest_desc: ["Lights up when touched. Only one in a group stays lit."]
 	quest.3EBF907204308430.quest_desc: ["A recipe on the wall. Use it to craft without a table."]
-	quest.3F4D6711A7BB7E85.quest_desc: ["Join them into one large crafting table, larger than three by three."]
+	quest.3F4D6711A7BB7E85.quest_desc: ["Join them into one large {*:crafting table}, larger than three by three."]
 	quest.3FF0FC1DFD2A5374.quest_desc: ["Puts things onto a belt, or takes them off into a chest."]
 	quest.503369AE5E8156E0.quest_desc: ["A small step that can look like anything."]
 	quest.50E1C572E29313EA.quest_desc: ["Presses plates out of ingots, on a depot or a belt. Over a basin it packs things together."]
@@ -113,9 +113,9 @@
 	quest.530E0B783B825260.title: "&eThings on the move"
 	quest.53106BE90ED05DD8.quest_desc: ["Use any block on one, and it looks the same."]
 	quest.53106BE90ED05DD8.title: "Copycats"
-	quest.54BABEAA78B7AC25.quest_desc: ["Use andesite alloy on a stripped log. No crafting table needed."]
+	quest.54BABEAA78B7AC25.quest_desc: ["Use andesite alloy on a stripped log. No {*:crafting table} needed."]
 	quest.54ED5259E9ED4999.quest_desc: ["Turns parts around, and takes them down."]
-	quest.5503B5CC8034FF83.quest_desc: ["A gold sheet on a belt, passing the same deployers five times: a small cog, a large cog, an iron nugget. Sometimes it goes wrong."]
+	quest.5503B5CC8034FF83.quest_desc: ["A gold sheet on a belt, passing the same deployers five times: a small cog, a large cog, an {*:iron nugget}. Sometimes it goes wrong."]
 	quest.559182295C661290.quest_desc: ["Join them up to three wide and 32 high."]
 	quest.55B8E07413FE3DCB.quest_desc: ["Switches single tools on a moving machine on and off."]
 	quest.5603F86D4043282C.quest_desc: ["Ride along. Monsters and villagers can sit too."]
@@ -148,12 +148,12 @@
 	quest.5F454DE8BC42EC9E.quest_desc: ["Its ore looks a little green, and lies all over the underground."]
 	quest.5F454DE8BC42EC9E.title: "Zinc"
 	quest.5F6A650331ABB7B9.quest_desc: ["Shows a thing, and gives a signal when you bring the same."]
-	quest.7060FEFA2CCCD30F.quest_desc: ["Obsidian, crushed. Any mod's will do."]
+	quest.7060FEFA2CCCD30F.quest_desc: ["{*:Obsidian}, crushed. Any mod's will do."]
 	quest.7060FEFA2CCCD30F.title: "Powdered Obsidian"
 	quest.717704A96F05183D.quest_desc: ["A list of things to let through, or to keep out. Set it by using it in the air."]
 	quest.717704A96F05183D.title: "Filters"
 	quest.7264F62CE0983213.quest_desc: ["Paves a road as it passes."]
-	quest.7299EF5B47A37707.quest_desc: ["Brass Casing, with a Sturdy Sheet used on it."]
+	quest.7299EF5B47A37707.quest_desc: ["{*:Brass Casing}, with a {*:Sturdy Sheet} used on it."]
 	quest.7299EF5B47A37707.title: "&eTrains"
 	quest.7330E97BA74661C4.quest_desc: ["Cuts logs and stone. Pointing sideways it fells whole trees."]
 	quest.733F79E6CC1C1761.quest_desc: ["Takes from here and puts there, over anything between. Pick the places before you set it down."]
@@ -186,12 +186,12 @@
 	quest.7C60A425B4A5EC53.title: "The box"
 	quest.7CB84ABD44E4B722.quest_desc: ["The same with copper. Used for everything that holds a liquid."]
 	quest.7D64E9C640C3EA7E.quest_desc: ["Does what your hand does: uses, places and hits."]
-	quest.7DFBAFA6955CDF62.quest_desc: ["Flour, washed by a fan. Or flour and water, mixed."]
+	quest.7DFBAFA6955CDF62.quest_desc: ["{*:Flour}, washed by a fan. Or flour and water, mixed."]
 	quest.7DFBAFA6955CDF62.title: "&eIn the kitchen"
 	quest.7E5939B1C9281693.quest_desc: ["Gives a signal while a train goes over it."]
 	quest.7E5F894AC694F0EA.quest_desc: ["This one pulls it back."]
 	quest.7F00CA52F9B89685.quest_desc: ["Sits on a tank of water with fire below. The strongest of all, and it grows with the size of the boiler."]
-	quest.7F5B0642EB2D8D62.quest_desc: ["Hang the first one in the breath of soul fire. This one shows where monsters could appear."]
+	quest.7F5B0642EB2D8D62.quest_desc: ["Hang the first one in the breath of {*:soul fire}. This one shows where monsters could appear."]
 	quest.7F81B1DED4F1E6EA.quest_desc: ["Use a wrench on one to make a window."]
 	quest.7F81B1DED4F1E6EA.title: "&eLiquids"
 	quest.7FAD6EB9C48CD396.quest_desc: ["Sends the same order each time it gets a signal."]

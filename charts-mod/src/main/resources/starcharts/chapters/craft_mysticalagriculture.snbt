@@ -6,6 +6,188 @@
 	group: "1D3B51E0C0F93158"
 	icon: { id: "mysticalagriculture:master_infusion_crystal" }
 	id: "3311770263D01F85"
+	images: [
+		{
+			height: 6.533333333333333d
+			id: "3799FA23C3AF1DC1"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: 1.91d
+			y: 2.12d
+		}
+		{
+			height: 21.233333333333334d
+			id: "13899E5EA494F2CE"
+			image: "starcharts:textures/quests/orbit384.png"
+			order: -9
+			rotation: 0.0d
+			width: 21.233333333333334d
+			x: 6.92d
+			y: 7.7d
+		}
+		{
+			height: 4.433333333333334d
+			id: "37B7E6C4C14D9BC1"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 14.29d
+			y: 13.92d
+		}
+		{
+			height: 4.433333333333334d
+			id: "18DCA115F636C5C8"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 17.61d
+			y: 12.39d
+		}
+		{
+			height: 4.433333333333334d
+			id: "7344227BA2061F1A"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 21.43d
+			y: 15.61d
+		}
+		{
+			height: 4.2d
+			id: "3D61EE35917A45CE"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.2d
+			x: -8.23d
+			y: -6.17d
+		}
+		{
+			height: 4.433333333333334d
+			id: "115A664CC5EC206F"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 5.58d
+			y: -0.81d
+		}
+		{
+			height: 6.533333333333333d
+			id: "745B628369D2AEBF"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: -2.74d
+			y: 14.3d
+		}
+		{
+			height: 10.033333333333333d
+			id: "18D9CFAA34E2DC8D"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.033333333333333d
+			x: -2.74d
+			y: 14.3d
+		}
+		{
+			height: 10.266666666666667d
+			id: "38C491893DC08C40"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.266666666666667d
+			x: 11.51d
+			y: 19.66d
+		}
+		{
+			height: 13.766666666666667d
+			id: "11F94E9365FCF4FF"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 13.766666666666667d
+			x: 11.51d
+			y: 19.66d
+		}
+		{
+			height: 10.966666666666669d
+			id: "1846218D06A6FC01"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.966666666666669d
+			x: 17.62d
+			y: 8.69d
+		}
+		{
+			height: 14.466666666666669d
+			id: "7D550856D22A21AD"
+			image: "starcharts:textures/quests/orbit256.png"
+			order: -9
+			rotation: 0.0d
+			width: 14.466666666666669d
+			x: 17.62d
+			y: 8.69d
+		}
+		{
+			height: 5.833333333333334d
+			id: "101ACB5C1048AE1A"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: 25.34d
+			y: 16.67d
+		}
+		{
+			height: 9.333333333333334d
+			id: "17FBE956B0A9A4CD"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 9.333333333333334d
+			x: 25.34d
+			y: 16.67d
+		}
+		{
+			height: 7.466666666666668d
+			id: "1EE6768E4D1F03A9"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.466666666666668d
+			x: -8.41d
+			y: -1.5d
+		}
+		{
+			height: 10.966666666666669d
+			id: "1F568BF9D02068F5"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.966666666666669d
+			x: -8.41d
+			y: -1.5d
+		}
+		{
+			height: 4.433333333333334d
+			id: "11A27AB730B79590"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 11.04d
+			y: 1.25d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -21,7 +203,7 @@
 				{ count: 8L, id: "165BD8B591FB6E9A", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:gems/prosperity)item(mysticalagriculture:prosperity_shard))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["382B0A2AB4513084"]
@@ -34,8 +216,8 @@
 			tasks: [
 				{ count: 16L, id: "5C3D62FD8A85B185", item: { count: 1, id: "mysticalagriculture:inferium_essence" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 1.91d
+			y: 2.12d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -46,8 +228,8 @@
 			tasks: [
 				{ count: 4L, id: "51CA5FC8425888CA", item: { count: 1, id: "mysticalagriculture:inferium_farmland" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.13d
+			y: 0.34d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -58,8 +240,8 @@
 			tasks: [
 				{ count: 2L, id: "1C9A6ADCB5795397", item: { count: 1, id: "mysticalagriculture:inferium_growth_accelerator" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 2.99d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -71,8 +253,8 @@
 			tasks: [
 				{ id: "325C5E9AC914E5FA", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_sword)item(mysticalagriculture:inferium_pickaxe)item(mysticalagriculture:inferium_shovel)item(mysticalagriculture:inferium_axe)item(mysticalagriculture:inferium_hoe)item(mysticalagriculture:inferium_bow)item(mysticalagriculture:inferium_crossbow)item(mysticalagriculture:inferium_shears)item(mysticalagriculture:inferium_fishing_rod)item(mysticalagriculture:inferium_sickle)item(mysticalagriculture:inferium_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 4.7d
+			y: 1.64d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -84,8 +266,8 @@
 			tasks: [
 				{ id: "5DE0B250906B1DBC", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_helmet)item(mysticalagriculture:inferium_chestplate)item(mysticalagriculture:inferium_leggings)item(mysticalagriculture:inferium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 4.58d
+			y: 3.05d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -96,8 +278,8 @@
 			tasks: [
 				{ id: "50E8E6B4DD73B78B", item: { count: 1, id: "mysticalagriculture:inferium_watering_can" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 2.55d
+			y: 4.88d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -108,8 +290,8 @@
 			tasks: [
 				{ id: "7A24D03D8FAE5992", item: { count: 1, id: "mysticalagriculture:inferium_seeds" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 1.13d
+			y: 4.85d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -121,8 +303,8 @@
 			tasks: [
 				{ id: "14CFBB6340AA6555", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:fertilized_essence)item(mysticalagriculture:mystical_fertilizer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 11.549999999999999d
+			x: -0.82d
+			y: 2.92d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
@@ -136,8 +318,8 @@
 			tasks: [
 				{ id: "562BA0D8FB2FFCFE", item: { count: 1, id: "mysticalagriculture:infusion_crystal" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 5.58d
+			y: 6.21d
 		}
 		{
 			dependencies: ["354109C3F1F4188F"]
@@ -153,8 +335,8 @@
 			tasks: [
 				{ id: "31FB235720389FD2", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 3.68d
+			y: 6.27d
 		}
 		{
 			dependencies: ["354109C3F1F4188F"]
@@ -167,8 +349,8 @@
 			tasks: [
 				{ count: 16L, id: "5178FD318E3281CD", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 6.92d
+			y: 7.7d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -179,8 +361,8 @@
 			tasks: [
 				{ count: 4L, id: "15C5C25EB7726BB2", item: { count: 1, id: "mysticalagriculture:prudentium_farmland" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -1.21d
+			y: 13.26d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -191,8 +373,8 @@
 			tasks: [
 				{ count: 2L, id: "163588EBE00C23EF", item: { count: 1, id: "mysticalagriculture:prudentium_growth_accelerator" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 8.92d
+			y: -1.21d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -204,8 +386,8 @@
 			tasks: [
 				{ id: "313E348C023E497F", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:prudentium_sword)item(mysticalagriculture:prudentium_pickaxe)item(mysticalagriculture:prudentium_shovel)item(mysticalagriculture:prudentium_axe)item(mysticalagriculture:prudentium_hoe)item(mysticalagriculture:prudentium_bow)item(mysticalagriculture:prudentium_crossbow)item(mysticalagriculture:prudentium_shears)item(mysticalagriculture:prudentium_fishing_rod)item(mysticalagriculture:prudentium_sickle)item(mysticalagriculture:prudentium_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 14.16d
+			y: 2.14d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -217,8 +399,8 @@
 			tasks: [
 				{ id: "19FD4F4DB3D4F06B", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:prudentium_helmet)item(mysticalagriculture:prudentium_chestplate)item(mysticalagriculture:prudentium_leggings)item(mysticalagriculture:prudentium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 2.65d
+			y: 15.78d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -231,8 +413,8 @@
 			tasks: [
 				{ id: "53E86D5E2FF48491", item: { count: 1, id: "mysticalagriculture:prudentium_watering_can" }, type: "item" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: -2.16d
+			y: 8.74d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -245,8 +427,8 @@
 			tasks: [
 				{ count: 16L, id: "12C321C19BD4E757", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 14.29d
+			y: 13.92d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
@@ -257,8 +439,8 @@
 			tasks: [
 				{ count: 4L, id: "798C81F8E812618D", item: { count: 1, id: "mysticalagriculture:tertium_farmland" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 13.03d
+			y: 18.6d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
@@ -269,12 +451,11 @@
 			tasks: [
 				{ count: 2L, id: "51ADEB507364E0FB", item: { count: 1, id: "mysticalagriculture:tertium_growth_accelerator" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 15.0d
+			y: 12.16d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:tertium_pickaxe" }
 			id: "58BB957B37E4DA54"
 			rewards: [
@@ -283,12 +464,11 @@
 			tasks: [
 				{ id: "1390F453F9182FF4", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:tertium_sword)item(mysticalagriculture:tertium_pickaxe)item(mysticalagriculture:tertium_shovel)item(mysticalagriculture:tertium_axe)item(mysticalagriculture:tertium_hoe)item(mysticalagriculture:tertium_bow)item(mysticalagriculture:tertium_crossbow)item(mysticalagriculture:tertium_shears)item(mysticalagriculture:tertium_fishing_rod)item(mysticalagriculture:tertium_sickle)item(mysticalagriculture:tertium_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 16.1d
+			y: 14.52d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:tertium_chestplate" }
 			id: "5D2229A54A80C583"
 			rewards: [
@@ -297,12 +477,11 @@
 			tasks: [
 				{ id: "591198D003081371", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:tertium_helmet)item(mysticalagriculture:tertium_chestplate)item(mysticalagriculture:tertium_leggings)item(mysticalagriculture:tertium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: 15.19d
+			y: 15.6d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
-			hide_dependency_lines: true
 			id: "1174E4666C43E2DE"
 			rewards: [
 				{ count: 16, id: "7FA536725C54E1DB", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, type: "item" }
@@ -312,8 +491,8 @@
 			tasks: [
 				{ id: "5E49C547C68062A2", item: { count: 1, id: "mysticalagriculture:tertium_watering_can" }, type: "item" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: 12.67d
+			y: 14.91d
 		}
 		{
 			dependencies: ["5AFC69FFE1CC5D4C"]
@@ -326,8 +505,8 @@
 			tasks: [
 				{ count: 16L, id: "78796FA6E8541F21", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: 17.61d
+			y: 12.39d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
@@ -338,8 +517,8 @@
 			tasks: [
 				{ count: 4L, id: "7347351ACC026835", item: { count: 1, id: "mysticalagriculture:imperium_farmland" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: 17.61d
+			y: 10.54d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
@@ -350,12 +529,11 @@
 			tasks: [
 				{ count: 2L, id: "775C422BBE5E71EB", item: { count: 1, id: "mysticalagriculture:imperium_growth_accelerator" }, type: "item" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: 16.31d
+			y: 11.0d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:imperium_pickaxe" }
 			id: "3017CFD39FBD2FED"
 			rewards: [
@@ -364,12 +542,11 @@
 			tasks: [
 				{ id: "7F86A84A71C1B485", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:imperium_sword)item(mysticalagriculture:imperium_pickaxe)item(mysticalagriculture:imperium_shovel)item(mysticalagriculture:imperium_axe)item(mysticalagriculture:imperium_hoe)item(mysticalagriculture:imperium_bow)item(mysticalagriculture:imperium_crossbow)item(mysticalagriculture:imperium_shears)item(mysticalagriculture:imperium_fishing_rod)item(mysticalagriculture:imperium_sickle)item(mysticalagriculture:imperium_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 40.25d
-			y: 1.65d
+			x: 18.91d
+			y: 11.01d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:imperium_chestplate" }
 			id: "5154FDEB59BD0517"
 			rewards: [
@@ -378,12 +555,11 @@
 			tasks: [
 				{ id: "19120DB4673BF68C", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:imperium_helmet)item(mysticalagriculture:imperium_chestplate)item(mysticalagriculture:imperium_leggings)item(mysticalagriculture:imperium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 40.25d
-			y: 3.3d
+			x: 19.5d
+			y: 12.28d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
-			hide_dependency_lines: true
 			id: "52D516566B14231A"
 			rewards: [
 				{ count: 16, id: "34F64BD576B090A1", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, type: "item" }
@@ -393,8 +569,8 @@
 			tasks: [
 				{ id: "7B649200A2D6A107", item: { count: 1, id: "mysticalagriculture:imperium_watering_can" }, type: "item" }
 			]
-			x: 40.25d
-			y: 4.949999999999999d
+			x: 17.82d
+			y: 14.28d
 		}
 		{
 			dependencies: ["5AF9F52402068241"]
@@ -408,8 +584,8 @@
 			tasks: [
 				{ count: 16L, id: "7AF3BE685F6CA705", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: 21.43d
+			y: 15.61d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -420,8 +596,8 @@
 			tasks: [
 				{ count: 4L, id: "56940C1720FF5254", item: { count: 1, id: "mysticalagriculture:supremium_farmland" }, type: "item" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: 23.55d
+			y: 16.19d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -432,8 +608,8 @@
 			tasks: [
 				{ count: 2L, id: "74ACB609E3C2404B", item: { count: 1, id: "mysticalagriculture:supremium_growth_accelerator" }, type: "item" }
 			]
-			x: 43.75d
-			y: 3.3d
+			x: 23.09d
+			y: 14.72d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -445,8 +621,8 @@
 			tasks: [
 				{ id: "36C784825CC4A292", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:supremium_sword)item(mysticalagriculture:supremium_pickaxe)item(mysticalagriculture:supremium_shovel)item(mysticalagriculture:supremium_axe)item(mysticalagriculture:supremium_hoe)item(mysticalagriculture:supremium_bow)item(mysticalagriculture:supremium_crossbow)item(mysticalagriculture:supremium_shears)item(mysticalagriculture:supremium_fishing_rod)item(mysticalagriculture:supremium_sickle)item(mysticalagriculture:supremium_scythe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 43.75d
-			y: 4.949999999999999d
+			x: 22.42d
+			y: 17.22d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -458,8 +634,8 @@
 			tasks: [
 				{ id: "129D77E632A1C2FF", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:supremium_helmet)item(mysticalagriculture:supremium_chestplate)item(mysticalagriculture:supremium_leggings)item(mysticalagriculture:supremium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 43.75d
-			y: 6.6d
+			x: 21.04d
+			y: 17.46d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -472,12 +648,11 @@
 			tasks: [
 				{ id: "3E35E35381A7DCDC", item: { count: 1, id: "mysticalagriculture:supremium_watering_can" }, type: "item" }
 			]
-			x: 43.75d
-			y: 8.25d
+			x: 19.56d
+			y: 15.33d
 		}
 		{
 			dependencies: ["382B0A2AB4513084"]
-			hide_dependency_lines: true
 			id: "1009CAD7E01DCFED"
 			rewards: [
 				{ id: "16B3DD67EB6F1EC8", type: "xp", xp: 100 }
@@ -487,8 +662,8 @@
 			tasks: [
 				{ id: "1E3E2A8C92287710", item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }, type: "item" }
 			]
-			x: 63.0d
-			y: 0.0d
+			x: -3.58d
+			y: -3.98d
 		}
 		{
 			dependencies: ["1009CAD7E01DCFED"]
@@ -502,8 +677,8 @@
 			tasks: [
 				{ id: "756ADBBBAE1804DE", item: { count: 1, id: "mysticalagriculture:infusion_altar" }, type: "item" }
 			]
-			x: 64.75d
-			y: 0.0d
+			x: -1.69d
+			y: -3.3d
 		}
 		{
 			dependencies: ["7A673DCB997651D5"]
@@ -514,8 +689,8 @@
 			tasks: [
 				{ count: 8L, id: "32D9DF640A9B1963", item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }, type: "item" }
 			]
-			x: 66.5d
-			y: 0.0d
+			x: -0.95d
+			y: -5.05d
 		}
 		{
 			dependencies: ["7A673DCB997651D5"]
@@ -527,8 +702,8 @@
 			tasks: [
 				{ count: 4L, id: "7C53EEECE9E62115", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:air_agglomeratio)item(mysticalagriculture:earth_agglomeratio)item(mysticalagriculture:water_agglomeratio)item(mysticalagriculture:fire_agglomeratio)item(mysticalagriculture:nature_agglomeratio)item(mysticalagriculture:dye_agglomeratio)item(mysticalagriculture:nether_agglomeratio)item(mysticalagriculture:coral_agglomeratio)item(mysticalagriculture:honey_agglomeratio)item(mysticalagriculture:prismarine_agglomeratio)item(mysticalagriculture:end_agglomeratio))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 66.5d
-			y: 1.65d
+			x: 0.1d
+			y: -2.66d
 		}
 		{
 			dependencies: ["1009CAD7E01DCFED"]
@@ -539,8 +714,8 @@
 			tasks: [
 				{ id: "5F6329DE732CFB3F", item: { count: 1, id: "mysticalagriculture:seed_reprocessor" }, type: "item" }
 			]
-			x: 64.75d
-			y: 1.65d
+			x: -2.83d
+			y: -5.73d
 		}
 		{
 			dependencies: ["7A673DCB997651D5"]
@@ -556,8 +731,8 @@
 			tasks: [
 				{ id: "548079E0CC2ADD6B", item: { count: 1, id: "mysticalagriculture:harvester" }, type: "item" }
 			]
-			x: 66.5d
-			y: 3.3d
+			x: -2.23d
+			y: -1.48d
 		}
 		{
 			dependencies: ["1009CAD7E01DCFED"]
@@ -570,8 +745,8 @@
 			tasks: [
 				{ count: 8L, id: "76940582B363C3EA", item: { count: 1, id: "mysticalagriculture:soulstone" }, type: "item" }
 			]
-			x: 68.25d
-			y: 0.0d
+			x: -5.5d
+			y: -4.93d
 		}
 		{
 			dependencies: ["70E392FDB64C1CDB"]
@@ -582,8 +757,8 @@
 			tasks: [
 				{ count: 4L, id: "1F514DECA2B9B116", item: { count: 1, id: "mysticalagriculture:soulium_dust" }, type: "item" }
 			]
-			x: 70.0d
-			y: 0.0d
+			x: -7.34d
+			y: -4.72d
 		}
 		{
 			dependencies: ["76FAB137BE1882F1"]
@@ -597,8 +772,8 @@
 			tasks: [
 				{ id: "1122D39E6C952E81", item: { count: 1, id: "mysticalagriculture:soulium_dagger" }, type: "item" }
 			]
-			x: 71.75d
-			y: 1.65d
+			x: -8.23d
+			y: -6.17d
 		}
 		{
 			dependencies: ["304E16106783FBEA"]
@@ -609,8 +784,8 @@
 			tasks: [
 				{ count: 2L, id: "5A0F64E459CB96DE", item: { count: 1, id: "mysticalagriculture:soul_jar" }, type: "item" }
 			]
-			x: 73.5d
-			y: 1.65d
+			x: -9.46d
+			y: -4.92d
 		}
 		{
 			dependencies: ["304E16106783FBEA"]
@@ -621,8 +796,8 @@
 			tasks: [
 				{ id: "764D37EAF54F6673", item: { count: 1, id: "mysticalagriculture:soul_extractor" }, type: "item" }
 			]
-			x: 73.5d
-			y: 3.3d
+			x: -9.97d
+			y: -6.36d
 		}
 		{
 			dependencies: ["76FAB137BE1882F1"]
@@ -633,8 +808,8 @@
 			tasks: [
 				{ id: "3E8E2147F5A0BD48", item: { count: 1, id: "mysticalagriculture:soulium_seed_base" }, type: "item" }
 			]
-			x: 71.75d
-			y: 0.0d
+			x: -7.83d
+			y: -3.25d
 		}
 		{
 			dependencies: ["304E16106783FBEA"]
@@ -645,8 +820,8 @@
 			tasks: [
 				{ id: "5F5044AA1E8AB2C6", item: { count: 1, id: "mysticalagriculture:soulium_spawner" }, type: "item" }
 			]
-			x: 73.5d
-			y: 4.949999999999999d
+			x: -9.15d
+			y: -7.66d
 		}
 		{
 			dependencies: ["304E16106783FBEA"]
@@ -657,8 +832,8 @@
 			tasks: [
 				{ id: "78D5DEAA79355391", item: { count: 1, id: "mysticalagriculture:experience_capsule" }, type: "item" }
 			]
-			x: 73.5d
-			y: 6.6d
+			x: -7.62d
+			y: -7.81d
 		}
 		{
 			dependencies: ["304E16106783FBEA"]
@@ -671,8 +846,8 @@
 			tasks: [
 				{ id: "372D239DA6B7360A", item: { count: 1, id: "mysticalagriculture:blank_skull" }, type: "item" }
 			]
-			x: 73.5d
-			y: 8.25d
+			x: -6.56d
+			y: -6.7d
 		}
 		{
 			dependencies: ["3431139B23F25013"]
@@ -685,8 +860,8 @@
 			tasks: [
 				{ count: 4L, id: "107078D5A6128239", item: { count: 1, id: "mysticalagriculture:essence_vessel" }, type: "item" }
 			]
-			x: 43.75d
-			y: 1.65d
+			x: 18.97d
+			y: 17.33d
 		}
 		{
 			dependencies: ["3C3FE761853B82F0"]
@@ -697,8 +872,8 @@
 			tasks: [
 				{ id: "1139F4310F8760E8", item: { count: 1, id: "mysticalagriculture:awakening_altar" }, type: "item" }
 			]
-			x: 45.5d
-			y: 3.3d
+			x: 19.96d
+			y: 18.95d
 		}
 		{
 			dependencies: ["3C3FE761853B82F0"]
@@ -709,8 +884,8 @@
 			tasks: [
 				{ count: 4L, id: "3005DB71B67056D7", item: { count: 1, id: "mysticalagriculture:awakening_pedestal" }, type: "item" }
 			]
-			x: 45.5d
-			y: 4.949999999999999d
+			x: 17.79d
+			y: 15.83d
 		}
 		{
 			dependencies: ["3C3FE761853B82F0"]
@@ -724,12 +899,11 @@
 			tasks: [
 				{ count: 4L, id: "3DE1A932B3940C98", item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }, type: "item" }
 			]
-			x: 45.5d
-			y: 1.65d
+			x: 17.32d
+			y: 18.47d
 		}
 		{
 			dependencies: ["7BAD9C96A5F3566E"]
-			hide_dependency_lines: true
 			id: "546532AA6D1580E3"
 			rewards: [
 				{ id: "17389813CEF85D42", type: "xp", xp: 1000 }
@@ -737,12 +911,11 @@
 			tasks: [
 				{ id: "72AC1D8174BA7D9D", item: { count: 1, id: "mysticalagriculture:awakened_supremium_growth_accelerator" }, type: "item" }
 			]
-			x: 47.25d
-			y: 26.4d
+			x: 17.65d
+			y: 20.34d
 		}
 		{
 			dependencies: ["7BAD9C96A5F3566E"]
-			hide_dependency_lines: true
 			icon: { id: "mysticalagriculture:awakened_supremium_chestplate" }
 			id: "3FF24BF1236E6B7C"
 			rewards: [
@@ -756,12 +929,11 @@
 			tasks: [
 				{ id: "718CB61F4002DC48", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:awakened_supremium_helmet)item(mysticalagriculture:awakened_supremium_chestplate)item(mysticalagriculture:awakened_supremium_leggings)item(mysticalagriculture:awakened_supremium_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 28.049999999999997d
+			x: 15.68d
+			y: 17.51d
 		}
 		{
 			dependencies: ["1F26F6E1C56D78E2"]
-			hide_dependency_lines: true
 			id: "7386973BF8741F7A"
 			rewards: [
 				{ id: "1A4D3CA024ECA3FE", type: "xp", xp: 100 }
@@ -771,8 +943,8 @@
 			tasks: [
 				{ id: "52BAF5D0D1999A7F", item: { count: 1, id: "mysticalagriculture:tinkering_table" }, type: "item" }
 			]
-			x: 54.25d
-			y: 0.0d
+			x: -9.11d
+			y: 13.24d
 		}
 		{
 			dependencies: ["7386973BF8741F7A"]
@@ -783,8 +955,8 @@
 			tasks: [
 				{ id: "1EE8FD2A9A16ADCF", item: { count: 1, id: "mysticalagriculture:unattuned_augment" }, type: "item" }
 			]
-			x: 56.0d
-			y: 0.0d
+			x: -9.83d
+			y: 14.94d
 		}
 		{
 			dependencies: ["5E6F72AF291E5923"]
@@ -799,8 +971,8 @@
 			tasks: [
 				{ id: "1FDF4566040303D3", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:speed_i_augment)item(mysticalagriculture:jump_boost_i_augment)item(mysticalagriculture:night_vision_augment)item(mysticalagriculture:flight_augment)item(mysticalagriculture:step_assist_augment)item(mysticalagriculture:absorption_i_augment)item(mysticalagriculture:health_boost_i_augment)item(mysticalagriculture:mining_aoe_i_augment)item(mysticalagriculture:attack_aoe_i_augment)item(mysticalagriculture:no_fall_damage_augment)item(mysticalagriculture:water_breathing_augment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 57.75d
-			y: 0.0d
+			x: -9.34d
+			y: 16.57d
 		}
 		{
 			dependencies: ["7386973BF8741F7A"]
@@ -811,8 +983,8 @@
 			tasks: [
 				{ id: "71E0587FDB6C638D", item: { count: 1, id: "mysticalagriculture:machine_frame" }, type: "item" }
 			]
-			x: 56.0d
-			y: 1.65d
+			x: -8.59d
+			y: 11.47d
 		}
 		{
 			dependencies: ["554E9BBE32FBDACC"]
@@ -823,8 +995,8 @@
 			tasks: [
 				{ id: "3B93E5A3DBD5ECB4", item: { count: 1, id: "mysticalagriculture:furnace" }, type: "item" }
 			]
-			x: 57.75d
-			y: 1.65d
+			x: -8.15d
+			y: 9.98d
 		}
 		{
 			dependencies: ["57E56C031E6DA43F"]
@@ -835,8 +1007,8 @@
 			tasks: [
 				{ id: "7734B4D9680C9656", item: { count: 1, id: "mysticalagriculture:upgrade_base" }, type: "item" }
 			]
-			x: 59.5d
-			y: 0.0d
+			x: -7.65d
+			y: 16.81d
 		}
 		{
 			dependencies: ["78BA8B5736FD5997"]
@@ -848,8 +1020,8 @@
 			tasks: [
 				{ id: "78B435197747A68C", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_upgrade)item(mysticalagriculture:prudentium_upgrade)item(mysticalagriculture:tertium_upgrade)item(mysticalagriculture:imperium_upgrade)item(mysticalagriculture:supremium_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 61.25d
-			y: 0.0d
+			x: -6.12d
+			y: 17.02d
 		}
 		{
 			dependencies: ["57E56C031E6DA43F"]
@@ -863,8 +1035,8 @@
 			tasks: [
 				{ id: "162AD0BFBF547CF0", item: { count: 1, id: "mysticalagriculture:enchanter" }, type: "item" }
 			]
-			x: 59.5d
-			y: 1.65d
+			x: -10.75d
+			y: 17.84d
 		}
 		{
 			dependencies: ["7386973BF8741F7A"]
@@ -877,8 +1049,8 @@
 			tasks: [
 				{ id: "114CB6D7AF64A7DA", item: { count: 1, id: "mysticalagriculture:watering_can" }, type: "item" }
 			]
-			x: 56.0d
-			y: 3.3d
+			x: -10.9d
+			y: 12.6d
 		}
 		{
 			dependencies: ["5B086ECA66404F96"]
@@ -891,8 +1063,8 @@
 			tasks: [
 				{ id: "1AB4001C0A90E0D1", item: { count: 1, id: "mysticalagriculture:wood_seeds" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 5.58d
+			y: -0.81d
 		}
 		{
 			dependencies: ["79416C3DECBCD202"]
@@ -903,8 +1075,8 @@
 			tasks: [
 				{ id: "129790ECA4FB4E63", item: { count: 1, id: "mysticalagriculture:stone_seeds" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 4.21d
+			y: -2.13d
 		}
 		{
 			dependencies: ["79416C3DECBCD202"]
@@ -915,8 +1087,8 @@
 			tasks: [
 				{ id: "3E930CDBA69CCC5E", item: { count: 1, id: "mysticalagriculture:dirt_seeds" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 6.19d
+			y: -2.61d
 		}
 		{
 			dependencies: ["79416C3DECBCD202"]
@@ -927,8 +1099,8 @@
 			tasks: [
 				{ id: "1B57F93C3A6CC29A", item: { count: 1, id: "mysticalagriculture:ice_seeds" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 7.47d
+			y: -1.02d
 		}
 		{
 			dependencies: ["79416C3DECBCD202"]
@@ -941,8 +1113,8 @@
 			tasks: [
 				{ id: "790678F77DC454F9", item: { count: 1, id: "mysticalagriculture:deepslate_seeds" }, type: "item" }
 			]
-			x: 8.75d
-			y: 6.6d
+			x: 6.56d
+			y: 0.81d
 		}
 		{
 			dependencies: ["177C2ABBA5AEBFED"]
@@ -955,8 +1127,8 @@
 			tasks: [
 				{ id: "19B5AB4085B6FC51", item: { count: 1, id: "mysticalagriculture:nature_seeds" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -2.74d
+			y: 14.3d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -967,8 +1139,8 @@
 			tasks: [
 				{ id: "5C62D16C41FC19A5", item: { count: 1, id: "mysticalagriculture:dye_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -0.29d
+			y: 15.72d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -979,8 +1151,8 @@
 			tasks: [
 				{ id: "359D39AA8280FBDA", item: { count: 1, id: "mysticalagriculture:nether_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -1.28d
+			y: 16.73d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -991,8 +1163,8 @@
 			tasks: [
 				{ id: "721BB2B0059B8323", item: { count: 1, id: "mysticalagriculture:coal_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -2.64d
+			y: 17.13d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1003,8 +1175,8 @@
 			tasks: [
 				{ id: "17A77F6BFF0C8642", item: { count: 1, id: "mysticalagriculture:coral_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: -4.02d
+			y: 16.83d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1015,8 +1187,8 @@
 			tasks: [
 				{ id: "3D99BBAB5A696DA0", item: { count: 1, id: "mysticalagriculture:honey_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: -5.08d
+			y: 15.9d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1027,8 +1199,8 @@
 			tasks: [
 				{ id: "537C0C8207075EB4", item: { count: 1, id: "mysticalagriculture:amethyst_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 8.25d
+			x: -5.56d
+			y: 14.57d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1039,8 +1211,8 @@
 			tasks: [
 				{ id: "702DC0337D8EA851", item: { count: 1, id: "mysticalagriculture:rubber_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 9.899999999999999d
+			x: -5.34d
+			y: 13.17d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1051,8 +1223,8 @@
 			tasks: [
 				{ id: "18B98B0491EF670C", item: { count: 1, id: "mysticalagriculture:silicon_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 11.549999999999999d
+			x: -4.48d
+			y: 12.05d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1063,8 +1235,8 @@
 			tasks: [
 				{ id: "553F44652A2A6C14", item: { count: 1, id: "mysticalagriculture:sulfur_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 13.2d
+			x: -3.18d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1075,8 +1247,8 @@
 			tasks: [
 				{ id: "30C488365ACF5965", item: { count: 1, id: "mysticalagriculture:aluminum_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 14.85d
+			x: 1.01d
+			y: 16.47d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1087,8 +1259,8 @@
 			tasks: [
 				{ id: "51C8CE254FDB67AB", item: { count: 1, id: "mysticalagriculture:saltpeter_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 16.5d
+			x: -0.51d
+			y: 18.02d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1099,8 +1271,8 @@
 			tasks: [
 				{ id: "33934ABBF4C93723", item: { count: 1, id: "mysticalagriculture:grains_of_infinity_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 18.15d
+			x: -2.58d
+			y: 18.63d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
@@ -1111,12 +1283,11 @@
 			tasks: [
 				{ id: "105D9C8B9496E62E", item: { count: 1, id: "mysticalagriculture:marble_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 19.799999999999997d
+			x: -4.69d
+			y: 18.17d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
-			hide_dependency_lines: true
 			id: "1437207F95DD8EC4"
 			rewards: [
 				{ id: "1254EEB6BA2E65FE", type: "xp", xp: 100 }
@@ -1124,12 +1295,11 @@
 			tasks: [
 				{ id: "533BA121CF54685D", item: { count: 1, id: "mysticalagriculture:limestone_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 21.45d
+			x: -7.06d
+			y: 14.71d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
-			hide_dependency_lines: true
 			id: "1E858040D677FBF0"
 			rewards: [
 				{ id: "1FA754CE508582F6", type: "xp", xp: 100 }
@@ -1137,12 +1307,11 @@
 			tasks: [
 				{ id: "307F91BD38540CB3", item: { count: 1, id: "mysticalagriculture:menril_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 23.099999999999998d
+			x: -6.72d
+			y: 12.58d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
-			hide_dependency_lines: true
 			id: "792AA68758FF5E8A"
 			rewards: [
 				{ id: "7C081B958941A01F", type: "xp", xp: 100 }
@@ -1150,12 +1319,11 @@
 			tasks: [
 				{ id: "72DC1EF86EBE95CB", item: { count: 1, id: "mysticalagriculture:kivi_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 24.75d
+			x: -5.39d
+			y: 10.87d
 		}
 		{
 			dependencies: ["3E08EE0248058196"]
-			hide_dependency_lines: true
 			id: "7392B4C005E972B9"
 			rewards: [
 				{ count: 8, id: "1284E5A3D102B50C", item: { count: 1, id: "mysticalagriculture:prudentium_essence" }, type: "item" }
@@ -1165,8 +1333,8 @@
 			tasks: [
 				{ id: "3E15D97C858328E1", item: { count: 1, id: "mysticalagriculture:unexplored_wood_seeds" }, type: "item" }
 			]
-			x: 19.25d
-			y: 26.4d
+			x: -3.4d
+			y: 10.01d
 		}
 		{
 			dependencies: ["37A7B073BA5E4DD7"]
@@ -1179,8 +1347,8 @@
 			tasks: [
 				{ id: "7E850DC96953509F", item: { count: 1, id: "mysticalagriculture:iron_seeds" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 11.51d
+			y: 19.66d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1191,8 +1359,8 @@
 			tasks: [
 				{ id: "5E5035A2FDAE4283", item: { count: 1, id: "mysticalagriculture:copper_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 15.52d
+			y: 21.48d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1203,8 +1371,8 @@
 			tasks: [
 				{ id: "5310750D7A47665F", item: { count: 1, id: "mysticalagriculture:nether_quartz_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 14.73d
+			y: 22.67d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1215,8 +1383,8 @@
 			tasks: [
 				{ id: "54CD6202FEA16AB8", item: { count: 1, id: "mysticalagriculture:glowstone_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: 13.61d
+			y: 23.54d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1227,8 +1395,8 @@
 			tasks: [
 				{ id: "53EC02C453EE7DB6", item: { count: 1, id: "mysticalagriculture:redstone_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: 12.26d
+			y: 24.01d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1239,8 +1407,8 @@
 			tasks: [
 				{ id: "1DF15E4FB0E801B4", item: { count: 1, id: "mysticalagriculture:obsidian_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 6.6d
+			x: 10.84d
+			y: 24.02d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1251,8 +1419,8 @@
 			tasks: [
 				{ id: "53DDF1F2DA92C2FD", item: { count: 1, id: "mysticalagriculture:prismarine_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 8.25d
+			x: 9.48d
+			y: 23.58d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1263,8 +1431,8 @@
 			tasks: [
 				{ id: "1BA9B7435C5B3607", item: { count: 1, id: "mysticalagriculture:sculk_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 9.899999999999999d
+			x: 8.34d
+			y: 22.73d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1275,8 +1443,8 @@
 			tasks: [
 				{ id: "133351D370A38AE3", item: { count: 1, id: "mysticalagriculture:tin_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 11.549999999999999d
+			x: 7.53d
+			y: 21.56d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1287,8 +1455,8 @@
 			tasks: [
 				{ id: "7C9ED51E530851DD", item: { count: 1, id: "mysticalagriculture:bronze_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 13.2d
+			x: 7.13d
+			y: 20.2d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1299,8 +1467,8 @@
 			tasks: [
 				{ id: "16F8068133986586", item: { count: 1, id: "mysticalagriculture:zinc_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 14.85d
+			x: 7.19d
+			y: 18.77d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1311,8 +1479,8 @@
 			tasks: [
 				{ id: "77D287971F9E4BC2", item: { count: 1, id: "mysticalagriculture:brass_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 16.5d
+			x: 7.69d
+			y: 17.44d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1323,8 +1491,8 @@
 			tasks: [
 				{ id: "53740D0384EAB0BC", item: { count: 1, id: "mysticalagriculture:silver_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 18.15d
+			x: 8.6d
+			y: 16.34d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1335,12 +1503,11 @@
 			tasks: [
 				{ id: "7DB71266A8ADED9B", item: { count: 1, id: "mysticalagriculture:lead_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 19.799999999999997d
+			x: 9.8d
+			y: 15.59d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "1978C3E3237E9C8C"
 			rewards: [
 				{ id: "7A96512F176B1DDE", type: "xp", xp: 150 }
@@ -1348,12 +1515,11 @@
 			tasks: [
 				{ id: "1A7E94C35C3ABD31", item: { count: 1, id: "mysticalagriculture:graphite_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 21.45d
+			x: 11.19d
+			y: 15.26d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "3138261F0A0D350B"
 			rewards: [
 				{ id: "35B7DB9CB1F989C0", type: "xp", xp: 150 }
@@ -1361,12 +1527,11 @@
 			tasks: [
 				{ id: "5B29133285BAE5FC", item: { count: 1, id: "mysticalagriculture:copper_alloy_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 23.099999999999998d
+			x: 16.89d
+			y: 22.11d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "150C4E897F55BF24"
 			rewards: [
 				{ id: "3D266FEC278E7EDA", type: "xp", xp: 150 }
@@ -1374,12 +1539,11 @@
 			tasks: [
 				{ id: "5E6CF17107411798", item: { count: 1, id: "mysticalagriculture:redstone_alloy_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 24.75d
+			x: 15.83d
+			y: 23.69d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "51B88FECF065B6EE"
 			rewards: [
 				{ id: "7BDD98E534132C59", type: "xp", xp: 150 }
@@ -1387,12 +1551,11 @@
 			tasks: [
 				{ id: "50A06687E42D2A50", item: { count: 1, id: "mysticalagriculture:conductive_alloy_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 26.4d
+			x: 14.32d
+			y: 24.86d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "3A12669C38459317"
 			rewards: [
 				{ id: "7EE50A304D0C4A18", type: "xp", xp: 150 }
@@ -1400,12 +1563,11 @@
 			tasks: [
 				{ id: "3EC8DDDB5E20F074", item: { count: 1, id: "mysticalagriculture:steeleaf_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 28.049999999999997d
+			x: 12.52d
+			y: 25.48d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "3234A24222951E7B"
 			rewards: [
 				{ id: "7146408F643BD1A1", type: "xp", xp: 150 }
@@ -1413,12 +1575,11 @@
 			tasks: [
 				{ id: "3A5EAB82C3CE6807", item: { count: 1, id: "mysticalagriculture:ironwood_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 29.7d
+			x: 10.61d
+			y: 25.5d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "3B5B5CD480F23E20"
 			rewards: [
 				{ id: "184DF3124BCD35FF", type: "xp", xp: 150 }
@@ -1426,12 +1587,11 @@
 			tasks: [
 				{ id: "74FDDDF619993B73", item: { count: 1, id: "mysticalagriculture:aquamarine_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 31.349999999999998d
+			x: 8.8d
+			y: 24.91d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "5C8EB794B6111D76"
 			rewards: [
 				{ id: "19A639EE107D3D43", type: "xp", xp: 150 }
@@ -1439,12 +1599,11 @@
 			tasks: [
 				{ id: "15D3127CCE50609A", item: { count: 1, id: "mysticalagriculture:sky_stone_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 33.0d
+			x: 7.26d
+			y: 23.78d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "7818C876E3FD2494"
 			rewards: [
 				{ id: "538F0399120FF320", type: "xp", xp: 150 }
@@ -1452,12 +1611,11 @@
 			tasks: [
 				{ id: "50580B8A7B1057FC", item: { count: 1, id: "mysticalagriculture:certus_quartz_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 34.65d
+			x: 6.17d
+			y: 22.21d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "75FD915C919F9F65"
 			rewards: [
 				{ id: "7509AD1C1B46192C", type: "xp", xp: 150 }
@@ -1465,12 +1623,11 @@
 			tasks: [
 				{ id: "3ECCC5C39AB71F32", item: { count: 1, id: "mysticalagriculture:quartz_enriched_iron_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 36.3d
+			x: 5.64d
+			y: 20.38d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "11EB5F0A9BE08285"
 			rewards: [
 				{ id: "586ECB706E958250", type: "xp", xp: 150 }
@@ -1478,12 +1635,11 @@
 			tasks: [
 				{ id: "11B5E3A06A4878A1", item: { count: 1, id: "mysticalagriculture:azure_silver_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 37.949999999999996d
+			x: 5.72d
+			y: 18.47d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "54EA624CFD64A9F7"
 			rewards: [
 				{ id: "5B14F5E350257A41", type: "xp", xp: 150 }
@@ -1491,8 +1647,8 @@
 			tasks: [
 				{ id: "5F03D976BD35CB03", item: { count: 1, id: "mysticalagriculture:crimson_iron_seeds" }, type: "item" }
 			]
-			x: 26.25d
-			y: 39.599999999999994d
+			x: 6.4d
+			y: 16.69d
 		}
 		{
 			dependencies: ["322763337049634B"]
@@ -1503,12 +1659,11 @@
 			tasks: [
 				{ id: "791A6FE6B8E73DB3", item: { count: 1, id: "mysticalagriculture:black_quartz_seeds" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 7.61d
+			y: 15.22d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "768BC12A8131B153"
 			rewards: [
 				{ id: "1A81E4D232E3FCB2", type: "xp", xp: 150 }
@@ -1516,12 +1671,11 @@
 			tasks: [
 				{ id: "135F945D71F671CD", item: { count: 1, id: "mysticalagriculture:darkstone_seeds" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 9.23d
+			y: 14.21d
 		}
 		{
 			dependencies: ["322763337049634B"]
-			hide_dependency_lines: true
 			id: "3F7FD6301327AEF3"
 			rewards: [
 				{ count: 8, id: "7258EA084D459597", item: { count: 1, id: "mysticalagriculture:tertium_essence" }, type: "item" }
@@ -1531,8 +1685,8 @@
 			tasks: [
 				{ id: "540A65EC55ABE8C8", item: { count: 1, id: "mysticalagriculture:xychorium_gem_seeds" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 11.08d
+			y: 13.76d
 		}
 		{
 			dependencies: ["523387D56033A661"]
@@ -1545,8 +1699,8 @@
 			tasks: [
 				{ id: "3116B854066BEC5B", item: { count: 1, id: "mysticalagriculture:gold_seeds" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: 17.62d
+			y: 8.69d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1557,8 +1711,8 @@
 			tasks: [
 				{ id: "7C8B84A3F293A44E", item: { count: 1, id: "mysticalagriculture:lapis_lazuli_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: 13.57d
+			y: 11.13d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1569,8 +1723,8 @@
 			tasks: [
 				{ id: "700874584082234B", item: { count: 1, id: "mysticalagriculture:end_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 1.65d
+			x: 13.03d
+			y: 9.82d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1581,8 +1735,8 @@
 			tasks: [
 				{ id: "527C0BF8C51F0478", item: { count: 1, id: "mysticalagriculture:experience_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 3.3d
+			x: 12.9d
+			y: 8.4d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1593,8 +1747,8 @@
 			tasks: [
 				{ id: "7D4CD049DA225C4D", item: { count: 1, id: "mysticalagriculture:steel_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 4.949999999999999d
+			x: 13.2d
+			y: 7.01d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1605,8 +1759,8 @@
 			tasks: [
 				{ id: "3AE8B4FC55A7366D", item: { count: 1, id: "mysticalagriculture:nickel_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 6.6d
+			x: 13.9d
+			y: 5.77d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1617,8 +1771,8 @@
 			tasks: [
 				{ id: "199338FFFBD026D1", item: { count: 1, id: "mysticalagriculture:constantan_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 8.25d
+			x: 14.94d
+			y: 4.79d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1629,8 +1783,8 @@
 			tasks: [
 				{ id: "14A26BF42DF90753", item: { count: 1, id: "mysticalagriculture:electrum_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 9.899999999999999d
+			x: 16.22d
+			y: 4.17d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1641,8 +1795,8 @@
 			tasks: [
 				{ id: "1283A80E84A17575", item: { count: 1, id: "mysticalagriculture:invar_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 11.549999999999999d
+			x: 17.63d
+			y: 3.96d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1653,8 +1807,8 @@
 			tasks: [
 				{ id: "52B27809002C032B", item: { count: 1, id: "mysticalagriculture:uranium_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 13.2d
+			x: 19.04d
+			y: 4.18d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1665,8 +1819,8 @@
 			tasks: [
 				{ id: "35A780E5BD5D072C", item: { count: 1, id: "mysticalagriculture:ruby_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 14.85d
+			x: 20.32d
+			y: 4.81d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1677,8 +1831,8 @@
 			tasks: [
 				{ id: "3C2D838DEBD79355", item: { count: 1, id: "mysticalagriculture:sapphire_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 16.5d
+			x: 21.35d
+			y: 5.79d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1689,8 +1843,8 @@
 			tasks: [
 				{ id: "198DE4F44A4C3D0F", item: { count: 1, id: "mysticalagriculture:peridot_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 18.15d
+			x: 22.04d
+			y: 7.03d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1701,12 +1855,11 @@
 			tasks: [
 				{ id: "5E7D69AEF825B220", item: { count: 1, id: "mysticalagriculture:soulium_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 19.799999999999997d
+			x: 22.34d
+			y: 8.43d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "58F6A6D10B6C0315"
 			rewards: [
 				{ id: "349D0A7B69C55B8D", type: "xp", xp: 250 }
@@ -1714,12 +1867,11 @@
 			tasks: [
 				{ id: "58473CD83C17635A", item: { count: 1, id: "mysticalagriculture:hop_graphite_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 21.45d
+			x: 22.2d
+			y: 9.84d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "510B6DF6C0DB93A6"
 			rewards: [
 				{ id: "3E65A5AED5A90A1A", type: "xp", xp: 250 }
@@ -1727,12 +1879,11 @@
 			tasks: [
 				{ id: "75107E2E60894DE4", item: { count: 1, id: "mysticalagriculture:soularium_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 23.099999999999998d
+			x: 21.65d
+			y: 11.16d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "3E8920FD067022C5"
 			rewards: [
 				{ id: "145E9A38068FA2C6", type: "xp", xp: 250 }
@@ -1740,12 +1891,11 @@
 			tasks: [
 				{ id: "584B4F7943AC82FB", item: { count: 1, id: "mysticalagriculture:dark_steel_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 24.75d
+			x: 12.29d
+			y: 11.91d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "183AEC4122B8104F"
 			rewards: [
 				{ id: "1D084BE635994C30", type: "xp", xp: 250 }
@@ -1753,12 +1903,11 @@
 			tasks: [
 				{ id: "1CF65A116A8824A8", item: { count: 1, id: "mysticalagriculture:pulsating_alloy_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 26.4d
+			x: 11.57d
+			y: 10.18d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "129D6E00B8E81A09"
 			rewards: [
 				{ id: "1B85F967D509F11B", type: "xp", xp: 250 }
@@ -1766,12 +1915,11 @@
 			tasks: [
 				{ id: "73BBA85AFF997FF1", item: { count: 1, id: "mysticalagriculture:energetic_alloy_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 28.049999999999997d
+			x: 11.4d
+			y: 8.31d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "77D582BE8B90745F"
 			rewards: [
 				{ id: "3DBB2284198F74E5", type: "xp", xp: 250 }
@@ -1779,12 +1927,11 @@
 			tasks: [
 				{ id: "5DB1FC42F9F8FD91", item: { count: 1, id: "mysticalagriculture:osmium_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 29.7d
+			x: 11.8d
+			y: 6.47d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "528BF3FDADA675AD"
 			rewards: [
 				{ id: "3D54009E4A80AFD9", type: "xp", xp: 250 }
@@ -1792,12 +1939,11 @@
 			tasks: [
 				{ id: "380F1F17064C44B1", item: { count: 1, id: "mysticalagriculture:fluorite_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 31.349999999999998d
+			x: 12.72d
+			y: 4.84d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "11B1B2C197D63E22"
 			rewards: [
 				{ id: "17CB5430EDB25AC7", type: "xp", xp: 250 }
@@ -1805,12 +1951,11 @@
 			tasks: [
 				{ id: "18F31E307DDD8C49", item: { count: 1, id: "mysticalagriculture:refined_glowstone_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 33.0d
+			x: 14.09d
+			y: 3.56d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "7D02043025C8F557"
 			rewards: [
 				{ id: "75D57D539D9282C5", type: "xp", xp: 250 }
@@ -1818,12 +1963,11 @@
 			tasks: [
 				{ id: "1637A48D1EAA18D3", item: { count: 1, id: "mysticalagriculture:refined_obsidian_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 34.65d
+			x: 15.78d
+			y: 2.74d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "7114C6072D1E1C4F"
 			rewards: [
 				{ id: "78401CFBA01A9444", type: "xp", xp: 250 }
@@ -1831,12 +1975,11 @@
 			tasks: [
 				{ id: "3FF2DD380F15E00D", item: { count: 1, id: "mysticalagriculture:knightmetal_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 36.3d
+			x: 19.49d
+			y: 2.75d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "18FF6F87250BBC26"
 			rewards: [
 				{ id: "3AD561B13521C6A7", type: "xp", xp: 250 }
@@ -1844,12 +1987,11 @@
 			tasks: [
 				{ id: "7324D02034897442", item: { count: 1, id: "mysticalagriculture:fiery_ingot_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 37.949999999999996d
+			x: 21.17d
+			y: 3.58d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "186E37379C64A2BE"
 			rewards: [
 				{ id: "3029E1C591B66C4A", type: "xp", xp: 250 }
@@ -1857,8 +1999,8 @@
 			tasks: [
 				{ id: "13BC6EFDCDBEAE68", item: { count: 1, id: "mysticalagriculture:starmetal_seeds" }, type: "item" }
 			]
-			x: 36.75d
-			y: 39.599999999999994d
+			x: 22.53d
+			y: 4.87d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
@@ -1869,12 +2011,11 @@
 			tasks: [
 				{ id: "5A828F080E9A8BF5", item: { count: 1, id: "mysticalagriculture:compressed_iron_seeds" }, type: "item" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: 23.45d
+			y: 6.51d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "5EA0C8E75FD03F4F"
 			rewards: [
 				{ id: "388576B31E579CF5", type: "xp", xp: 250 }
@@ -1882,12 +2023,11 @@
 			tasks: [
 				{ id: "74D6E9B50AD72633", item: { count: 1, id: "mysticalagriculture:fluix_seeds" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: 23.83d
+			y: 8.34d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "55E782D70D7BF379"
 			rewards: [
 				{ id: "3982CF0EDA2E5EE8", type: "xp", xp: 250 }
@@ -1895,12 +2035,11 @@
 			tasks: [
 				{ id: "5CA660B23B8B2077", item: { count: 1, id: "mysticalagriculture:energized_steel_seeds" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.3d
+			x: 23.65d
+			y: 10.21d
 		}
 		{
 			dependencies: ["7845A68411ECF755"]
-			hide_dependency_lines: true
 			id: "7D9492E560D2837E"
 			rewards: [
 				{ count: 8, id: "15A7109A00DEF1B2", item: { count: 1, id: "mysticalagriculture:imperium_essence" }, type: "item" }
@@ -1910,8 +2049,8 @@
 			tasks: [
 				{ id: "76E3912824632B4B", item: { count: 1, id: "mysticalagriculture:blazing_crystal_seeds" }, type: "item" }
 			]
-			x: 38.5d
-			y: 4.949999999999999d
+			x: 22.93d
+			y: 11.94d
 		}
 		{
 			dependencies: ["50E2B598338B05FB"]
@@ -1924,8 +2063,8 @@
 			tasks: [
 				{ id: "5B5937F13F272983", item: { count: 1, id: "mysticalagriculture:diamond_seeds" }, type: "item" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: 25.34d
+			y: 16.67d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1936,8 +2075,8 @@
 			tasks: [
 				{ id: "5276ECFB20969243", item: { count: 1, id: "mysticalagriculture:emerald_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: 24.96d
+			y: 14.18d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1948,8 +2087,8 @@
 			tasks: [
 				{ id: "7BB99BF8F6B44BE5", item: { count: 1, id: "mysticalagriculture:netherite_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 1.65d
+			x: 26.36d
+			y: 14.37d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1960,8 +2099,8 @@
 			tasks: [
 				{ id: "3839D23F7A762E01", item: { count: 1, id: "mysticalagriculture:platinum_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 3.3d
+			x: 27.44d
+			y: 15.28d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1972,8 +2111,8 @@
 			tasks: [
 				{ id: "59B2EBBA70D2E57A", item: { count: 1, id: "mysticalagriculture:iridium_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 4.949999999999999d
+			x: 27.86d
+			y: 16.62d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1984,8 +2123,8 @@
 			tasks: [
 				{ id: "309FB2864F2EEA60", item: { count: 1, id: "mysticalagriculture:enderium_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 6.6d
+			x: 27.49d
+			y: 17.98d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -1996,8 +2135,8 @@
 			tasks: [
 				{ id: "7FC0F7A1E1FB957C", item: { count: 1, id: "mysticalagriculture:vibrant_alloy_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 8.25d
+			x: 26.45d
+			y: 18.94d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2008,8 +2147,8 @@
 			tasks: [
 				{ id: "3F96A8196960F817", item: { count: 1, id: "mysticalagriculture:end_steel_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 9.899999999999999d
+			x: 25.05d
+			y: 19.18d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2020,8 +2159,8 @@
 			tasks: [
 				{ id: "3560161415018161", item: { count: 1, id: "mysticalagriculture:rock_crystal_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 11.549999999999999d
+			x: 23.75d
+			y: 18.63d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2032,8 +2171,8 @@
 			tasks: [
 				{ id: "3D2922C98780D52A", item: { count: 1, id: "mysticalagriculture:draconium_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 13.2d
+			x: 24.74d
+			y: 12.7d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2044,8 +2183,8 @@
 			tasks: [
 				{ id: "77142DEAAF1BF0C7", item: { count: 1, id: "mysticalagriculture:yellorium_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 14.85d
+			x: 26.97d
+			y: 13.0d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2056,8 +2195,8 @@
 			tasks: [
 				{ id: "1E1820A0DE5C6CD1", item: { count: 1, id: "mysticalagriculture:cyanite_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 16.5d
+			x: 28.69d
+			y: 14.45d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2068,8 +2207,8 @@
 			tasks: [
 				{ id: "3CCF803915884FC5", item: { count: 1, id: "mysticalagriculture:niotic_crystal_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 18.15d
+			x: 29.36d
+			y: 16.59d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
@@ -2080,12 +2219,11 @@
 			tasks: [
 				{ id: "7B1CD1BDB3D334D0", item: { count: 1, id: "mysticalagriculture:spirited_crystal_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 19.799999999999997d
+			x: 28.77d
+			y: 18.77d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
-			hide_dependency_lines: true
 			id: "3BA3C31A3493AA41"
 			rewards: [
 				{ id: "5D66A857C4154AE3", type: "xp", xp: 500 }
@@ -2093,12 +2231,11 @@
 			tasks: [
 				{ id: "36A2A9D1E2769DDC", item: { count: 1, id: "mysticalagriculture:uraninite_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 21.45d
+			x: 27.1d
+			y: 20.28d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
-			hide_dependency_lines: true
 			id: "78AE2120493C4C5C"
 			rewards: [
 				{ id: "1843374887888498", type: "xp", xp: 500 }
@@ -2106,12 +2243,11 @@
 			tasks: [
 				{ id: "76ED21C9ABDD89FB", item: { count: 1, id: "mysticalagriculture:sky_steel_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 23.099999999999998d
+			x: 24.89d
+			y: 20.67d
 		}
 		{
 			dependencies: ["3A7AA4D690F03D38"]
-			hide_dependency_lines: true
 			id: "355D8C85177673DD"
 			rewards: [
 				{ count: 8, id: "74FEA4064E59FAAB", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }
@@ -2121,8 +2257,8 @@
 			tasks: [
 				{ id: "3BDA4120C35E983D", item: { count: 1, id: "mysticalagriculture:entro_seeds" }, type: "item" }
 			]
-			x: 47.25d
-			y: 24.75d
+			x: 22.81d
+			y: 19.8d
 		}
 		{
 			dependencies: ["570367321C66FC54"]
@@ -2135,8 +2271,8 @@
 			tasks: [
 				{ id: "52D465056BD6654A", item: { count: 1, id: "mysticalagriculture:pig_seeds" }, type: "item" }
 			]
-			x: 73.5d
-			y: 0.0d
+			x: -8.41d
+			y: -1.5d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2147,8 +2283,8 @@
 			tasks: [
 				{ id: "379965E15202FC1C", item: { count: 1, id: "mysticalagriculture:chicken_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 0.0d
+			x: -5.3d
+			y: -1.97d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2159,8 +2295,8 @@
 			tasks: [
 				{ id: "151842F0B259F2B9", item: { count: 1, id: "mysticalagriculture:cow_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 1.65d
+			x: -5.41d
+			y: -0.55d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2171,8 +2307,8 @@
 			tasks: [
 				{ id: "75B94044BF09D341", item: { count: 1, id: "mysticalagriculture:sheep_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 3.3d
+			x: -6.12d
+			y: 0.67d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2183,8 +2319,8 @@
 			tasks: [
 				{ id: "3A6BF031A0C01F93", item: { count: 1, id: "mysticalagriculture:rabbit_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 4.949999999999999d
+			x: -7.3d
+			y: 1.45d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2195,8 +2331,8 @@
 			tasks: [
 				{ id: "51E34483ED59A5C5", item: { count: 1, id: "mysticalagriculture:squid_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 6.6d
+			x: -8.71d
+			y: 1.64d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2207,8 +2343,8 @@
 			tasks: [
 				{ id: "7BC783F1DF70049A", item: { count: 1, id: "mysticalagriculture:fish_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 8.25d
+			x: -10.05d
+			y: 1.19d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2219,8 +2355,8 @@
 			tasks: [
 				{ id: "779DFEEC774FD2C5", item: { count: 1, id: "mysticalagriculture:slime_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 9.899999999999999d
+			x: -11.07d
+			y: 0.2d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2231,8 +2367,8 @@
 			tasks: [
 				{ id: "5F472F30C8089438", item: { count: 1, id: "mysticalagriculture:turtle_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 11.549999999999999d
+			x: -11.54d
+			y: -1.13d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2243,8 +2379,8 @@
 			tasks: [
 				{ id: "5092689F986D25B8", item: { count: 1, id: "mysticalagriculture:armadillo_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 13.2d
+			x: -11.38d
+			y: -2.54d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2255,8 +2391,8 @@
 			tasks: [
 				{ id: "5319752F41E4DF1E", item: { count: 1, id: "mysticalagriculture:zombie_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 14.85d
+			x: -10.63d
+			y: -3.74d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2267,8 +2403,8 @@
 			tasks: [
 				{ id: "33F10DD68D246A3A", item: { count: 1, id: "mysticalagriculture:skeleton_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 16.5d
+			x: -3.81d
+			y: -2.19d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2279,8 +2415,8 @@
 			tasks: [
 				{ id: "1500DE9476838EC4", item: { count: 1, id: "mysticalagriculture:creeper_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 18.15d
+			x: -3.97d
+			y: -0.11d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
@@ -2291,12 +2427,11 @@
 			tasks: [
 				{ id: "5B6679F2EE805351", item: { count: 1, id: "mysticalagriculture:spider_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 19.799999999999997d
+			x: -5.03d
+			y: 1.7d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "32C220363385C1A7"
 			rewards: [
 				{ id: "5DC269489DCDC73D", type: "xp", xp: 250 }
@@ -2304,12 +2439,11 @@
 			tasks: [
 				{ id: "75E26D09DADE2A2B", item: { count: 1, id: "mysticalagriculture:phantom_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 21.45d
+			x: -6.77d
+			y: 2.86d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "13028479C3504B29"
 			rewards: [
 				{ id: "38DDCFAC320BC27A", type: "xp", xp: 250 }
@@ -2317,12 +2451,11 @@
 			tasks: [
 				{ id: "73CE6234FB03D573", item: { count: 1, id: "mysticalagriculture:breeze_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 23.099999999999998d
+			x: -8.85d
+			y: 3.14d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "5ACDDAE7EC5678C7"
 			rewards: [
 				{ id: "3B13B10B1417719B", type: "xp", xp: 250 }
@@ -2330,12 +2463,11 @@
 			tasks: [
 				{ id: "38F4BBA664A87712", item: { count: 1, id: "mysticalagriculture:blaze_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 24.75d
+			x: -12.33d
+			y: 1.01d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "34D9AA9E06D2B654"
 			rewards: [
 				{ id: "3A07980CFB311F78", type: "xp", xp: 250 }
@@ -2343,12 +2475,11 @@
 			tasks: [
 				{ id: "3F4947F57E784CAD", item: { count: 1, id: "mysticalagriculture:ghast_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 26.4d
+			x: -13.03d
+			y: -0.96d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "19243312B8861725"
 			rewards: [
 				{ id: "59E79F659E64ACA7", type: "xp", xp: 250 }
@@ -2356,12 +2487,11 @@
 			tasks: [
 				{ id: "3A4548CFE08A08E6", item: { count: 1, id: "mysticalagriculture:enderman_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 28.049999999999997d
+			x: -12.8d
+			y: -3.04d
 		}
 		{
 			dependencies: ["18511CBE6DD18F68"]
-			hide_dependency_lines: true
 			id: "71C691A2227E1DAD"
 			rewards: [
 				{ count: 16, id: "10D15A2A7639398C", item: { count: 1, id: "mysticalagriculture:soulium_dust" }, type: "item" }
@@ -2371,8 +2501,8 @@
 			tasks: [
 				{ id: "1B49EB0AE69A5926", item: { count: 1, id: "mysticalagriculture:wither_skeleton_seeds" }, type: "item" }
 			]
-			x: 75.25d
-			y: 29.7d
+			x: -11.68d
+			y: -4.81d
 		}
 		{
 			dependencies: ["3296FD5F5112A755"]
@@ -2386,8 +2516,8 @@
 			tasks: [
 				{ id: "79056D255DC1E86D", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:prosperity_ingot)item(mysticalagriculture:prosperity_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 49.0d
-			y: 0.0d
+			x: 11.04d
+			y: 1.25d
 		}
 		{
 			dependencies: ["1641EA877229A66F"]
@@ -2399,8 +2529,8 @@
 			tasks: [
 				{ id: "7877F13D1163AECA", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_ingot)item(mysticalagriculture:inferium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 1.65d
+			x: 9.23d
+			y: 0.65d
 		}
 		{
 			dependencies: ["1641EA877229A66F"]
@@ -2412,8 +2542,8 @@
 			tasks: [
 				{ id: "5E649AA896DCC6D7", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:prudentium_ingot)item(mysticalagriculture:prudentium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 3.3d
+			x: 10.4d
+			y: -0.54d
 		}
 		{
 			dependencies: ["1641EA877229A66F"]
@@ -2425,8 +2555,8 @@
 			tasks: [
 				{ id: "31AF08081011058E", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:tertium_ingot)item(mysticalagriculture:tertium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 4.949999999999999d
+			x: 12.93d
+			y: 1.07d
 		}
 		{
 			dependencies: ["1641EA877229A66F"]
@@ -2438,8 +2568,8 @@
 			tasks: [
 				{ id: "3F0581E00FD72413", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:imperium_ingot)item(mysticalagriculture:imperium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 6.6d
+			x: 12.34d
+			y: 2.63d
 		}
 		{
 			dependencies: ["1641EA877229A66F"]
@@ -2454,8 +2584,8 @@
 			tasks: [
 				{ id: "72445794790097F7", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:supremium_ingot)item(mysticalagriculture:supremium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 50.75d
-			y: 0.0d
+			x: 12.11d
+			y: -0.44d
 		}
 		{
 			dependencies: ["59D446BCF8724A45"]
@@ -2467,8 +2597,8 @@
 			tasks: [
 				{ id: "7A7E11956C97E964", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:soulium_ingot)item(mysticalagriculture:soulium_gemstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 0.0d
+			x: 11.17d
+			y: -1.91d
 		}
 		{
 			dependencies: ["59D446BCF8724A45"]
@@ -2482,8 +2612,8 @@
 			tasks: [
 				{ id: "77B4F852A473824A", item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:inferium_staff)item(mysticalagriculture:prudentium_staff)item(mysticalagriculture:tertium_staff)item(mysticalagriculture:imperium_staff)item(mysticalagriculture:supremium_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 1.65d
+			x: 13.85d
+			y: -0.21d
 		}
 	]
 }

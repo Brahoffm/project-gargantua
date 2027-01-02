@@ -4,7 +4,7 @@
 	quest.1140427FF124A822.title: "From the farm"
 	quest.126FD41CCD0BF454.quest_desc: ["A cable. Each kind has a limit, and the machine at the far end gets the least."]
 	quest.126FD41CCD0BF454.title: "Move it"
-	quest.1743AF5F3635957B.quest_desc: ["With an Eye of Ender."]
+	quest.1743AF5F3635957B.quest_desc: ["With an {*:Eye of Ender}."]
 	quest.174A0BF74A1CBF8C.quest_desc: ["Create turns shafts, Modern Industrialization has its own EU, Applied Energistics counts in AE. Their tabs say how to change one into another."]
 	quest.174A0BF74A1CBF8C.title: "The other kinds"
 	quest.17B3E794DA83B8FE.quest_desc: ["Power is counted for each tick, and a second has twenty of them. Forty a tick is 800 a second."]
@@ -17,7 +17,7 @@
 	quest.1EA3DE39444A01C7.quest_desc: ["Powah's. It goes up in seven steps."]
 	quest.1EA3DE39444A01C7.title: "A cell"
 	quest.1ED69DD48247CF28.quest_desc: ["Beams, packed for the trip."]
-	quest.1FC5BD106567E838.quest_desc: ["Coal, and it is enough for a start."]
+	quest.1FC5BD106567E838.quest_desc: ["{*:Coal}, and it is enough for a start."]
 	quest.1FC5BD106567E838.title: "&dGenerators"
 	quest.1FCF3E40FB6224C2.quest_desc: ["Has a sweet tooth."]
 	quest.30FE00E2A4A35E95.quest_desc: ["Better."]
@@ -25,15 +25,15 @@
 	quest.35D0EFD50060C0A0.quest_desc: ["Pearls."]
 	quest.35E40EFD9791DE95.quest_desc: ["Look at the machine: it says what it takes a tick. Add them up, and build for twice that."]
 	quest.35E40EFD9791DE95.title: "How much do I need?"
-	quest.37A7A032EAC7023B.quest_desc: ["Throw redstone on obsidian over bedrock, and hit it. Or craft it."]
+	quest.37A7A032EAC7023B.quest_desc: ["Throw redstone on {*:obsidian} over bedrock, and hit it. Or craft it."]
 	quest.37A7A032EAC7023B.title: "&dFlux Networks"
 	quest.37FDDC5FE303165A.quest_desc: ["The Dyson Cube Project. You are going to put mirrors around the sun. All of it."]
 	quest.37FDDC5FE303165A.title: "&dAround the sun"
 	quest.3961D64E9FD96263.quest_desc: ["The dish that catches what comes back. The more sails up there, the more you get, and friends can share one sphere."]
-	quest.3A2BCA1A871E5E5C.quest_desc: ["It burns Nether Stars."]
+	quest.3A2BCA1A871E5E5C.quest_desc: ["It burns {*:Nether Stars}."]
 	quest.3B8F371CD7A50B04.quest_desc: ["Eats what you cook."]
 	quest.3CF7FADCE781F9AE.quest_desc: ["Drinks."]
-	quest.51DE5286B0EEE72E.quest_desc: ["Every machine wants it. How to make it, keep it and move it, from a lump of coal to the sun."]
+	quest.51DE5286B0EEE72E.quest_desc: ["Every machine wants it. How to make it, keep it and move it, from a lump of {*:coal} to the sun."]
 	quest.51DE5286B0EEE72E.title: "&dPower"
 	quest.52D5857D0963153D.quest_desc: ["Less room."]
 	quest.52D5857D0963153D.title: "Eight in one"
@@ -57,14 +57,14 @@
 	quest.5D7F307A3ED962ED.quest_desc: ["Lava."]
 	quest.5FF24B14AD8FBAA9.quest_desc: ["Little, but for ever. It wants to see the sky."]
 	quest.5FF24B14AD8FBAA9.title: "From the sun"
-	quest.70D415E329970E64.quest_desc: ["Powah's Furnator burns coal, and it has six bigger brothers."]
+	quest.70D415E329970E64.quest_desc: ["Powah's Furnator burns {*:coal}, and it has six bigger brothers."]
 	quest.70D415E329970E64.title: "From fire"
 	quest.70F56EF559F1A78F.quest_desc: ["And debris."]
 	quest.755AC23BF1FDB35B.quest_desc: ["Ethylene, from crops. For many it is the first real power."]
 	quest.755AC23BF1FDB35B.title: "From gas"
 	quest.7AAEAA3509E79EF7.quest_desc: ["Better."]
 	quest.7C23AD8C2F31234B.quest_desc: ["Makes it wireless, to all you carry."]
-	quest.7ED53B095556E32C.quest_desc: ["It takes emeralds, too."]
+	quest.7ED53B095556E32C.quest_desc: ["It takes {*:emeralds}, too."]
 	quest.7F80E2E256C9B1AF.quest_desc: ["Sails, packed for the trip."]
 	quest.7FCD676C3C7FDACC.quest_desc: ["A generator that has nowhere to put its power wastes the fuel. Put a battery between."]
 	quest.7FCD676C3C7FDACC.title: "A little in store"

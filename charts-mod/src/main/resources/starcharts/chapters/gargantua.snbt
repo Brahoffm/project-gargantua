@@ -8,2984 +8,174 @@
 	id: "39F68563630AEE89"
 	images: [
 		{
-			height: 1.05d
+			height: 9.333333333333334d
 			id: "17D7D43FE9DD151E"
-			image: "starcharts:textures/quests/stage1.png"
-			order: -1
+			image: "starcharts:textures/quests/black_hole.png"
+			order: -9
 			rotation: 0.0d
-			width: 6.405d
-			x: 2.245d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "5C292B92CE7F10F2"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.035d
-			x: 25.265d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "5BB21AC469B5E7DF"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.58125d
-			x: 40.35625d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "30542DA3F90BAD69"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.295d
-			x: 55.555d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "1CA97C69EF7957A2"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 12.600000000000001d
-			x: 71.4d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "51077AF79F2B143D"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 13.518749999999999d
-			x: 85.79375d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "1784BD594937E738"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 15.09375d
-			x: 103.96875d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "59D106729B04A3FF"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.815000000000003d
-			x: 119.635d
-			y: -1.9d
-		}
-		{
-			height: 1.05d
-			id: "5C584388A688974B"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 11.15625d
-			x: 132.03125d
-			y: -1.9d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "3B2D32B128669AF9"
-			image: "starcharts:textures/quests/mod_ironstar.png"
-			order: -1
-			rotation: 0.0d
-			width: 16.770833333333332d
-			x: 6.4375d
+			width: 16.333333333333336d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
-			height: 17.849999999999998d
-			id: "329B805E6144E478"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "5655FAF5C58F9D0C"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "140BE5BE4FA6162C"
-			image: "starcharts:textures/quests/line.png"
+			height: 1.75d
+			id: "5C292B92CE7F10F2"
+			image: "starcharts:textures/quests/mod_ironstar.png"
 			order: -1
 			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 6.8d
+			width: 25.15625d
+			x: 25.94d
+			y: -24.9d
 		}
 		{
-			height: 17.849999999999998d
-			id: "39A20AD4D5E80714"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "374315B4B221D968"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "7453C5F5F9F2A8AF"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "18861D2865A060B3"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "33996C3E3FB571BD"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "7B2B3F19B854FD2A"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "79C9121E5355E583"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "58F0D85CEAD55032"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "11334B1FCEF084CC"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "5BB60E0848D7795D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "3A4B5885A8203989"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "51BBBF04345B403F"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "7F0E46BF9B02F04A"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 6.8d
-		}
-		{
-			height: 17.849999999999998d
-			id: "762C321FBE666F23"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 6.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "7AEF79A9F39FE05B"
+			height: 1.75d
+			id: "5BB21AC469B5E7DF"
 			image: "starcharts:textures/quests/mod_starwrought.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.816666666666666d
-			x: 2.6d
-			y: 15.299999999999999d
+			width: 11.725000000000001d
+			x: -15.5d
+			y: -18.39d
 		}
 		{
-			height: 33.25d
-			id: "5140AA4F0AC78E18"
-			image: "starcharts:textures/quests/dark.png"
+			height: 4.433333333333334d
+			id: "30542DA3F90BAD69"
+			image: "starcharts:textures/quests/orbit64.png"
 			order: -9
 			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 28.7d
+			width: 4.433333333333334d
+			x: -18.6d
+			y: -3.92d
 		}
 		{
-			height: 33.25d
-			id: "3C8AE01B63A49B3C"
-			image: "starcharts:textures/quests/dark.png"
+			height: 4.433333333333334d
+			id: "1CA97C69EF7957A2"
+			image: "starcharts:textures/quests/orbit64.png"
 			order: -9
 			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 28.7d
+			width: 4.433333333333334d
+			x: -13.5d
+			y: -6.44d
 		}
 		{
-			height: 33.25d
-			id: "71A7232FCD07F0A0"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1CEB4D392E869150"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "5FAC7891F58C531B"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "5D535CD70F5FDC62"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "19130CC9DAC24A7D"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "1E37843237070AE2"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "1AF1D834C8EDA051"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "39E65C862D69AAFF"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "5D363ED17E16FC66"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "3EC9C35758F1FA57"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "3BF6473EBA307985"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "5E4984494A2DBF67"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "51418B8914B1F5A6"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "380758532B7F8938"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "7752FA3867975179"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "5A07B5A2A9C9D094"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "31FA28BC49BDDD34"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "7D38B0FB0EA14391"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "3EEA55AEDE5BA6A9"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "76B200E2B1400E69"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 15.35d
-		}
-		{
-			height: 33.25d
-			id: "398B3858B85CFEA1"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 28.7d
-		}
-		{
-			height: 33.25d
-			id: "1CE74AF7CECB3483"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 28.7d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "53937E84ABD3A89D"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 15.35d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "77A8D4ECC2CC52BF"
-			image: "starcharts:textures/quests/mod_starhold.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.145833333333333d
-			x: 2.3125d
-			y: 43.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "30DF535685E585B7"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1587501F19C61267"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "56D8E2257219FA31"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "3C49F9AE356D9019"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7E70C2D9F4631681"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "174FFD2059721E70"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1F8313ECC83500D8"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "38B0A32280EB9E95"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7AA0E488F1A40197"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "57F6BAC25226E9D7"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "18C5D5ECB098E099"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "535FC3617624C3F5"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7C7E24174F07241A"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7BBE0688302BFBAF"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3DA8832EAE2C05A4"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1073981DB2489307"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "74676BCEDE6860BE"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3E63AEDBA7FDF088"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "3A98298E1EA0FD63"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1879614CDB7D665A"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5E07893C52E0C088"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "79664256A7435F12"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 43.849999999999994d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7A94D38852813E77"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 48.95d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5B13344EC4C6C15D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 48.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7EEAD2FD9F8819B3"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 43.849999999999994d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "3794227E6FE476D3"
-			image: "starcharts:textures/quests/mod_stellarores.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.645833333333334d
-			x: 3.8125d
-			y: 55.8d
-		}
-		{
-			height: 19.775d
-			id: "5D183AFF3FC922A3"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "5E417A0D0E3D3FF8"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "30656D663525D812"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "709A33044AF6655B"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "3C4AD27ECEACE06C"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "58517C0E0B3A247C"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "733C55F15B8D7247"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "5EEA7C820CA6E903"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "1C39D1FF04BFAB3E"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5F902985DEE304B8"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "3AC14D009117C023"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "55FA118B1FA2ADC2"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "32A3AE266B1E0430"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "707B0134AC3B6D7C"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "7DE18D5EF0E79D6F"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "539CC1FE59D9E3D3"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "74891AE931590CCA"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "798406BE368B4ED7"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7DAAB4FA084AB75B"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "70FE050454196F40"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "79463948B81FD100"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7C7314644B36685D"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 55.849999999999994d
-		}
-		{
-			height: 19.775d
-			id: "54A9549D8652E574"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 63.425d
-		}
-		{
-			height: 19.775d
-			id: "78D8D31BF07B750D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 63.425d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7A05FEDEC27EC1CF"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 55.849999999999994d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "1E071654F87A0DF3"
-			image: "starcharts:textures/quests/mod_starhewn.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.616666666666665d
-			x: 3.8d
-			y: 72.75d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1B8E77B3FE6BC2EB"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "33C85F080A95FA61"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3DD5627B976C2E87"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "746DA3963F06CDA2"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3A079E5937486E6D"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7B5A2226DE46B2B6"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5C887A804221C904"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3C44EA054721C4FD"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "13321BB7B6AD2CEF"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "340532D381236A96"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5CF4530880DBC073"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "17ED9F364F12214A"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "565E7B66FD04A9E9"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3364383A54AD6E5F"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "58A5F943CEBC4F7C"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "70CD098D4A747A22"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "365DE7A0A8195497"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7795ABF98A44FD86"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5192BA90081B3BC0"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "15113ABAE828D163"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1ACFAD54FF6F18D9"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1E90D747E25896C2"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 72.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1A13BE82D2E1CCC1"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 77.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1EAF45B37007BDA5"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 77.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "19752205EE867432"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 72.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "1D6BE165ECFB3559"
-			image: "starcharts:textures/quests/mod_drifterpacks.png"
-			order: -1
-			rotation: 0.0d
-			width: 11.520833333333334d
-			x: 4.1875d
-			y: 84.75d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3EB4A7504BC72F95"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "71790C917BB18BA2"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "15EE3B88F85D5C0B"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "534C03B9C513F8E8"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "501E6477AEFCDB87"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5B963BC6FBA67EAE"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1E9523FEF529E7F9"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "764264CD3F4AA63C"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "18888BCD09697C2E"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1330C2EEEC36A65D"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "77CAE377D621514B"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "70883B0A7C32457C"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "508D5B341788F322"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1875B9FA9B1F19C4"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3AADB4DBFD1B0671"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "754B2387A0A5144B"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "540370097D8EED8A"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1DD12068FDF5CB20"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "73E09E3492DE15F5"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "16FC059EF9D036E8"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "52BDB0192D7CA267"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "37DC8D5D9A232AEB"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 84.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5F86CAB7F2066EC2"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 89.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "110A29B39560877D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 89.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "540879626D04D925"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 84.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "7585720DFBFB7BD1"
-			image: "starcharts:textures/quests/mod_starnexus.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.020833333333334d
-			x: 39.4375d
-			y: 96.75d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5D3E5C9A6FDC6804"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "57078EEB6263797E"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5BBAE9AAD10CFA4D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5EF2D7A160A3E4F1"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7AF9ADB7307FD20E"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "726103D1A6A8F8D7"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "72761A0C58A366C8"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "704B3D70D376A6C3"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 96.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "70A1FCFC590EB565"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7FFC172EFEB20274"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "73C0BB1DCC6109EA"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 96.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3A503EAD51BC0C21"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "556E48B342EDF741"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5D85E1D7F3092E64"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 96.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "31B35D4BC2CBA7F7"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3A14ABEC67FE43FC"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "585447756FA64B50"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 96.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7C63E44A6E563760"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7C5717E13A646921"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "77DF6A789413309C"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 96.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7EA11E83835171D6"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 101.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5A971E3C3D4EEFA1"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 101.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7250D54116485976"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 96.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "54A909C5C6EB1784"
-			image: "starcharts:textures/quests/mod_conjunction.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.699999999999999d
-			x: 2.55d
-			y: 108.75d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5709828D4413E48C"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "592AA6481B53BA22"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "747702599FA74A48"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "740A9E760C942F6D"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7E0AA58731391188"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "79AD63F1560481F9"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "56EA3A472C801038"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "35F7AD8EC1101410"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "1B8EC7E088C10AC1"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "50004344A1C3E30A"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5A17A35A5017E21E"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "3E5CE25B34D053C1"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1974C94B0BAFB005"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5AE04624D99A19D1"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "7F259FA2ECB272DB"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "19AF311CCD5EFD44"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "76EED00538E40BFB"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "381696987E3EFB0B"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "148029353A2875C5"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "70A9FAD259155BE4"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "19C746975133E1EE"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7BC20E8485160B8F"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 108.8d
-		}
-		{
-			height: 13.999999999999998d
-			id: "5E32C7F05D83CEC3"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 113.9d
-		}
-		{
-			height: 13.999999999999998d
-			id: "557468904DDD53D0"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 113.9d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7569692A85D1EAE8"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 108.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "3E7AB56163B8AE6B"
-			image: "starcharts:textures/quests/mod_dwquests.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.770833333333334d
-			x: 3.4375d
-			y: 120.75d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3BBD70C7F100D06F"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "5D63C8B55566CEA9"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "59C1A3CAFE9BEAD9"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "34FED0D5C8C8C197"
-			image: "starcharts:textures/quests/stage2.png"
-			order: -1
-			rotation: 0.0d
-			width: 4.6899999999999995d
-			x: 24.259999999999998d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "389FB75F9BEDA953"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "1982AB222B3A8412"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "3E58CBD3B47287B2"
-			image: "starcharts:textures/quests/stage3.png"
-			order: -1
-			rotation: 0.0d
-			width: 6.387499999999999d
-			x: 38.9875d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "5551945F1DB382EF"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3943EE4CA33F4902"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "3C22068B63A7DCE5"
-			image: "starcharts:textures/quests/stage4.png"
-			order: -1
-			rotation: 0.0d
-			width: 5.53d
-			x: 54.37d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3B032BAE3668B870"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3F001BDCC58667E6"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "15973856617FDB53"
-			image: "starcharts:textures/quests/stage5.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.399999999999999d
-			x: 69.6d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3FC1638CBDA2B860"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "77C8FFE4B69D95CA"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1A5A2AF8F5CCEA7A"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "702FBF671939AF2D"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "3E25A61662B713EE"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1EEE2E1F428C02E0"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "1907E3A8EFE565A4"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "14120D021DFA0B81"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "515B9943AE728BE5"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 120.8d
-		}
-		{
-			height: 12.075000000000001d
-			id: "1633C903257F62B0"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 125.075d
-		}
-		{
-			height: 12.075000000000001d
-			id: "7490B5CFFFA1766E"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 125.075d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "37F8522113C64D0F"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 120.8d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "34807F617C913AEE"
-			image: "starcharts:textures/quests/mod_startouched.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.645833333333334d
-			x: 70.3125d
-			y: 131.1d
-		}
-		{
-			height: 6.300000000000001d
-			id: "1694317FA85479A3"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "332489E5C6A73204"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "795D9173F257E840"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "133E76B8ED0B2871"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "7C34DE84B8696A75"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "79452198D682BC41"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "7E6DBC50941DDC89"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "3ECF016E67162ADB"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "18F4C22F755BB4A9"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "1BF3BDCD4FD0A363"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "19382686BDEEDCE8"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 132.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "517ADB5979DD5072"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 131.15d
-		}
-		{
-			height: 6.300000000000001d
-			id: "3127E4F5FC3CF296"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "786C2B4415B093A6"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 132.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "51BC1A220793B509"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 131.15d
-		}
-		{
-			height: 6.300000000000001d
-			id: "727C996B89E36B07"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "598FC2944419E047"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 132.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1C7B96A2F1B32D0F"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 131.15d
-		}
-		{
-			height: 6.300000000000001d
-			id: "5E2C3E6DAD194C78"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 132.95d
-		}
-		{
-			height: 6.300000000000001d
-			id: "153DC531A7D76A9C"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 132.95d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "783D051C53AC9286"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 131.15d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "3061807CC76C5488"
+			height: 1.75d
+			id: "51077AF79F2B143D"
 			image: "starcharts:textures/quests/mod_stararmory.png"
 			order: -1
 			rotation: 0.0d
-			width: 7.816666666666666d
-			x: 69.1d
-			y: 136.5d
+			width: 11.725000000000001d
+			x: -17.62d
+			y: 5.26d
 		}
 		{
-			height: 23.625d
-			id: "5562F7D60B1E9226"
-			image: "starcharts:textures/quests/band.png"
+			height: 1.75d
+			id: "1784BD594937E738"
+			image: "starcharts:textures/quests/mod_starhold.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.71875d
+			x: 5.85d
+			y: 9.86d
+		}
+		{
+			height: 1.75d
+			id: "59D106729B04A3FF"
+			image: "starcharts:textures/quests/mod_starnexus.png"
+			order: -1
+			rotation: 0.0d
+			width: 12.03125d
+			x: 30.25d
+			y: 10.39d
+		}
+		{
+			height: 1.75d
+			id: "5C584388A688974B"
+			image: "starcharts:textures/quests/mod_conjunction.png"
+			order: -1
+			rotation: 0.0d
+			width: 11.549999999999999d
+			x: -32.31d
+			y: 4.91d
+		}
+		{
+			height: 1.75d
+			id: "3B2D32B128669AF9"
+			image: "starcharts:textures/quests/mod_stellarores.png"
+			order: -1
+			rotation: 0.0d
+			width: 15.968750000000002d
+			x: -0.0d
+			y: -27.9d
+		}
+		{
+			height: 6.533333333333333d
+			id: "329B805E6144E478"
+			image: "starcharts:textures/quests/orbit96.png"
 			order: -9
 			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 145.77499999999998d
+			width: 6.533333333333333d
+			x: -0.74d
+			y: -22.45d
 		}
 		{
-			height: 23.625d
-			id: "7C19360298924D83"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "75481A973569E740"
-			image: "starcharts:textures/quests/line.png"
+			height: 1.75d
+			id: "5655FAF5C58F9D0C"
+			image: "starcharts:textures/quests/mod_drifterpacks.png"
 			order: -1
 			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 145.77499999999998d
+			width: 17.28125d
+			x: -34.84d
+			y: -19.4d
 		}
 		{
-			height: 23.625d
-			id: "174407FDE59EA888"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "1BE6AFBD34AA47AB"
-			image: "starcharts:textures/quests/line.png"
+			height: 1.75d
+			id: "140BE5BE4FA6162C"
+			image: "starcharts:textures/quests/mod_dwquests.png"
 			order: -1
 			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 145.77499999999998d
+			width: 14.656250000000002d
+			x: -16.25d
+			y: -33.02d
 		}
 		{
-			height: 23.625d
-			id: "30966B1DA35945A6"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "782DFF040138E50D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "30857CACD7D4A024"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "388B908021A25828"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "1FF0CC7A92917FEA"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "3312EA5AD0600B30"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 145.77499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7952C7A317780A3A"
-			image: "starcharts:textures/quests/stage6.png"
-			order: -1
-			rotation: 0.0d
-			width: 9.0125d
-			x: 83.8625d
-			y: 136.55d
-		}
-		{
-			height: 23.625d
-			id: "5E57D81F0082A0DD"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "72ACDD22FB2C8B45"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 145.77499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "51A0CBB2AD8E1F50"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 136.55d
-		}
-		{
-			height: 23.625d
-			id: "5BC15AC9947BF53F"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "7E9F08CD4C759273"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 145.77499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "73D2CB0995260B2C"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 136.55d
-		}
-		{
-			height: 23.625d
-			id: "5F5A241576CE39D4"
-			image: "starcharts:textures/quests/band.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 145.77499999999998d
-		}
-		{
-			height: 23.625d
-			id: "5026CEE34CAA1D97"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 145.77499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "1EE3E03A58D1BBF0"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 136.55d
-		}
-		{
-			height: 1.1666666666666667d
-			id: "75FF00EA6781C1CE"
+			height: 1.75d
+			id: "39A20AD4D5E80714"
 			image: "starcharts:textures/quests/mod_stellarmobs.png"
 			order: -1
 			rotation: 0.0d
-			width: 10.645833333333334d
-			x: 84.3125d
-			y: 156.75d
+			width: 15.968750000000002d
+			x: -32.94d
+			y: 22.85d
 		}
 		{
-			height: 8.225d
-			id: "75F8F380DE7C93A0"
-			image: "starcharts:textures/quests/dark.png"
+			height: 1.75d
+			id: "374315B4B221D968"
+			image: "starcharts:textures/quests/mod_startouched.png"
+			order: -1
+			rotation: 0.0d
+			width: 15.968750000000002d
+			x: -32.94d
+			y: -31.89d
+		}
+		{
+			height: 1.75d
+			id: "7453C5F5F9F2A8AF"
+			image: "starcharts:textures/quests/mod_starhewn.png"
+			order: -1
+			rotation: 0.0d
+			width: 15.924999999999999d
+			x: 0.0d
+			y: 28.21d
+		}
+		{
+			height: 4.2d
+			id: "18861D2865A060B3"
+			image: "starcharts:textures/quests/orbit64.png"
 			order: -9
 			rotation: 0.0d
-			width: 26.541666666666668d
-			x: 9.725000000000001d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "3D64959295C74AF0"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 28.1d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "107F35FE0B498464"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 21.1d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "11016F1B6AE3BE21"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 18.375d
-			x: 42.975d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "1225A0A630148ED2"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 35.1d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "1F756C77D9A676AB"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333325d
-			x: 57.849999999999994d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "70CFA0A9C9E0966D"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 50.85d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "11B80F34B7BFF663"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 16.333333333333332d
-			x: 71.85d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "1E7D948F2042906C"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 64.85d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "3943F41D29895B33"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 87.6d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "55D8553FB5C2D547"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 78.85d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "3CB19EC57EA61956"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 20.416666666666668d
-			x: 105.1d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "1FE69A4F8C275279"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 96.35d
-			y: 159.42499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "7E67B1B8285FDA01"
-			image: "starcharts:textures/quests/stage7.png"
-			order: -1
-			rotation: 0.0d
-			width: 10.0625d
-			x: 101.8125d
-			y: 156.8d
-		}
-		{
-			height: 8.225d
-			id: "11FF0E02C43646F2"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.291666666666666d
-			x: 119.975d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "76ABF14632951F19"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 113.85d
-			y: 159.42499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5960414B89305ED3"
-			image: "starcharts:textures/quests/stage8.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.210000000000001d
-			x: 118.09d
-			y: 156.8d
-		}
-		{
-			height: 8.225d
-			id: "312DC1CF681AB1D4"
-			image: "starcharts:textures/quests/dark.png"
-			order: -9
-			rotation: 0.0d
-			width: 14.175000000000006d
-			x: 132.175d
-			y: 159.42499999999998d
-		}
-		{
-			height: 8.225d
-			id: "300D8BFBD7C09958"
-			image: "starcharts:textures/quests/line.png"
-			order: -1
-			rotation: 0.0d
-			width: 0.09333333333333334d
-			x: 126.1d
-			y: 159.42499999999998d
-		}
-		{
-			height: 0.7000000000000001d
-			id: "5CE331E17D1C9B36"
-			image: "starcharts:textures/quests/stage9.png"
-			order: -1
-			rotation: 0.0d
-			width: 7.4375d
-			x: 130.4375d
-			y: 156.8d
+			width: 4.2d
+			x: 1.33d
+			y: 32.05d
 		}
 	]
 	order_index: 0
@@ -3003,8 +193,8 @@
 			tasks: [
 				{ id: "1D9FFC2B9790D702", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 0.0d
-			y: 1.6d
+			x: 42.56d
+			y: -8.37d
 		}
 		{
 			dependencies: ["361CAA000CBDE9EA"]
@@ -3019,8 +209,8 @@
 			tasks: [
 				{ id: "15CC72A6515B8E32", item: { count: 1, id: "ironstar:hand_scanner" }, type: "item" }
 			]
-			x: 1.75d
-			y: 1.6d
+			x: 40.41d
+			y: -8.37d
 		}
 		{
 			dependencies: ["1AB7D10F3EFD68B8"]
@@ -3033,8 +223,8 @@
 			tasks: [
 				{ id: "10AC712D40B9BE4B", item: { count: 1, id: "ironstar:seep_bucket" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.6d
+			x: 39.3d
+			y: -9.85d
 		}
 		{
 			dependencies: ["3A353A01FFE5AC03"]
@@ -3047,8 +237,8 @@
 			tasks: [
 				{ id: "57335DFC4CDCB86B", item: { count: 1, id: "ironstar:seep_crucible" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.6d
+			x: 38.67d
+			y: -11.26d
 		}
 		{
 			dependencies: ["1E1F8A175EE219E9"]
@@ -3061,8 +251,8 @@
 			tasks: [
 				{ id: "709DE6852BA3B5F1", item: { count: 1, id: "ironstar:ferrotite_ingot" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.6d
+			x: 37.12d
+			y: -11.29d
 		}
 		{
 			dependencies: ["1E1F8A175EE219E9"]
@@ -3074,8 +264,8 @@
 			tasks: [
 				{ id: "332E81976EAAB9B7", item: { count: 1, id: "ironstar:tarstone" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.25d
+			x: 39.68d
+			y: -12.43d
 		}
 		{
 			dependencies: ["1DFC8EA58697357A"]
@@ -3087,8 +277,8 @@
 			tasks: [
 				{ id: "18B5516860BC09E8", item: { count: 1, id: "ironstar:rig_hammer" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.6d
+			x: 19.6d
+			y: -15.66d
 		}
 		{
 			dependencies: ["7157E0B5FDA17149"]
@@ -3100,8 +290,8 @@
 			tasks: [
 				{ id: "5CD375C34C1D2682", item: { count: 1, id: "ironstar:coke" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.25d
+			x: 40.7d
+			y: -13.6d
 		}
 		{
 			dependencies: ["32821525BD7F25CA"]
@@ -3114,8 +304,8 @@
 			tasks: [
 				{ id: "7999F8FEAC2704A8", item: { count: 1, id: "ironstar:parts_bench" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.6d
+			x: 16.22d
+			y: -17.38d
 		}
 		{
 			dependencies: ["50F551CE44CC0AF7"]
@@ -3127,8 +317,8 @@
 			tasks: [
 				{ id: "145E8CB4AF086261", item: { count: 1, id: "ironstar:hand_crusher" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.6d
+			x: 15.0d
+			y: -16.43d
 		}
 		{
 			dependencies: ["50F551CE44CC0AF7"]
@@ -3140,8 +330,8 @@
 			tasks: [
 				{ id: "720F87D8C131F8CC", item: { count: 1, id: "ironstar:core_sampler" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.25d
+			x: 16.27d
+			y: -18.93d
 		}
 		{
 			dependencies: ["776C528B8B4225A5"]
@@ -3153,8 +343,8 @@
 			tasks: [
 				{ id: "1FAD1FD9D3080509", item: { count: 1, id: "ironstar:bogsalt_dust" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.6d
+			x: 12.29d
+			y: -13.09d
 		}
 		{
 			dependencies: ["7A73958D789C3032"]
@@ -3167,8 +357,8 @@
 				{ id: "11DC78546CBEC9F2", item: { count: 1, id: "ironstar:hard_hat" }, type: "item" }
 				{ id: "35AA0C94D1816BB2", item: { count: 1, id: "ironstar:rig_boots" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.25d
+			x: 16.32d
+			y: -20.48d
 		}
 		{
 			dependencies: ["7295355D4F5B7D3C"]
@@ -3180,8 +370,8 @@
 			tasks: [
 				{ id: "567221518ADE7736", item: { count: 1, id: "ironstar:seal" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.6d
+			x: 11.06d
+			y: -10.57d
 		}
 		{
 			dependencies: ["7554F1A94EAC87C5"]
@@ -3194,8 +384,8 @@
 			tasks: [
 				{ id: "74FB4D81AD75BA9F", item: { count: 1, id: "ironstar:field_kiln" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.6d
+			x: 10.52d
+			y: -9.12d
 		}
 		{
 			dependencies: ["7554F1A94EAC87C5"]
@@ -3207,8 +397,8 @@
 			tasks: [
 				{ id: "537E7497B0198289", item: { count: 1, id: "ironstar:climbing_line" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.25d
+			x: 7.24d
+			y: -17.37d
 		}
 		{
 			dependencies: ["16E0599FFACE6773"]
@@ -3224,8 +414,8 @@
 			tasks: [
 				{ id: "10DC7096C2C9AAC6", item: { count: 1, id: "ironstar:rigsteel_ingot" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.6d
+			x: 11.43d
+			y: -7.68d
 		}
 		{
 			dependencies: ["1B46DDD60260B700"]
@@ -3240,8 +430,8 @@
 			tasks: [
 				{ id: "73C97F6C0795927C", item: { count: 1, id: "ironstar:machine_casing" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.6d
+			x: 12.85d
+			y: -6.28d
 		}
 		{
 			dependencies: ["7BD8637FCE4FE64D"]
@@ -3253,8 +443,8 @@
 			tasks: [
 				{ id: "18D7FF875E25D070", item: { count: 1, id: "ironstar:valve_board" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.6d
+			x: 21.45d
+			y: -0.98d
 		}
 		{
 			dependencies: ["3AB81C9784828170"]
@@ -3267,8 +457,8 @@
 			tasks: [
 				{ id: "755E8E93473ABFC5", item: { count: 1, id: "ironstar:burner_generator" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.6d
+			x: 26.71d
+			y: 0.79d
 		}
 		{
 			dependencies: ["78545C5927975A3D"]
@@ -3280,8 +470,8 @@
 			tasks: [
 				{ id: "3A505D2063CA01C9", item: { count: 1, id: "ironstar:field_controller" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.6d
+			x: 28.78d
+			y: -4.35d
 		}
 		{
 			dependencies: ["78545C5927975A3D"]
@@ -3293,8 +483,8 @@
 			tasks: [
 				{ id: "58875E2344DDAC3D", item: { count: 1, id: "ironstar:singing_quartz" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.25d
+			x: 25.9d
+			y: 3.74d
 		}
 		{
 			dependencies: ["78545C5927975A3D"]
@@ -3306,8 +496,8 @@
 			tasks: [
 				{ id: "18B090F5AFCC8A0D", item: { count: 1, id: "ironstar:powered_crusher" }, type: "item" }
 			]
-			x: 28.0d
-			y: 4.9d
+			x: 28.22d
+			y: 1.31d
 		}
 		{
 			dependencies: ["73139C795AA66EFD"]
@@ -3319,8 +509,8 @@
 			tasks: [
 				{ id: "1CE7E28AC8358ECA", item: { count: 1, id: "ironstar:drilling_mud_bucket" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.6d
+			x: 30.15d
+			y: -9.47d
 		}
 		{
 			dependencies: ["5D408405049B8525"]
@@ -3332,8 +522,8 @@
 			tasks: [
 				{ id: "15EA0B7EA4131C10", item: { count: 1, id: "ironstar:chimegold_ingot" }, type: "item" }
 			]
-			x: 29.75d
-			y: 3.25d
+			x: 25.49d
+			y: 5.23d
 		}
 		{
 			dependencies: ["7DAF77ADDADC9CB3"]
@@ -3345,8 +535,8 @@
 			tasks: [
 				{ id: "518D193B2F146A74", item: { count: 1, id: "ironstar:deep_amber" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.6d
+			x: 28.2d
+			y: -11.11d
 		}
 		{
 			dependencies: ["7DAF77ADDADC9CB3"]
@@ -3358,8 +548,8 @@
 			tasks: [
 				{ id: "143DD0E50F0C573D", item: { count: 1, id: "ironstar:crude_oil_bucket" }, type: "item" }
 			]
-			x: 31.5d
-			y: 3.25d
+			x: 31.15d
+			y: -8.29d
 		}
 		{
 			dependencies: ["11BF9FB66678E541"]
@@ -3371,8 +561,8 @@
 			tasks: [
 				{ id: "5CB33B409EBB47EC", item: { count: 1, id: "ironstar:blackbrass_ingot" }, type: "item" }
 			]
-			x: 31.5d
-			y: 4.9d
+			x: 27.01d
+			y: 5.74d
 		}
 		{
 			dependencies: ["11BF9FB66678E541"]
@@ -3384,8 +574,8 @@
 			tasks: [
 				{ id: "741981AB625448A1", item: { count: 1, id: "ironstar:survey_scanner" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.549999999999999d
+			x: 25.07d
+			y: 6.77d
 		}
 		{
 			dependencies: ["11BF9FB66678E541"]
@@ -3397,8 +587,8 @@
 			tasks: [
 				{ id: "14947985EEFB5583", item: { count: 1, id: "ironstar:tarfire_bucket" }, type: "item" }
 			]
-			x: 31.5d
-			y: 8.2d
+			x: 23.93d
+			y: 4.9d
 		}
 		{
 			dependencies: ["32ABCCCD7368A430"]
@@ -3414,8 +604,8 @@
 			tasks: [
 				{ id: "39A626D51167DCDF", item: { count: 1, id: "ironstar:pressium_ingot" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.6d
+			x: 27.72d
+			y: -12.74d
 		}
 		{
 			dependencies: ["32ABCCCD7368A430"]
@@ -3427,8 +617,8 @@
 			tasks: [
 				{ id: "78CB0D8292115B45", item: { count: 1, id: "ironstar:insulated_wire" }, type: "item" }
 			]
-			x: 33.25d
-			y: 3.25d
+			x: 34.17d
+			y: -8.5d
 		}
 		{
 			dependencies: ["7FCE72C51F4A79F3"]
@@ -3440,8 +630,8 @@
 			tasks: [
 				{ id: "1A441B72BCF7C8CB", item: { count: 1, id: "ironstar:circuit_press" }, type: "item" }
 			]
-			x: 33.25d
-			y: 4.9d
+			x: 32.53d
+			y: -7.49d
 		}
 		{
 			dependencies: ["7FCE72C51F4A79F3"]
@@ -3453,8 +643,8 @@
 			tasks: [
 				{ id: "5822975AAB19183F", item: { count: 1, id: "ironstar:ore_washer" }, type: "item" }
 			]
-			x: 33.25d
-			y: 6.549999999999999d
+			x: 29.65d
+			y: -7.74d
 		}
 		{
 			dependencies: ["7A0D50CBE036CD2D"]
@@ -3470,8 +660,8 @@
 			tasks: [
 				{ id: "10AE46C669381044", item: { count: 1, id: "ironstar:pressteel_ingot" }, type: "item" }
 			]
-			x: 36.75d
-			y: 1.6d
+			x: 29.14d
+			y: -17.53d
 		}
 		{
 			dependencies: ["513E153DFE391A0C"]
@@ -3483,8 +673,8 @@
 			tasks: [
 				{ id: "5459046ED424D23D", item: { count: 1, id: "ironstar:pressure_circuit" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.25d
+			x: 32.15d
+			y: -16.05d
 		}
 		{
 			dependencies: ["513E153DFE391A0C"]
@@ -3496,8 +686,8 @@
 			tasks: [
 				{ id: "336268A6D241794F", item: { count: 1, id: "ironstar:pitchstone" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.6d
+			x: 28.7d
+			y: -19.33d
 		}
 		{
 			dependencies: ["30C9AB15A13953F6"]
@@ -3510,8 +700,8 @@
 			tasks: [
 				{ id: "5B6E790EDC238AD9", item: { count: 1, id: "ironstar:works_controller" }, type: "item" }
 			]
-			x: 40.25d
-			y: 4.9d
+			x: 35.68d
+			y: -15.66d
 		}
 		{
 			dependencies: ["30C9AB15A13953F6"]
@@ -3523,8 +713,8 @@
 			tasks: [
 				{ id: "1F61ABDC5223DB25", item: { count: 1, id: "ironstar:compressor" }, type: "item" }
 			]
-			x: 40.25d
-			y: 6.549999999999999d
+			x: 31.26d
+			y: -18.68d
 		}
 		{
 			dependencies: ["30C9AB15A13953F6"]
@@ -3536,8 +726,8 @@
 			tasks: [
 				{ id: "7103C26740AF0E3F", item: { count: 1, id: "ironstar:upgrade_blank" }, type: "item" }
 			]
-			x: 40.25d
-			y: 8.2d
+			x: 30.71d
+			y: -13.68d
 		}
 		{
 			dependencies: ["34E1A0D9ABDE5BEE"]
@@ -3549,8 +739,8 @@
 			tasks: [
 				{ id: "178C724D1AA269F1", item: { count: 1, id: "ironstar:duskium_ore" }, type: "item" }
 			]
-			x: 40.25d
-			y: 1.6d
+			x: 27.18d
+			y: -19.63d
 		}
 		{
 			dependencies: ["34E1A0D9ABDE5BEE"]
@@ -3562,8 +752,8 @@
 			tasks: [
 				{ id: "3DD07397BD1B9C35", item: { count: 1, id: "ironstar:pitch_uranium" }, type: "item" }
 			]
-			x: 40.25d
-			y: 3.25d
+			x: 29.95d
+			y: -20.33d
 		}
 		{
 			dependencies: ["30B9CB302AE1A55A"]
@@ -3575,8 +765,8 @@
 			tasks: [
 				{ id: "5942C7775BA014E0", item: { count: 1, id: "ironstar:bellsteel_ingot" }, type: "item" }
 			]
-			x: 42.0d
-			y: 4.9d
+			x: 37.07d
+			y: -14.98d
 		}
 		{
 			dependencies: ["30B9CB302AE1A55A"]
@@ -3588,8 +778,8 @@
 			tasks: [
 				{ id: "39E631A275D415F1", item: { count: 1, id: "ironstar:lift_gas_bucket" }, type: "item" }
 			]
-			x: 42.0d
-			y: 6.549999999999999d
+			x: 36.44d
+			y: -17.01d
 		}
 		{
 			dependencies: ["30B9CB302AE1A55A"]
@@ -3601,8 +791,8 @@
 			tasks: [
 				{ id: "584BF902685A2B04", item: { count: 1, id: "ironstar:rig_fuel_bucket" }, type: "item" }
 			]
-			x: 42.0d
-			y: 8.2d
+			x: 35.07d
+			y: -14.24d
 		}
 		{
 			dependencies: ["544D706F86578706"]
@@ -3618,8 +808,8 @@
 			tasks: [
 				{ id: "7BFFCA2D71093B6A", item: { count: 1, id: "ironstar:duskium" }, type: "item" }
 			]
-			x: 42.0d
-			y: 1.6d
+			x: 25.91d
+			y: -18.5d
 		}
 		{
 			dependencies: ["7A4465FDE9809901"]
@@ -3631,8 +821,8 @@
 			tasks: [
 				{ id: "785F3F001FB54FF1", item: { count: 1, id: "ironstar:cindersteel_ingot" }, type: "item" }
 			]
-			x: 43.75d
-			y: 4.9d
+			x: 38.27d
+			y: -15.95d
 		}
 		{
 			dependencies: ["7A4465FDE9809901"]
@@ -3644,8 +834,8 @@
 			tasks: [
 				{ id: "327112305CEA21A8", item: { count: 1, id: "ironstar:resonator" }, type: "item" }
 			]
-			x: 43.75d
-			y: 6.549999999999999d
+			x: 37.03d
+			y: -13.38d
 		}
 		{
 			dependencies: ["134D1BB846811302"]
@@ -3657,8 +847,8 @@
 			tasks: [
 				{ id: "7BDF076AB264990B", item: { count: 1, id: "ironstar:rigplast" }, type: "item" }
 			]
-			x: 43.75d
-			y: 8.2d
+			x: 35.09d
+			y: -17.78d
 		}
 		{
 			dependencies: ["1D1AA0533A9152EB"]
@@ -3670,8 +860,8 @@
 			tasks: [
 				{ id: "1D46A770B8EF0D73", item: { count: 1, id: "ironstar:clearseep_bucket" }, type: "item" }
 			]
-			x: 43.75d
-			y: 9.85d
+			x: 34.47d
+			y: -12.81d
 		}
 		{
 			dependencies: ["19E1F699274A90C9"]
@@ -3683,8 +873,8 @@
 			tasks: [
 				{ id: "1DA8652B65AD0F54", item: { count: 1, id: "ironstar:coremelt_bucket" }, type: "item" }
 			]
-			x: 45.5d
-			y: 4.9d
+			x: 39.48d
+			y: -16.92d
 		}
 		{
 			dependencies: ["1251AA3A7DC1E748"]
@@ -3696,8 +886,8 @@
 			tasks: [
 				{ id: "1A56E9C753F5A064", item: { count: 1, id: "ironstar:memory_card" }, type: "item" }
 			]
-			x: 45.5d
-			y: 8.2d
+			x: 33.83d
+			y: -16.88d
 		}
 		{
 			dependencies: ["1251AA3A7DC1E748"]
@@ -3709,8 +899,8 @@
 			tasks: [
 				{ id: "58F36CEB8B5BA01D", item: { count: 1, id: "ironstar:hover_crate" }, type: "item" }
 			]
-			x: 45.5d
-			y: 9.85d
+			x: 35.22d
+			y: -19.37d
 		}
 		{
 			dependencies: ["754F52B242AE8E92"]
@@ -3722,8 +912,8 @@
 			tasks: [
 				{ id: "7E2299286497AC48", item: { count: 1, id: "ironstar:seep_diamond_drill_head" }, type: "item" }
 			]
-			x: 45.5d
-			y: 11.499999999999998d
+			x: 35.54d
+			y: -11.62d
 		}
 		{
 			dependencies: ["754F52B242AE8E92"]
@@ -3735,8 +925,8 @@
 			tasks: [
 				{ id: "75167BA7D2CA3F57", item: { count: 1, id: "ironstar:battery_bank" }, type: "item" }
 			]
-			x: 45.5d
-			y: 13.149999999999999d
+			x: 32.87d
+			y: -12.75d
 		}
 		{
 			dependencies: ["5B9A4FF69C020894"]
@@ -3748,8 +938,8 @@
 			tasks: [
 				{ id: "77427F38240C8C1A", item: { count: 1, id: "ironstar:emberglass" }, type: "item" }
 			]
-			x: 47.25d
-			y: 4.9d
+			x: 39.1d
+			y: -18.47d
 		}
 		{
 			dependencies: ["5B9A4FF69C020894"]
@@ -3761,8 +951,8 @@
 			tasks: [
 				{ id: "5DF67A820692A42C", item: { count: 1, id: "ironstar:heat_upgrade" }, type: "item" }
 			]
-			x: 47.25d
-			y: 6.549999999999999d
+			x: 40.92d
+			y: -16.21d
 		}
 		{
 			dependencies: ["7FA2C1FEDC338BF7"]
@@ -3774,8 +964,8 @@
 			tasks: [
 				{ id: "38D779FFB5B20D41", item: { count: 1, id: "ironstar:auto_bench" }, type: "item" }
 			]
-			x: 47.25d
-			y: 8.2d
+			x: 34.12d
+			y: -15.3d
 		}
 		{
 			dependencies: ["7FA2C1FEDC338BF7"]
@@ -3787,8 +977,8 @@
 			tasks: [
 				{ id: "7AE8EE9BD00CF2A4", item: { count: 1, id: "ironstar:dense_cell" }, type: "item" }
 			]
-			x: 47.25d
-			y: 9.85d
+			x: 32.44d
+			y: -17.67d
 		}
 		{
 			dependencies: ["791AC857814F44B1"]
@@ -3805,8 +995,8 @@
 			tasks: [
 				{ id: "58C65E87FE1ABB59", item: { count: 1, id: "ironstar:pressium_canister" }, type: "item" }
 			]
-			x: 52.5d
-			y: 1.6d
+			x: 24.33d
+			y: -16.26d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -3818,8 +1008,8 @@
 			tasks: [
 				{ id: "3DD0B2DE947EBFC9", item: { count: 1, id: "ironstar:nightcopper_ingot" }, type: "item" }
 			]
-			x: 54.25d
-			y: 3.25d
+			x: 23.12d
+			y: -17.66d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -3831,8 +1021,8 @@
 			tasks: [
 				{ id: "3883C62B48F60C91", item: { count: 1, id: "ironstar:nightsteel_ingot" }, type: "item" }
 			]
-			x: 54.25d
-			y: 1.6d
+			x: 19.79d
+			y: -9.85d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -3844,8 +1034,8 @@
 			tasks: [
 				{ id: "561B1365A10C0486", item: { count: 1, id: "ironstar:duskwater_bucket" }, type: "item" }
 			]
-			x: 54.25d
-			y: 4.9d
+			x: 26.52d
+			y: -15.4d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -3857,8 +1047,8 @@
 			tasks: [
 				{ id: "3B8C2C1C60F2BC58", item: { count: 1, id: "ironstar:night_goggles" }, type: "item" }
 			]
-			x: 54.25d
-			y: 6.549999999999999d
+			x: 24.87d
+			y: -14.44d
 		}
 		{
 			dependencies: ["3537CF70A663DD43"]
@@ -3870,8 +1060,8 @@
 			tasks: [
 				{ id: "365794B947B9C8E7", item: { count: 1, id: "ironstar:radiation_meter" }, type: "item" }
 			]
-			x: 54.25d
-			y: 8.2d
+			x: 22.43d
+			y: -16.17d
 		}
 		{
 			dependencies: ["54D1CBDC2523D029"]
@@ -3883,8 +1073,8 @@
 			tasks: [
 				{ id: "1B65C24849481977", item: { count: 1, id: "ironstar:dusk_processor" }, type: "item" }
 			]
-			x: 56.0d
-			y: 4.9d
+			x: 22.4d
+			y: -19.03d
 		}
 		{
 			dependencies: ["5CF7AD744781D3C8"]
@@ -3904,8 +1094,8 @@
 				{ id: "3DE22D7074C95C9C", item: { count: 1, id: "ironstar:goliath_legs" }, type: "item" }
 				{ id: "5B20AA87E1D6F28B", item: { count: 1, id: "ironstar:goliath_boots" }, type: "item" }
 			]
-			x: 56.0d
-			y: 3.25d
+			x: 20.1d
+			y: -11.52d
 		}
 		{
 			dependencies: ["5CF7AD744781D3C8"]
@@ -3919,8 +1109,8 @@
 			tasks: [
 				{ id: "7349DEA3660A6D0C", item: { count: 1, id: "ironstar:shadesteel_ingot" }, type: "item" }
 			]
-			x: 56.0d
-			y: 1.6d
+			x: 17.15d
+			y: -8.33d
 		}
 		{
 			dependencies: ["1473FC8011E3FAD5"]
@@ -3932,8 +1122,8 @@
 			tasks: [
 				{ id: "38D40E07D9FE659E", item: { count: 1, id: "ironstar:cold_core" }, type: "item" }
 			]
-			x: 56.0d
-			y: 6.549999999999999d
+			x: 27.81d
+			y: -14.54d
 		}
 		{
 			dependencies: ["1473FC8011E3FAD5"]
@@ -3945,8 +1135,8 @@
 			tasks: [
 				{ id: "74A409ECCBB2D165", item: { count: 1, id: "ironstar:gloam_battery" }, type: "item" }
 			]
-			x: 56.0d
-			y: 8.2d
+			x: 26.34d
+			y: -16.99d
 		}
 		{
 			dependencies: ["1473FC8011E3FAD5"]
@@ -3958,8 +1148,8 @@
 			tasks: [
 				{ id: "3B2A96FEE2ED953D", item: { count: 1, id: "ironstar:overclock_upgrade" }, type: "item" }
 			]
-			x: 56.0d
-			y: 9.85d
+			x: 27.88d
+			y: -16.23d
 		}
 		{
 			dependencies: ["1473FC8011E3FAD5"]
@@ -3971,8 +1161,8 @@
 			tasks: [
 				{ id: "1AB6B863A28FA0A7", item: { count: 1, id: "ironstar:twinstone" }, type: "item" }
 			]
-			x: 56.0d
-			y: 11.499999999999998d
+			x: 26.27d
+			y: -13.82d
 		}
 		{
 			dependencies: ["79C2B6C84F22265D"]
@@ -3989,8 +1179,8 @@
 			tasks: [
 				{ id: "31604548CB4F4CEA", item: { count: 1, id: "ironstar:reactor_controller" }, type: "item" }
 			]
-			x: 57.75d
-			y: 9.85d
+			x: 21.97d
+			y: -20.67d
 		}
 		{
 			dependencies: ["3939DFB7C2818801"]
@@ -4004,8 +1194,8 @@
 			tasks: [
 				{ id: "5EE2EEE8091F2486", item: { count: 1, id: "ironstar:oxygen_station" }, type: "item" }
 			]
-			x: 57.75d
-			y: 6.549999999999999d
+			x: 20.4d
+			y: -13.19d
 		}
 		{
 			dependencies: ["3939DFB7C2818801"]
@@ -4022,8 +1212,8 @@
 				{ id: "32C4F6E7EC1043F8", item: { count: 1, id: "ironstar:goliath_ember_legs" }, type: "item" }
 				{ id: "3CA6ABFCAA5875D5", item: { count: 1, id: "ironstar:goliath_ember_boots" }, type: "item" }
 			]
-			x: 57.75d
-			y: 8.2d
+			x: 21.22d
+			y: -10.17d
 		}
 		{
 			dependencies: ["55C940D1664C9C88"]
@@ -4040,8 +1230,8 @@
 			tasks: [
 				{ advancement: "ironstar:gate_open", criterion: "", id: "384C9E23CE9FBCA0", type: "advancement" }
 			]
-			x: 57.75d
-			y: 1.6d
+			x: 16.75d
+			y: -6.68d
 		}
 		{
 			dependencies: ["55C940D1664C9C88"]
@@ -4057,8 +1247,8 @@
 				{ id: "5B0F08FB0103FDEF", item: { count: 1, id: "ironstar:shadesteel_hoe" }, type: "item" }
 				{ id: "1B3DBF18F84BDB12", item: { count: 1, id: "ironstar:shadesteel_sword" }, type: "item" }
 			]
-			x: 57.75d
-			y: 4.9d
+			x: 15.57d
+			y: -8.62d
 		}
 		{
 			dependencies: ["14C81849CB069684"]
@@ -4070,8 +1260,8 @@
 			tasks: [
 				{ id: "5B26FAD0DCCA2A70", item: { count: 1, id: "ironstar:cold_locker" }, type: "item" }
 			]
-			x: 57.75d
-			y: 11.499999999999998d
+			x: 29.09d
+			y: -13.68d
 		}
 		{
 			dependencies: ["73C0C4A1B032109B"]
@@ -4083,8 +1273,8 @@
 			tasks: [
 				{ id: "75E4EAD7738BCB1A", item: { count: 1, id: "ironstar:starter_rod" }, type: "item" }
 			]
-			x: 59.5d
-			y: 9.85d
+			x: 20.48d
+			y: -21.5d
 		}
 		{
 			dependencies: ["73C0C4A1B032109B"]
@@ -4096,8 +1286,8 @@
 			tasks: [
 				{ id: "3DB0053BA2378147", item: { count: 1, id: "ironstar:thermal_lance" }, type: "item" }
 			]
-			x: 59.5d
-			y: 11.499999999999998d
+			x: 23.55d
+			y: -21.28d
 		}
 		{
 			dependencies: ["312AB618C41CF339"]
@@ -4111,8 +1301,8 @@
 			tasks: [
 				{ id: "782B23D2D1621631", item: { count: 1, id: "ironstar:pressure_pump" }, type: "item" }
 			]
-			x: 59.5d
-			y: 6.549999999999999d
+			x: 20.68d
+			y: -14.72d
 		}
 		{
 			dependencies: ["7D219B0F519EF659"]
@@ -4124,8 +1314,8 @@
 			tasks: [
 				{ id: "7962B75976A8C238", item: { count: 1, id: "ironstar:dusk_rod" }, type: "item" }
 			]
-			x: 61.25d
-			y: 9.85d
+			x: 20.1d
+			y: -20.0d
 		}
 		{
 			dependencies: ["7D219B0F519EF659"]
@@ -4137,8 +1327,8 @@
 			tasks: [
 				{ id: "567C613F4ED7E175", item: { count: 1, id: "ironstar:spent_rod" }, type: "item" }
 			]
-			x: 61.25d
-			y: 11.499999999999998d
+			x: 19.54d
+			y: -22.8d
 		}
 		{
 			dependencies: ["5FBA9B14C15EB8E0"]
@@ -4150,8 +1340,8 @@
 			tasks: [
 				{ id: "39007FBA0C03BFAC", item: { count: 1, id: "ironstar:melt_lance" }, type: "item" }
 			]
-			x: 61.25d
-			y: 13.149999999999999d
+			x: 25.0d
+			y: -21.83d
 		}
 		{
 			dependencies: ["5A0D2DCB1C1B0CFB"]
@@ -4166,8 +1356,8 @@
 				{ id: "597BCACDDBDAD08D", item: { count: 1, id: "ironstar:bulkhead_door" }, type: "item" }
 				{ id: "1D423820A50894F9", item: { count: 1, id: "ironstar:star_door" }, type: "item" }
 			]
-			x: 61.25d
-			y: 6.549999999999999d
+			x: 20.95d
+			y: -16.24d
 		}
 		{
 			dependencies: ["50C141842312F21E"]
@@ -4184,8 +1374,8 @@
 				{ id: "316E7D7C7B0413C5", item: { count: 1, id: "ironstar:chime_rod" }, type: "item" }
 				{ id: "30C45B26F133DD7C", item: { count: 1, id: "ironstar:amber_rod" }, type: "item" }
 			]
-			x: 63.0d
-			y: 9.85d
+			x: 19.72d
+			y: -18.5d
 		}
 		{
 			dependencies: ["5CA9227B062DDA87"]
@@ -4197,8 +1387,8 @@
 			tasks: [
 				{ advancement: "ironstar:airlock", criterion: "", id: "396BAFD19C8B9251", type: "advancement" }
 			]
-			x: 63.0d
-			y: 6.549999999999999d
+			x: 21.23d
+			y: -17.77d
 		}
 		{
 			dependencies: ["55C940D1664C9C88"]
@@ -4213,8 +1403,8 @@
 			tasks: [
 				{ id: "5B9D880BB4E9D0D6", item: { count: 1, id: "ironstar:platform_frame" }, type: "item" }
 			]
-			x: 66.5d
-			y: 3.25d
+			x: 17.55d
+			y: -11.66d
 		}
 		{
 			dependencies: ["7B852AC3BFCFF527"]
@@ -4226,8 +1416,8 @@
 			tasks: [
 				{ id: "1077E52F77394840", item: { count: 1, id: "ironstar:leviathan_controller" }, type: "item" }
 			]
-			x: 68.25d
-			y: 3.25d
+			x: 18.53d
+			y: -13.23d
 		}
 		{
 			dependencies: ["7B852AC3BFCFF527"]
@@ -4239,8 +1429,8 @@
 			tasks: [
 				{ id: "7013CB2729202098", item: { count: 1, id: "ironstar:depth_sounder" }, type: "item" }
 			]
-			x: 68.25d
-			y: 4.9d
+			x: 18.14d
+			y: -9.85d
 		}
 		{
 			dependencies: ["7A233986EFE90AA1"]
@@ -4255,8 +1445,8 @@
 			tasks: [
 				{ advancement: "ironstar:jacket", criterion: "", id: "74AAC41B1FEC49B8", type: "advancement" }
 			]
-			x: 70.0d
-			y: 3.25d
+			x: 16.92d
+			y: -13.78d
 		}
 		{
 			dependencies: ["3258BC1332B00719"]
@@ -4268,8 +1458,8 @@
 			tasks: [
 				{ id: "79C68DBB702C01A0", item: { count: 1, id: "ironstar:leviathan_drill_head" }, type: "item" }
 			]
-			x: 71.75d
-			y: 3.25d
+			x: 15.25d
+			y: -13.49d
 		}
 		{
 			dependencies: ["3258BC1332B00719"]
@@ -4287,8 +1477,8 @@
 				{ id: "160A43DFA9D73883", item: { count: 1, id: "ironstar:ration_crate" }, type: "item" }
 				{ id: "73D4143C7F342E67", item: { count: 1, id: "ironstar:sounding_tape" }, type: "item" }
 			]
-			x: 71.75d
-			y: 4.9d
+			x: 17.78d
+			y: -15.25d
 		}
 		{
 			dependencies: ["1A12165FE19D1423"]
@@ -4300,8 +1490,8 @@
 			tasks: [
 				{ id: "7207561C921EC784", item: { count: 1, id: "ironstar:abyssite" }, type: "item" }
 			]
-			x: 73.5d
-			y: 3.25d
+			x: 13.72d
+			y: -13.23d
 		}
 		{
 			dependencies: ["711C37ED8E557AEC"]
@@ -4313,8 +1503,8 @@
 			tasks: [
 				{ id: "3EA709DA13D87B5B", item: { count: 1, id: "ironstar:used_sea_filter" }, type: "item" }
 			]
-			x: 73.5d
-			y: 4.9d
+			x: 18.55d
+			y: -16.59d
 		}
 		{
 			dependencies: ["5B57681874F8F54C"]
@@ -4331,8 +1521,8 @@
 			tasks: [
 				{ advancement: "ironstar:leviathan", criterion: "", id: "18C222ECBCEAFF0E", type: "advancement" }
 			]
-			x: 75.25d
-			y: 3.25d
+			x: 13.27d
+			y: -11.59d
 		}
 		{
 			dependencies: ["5B57681874F8F54C"]
@@ -4344,8 +1534,8 @@
 			tasks: [
 				{ id: "19C35CA6BEEF18AF", item: { count: 1, id: "ironstar:tidesteel_ingot" }, type: "item" }
 			]
-			x: 75.25d
-			y: 4.9d
+			x: 12.83d
+			y: -14.5d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -4360,8 +1550,8 @@
 			tasks: [
 				{ advancement: "ironstar:all_rooms", criterion: "", id: "76A1481B784B33A7", type: "advancement" }
 			]
-			x: 77.0d
-			y: 3.25d
+			x: 15.07d
+			y: -10.98d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -4378,8 +1568,8 @@
 			tasks: [
 				{ id: "7E867F528611B498", item: { count: 1, id: "ironstar:abyssal_heart" }, type: "item" }
 			]
-			x: 77.0d
-			y: 4.9d
+			x: 12.78d
+			y: -9.75d
 		}
 		{
 			dependencies: ["3EF90AD167F982B3"]
@@ -4391,8 +1581,8 @@
 			tasks: [
 				{ id: "12FCB2966ADD510F", item: { count: 1, id: "ironstar:drowned_moon" }, type: "item" }
 			]
-			x: 77.0d
-			y: 6.549999999999999d
+			x: 11.41d
+			y: -11.98d
 		}
 		{
 			dependencies: ["3D9FFB12E5818CA4"]
@@ -4404,8 +1594,8 @@
 			tasks: [
 				{ id: "326E86308AA7B68F", item: { count: 1, id: "ironstar:abyssal_processor" }, type: "item" }
 			]
-			x: 77.0d
-			y: 8.2d
+			x: 11.26d
+			y: -14.23d
 		}
 		{
 			dependencies: ["3D9FFB12E5818CA4"]
@@ -4420,8 +1610,8 @@
 				{ id: "1F0B9851CF0A1782", item: { count: 1, id: "ironstar:goliath_dive_legs" }, type: "item" }
 				{ id: "346A1D1D631179CB", item: { count: 1, id: "ironstar:goliath_dive_boots" }, type: "item" }
 			]
-			x: 77.0d
-			y: 9.85d
+			x: 13.64d
+			y: -15.88d
 		}
 		{
 			dependencies: ["1C397DD42A528310"]
@@ -4438,8 +1628,8 @@
 			tasks: [
 				{ advancement: "ironstar:belt", criterion: "", id: "307FD8D84A62431E", type: "advancement" }
 			]
-			x: 80.5d
-			y: 1.6d
+			x: 18.02d
+			y: -5.14d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4451,8 +1641,8 @@
 			tasks: [
 				{ id: "12C2BCD1CD0E7916", item: { count: 1, id: "ironstar:raw_beltium" }, type: "item" }
 			]
-			x: 82.25d
-			y: 1.6d
+			x: 18.31d
+			y: -3.31d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4469,8 +1659,8 @@
 			tasks: [
 				{ advancement: "ironstar:ship", criterion: "", id: "58D5596BA939AFB5", type: "advancement" }
 			]
-			x: 82.25d
-			y: 3.25d
+			x: 21.28d
+			y: -6.4d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4484,8 +1674,8 @@
 			tasks: [
 				{ id: "1090731EABD84CDF", item: { count: 1, id: "ironstar:gravity_core" }, type: "item" }
 			]
-			x: 82.25d
-			y: 4.9d
+			x: 14.42d
+			y: -3.76d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4499,8 +1689,8 @@
 			tasks: [
 				{ advancement: "ironstar:hollow_ruin", criterion: "", id: "140F2EF9E78F29BD", type: "advancement" }
 			]
-			x: 82.25d
-			y: 6.549999999999999d
+			x: 13.2d
+			y: -4.58d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4512,8 +1702,8 @@
 			tasks: [
 				{ id: "39E07F1168BDD831", item: { count: 1, id: "ironstar:star_shard" }, type: "item" }
 			]
-			x: 82.25d
-			y: 8.2d
+			x: 18.58d
+			y: -6.9d
 		}
 		{
 			dependencies: ["35CEB8997C2BD317"]
@@ -4528,8 +1718,8 @@
 				{ id: "3127C74CD25BD314", item: { count: 1, id: "ironstar:goliath_belt_legs" }, type: "item" }
 				{ id: "784EC3D4A06AC95B", item: { count: 1, id: "ironstar:goliath_belt_boots" }, type: "item" }
 			]
-			x: 82.25d
-			y: 9.85d
+			x: 12.68d
+			y: -1.45d
 		}
 		{
 			dependencies: ["58EC38BE0F4548B3"]
@@ -4541,8 +1731,8 @@
 			tasks: [
 				{ id: "508C4A3C9A1A025E", item: { count: 1, id: "ironstar:skysteel_ingot" }, type: "item" }
 			]
-			x: 84.0d
-			y: 1.6d
+			x: 18.9d
+			y: -1.88d
 		}
 		{
 			dependencies: ["1023855C178ADF97"]
@@ -4554,8 +1744,8 @@
 			tasks: [
 				{ advancement: "ironstar:aboard", criterion: "", id: "73D62E5C4D953C31", type: "advancement" }
 			]
-			x: 84.0d
-			y: 3.25d
+			x: 22.86d
+			y: -7.02d
 		}
 		{
 			dependencies: ["1023855C178ADF97"]
@@ -4571,8 +1761,8 @@
 				{ id: "5816D4AE3FD2A8E4", item: { count: 1, id: "ironstar:dark_piece_sereth" }, type: "item" }
 				{ id: "797AFB50A28C7488", item: { count: 1, id: "ironstar:dark_piece_hole" }, type: "item" }
 			]
-			x: 84.0d
-			y: 4.9d
+			x: 20.73d
+			y: -4.79d
 		}
 		{
 			dependencies: ["17A34C41F1551748"]
@@ -4586,8 +1776,8 @@
 			tasks: [
 				{ id: "7C47E5100A98788D", item: { count: 1, id: "ironstar:gravity_anchor" }, type: "item" }
 			]
-			x: 84.0d
-			y: 6.549999999999999d
+			x: 12.97d
+			y: -3.2d
 		}
 		{
 			dependencies: ["7D8A5AE7A5400D41"]
@@ -4604,8 +1794,8 @@
 			tasks: [
 				{ advancement: "ironstar:archive", criterion: "", id: "565CDC7CC4571F47", type: "advancement" }
 			]
-			x: 84.0d
-			y: 8.2d
+			x: 11.51d
+			y: -4.38d
 		}
 		{
 			dependencies: ["5EBC05359703E296"]
@@ -4617,8 +1807,8 @@
 			tasks: [
 				{ id: "55A07ED5BD56E509", item: { count: 1, id: "ironstar:air_maker" }, type: "item" }
 			]
-			x: 84.0d
-			y: 9.85d
+			x: 18.52d
+			y: -8.45d
 		}
 		{
 			dependencies: ["77B77A6326356580"]
@@ -4630,8 +1820,8 @@
 			tasks: [
 				{ id: "5A95B0D50C456F5B", item: { count: 1, id: "ironstar:worldeater_controller" }, type: "item" }
 			]
-			x: 85.75d
-			y: 1.6d
+			x: 19.8d
+			y: -0.61d
 		}
 		{
 			dependencies: ["11BC602822238889"]
@@ -4646,8 +1836,8 @@
 			tasks: [
 				{ id: "147AE964F9B11F4B", item: { count: 1, id: "ironstar:ship_dock" }, type: "item" }
 			]
-			x: 85.75d
-			y: 3.25d
+			x: 24.38d
+			y: -6.72d
 		}
 		{
 			dependencies: ["11BC602822238889"]
@@ -4659,8 +1849,8 @@
 			tasks: [
 				{ advancement: "ironstar:radio", criterion: "", id: "3CD661F6E7C513C3", type: "advancement" }
 			]
-			x: 85.75d
-			y: 4.9d
+			x: 22.12d
+			y: -8.38d
 		}
 		{
 			dependencies: ["11BC602822238889"]
@@ -4672,8 +1862,8 @@
 			tasks: [
 				{ advancement: "ironstar:cabin", criterion: "", id: "727B078C82FE9182", type: "advancement" }
 			]
-			x: 85.75d
-			y: 6.549999999999999d
+			x: 23.81d
+			y: -8.31d
 		}
 		{
 			dependencies: ["11BC602822238889"]
@@ -4685,8 +1875,8 @@
 			tasks: [
 				{ id: "7DE5547D887AA4B3", item: { count: 1, id: "ironstar:ship_beacon" }, type: "item" }
 			]
-			x: 85.75d
-			y: 8.2d
+			x: 23.24d
+			y: -5.47d
 		}
 		{
 			dependencies: ["1413FBB52F3FFF58"]
@@ -4703,8 +1893,8 @@
 			tasks: [
 				{ id: "5A3593DBD302E6B4", item: { count: 1, id: "ironstar:lightless_star" }, type: "item" }
 			]
-			x: 85.75d
-			y: 9.85d
+			x: 20.18d
+			y: -3.18d
 		}
 		{
 			dependencies: ["1A6497028118E8D0"]
@@ -4719,8 +1909,8 @@
 			tasks: [
 				{ advancement: "ironstar:anchored", criterion: "", id: "1E8986A8C16BFD73", type: "advancement" }
 			]
-			x: 87.5d
-			y: 1.6d
+			x: 21.07d
+			y: 0.52d
 		}
 		{
 			dependencies: ["39E8624C8296A6C3"]
@@ -4734,8 +1924,8 @@
 			tasks: [
 				{ advancement: "ironstar:ship_part", criterion: "", id: "577995044858511B", type: "advancement" }
 			]
-			x: 87.5d
-			y: 3.25d
+			x: 25.9d
+			y: -6.41d
 		}
 		{
 			dependencies: ["50B40E8CFD4F07B1"]
@@ -4749,8 +1939,8 @@
 			tasks: [
 				{ advancement: "ironstar:edge", criterion: "", id: "7EC9259DC14A2A8E", type: "advancement" }
 			]
-			x: 87.5d
-			y: 4.9d
+			x: 20.37d
+			y: -8.27d
 		}
 		{
 			dependencies: ["50B40E8CFD4F07B1"]
@@ -4767,8 +1957,8 @@
 			tasks: [
 				{ advancement: "ironstar:radio_all", criterion: "", id: "5B478EC2489EB5EF", type: "advancement" }
 			]
-			x: 87.5d
-			y: 6.549999999999999d
+			x: 23.15d
+			y: -9.79d
 		}
 		{
 			dependencies: ["52778B0A01E5E36E"]
@@ -4780,8 +1970,8 @@
 			tasks: [
 				{ id: "1CCD49706B0EF5F8", item: { count: 1, id: "ironstar:bucket_teeth" }, type: "item" }
 			]
-			x: 89.25d
-			y: 1.6d
+			x: 22.63d
+			y: -0.15d
 		}
 		{
 			dependencies: ["52778B0A01E5E36E"]
@@ -4799,8 +1989,8 @@
 				{ id: "3D6CDE422B4B9F89", item: { count: 1, id: "ironstar:signal_crystal" }, type: "item" }
 				{ id: "38F9DD8338F77737", item: { count: 1, id: "ironstar:core_filter" }, type: "item" }
 			]
-			x: 89.25d
-			y: 3.25d
+			x: 20.56d
+			y: 2.2d
 		}
 		{
 			dependencies: ["772E591AA1BBDBF6"]
@@ -4817,8 +2007,8 @@
 			tasks: [
 				{ advancement: "ironstar:star_drive", criterion: "", id: "53920EEB139FA56F", type: "advancement" }
 			]
-			x: 89.25d
-			y: 4.9d
+			x: 27.57d
+			y: -6.08d
 		}
 		{
 			dependencies: ["74F20BBDF6955066"]
@@ -4835,8 +2025,8 @@
 			tasks: [
 				{ advancement: "ironstar:worldeater", criterion: "", id: "16F7C7E8D3A1AFC4", type: "advancement" }
 			]
-			x: 91.0d
-			y: 1.6d
+			x: 24.3d
+			y: -0.46d
 		}
 		{
 			dependencies: ["748BD56954963CC0"]
@@ -4848,8 +2038,8 @@
 			tasks: [
 				{ advancement: "ironstar:leap", criterion: "", id: "73F65C193C8E5E58", type: "advancement" }
 			]
-			x: 91.0d
-			y: 4.9d
+			x: 29.24d
+			y: -5.75d
 		}
 		{
 			dependencies: ["1C0CD3F77E8F76E1"]
@@ -4861,8 +2051,8 @@
 			tasks: [
 				{ id: "74B73CE7949EC01C", item: { count: 1, id: "ironstar:coreglass" }, type: "item" }
 			]
-			x: 92.75d
-			y: 1.6d
+			x: 25.97d
+			y: -0.76d
 		}
 		{
 			dependencies: ["1C0CD3F77E8F76E1"]
@@ -4877,8 +2067,8 @@
 			tasks: [
 				{ advancement: "ironstar:all_decks", criterion: "", id: "1C879008BF3344DC", type: "advancement" }
 			]
-			x: 92.75d
-			y: 3.25d
+			x: 22.11d
+			y: -3.41d
 		}
 		{
 			dependencies: ["1C0CD3F77E8F76E1"]
@@ -4890,8 +2080,8 @@
 			tasks: [
 				{ id: "1177634722EF7878", item: { count: 1, id: "ironstar:planet_seed" }, type: "item" }
 			]
-			x: 92.75d
-			y: 4.9d
+			x: 23.29d
+			y: 3.08d
 		}
 		{
 			dependencies: ["5A51A72BA5EDB6CF"]
@@ -4903,8 +2093,8 @@
 			tasks: [
 				{ id: "71021DAD8E201B2B", item: { count: 1, id: "ironstar:core_processor" }, type: "item" }
 			]
-			x: 94.5d
-			y: 1.6d
+			x: 27.52d
+			y: -0.7d
 		}
 		{
 			dependencies: ["5A51A72BA5EDB6CF"]
@@ -4916,8 +2106,8 @@
 			tasks: [
 				{ id: "5FCF91382A2DB6BB", item: { count: 1, id: "ironstar:core_rod" }, type: "item" }
 			]
-			x: 94.5d
-			y: 3.25d
+			x: 23.91d
+			y: -3.42d
 		}
 		{
 			dependencies: ["5A51A72BA5EDB6CF"]
@@ -4929,8 +2119,8 @@
 			tasks: [
 				{ id: "104877A003E2F5E4", item: { count: 1, id: "ironstar:drift_boots" }, type: "item" }
 			]
-			x: 94.5d
-			y: 4.9d
+			x: 25.22d
+			y: -4.04d
 		}
 		{
 			dependencies: ["5A51A72BA5EDB6CF"]
@@ -4942,8 +2132,8 @@
 			tasks: [
 				{ id: "10EDED6F8575BAB9", item: { count: 1, id: "ironstar:sunmelt_bucket" }, type: "item" }
 			]
-			x: 94.5d
-			y: 6.549999999999999d
+			x: 24.97d
+			y: 2.45d
 		}
 		{
 			dependencies: ["7FB142A074BFAF92"]
@@ -4958,8 +2148,8 @@
 			tasks: [
 				{ id: "1788801F7EAAD8E3", item: { count: 1, id: "ironstar:faultbreaker_controller" }, type: "item" }
 			]
-			x: 98.0d
-			y: 1.6d
+			x: 29.31d
+			y: -0.22d
 		}
 		{
 			dependencies: ["5B4FF028DEE9756A"]
@@ -4974,8 +2164,8 @@
 			tasks: [
 				{ advancement: "ironstar:pad", criterion: "", id: "3E361D5AB4FE4B2C", type: "advancement" }
 			]
-			x: 99.75d
-			y: 1.6d
+			x: 31.29d
+			y: 0.84d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -4987,8 +2177,8 @@
 			tasks: [
 				{ id: "1150645A4F9A61BB", item: { count: 1, id: "ironstar:perforator" }, type: "item" }
 			]
-			x: 101.5d
-			y: 1.6d
+			x: 32.65d
+			y: -0.18d
 		}
 		{
 			dependencies: ["1C51A1711F1202C9"]
@@ -5006,8 +2196,8 @@
 				{ id: "5CF2AE249D18416E", item: { count: 1, id: "ironstar:waking_salt" }, type: "item" }
 				{ id: "3DE5CC25E60CA64F", item: { count: 1, id: "ironstar:light_prism" }, type: "item" }
 			]
-			x: 101.5d
-			y: 3.25d
+			x: 31.2d
+			y: 2.59d
 		}
 		{
 			dependencies: ["19D15E16A8D691DB"]
@@ -5022,8 +2212,8 @@
 			tasks: [
 				{ advancement: "ironstar:surge", criterion: "", id: "55DB44E925DE879D", type: "advancement" }
 			]
-			x: 103.25d
-			y: 1.6d
+			x: 34.35d
+			y: -0.29d
 		}
 		{
 			dependencies: ["1B984B3CB88E29CC"]
@@ -5040,8 +2230,8 @@
 			tasks: [
 				{ advancement: "ironstar:faultbreaker", criterion: "", id: "76A00389D0741DB1", type: "advancement" }
 			]
-			x: 105.0d
-			y: 3.25d
+			x: 35.02d
+			y: -2.02d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -5053,8 +2243,8 @@
 			tasks: [
 				{ id: "5FEA215C3E542119", item: { count: 1, id: "ironstar:faultlight_bucket" }, type: "item" }
 			]
-			x: 106.75d
-			y: 3.25d
+			x: 33.65d
+			y: -3.04d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -5066,8 +2256,8 @@
 			tasks: [
 				{ id: "104D76AFD478B304", item: { count: 1, id: "ironstar:first_ember" }, type: "item" }
 			]
-			x: 106.75d
-			y: 4.9d
+			x: 36.67d
+			y: -1.61d
 		}
 		{
 			dependencies: ["1DDDE36C34F0ABBD"]
@@ -5082,8 +2272,8 @@
 			tasks: [
 				{ advancement: "ironstar:all_sheds", criterion: "", id: "108D8E567D7D967E", type: "advancement" }
 			]
-			x: 106.75d
-			y: 6.549999999999999d
+			x: 36.46d
+			y: -3.25d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -5095,8 +2285,8 @@
 			tasks: [
 				{ id: "53B05299EF15AE8E", item: { count: 1, id: "ironstar:faultsteel_ingot" }, type: "item" }
 			]
-			x: 108.5d
-			y: 3.25d
+			x: 32.41d
+			y: -3.96d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -5108,8 +2298,8 @@
 			tasks: [
 				{ id: "13730BEA6F46411D", item: { count: 1, id: "ironstar:fault_fuel_bucket" }, type: "item" }
 			]
-			x: 108.5d
-			y: 4.9d
+			x: 32.91d
+			y: -1.62d
 		}
 		{
 			dependencies: ["537D6B737F0CABF9"]
@@ -5121,8 +2311,8 @@
 			tasks: [
 				{ id: "748F103456D22EB6", item: { count: 1, id: "ironstar:fault_rod" }, type: "item" }
 			]
-			x: 108.5d
-			y: 6.549999999999999d
+			x: 34.8d
+			y: -4.15d
 		}
 		{
 			dependencies: ["1CC183A48A0611C8"]
@@ -5139,8 +2329,8 @@
 			tasks: [
 				{ id: "5AD636D880CE5868", item: { count: 1, id: "ironstar:genesis_upgrade" }, type: "item" }
 			]
-			x: 108.5d
-			y: 8.2d
+			x: 38.32d
+			y: -1.2d
 		}
 		{
 			dependencies: ["1841DD5F7E935C4B"]
@@ -5155,8 +2345,8 @@
 				{ id: "128050FE5D0940DB", item: { count: 1, id: "ironstar:goliath_fault_legs" }, type: "item" }
 				{ id: "1AB5D966133A29B7", item: { count: 1, id: "ironstar:goliath_fault_boots" }, type: "item" }
 			]
-			x: 110.25d
-			y: 3.25d
+			x: 31.75d
+			y: -2.56d
 		}
 		{
 			dependencies: ["1841DD5F7E935C4B"]
@@ -5168,8 +2358,8 @@
 			tasks: [
 				{ id: "3CB499907866505F", item: { count: 1, id: "ironstar:fault_processor" }, type: "item" }
 			]
-			x: 110.25d
-			y: 4.9d
+			x: 31.74d
+			y: -5.42d
 		}
 		{
 			dependencies: ["3FCBFCDEE92CEFA2"]
@@ -5189,8 +2379,8 @@
 				{ id: "36B58D52065C4CD2", item: { count: 1, id: "ironstar:goliath_omni_legs" }, type: "item" }
 				{ id: "3CF6997F3BE75C0C", item: { count: 1, id: "ironstar:goliath_omni_boots" }, type: "item" }
 			]
-			x: 112.0d
-			y: 3.25d
+			x: 31.02d
+			y: -1.03d
 		}
 		{
 			dependencies: ["1B984B3CB88E29CC"]
@@ -5205,8 +2395,8 @@
 			tasks: [
 				{ advancement: "ironstar:too_deep", criterion: "", id: "57A1EFD68AE466C8", type: "advancement" }
 			]
-			x: 115.5d
-			y: 1.6d
+			x: 35.31d
+			y: 1.46d
 		}
 		{
 			dependencies: ["7D759FF6C9E83556"]
@@ -5220,8 +2410,8 @@
 			tasks: [
 				{ id: "5D9FB7BDD51C8E41", item: { count: 1, id: "ironstar:descent_capsule" }, type: "item" }
 			]
-			x: 117.25d
-			y: 1.6d
+			x: 37.15d
+			y: 1.72d
 		}
 		{
 			dependencies: ["172ED9E7226240C5"]
@@ -5236,8 +2426,8 @@
 			tasks: [
 				{ advancement: "ironstar:deep_fault", criterion: "", id: "7649024AB73792BE", type: "advancement" }
 			]
-			x: 119.0d
-			y: 1.6d
+			x: 38.84d
+			y: 1.58d
 		}
 		{
 			dependencies: ["19DFECD3FAB13491"]
@@ -5251,8 +2441,8 @@
 			tasks: [
 				{ id: "793C71C2BB7C7255", item: { count: 1, id: "ironstar:raw_umbrite" }, type: "item" }
 			]
-			x: 120.75d
-			y: 1.6d
+			x: 39.42d
+			y: -0.02d
 		}
 		{
 			dependencies: ["19DFECD3FAB13491"]
@@ -5266,8 +2456,8 @@
 			tasks: [
 				{ id: "196E2AE003BCE8E5", item: { count: 1, id: "ironstar:pressure_core" }, type: "item" }
 			]
-			x: 120.75d
-			y: 3.25d
+			x: 39.69d
+			y: 3.05d
 		}
 		{
 			dependencies: ["721716DB8FC56968"]
@@ -5284,8 +2474,8 @@
 			tasks: [
 				{ advancement: "ironstar:lake_of_light", criterion: "", id: "7752FF547184B07F", type: "advancement" }
 			]
-			x: 122.5d
-			y: 1.6d
+			x: 40.01d
+			y: -1.62d
 		}
 		{
 			dependencies: ["19FA97DF7D26529C"]
@@ -5302,8 +2492,8 @@
 			tasks: [
 				{ advancement: "ironstar:braced", criterion: "", id: "3ECCF1B70DF6F964", type: "advancement" }
 			]
-			x: 122.5d
-			y: 3.25d
+			x: 40.53d
+			y: 4.52d
 		}
 		{
 			dependencies: ["1BA3E3CF3684092D"]
@@ -5320,8 +2510,8 @@
 			tasks: [
 				{ advancement: "ironstar:bell", criterion: "", id: "71A0B9AF63BAC276", type: "advancement" }
 			]
-			x: 124.25d
-			y: 1.6d
+			x: 38.67d
+			y: -2.96d
 		}
 		{
 			dependencies: ["1BA3E3CF3684092D"]
@@ -5333,8 +2523,8 @@
 			tasks: [
 				{ id: "556C9BF0DBF1FDD1", item: { count: 1, id: "ironstar:deep_upgrade" }, type: "item" }
 			]
-			x: 124.25d
-			y: 3.25d
+			x: 41.9d
+			y: -1.78d
 		}
 		{
 			id: "5B88300911993957"
@@ -5348,8 +2538,8 @@
 			tasks: [
 				{ id: "3593D5F28068F57A", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 0.0d
-			y: 16.9d
+			x: -4.68d
+			y: -10.59d
 		}
 		{
 			dependencies: ["5B88300911993957"]
@@ -5364,8 +2554,8 @@
 			tasks: [
 				{ id: "18887078ED9EB9A7", item: { count: 1, id: "starwrought:star_sieve" }, type: "item" }
 			]
-			x: 1.75d
-			y: 16.9d
+			x: -6.68d
+			y: -10.59d
 		}
 		{
 			dependencies: ["146267187A71BEB1"]
@@ -5378,8 +2568,8 @@
 			tasks: [
 				{ count: 16L, id: "1EC23955CFE6FFCB", item: { count: 1, id: "starwrought:stardust" }, type: "item" }
 			]
-			x: 3.5d
-			y: 16.9d
+			x: -7.7d
+			y: -11.95d
 		}
 		{
 			dependencies: ["3AB026721D3D5528"]
@@ -5391,8 +2581,8 @@
 			tasks: [
 				{ id: "79C6B8985CB19C9E", item: { count: 1, id: "starwrought:compressed_cobblestone_1" }, type: "item" }
 			]
-			x: 5.25d
-			y: 18.549999999999997d
+			x: -6.95d
+			y: -13.36d
 		}
 		{
 			dependencies: ["3AB026721D3D5528"]
@@ -5404,8 +2594,8 @@
 			tasks: [
 				{ count: 8L, id: "563C2DE37BCE2A68", item: { count: 1, id: "starwrought:star_alloy" }, type: "item" }
 			]
-			x: 5.25d
-			y: 16.9d
+			x: -9.22d
+			y: -11.63d
 		}
 		{
 			dependencies: ["175D285407EACA00"]
@@ -5417,8 +2607,8 @@
 			tasks: [
 				{ id: "596D12EEDF2C127D", item: { count: 1, id: "starwrought:solar_kiln" }, type: "item" }
 			]
-			x: 22.75d
-			y: 18.549999999999997d
+			x: -6.04d
+			y: -8.22d
 		}
 		{
 			dependencies: ["175D285407EACA00"]
@@ -5430,8 +2620,8 @@
 			tasks: [
 				{ id: "72E4D56E812745D5", item: { count: 1, id: "starwrought:speed_rune" }, type: "item" }
 			]
-			x: 22.75d
-			y: 20.2d
+			x: -7.7d
+			y: -16.03d
 		}
 		{
 			dependencies: ["175D285407EACA00"]
@@ -5443,8 +2633,8 @@
 			tasks: [
 				{ count: 8L, id: "7EC04666C6FC2BDB", item: { count: 1, id: "starwrought:copper_casing" }, type: "item" }
 			]
-			x: 22.75d
-			y: 16.9d
+			x: -12.69d
+			y: -10.89d
 		}
 		{
 			dependencies: ["5D31295DA883F054"]
@@ -5456,8 +2646,8 @@
 			tasks: [
 				{ id: "7C6A4C0140C725BA", item: { count: 1, id: "starwrought:rune_hatch" }, type: "item" }
 			]
-			x: 24.5d
-			y: 18.549999999999997d
+			x: -12.41d
+			y: -12.92d
 		}
 		{
 			dependencies: ["39FC30B85AC90303"]
@@ -5472,8 +2662,8 @@
 			tasks: [
 				{ id: "79862650788DA90D", item: { count: 1, id: "starwrought:meteor_drill" }, type: "item" }
 			]
-			x: 26.25d
-			y: 18.549999999999997d
+			x: -12.18d
+			y: -14.6d
 		}
 		{
 			dependencies: ["39FC30B85AC90303"]
@@ -5488,8 +2678,8 @@
 			tasks: [
 				{ id: "38F2DB6EC55A9C0B", item: { count: 1, id: "starwrought:biodome" }, type: "item" }
 			]
-			x: 26.25d
-			y: 20.2d
+			x: -11.27d
+			y: -11.66d
 		}
 		{
 			dependencies: ["5D31295DA883F054"]
@@ -5504,8 +2694,8 @@
 			tasks: [
 				{ id: "1D1694ABA24B34E3", item: { count: 1, id: "starwrought:alloy_fuser" }, type: "item" }
 			]
-			x: 36.75d
-			y: 16.9d
+			x: -14.26d
+			y: -9.9d
 		}
 		{
 			dependencies: ["146BED1E944F4997"]
@@ -5517,8 +2707,8 @@
 			tasks: [
 				{ count: 8L, id: "325FC1B0BB46B96D", item: { count: 1, id: "starwrought:stellar_alloy" }, type: "item" }
 			]
-			x: 38.5d
-			y: 18.549999999999997d
+			x: -15.62d
+			y: -11.82d
 		}
 		{
 			dependencies: ["146BED1E944F4997"]
@@ -5530,8 +2720,8 @@
 			tasks: [
 				{ count: 4L, id: "56C691AFDE671EA0", item: { count: 1, id: "starwrought:rune_circuit" }, type: "item" }
 			]
-			x: 38.5d
-			y: 20.2d
+			x: -15.87d
+			y: -8.89d
 		}
 		{
 			dependencies: ["146BED1E944F4997"]
@@ -5543,8 +2733,8 @@
 			tasks: [
 				{ id: "51EF2AE673D4A10D", item: { count: 1, id: "starwrought:star_core" }, type: "item" }
 			]
-			x: 38.5d
-			y: 16.9d
+			x: -13.37d
+			y: -8.28d
 		}
 		{
 			dependencies: ["3F96F0B59636E580" "3EE6C7A268AB7EA4"]
@@ -5556,8 +2746,8 @@
 			tasks: [
 				{ id: "763AA6C7A850F47B", item: { count: 1, id: "starwrought:star_cell" }, type: "item" }
 			]
-			x: 40.25d
-			y: 20.2d
+			x: -14.03d
+			y: -11.69d
 		}
 		{
 			dependencies: ["3F96F0B59636E580" "3EE6C7A268AB7EA4"]
@@ -5569,8 +2759,8 @@
 			tasks: [
 				{ count: 8L, id: "5C9D7A525EA6A433", item: { count: 1, id: "starwrought:stellar_casing" }, type: "item" }
 			]
-			x: 40.25d
-			y: 18.549999999999997d
+			x: -16.52d
+			y: -13.08d
 		}
 		{
 			dependencies: ["7498E52DEC3F7C49"]
@@ -5586,8 +2776,8 @@
 			tasks: [
 				{ id: "5746935EB26D1C7D", item: { count: 1, id: "starwrought:salvage_beacon" }, type: "item" }
 			]
-			x: 52.5d
-			y: 18.549999999999997d
+			x: -17.96d
+			y: -12.18d
 		}
 		{
 			dependencies: ["7498E52DEC3F7C49" "7617FFF022E524C4"]
@@ -5603,8 +2793,8 @@
 			tasks: [
 				{ id: "5903C0F4631769AA", item: { count: 1, id: "starwrought:star_foundry" }, type: "item" }
 			]
-			x: 52.5d
-			y: 20.2d
+			x: -15.19d
+			y: -14.15d
 		}
 		{
 			dependencies: ["7498E52DEC3F7C49" "7617FFF022E524C4"]
@@ -5620,8 +2810,8 @@
 			tasks: [
 				{ id: "399C3409CD73FE9D", item: { count: 1, id: "starwrought:star_orrery" }, type: "item" }
 			]
-			x: 52.5d
-			y: 21.849999999999998d
+			x: -17.53d
+			y: -14.51d
 		}
 		{
 			dependencies: ["7617FFF022E524C4" "3EE6C7A268AB7EA4"]
@@ -5638,8 +2828,8 @@
 			tasks: [
 				{ id: "18E92896C1178E9A", item: { count: 1, id: "starwrought:void_collector" }, type: "item" }
 			]
-			x: 66.5d
-			y: 16.9d
+			x: -13.5d
+			y: -6.44d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -5652,8 +2842,8 @@
 			tasks: [
 				{ count: 4L, id: "358EC7271DF9B6BF", item: { count: 1, id: "starwrought:void_alloy" }, type: "item" }
 			]
-			x: 68.25d
-			y: 16.9d
+			x: -13.64d
+			y: -4.59d
 		}
 		{
 			dependencies: ["1B122676B8B4E54B"]
@@ -5666,8 +2856,8 @@
 			tasks: [
 				{ count: 8L, id: "1983ABBA9936ED05", item: { count: 1, id: "starwrought:void_casing" }, type: "item" }
 			]
-			x: 70.0d
-			y: 16.9d
+			x: -16.91d
+			y: -4.15d
 		}
 		{
 			dependencies: ["5DD2F434C2E6E695"]
@@ -5683,8 +2873,8 @@
 			tasks: [
 				{ id: "7D880F21D831B4A9", item: { count: 1, id: "starwrought:singularity_press" }, type: "item" }
 			]
-			x: 71.75d
-			y: 18.549999999999997d
+			x: -18.6d
+			y: -3.92d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -5697,8 +2887,8 @@
 			tasks: [
 				{ id: "565DADDEFEDB3518", item: { count: 1, id: "starwrought:matter_singularity" }, type: "item" }
 			]
-			x: 80.5d
-			y: 20.2d
+			x: -17.76d
+			y: -2.22d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -5711,8 +2901,8 @@
 			tasks: [
 				{ id: "58BBA2489DFBA9F8", item: { count: 1, id: "starwrought:tidal_singularity" }, type: "item" }
 			]
-			x: 80.5d
-			y: 21.849999999999998d
+			x: -19.16d
+			y: -2.11d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -5725,8 +2915,8 @@
 			tasks: [
 				{ id: "15B3B33338556874", item: { count: 1, id: "starwrought:light_singularity" }, type: "item" }
 			]
-			x: 80.5d
-			y: 23.5d
+			x: -20.43d
+			y: -4.37d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -5739,8 +2929,8 @@
 			tasks: [
 				{ id: "7B83A8129BDCE54F", item: { count: 1, id: "starwrought:soul_lantern" }, type: "item" }
 			]
-			x: 73.5d
-			y: 18.549999999999997d
+			x: -20.51d
+			y: -2.84d
 		}
 		{
 			dependencies: ["120AC59824BEC95A"]
@@ -5753,8 +2943,8 @@
 			tasks: [
 				{ id: "1E6647CC6F32B7BE", item: { count: 1, id: "starwrought:soul_singularity" }, type: "item" }
 			]
-			x: 80.5d
-			y: 18.549999999999997d
+			x: -21.93d
+			y: -3.46d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -5767,8 +2957,8 @@
 			tasks: [
 				{ id: "755888C42FDC890A", item: { count: 1, id: "starwrought:living_singularity" }, type: "item" }
 			]
-			x: 80.5d
-			y: 25.15d
+			x: -19.62d
+			y: -5.51d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -5781,8 +2971,8 @@
 			tasks: [
 				{ id: "51C0263B58DC3580", item: { count: 1, id: "starwrought:unmade_heart" }, type: "item" }
 			]
-			x: 80.5d
-			y: 30.099999999999998d
+			x: -11.63d
+			y: -6.76d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -5795,8 +2985,8 @@
 			tasks: [
 				{ id: "586D7ECD8A0F0FDF", item: { count: 1, id: "starwrought:devourer_fang" }, type: "item" }
 			]
-			x: 80.5d
-			y: 31.75d
+			x: -12.1d
+			y: -5.16d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -5809,8 +2999,8 @@
 			tasks: [
 				{ id: "73E871ABDA987D05", item: { count: 1, id: "starwrought:echo_mirror" }, type: "item" }
 			]
-			x: 80.5d
-			y: 33.4d
+			x: -15.08d
+			y: -5.38d
 		}
 		{
 			dependencies: ["5DD2F434C2E6E695"]
@@ -5826,8 +3016,8 @@
 			tasks: [
 				{ id: "5D989753AC071438", item: { count: 1, id: "starwrought:rift_extractor" }, type: "item" }
 			]
-			x: 80.5d
-			y: 16.9d
+			x: -16.66d
+			y: -0.96d
 		}
 		{
 			dependencies: ["3702CD5A3CA8FAA8"]
@@ -5840,8 +3030,8 @@
 			tasks: [
 				{ count: 4L, id: "796F2660D915D1B1", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
 			]
-			x: 82.25d
-			y: 16.9d
+			x: -15.07d
+			y: -0.36d
 		}
 		{
 			dependencies: ["5DD2F434C2E6E695"]
@@ -5857,8 +3047,8 @@
 			tasks: [
 				{ id: "3EBA8E5EEA543B20", item: { count: 1, id: "starwrought:star_forge" }, type: "item" }
 			]
-			x: 80.5d
-			y: 28.449999999999996d
+			x: -17.53d
+			y: -7.29d
 		}
 		{
 			dependencies: ["554562825F1B3FA8" "794A23F7CB12A4E2"]
@@ -5874,11 +3064,12 @@
 			tasks: [
 				{ id: "7661F6690C03506C", item: { count: 1, id: "starwrought:hollow_reactor" }, type: "item" }
 			]
-			x: 98.0d
-			y: 18.549999999999997d
+			x: -14.91d
+			y: -2.05d
 		}
 		{
 			dependencies: ["7ACE20A4397B5D61" "554562825F1B3FA8" "794A23F7CB12A4E2" "1F0627017364F8C9" "190D61F3F95CFC2B" "7B0D8804F617C9B4" "3CC8B43B407A6DA9"]
+			hide_dependency_lines: true
 			id: "58F9C2B29328DBCC"
 			rewards: [
 				{ count: 2, id: "3E184667FE44A77D", item: { count: 1, id: "starwrought:rift_essence" }, type: "item" }
@@ -5891,8 +3082,8 @@
 			tasks: [
 				{ id: "7962029A1B5775A6", item: { count: 1, id: "starwrought:black_hole_singularity" }, type: "item" }
 			]
-			x: 115.5d
-			y: 16.9d
+			x: -23.49d
+			y: -4.14d
 		}
 		{
 			dependencies: ["58F9C2B29328DBCC"]
@@ -5905,8 +3096,8 @@
 			tasks: [
 				{ id: "196799DD6BC486BD", item: { count: 1, id: "starwrought:starfall_blade" }, type: "item" }
 			]
-			x: 127.75d
-			y: 18.549999999999997d
+			x: -24.02d
+			y: -2.31d
 		}
 		{
 			dependencies: ["58F9C2B29328DBCC"]
@@ -5919,8 +3110,8 @@
 			tasks: [
 				{ id: "7AC63E1743F6B108", item: { count: 1, id: "starwrought:worldbreaker" }, type: "item" }
 			]
-			x: 127.75d
-			y: 20.2d
+			x: -25.37d
+			y: -3.84d
 		}
 		{
 			dependencies: ["36EA22A80502820B"]
@@ -5933,8 +3124,8 @@
 			tasks: [
 				{ id: "535EC928B7D6AB94", item: { count: 1, id: "dwquests:hollow_seal" }, type: "item" }
 			]
-			x: 80.5d
-			y: 35.05d
+			x: -15.31d
+			y: -7.03d
 		}
 		{
 			dependencies: ["10B770F68FAB91D0" "554562825F1B3FA8" "7ACE20A4397B5D61"]
@@ -5950,8 +3141,8 @@
 			tasks: [
 				{ id: "57B822C3456500B5", item: { count: 1, id: "dwquests:void_ingot" }, type: "item" }
 			]
-			x: 98.0d
-			y: 20.2d
+			x: -13.85d
+			y: 0.89d
 		}
 		{
 			dependencies: ["58F9C2B29328DBCC"]
@@ -5970,8 +3161,8 @@
 				{ id: "74465A049418763B", item: { count: 1, id: "starwrought:cosmic_leggings" }, type: "item" }
 				{ id: "11FC4161ED7959B4", item: { count: 1, id: "starwrought:cosmic_boots" }, type: "item" }
 			]
-			x: 127.75d
-			y: 21.849999999999998d
+			x: -22.51d
+			y: -5.76d
 		}
 		{
 			dependencies: ["58F9C2B29328DBCC"]
@@ -5987,8 +3178,8 @@
 			tasks: [
 				{ id: "36F77C9661B593A7", item: { count: 1, id: "starwrought:black_hole_singularity_1" }, type: "item" }
 			]
-			x: 127.75d
-			y: 16.9d
+			x: -24.52d
+			y: -5.67d
 		}
 		{
 			dependencies: ["5659DEE7167B5EEB"]
@@ -6001,8 +3192,8 @@
 			tasks: [
 				{ id: "72E1F39C0ED147DB", item: { count: 1, id: "starwrought:fallen_core" }, type: "item" }
 			]
-			x: 98.0d
-			y: 40.0d
+			x: -11.94d
+			y: -16.29d
 		}
 		{
 			dependencies: ["15B18A1717DDA2BC"]
@@ -6015,8 +3206,8 @@
 			tasks: [
 				{ id: "5F8F89ED5FABBF99", item: { count: 1, id: "starwrought:eternal_seed" }, type: "item" }
 			]
-			x: 98.0d
-			y: 41.65d
+			x: -10.13d
+			y: -10.4d
 		}
 		{
 			dependencies: ["10E9A4BF5C5C2EEC"]
@@ -6029,8 +3220,8 @@
 			tasks: [
 				{ id: "1658CD25F88FD020", item: { count: 1, id: "starwrought:drifter_compass" }, type: "item" }
 			]
-			x: 98.0d
-			y: 36.699999999999996d
+			x: -19.4d
+			y: -11.28d
 		}
 		{
 			dependencies: ["554922C2A3228728"]
@@ -6043,8 +3234,8 @@
 			tasks: [
 				{ id: "36CAA19E4A2BAEF1", item: { count: 1, id: "starwrought:undying_ember" }, type: "item" }
 			]
-			x: 98.0d
-			y: 38.349999999999994d
+			x: -13.87d
+			y: -15.21d
 		}
 		{
 			dependencies: ["3702CD5A3CA8FAA8"]
@@ -6057,8 +3248,8 @@
 			tasks: [
 				{ id: "19A870683D7DF0DF", item: { count: 1, id: "starwrought:rift_shard" }, type: "item" }
 			]
-			x: 98.0d
-			y: 21.849999999999998d
+			x: -18.19d
+			y: -0.1d
 		}
 		{
 			dependencies: ["7ACE20A4397B5D61"]
@@ -6071,8 +3262,8 @@
 			tasks: [
 				{ id: "5E5EC952FCDA8520", item: { count: 1, id: "starwrought:first_spark" }, type: "item" }
 			]
-			x: 98.0d
-			y: 28.449999999999996d
+			x: -17.85d
+			y: -8.95d
 		}
 		{
 			dependencies: ["5508F6AC82F8B5C9"]
@@ -6085,8 +3276,8 @@
 			tasks: [
 				{ id: "712D7FA81E33279A", item: { count: 1, id: "starwrought:captured_horizon" }, type: "item" }
 			]
-			x: 115.5d
-			y: 18.549999999999997d
+			x: -14.74d
+			y: -3.74d
 		}
 		{
 			dependencies: ["311455317836DD7D"]
@@ -6099,11 +3290,12 @@
 			tasks: [
 				{ id: "7B51FB80C9899DA5", item: { count: 1, id: "starwrought:folded_space" }, type: "item" }
 			]
-			x: 98.0d
-			y: 26.799999999999997d
+			x: -18.25d
+			y: -5.78d
 		}
 		{
 			dependencies: ["1CB1A35443724039" "5B6E5679DCAB8DF5" "7DD3EBA3864AC086" "7B29020E327C6DF9" "58A3EF8C9B478DBC" "115E3D451F508697" "71CB12814DB44974" "70B5473915F29F94" "1BC08EBC9E6A0549"]
+			hide_dependency_lines: true
 			id: "3D10C47112517EA8"
 			rewards: [
 				{ count: 8, id: "31C81C03712C756F", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }
@@ -6116,8 +3308,8 @@
 			tasks: [
 				{ id: "171360F07A774DAE", item: { count: 1, id: "starwrought:cosmic_black_hole" }, type: "item" }
 			]
-			x: 129.5d
-			y: 16.9d
+			x: -25.64d
+			y: -7.33d
 		}
 		{
 			icon: { id: "starhold:silo_controller" }
@@ -6132,8 +3324,8 @@
 			tasks: [
 				{ id: "183EA168089BD7C9", item: { count: 1, id: "ironstar:rigsteel_ingot" }, type: "item" }
 			]
-			x: 0.0d
-			y: 45.4d
+			x: 4.51d
+			y: 18.2d
 		}
 		{
 			dependencies: ["51FBE3A826C676D8"]
@@ -6145,8 +3337,8 @@
 			tasks: [
 				{ id: "136A406D53617FC1", item: { count: 1, id: "starhold:rigsteel_drum" }, type: "item" }
 			]
-			x: 1.75d
-			y: 47.05d
+			x: 5.68d
+			y: 16.16d
 		}
 		{
 			dependencies: ["172692EBF2C0119B"]
@@ -6157,8 +3349,8 @@
 			tasks: [
 				{ id: "16A853D11B24D767", item: { count: 1, id: "starhold:drum_rack" }, type: "item" }
 			]
-			x: 3.5d
-			y: 48.699999999999996d
+			x: 6.23d
+			y: 17.67d
 		}
 		{
 			dependencies: ["172692EBF2C0119B"]
@@ -6169,8 +3361,8 @@
 			tasks: [
 				{ id: "7D6DD33C54F22B21", item: { count: 1, id: "starhold:pressteel_kit" }, type: "item" }
 			]
-			x: 36.75d
-			y: 47.05d
+			x: 6.46d
+			y: 14.82d
 		}
 		{
 			dependencies: ["50B801AAB620FF76"]
@@ -6181,8 +3373,8 @@
 			tasks: [
 				{ id: "58D953C6F74B1F5A", item: { count: 1, id: "starhold:nightsteel_kit" }, type: "item" }
 			]
-			x: 52.5d
-			y: 47.05d
+			x: 5.57d
+			y: 13.55d
 		}
 		{
 			dependencies: ["52CAFCE1F5C16016"]
@@ -6193,8 +3385,8 @@
 			tasks: [
 				{ id: "3EC7324E45A2E359", item: { count: 1, id: "starhold:stellar_kit" }, type: "item" }
 			]
-			x: 66.5d
-			y: 50.349999999999994d
+			x: 4.5d
+			y: 14.67d
 		}
 		{
 			dependencies: ["549692FB863EBB24"]
@@ -6210,8 +3402,8 @@
 			tasks: [
 				{ id: "5E993D5D88747DD7", item: { count: 1, id: "starhold:singularity_kit" }, type: "item" }
 			]
-			x: 98.0d
-			y: 50.349999999999994d
+			x: 3.33d
+			y: 15.9d
 		}
 		{
 			dependencies: ["52CAFCE1F5C16016"]
@@ -6222,8 +3414,8 @@
 			tasks: [
 				{ id: "16FC2E7ED63F5C55", item: { count: 1, id: "starhold:singularity_stand" }, type: "item" }
 			]
-			x: 80.5d
-			y: 52.0d
+			x: 5.39d
+			y: 11.96d
 		}
 		{
 			dependencies: ["50B801AAB620FF76"]
@@ -6239,8 +3431,8 @@
 			tasks: [
 				{ id: "106350AF92A11362", item: { count: 1, id: "starhold:silo_controller" }, type: "item" }
 			]
-			x: 38.5d
-			y: 48.699999999999996d
+			x: 8.35d
+			y: 14.99d
 		}
 		{
 			dependencies: ["51FBE3A826C676D8"]
@@ -6251,8 +3443,8 @@
 			tasks: [
 				{ count: 2L, id: "1AC156D00A1D0D25", item: { count: 1, id: "starhold:rigsteel_dock" }, type: "item" }
 			]
-			x: 22.75d
-			y: 45.4d
+			x: 5.44d
+			y: 19.8d
 		}
 		{
 			dependencies: ["1F7AE6EC9AAD279F"]
@@ -6266,8 +3458,8 @@
 			tasks: [
 				{ id: "54E41F07DB6F7623", item: { count: 1, id: "starhold:line_key" }, type: "item" }
 			]
-			x: 52.5d
-			y: 45.4d
+			x: 6.59d
+			y: 21.05d
 		}
 		{
 			dependencies: ["19C135D3CD4288FE"]
@@ -6278,8 +3470,8 @@
 			tasks: [
 				{ id: "323AA00B493474C4", item: { count: 1, id: "starhold:rigsteel_chip" }, type: "item" }
 			]
-			x: 54.25d
-			y: 45.4d
+			x: 7.75d
+			y: 22.29d
 		}
 		{
 			dependencies: ["71A7A9183BD455DA"]
@@ -6290,8 +3482,8 @@
 			tasks: [
 				{ id: "191148FC864DA5D1", item: { count: 1, id: "starhold:pressteel_chip" }, type: "item" }
 			]
-			x: 56.0d
-			y: 45.4d
+			x: 9.04d
+			y: 23.16d
 		}
 		{
 			dependencies: ["35287AD31E7E0057"]
@@ -6302,8 +3494,8 @@
 			tasks: [
 				{ id: "1E2BCD9E638E8F4D", item: { count: 1, id: "starhold:nightsteel_chip" }, type: "item" }
 			]
-			x: 57.75d
-			y: 45.4d
+			x: 10.32d
+			y: 24.02d
 		}
 		{
 			dependencies: ["755CB7D8DFC1AE13"]
@@ -6314,8 +3506,8 @@
 			tasks: [
 				{ id: "3BFCE472173604AB", item: { count: 1, id: "starhold:stellar_chip" }, type: "item" }
 			]
-			x: 66.5d
-			y: 45.4d
+			x: 11.61d
+			y: 24.89d
 		}
 		{
 			dependencies: ["169A516E8511C671"]
@@ -6329,8 +3521,8 @@
 			tasks: [
 				{ id: "70B48B3A59651369", item: { count: 1, id: "starhold:singularity_chip" }, type: "item" }
 			]
-			x: 98.0d
-			y: 45.4d
+			x: 13.02d
+			y: 25.84d
 		}
 		{
 			dependencies: ["19C135D3CD4288FE"]
@@ -6341,8 +3533,8 @@
 			tasks: [
 				{ id: "5DD6548FB498DE85", item: { count: 1, id: "starhold:pressteel_dock" }, type: "item" }
 			]
-			x: 54.25d
-			y: 47.05d
+			x: 7.9d
+			y: 19.96d
 		}
 		{
 			dependencies: ["7F72D21F481274A2"]
@@ -6353,8 +3545,8 @@
 			tasks: [
 				{ id: "374318FBD31D8BEB", item: { count: 1, id: "starhold:nightsteel_dock" }, type: "item" }
 			]
-			x: 56.0d
-			y: 47.05d
+			x: 9.1d
+			y: 18.97d
 		}
 		{
 			dependencies: ["7822F600E6C9313F"]
@@ -6365,8 +3557,8 @@
 			tasks: [
 				{ id: "758AC23D50C13AD8", item: { count: 1, id: "starhold:stellar_dock" }, type: "item" }
 			]
-			x: 66.5d
-			y: 47.05d
+			x: 10.29d
+			y: 17.98d
 		}
 		{
 			dependencies: ["560B588C2D855354"]
@@ -6382,8 +3574,8 @@
 			tasks: [
 				{ id: "1B66410785CD7030", item: { count: 1, id: "starhold:singularity_dock" }, type: "item" }
 			]
-			x: 98.0d
-			y: 47.05d
+			x: 11.6d
+			y: 16.9d
 		}
 		{
 			dependencies: ["19C135D3CD4288FE"]
@@ -6395,8 +3587,8 @@
 			tasks: [
 				{ id: "37921C4FF4EB7738", item: { count: 1, id: "starhold:blank_card" }, type: "item" }
 			]
-			x: 54.25d
-			y: 48.699999999999996d
+			x: 5.42d
+			y: 22.28d
 		}
 		{
 			dependencies: ["731865AF9EBD9A62"]
@@ -6407,8 +3599,8 @@
 			tasks: [
 				{ id: "32D19B8468C56108", item: { count: 1, id: "starhold:filter_card" }, type: "item" }
 			]
-			x: 56.0d
-			y: 48.699999999999996d
+			x: 4.35d
+			y: 23.4d
 		}
 		{
 			dependencies: ["1D7F3E24BCC6BBFA"]
@@ -6429,8 +3621,8 @@
 				{ id: "70455F3B549966E1", item: { count: 1, id: "starhold:keep_card" }, type: "item" }
 				{ id: "5CE490009009C5C1", item: { count: 1, id: "starhold:redstone_card" }, type: "item" }
 			]
-			x: 57.75d
-			y: 48.699999999999996d
+			x: 3.18d
+			y: 24.63d
 		}
 		{
 			dependencies: ["51FBE3A826C676D8"]
@@ -6442,8 +3634,8 @@
 			tasks: [
 				{ count: 8L, id: "3ED887D76F86D647", item: { count: 1, id: "starhold:rigsteel_belt" }, type: "item" }
 			]
-			x: 1.75d
-			y: 48.699999999999996d
+			x: 2.66d
+			y: 18.2d
 		}
 		{
 			dependencies: ["129BE98B948112EA"]
@@ -6454,8 +3646,8 @@
 			tasks: [
 				{ id: "1A348A31374A0623", item: { count: 1, id: "starhold:belt_splitter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 52.0d
+			x: 2.0d
+			y: 16.8d
 		}
 		{
 			dependencies: ["79F28F67975588E1"]
@@ -6466,8 +3658,8 @@
 			tasks: [
 				{ id: "5A19C7AA86ED943D", item: { count: 1, id: "starhold:belt_sorter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 52.0d
+			x: 1.35d
+			y: 15.39d
 		}
 		{
 			dependencies: ["129BE98B948112EA"]
@@ -6478,8 +3670,8 @@
 			tasks: [
 				{ id: "7DD4E3996CAF6002", item: { count: 1, id: "starhold:pressteel_belt" }, type: "item" }
 			]
-			x: 36.75d
-			y: 50.349999999999994d
+			x: 2.0d
+			y: 19.6d
 		}
 		{
 			dependencies: ["358C11A611995B51"]
@@ -6490,8 +3682,8 @@
 			tasks: [
 				{ id: "35EF9A15027C5787", item: { count: 1, id: "starhold:nightsteel_belt" }, type: "item" }
 			]
-			x: 52.5d
-			y: 50.349999999999994d
+			x: 1.35d
+			y: 21.01d
 		}
 		{
 			dependencies: ["35BBF478073EE31B"]
@@ -6502,8 +3694,8 @@
 			tasks: [
 				{ id: "7712B67941156E91", item: { count: 1, id: "starhold:stellar_belt" }, type: "item" }
 			]
-			x: 66.5d
-			y: 53.65d
+			x: 0.69d
+			y: 22.41d
 		}
 		{
 			dependencies: ["3D88A93FA73305A9"]
@@ -6517,8 +3709,8 @@
 			tasks: [
 				{ id: "7749EF916AAC2DB0", item: { count: 1, id: "starhold:singularity_belt" }, type: "item" }
 			]
-			x: 98.0d
-			y: 53.65d
+			x: -0.02d
+			y: 23.96d
 		}
 		{
 			id: "7BB5E5802846D2DF"
@@ -6532,8 +3724,8 @@
 			tasks: [
 				{ id: "7E88C85B3857F8E4", item: { count: 1, id: "stellarores:star_hammer" }, type: "item" }
 			]
-			x: 0.0d
-			y: 57.4d
+			x: -0.74d
+			y: -22.45d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6545,8 +3737,8 @@
 			tasks: [
 				{ count: 16L, id: "3EAAAE47DA290C36", item: { count: 1, id: "stellarores:raw_tin" }, type: "item" }
 			]
-			x: 1.75d
-			y: 59.05d
+			x: -1.05d
+			y: -20.63d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6558,8 +3750,8 @@
 			tasks: [
 				{ count: 16L, id: "3D2DA503A568DE20", item: { count: 1, id: "stellarores:raw_zinc" }, type: "item" }
 			]
-			x: 1.75d
-			y: 60.699999999999996d
+			x: -1.05d
+			y: -24.27d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6571,8 +3763,8 @@
 			tasks: [
 				{ count: 16L, id: "1C75F511A075580C", item: { count: 1, id: "stellarores:raw_aluminum" }, type: "item" }
 			]
-			x: 1.75d
-			y: 65.65d
+			x: -2.58d
+			y: -24.54d
 		}
 		{
 			dependencies: ["1A7DB7C1F4AC4B9D"]
@@ -6584,8 +3776,8 @@
 			tasks: [
 				{ count: 16L, id: "538B240727489C5A", item: { count: 1, id: "stellarores:bronze_ingot" }, type: "item" }
 			]
-			x: 22.75d
-			y: 59.05d
+			x: -1.31d
+			y: -19.1d
 		}
 		{
 			dependencies: ["5AB2B1A5ACE93B23"]
@@ -6597,8 +3789,8 @@
 			tasks: [
 				{ count: 16L, id: "32C9620B4411BAB3", item: { count: 1, id: "stellarores:brass_ingot" }, type: "item" }
 			]
-			x: 22.75d
-			y: 60.699999999999996d
+			x: -1.31d
+			y: -25.8d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6610,8 +3802,8 @@
 			tasks: [
 				{ count: 16L, id: "7F7D55D65B5CAAA8", item: { count: 1, id: "stellarores:steel_ingot" }, type: "item" }
 			]
-			x: 22.75d
-			y: 67.3d
+			x: 0.31d
+			y: -25.03d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6623,8 +3815,8 @@
 			tasks: [
 				{ count: 16L, id: "76E6B3999AD04500", item: { count: 1, id: "stellarores:raw_lead" }, type: "item" }
 			]
-			x: 22.75d
-			y: 68.95d
+			x: 0.31d
+			y: -19.87d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6636,8 +3828,8 @@
 			tasks: [
 				{ count: 16L, id: "7235BEA3EBE5ED88", item: { count: 1, id: "stellarores:raw_nickel" }, type: "item" }
 			]
-			x: 22.75d
-			y: 62.349999999999994d
+			x: -2.51d
+			y: -21.92d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6649,8 +3841,8 @@
 			tasks: [
 				{ count: 16L, id: "7EF80C9FDB389DC1", item: { count: 1, id: "stellarores:raw_silver" }, type: "item" }
 			]
-			x: 22.75d
-			y: 57.4d
+			x: 1.61d
+			y: -22.45d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6662,8 +3854,8 @@
 			tasks: [
 				{ count: 16L, id: "713A581649CA3D94", item: { count: 1, id: "stellarores:raw_osmium" }, type: "item" }
 			]
-			x: 22.75d
-			y: 64.0d
+			x: -3.47d
+			y: -23.27d
 		}
 		{
 			dependencies: ["7BB5E5802846D2DF"]
@@ -6675,8 +3867,8 @@
 			tasks: [
 				{ count: 8L, id: "3E01B5207D17EDFE", item: { count: 1, id: "stellarores:raw_uranium" }, type: "item" }
 			]
-			x: 22.75d
-			y: 70.6d
+			x: -2.58d
+			y: -20.36d
 		}
 		{
 			dependencies: ["188224009623B117"]
@@ -6690,8 +3882,8 @@
 				{ id: "1F0B736E8A6D18C2", item: { count: 1, id: "stellarores:sapphire" }, type: "item" }
 				{ id: "59A47A492A46766D", item: { count: 1, id: "stellarores:peridot" }, type: "item" }
 			]
-			x: 24.5d
-			y: 64.0d
+			x: -4.95d
+			y: -23.72d
 		}
 		{
 			dependencies: ["520D0F9F2AD0222B"]
@@ -6706,8 +3898,8 @@
 			tasks: [
 				{ id: "10B4CD4B09E68897", item: { count: 1, id: "stellarores:star_heart" }, type: "item" }
 			]
-			x: 36.75d
-			y: 57.4d
+			x: 3.31d
+			y: -22.45d
 		}
 		{
 			dependencies: ["1D5EF0BF6938A02E"]
@@ -6719,8 +3911,8 @@
 			tasks: [
 				{ id: "7510A74D1C7457B1", item: { count: 1, id: "stellarores:nether_nickel_ore" }, type: "item" }
 			]
-			x: 36.75d
-			y: 62.349999999999994d
+			x: -4.0d
+			y: -21.47d
 		}
 		{
 			dependencies: ["784673C6B1197B70"]
@@ -6732,8 +3924,8 @@
 			tasks: [
 				{ count: 16L, id: "79A5419FAAD36F79", item: { count: 1, id: "stellarores:raw_platinum" }, type: "item" }
 			]
-			x: 52.5d
-			y: 57.4d
+			x: 5.01d
+			y: -22.45d
 		}
 		{
 			dependencies: ["7C9631CE383B3194"]
@@ -6749,8 +3941,8 @@
 			tasks: [
 				{ count: 16L, id: "190CD072BCB99205", item: { count: 1, id: "stellarores:raw_iridium" }, type: "item" }
 			]
-			x: 54.25d
-			y: 57.4d
+			x: 5.81d
+			y: -24.17d
 		}
 		{
 			dependencies: ["520D0F9F2AD0222B"]
@@ -6762,8 +3954,8 @@
 			tasks: [
 				{ count: 8L, id: "3E0C4699F337A341", item: { count: 1, id: "stellarores:lumium_ingot" }, type: "item" }
 			]
-			x: 36.75d
-			y: 59.05d
+			x: 1.7d
+			y: -24.05d
 		}
 		{
 			dependencies: ["520D0F9F2AD0222B"]
@@ -6775,8 +3967,8 @@
 			tasks: [
 				{ count: 8L, id: "3B4F8345B3AD6F3E", item: { count: 1, id: "stellarores:signalum_ingot" }, type: "item" }
 			]
-			x: 36.75d
-			y: 60.699999999999996d
+			x: 1.7d
+			y: -20.85d
 		}
 		{
 			dependencies: ["7C9631CE383B3194"]
@@ -6791,8 +3983,8 @@
 			tasks: [
 				{ count: 8L, id: "3FAD3B1D28F5674F", item: { count: 1, id: "stellarores:enderium_ingot" }, type: "item" }
 			]
-			x: 54.25d
-			y: 59.05d
+			x: 5.81d
+			y: -20.73d
 		}
 		{
 			icon: { id: "starhewn:chiseled_meteorite" }
@@ -6804,8 +3996,8 @@
 			tasks: [
 				{ id: "3D564DA7EC149AAD", type: "checkmark" }
 			]
-			x: 0.0d
-			y: 74.35d
+			x: -0.52d
+			y: 32.05d
 		}
 		{
 			dependencies: ["3A35C9B5F87BC72D"]
@@ -6818,8 +4010,8 @@
 			tasks: [
 				{ count: 64L, id: "5092A2292C56E680", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:meteorite_bricks)item(starhewn:beltrock_bricks)item(starhewn:corestone_bricks)item(starhewn:faultrock_bricks)item(starhewn:hushstone_bricks)item(starhewn:husk_concrete_bricks)item(starhewn:tarcrete_bricks)item(starhewn:tarstone_bricks)item(starhewn:twinstone_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.75d
-			y: 74.35d
+			x: 1.33d
+			y: 32.05d
 		}
 		{
 			dependencies: ["73222E2DD41F8483"]
@@ -6832,8 +4024,8 @@
 			tasks: [
 				{ count: 64L, id: "3E307FD26FCA232E", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:smooth_meteorite_bricks)item(starhewn:smooth_beltrock_bricks)item(starhewn:smooth_corestone_bricks)item(starhewn:smooth_faultrock_bricks)item(starhewn:smooth_hushstone_bricks)item(starhewn:smooth_husk_concrete_bricks)item(starhewn:smooth_tarcrete_bricks)item(starhewn:smooth_tarstone_bricks)item(starhewn:smooth_twinstone_bricks)item(starhewn:smooth_bog_bricks)item(starhewn:smooth_cinder_bricks)item(starhewn:smooth_husk_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 74.35d
+			x: 1.1d
+			y: 30.31d
 		}
 		{
 			dependencies: ["73222E2DD41F8483"]
@@ -6846,8 +4038,8 @@
 			tasks: [
 				{ count: 16L, id: "5FAF49323E9B1476", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:meteorite_pillar)item(starhewn:beltrock_pillar)item(starhewn:corestone_pillar)item(starhewn:faultrock_pillar)item(starhewn:hushstone_pillar)item(starhewn:husk_concrete_pillar)item(starhewn:tarcrete_pillar)item(starhewn:tarstone_pillar)item(starhewn:twinstone_pillar)item(starhewn:bog_pillar)item(starhewn:cinder_pillar)item(starhewn:husk_pillar))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 76.0d
+			x: 2.81d
+			y: 31.11d
 		}
 		{
 			dependencies: ["73222E2DD41F8483"]
@@ -6860,8 +4052,8 @@
 			tasks: [
 				{ count: 8L, id: "79FCF15CB2415E43", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:chiseled_meteorite)item(starhewn:chiseled_beltrock)item(starhewn:chiseled_corestone)item(starhewn:chiseled_faultrock)item(starhewn:chiseled_hushstone)item(starhewn:chiseled_husk_concrete)item(starhewn:chiseled_tarcrete)item(starhewn:chiseled_tarstone)item(starhewn:chiseled_twinstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 77.64999999999999d
+			x: 2.81d
+			y: 32.99d
 		}
 		{
 			dependencies: ["73222E2DD41F8483"]
@@ -6878,8 +4070,8 @@
 			tasks: [
 				{ count: 16L, id: "5F3B0BA17BF783E5", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:starlit_meteorite_bricks)item(starhewn:starlit_beltrock_bricks)item(starhewn:starlit_corestone_bricks)item(starhewn:starlit_faultrock_bricks)item(starhewn:starlit_hushstone_bricks)item(starhewn:starlit_husk_concrete_bricks)item(starhewn:starlit_tarcrete_bricks)item(starhewn:starlit_tarstone_bricks)item(starhewn:starlit_twinstone_bricks)item(starhewn:starlit_bog_bricks)item(starhewn:starlit_cinder_bricks)item(starhewn:starlit_husk_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 79.3d
+			x: 1.1d
+			y: 33.79d
 		}
 		{
 			dependencies: ["3A35C9B5F87BC72D"]
@@ -6893,8 +4085,8 @@
 			tasks: [
 				{ count: 32L, id: "531684B23CC32902", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:aluminum_tiles)item(starhewn:brass_tiles)item(starhewn:bronze_tiles)item(starhewn:constantan_tiles)item(starhewn:electrum_tiles)item(starhewn:enderium_tiles)item(starhewn:invar_tiles)item(starhewn:iridium_tiles)item(starhewn:lead_tiles)item(starhewn:lumium_tiles)item(starhewn:nickel_tiles)item(starhewn:osmium_tiles)item(starhewn:platinum_tiles)item(starhewn:signalum_tiles)item(starhewn:silver_tiles)item(starhewn:steel_tiles)item(starhewn:tin_tiles)item(starhewn:uranium_tiles)item(starhewn:zinc_tiles))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.75d
-			y: 76.0d
+			x: -2.37d
+			y: 32.05d
 		}
 		{
 			dependencies: ["7B750C1C9CAD05B1"]
@@ -6908,8 +4100,8 @@
 			tasks: [
 				{ count: 32L, id: "348CB9B76F29322C", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:charcoal_bricks)item(starhewn:cinnabar_bricks)item(starhewn:fluorite_bricks)item(starhewn:peridot_bricks)item(starhewn:ruby_bricks)item(starhewn:salt_bricks)item(starhewn:sapphire_bricks)item(starhewn:silicon_bricks)item(starhewn:sulfur_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 80.94999999999999d
+			x: -3.11d
+			y: 33.64d
 		}
 		{
 			dependencies: ["7B750C1C9CAD05B1"]
@@ -6926,8 +4118,8 @@
 			tasks: [
 				{ count: 16L, id: "5F36769912BB3B31", item: { components: { "ftbfiltersystem:filter": "or(item(starhewn:chiseled_iridium)item(starhewn:chiseled_enderium)item(starhewn:chiseled_platinum))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 82.6d
+			x: -3.11d
+			y: 30.46d
 		}
 		{
 			icon: { id: "drifterpacks:leather_pack" }
@@ -6942,8 +4134,8 @@
 			tasks: [
 				{ id: "790D1518C4050797", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:leather_pack)item(drifterpacks:iron_pack)item(drifterpacks:gold_pack)item(drifterpacks:diamond_pack)item(drifterpacks:netherite_pack)item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 0.0d
-			y: 86.35d
+			x: -37.38d
+			y: -12.53d
 		}
 		{
 			dependencies: ["1C49ADF37523BD1D"]
@@ -6956,8 +4148,8 @@
 			tasks: [
 				{ id: "3872247E939225DB", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:iron_pack)item(drifterpacks:gold_pack)item(drifterpacks:diamond_pack)item(drifterpacks:netherite_pack)item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.75d
-			y: 86.35d
+			x: -37.05d
+			y: -10.71d
 		}
 		{
 			dependencies: ["71D4A14C70471C48"]
@@ -6970,8 +4162,8 @@
 			tasks: [
 				{ id: "12D0C0704936A358", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:gold_pack)item(drifterpacks:diamond_pack)item(drifterpacks:netherite_pack)item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 86.35d
+			x: -35.98d
+			y: -9.58d
 		}
 		{
 			dependencies: ["56A74E32FF5B3BAB"]
@@ -6985,8 +4177,8 @@
 			tasks: [
 				{ id: "7E79AF5FE84BA899", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:diamond_pack)item(drifterpacks:netherite_pack)item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 24.5d
-			y: 86.35d
+			x: -34.69d
+			y: -8.72d
 		}
 		{
 			dependencies: ["57068B24DD54AAA2"]
@@ -7003,8 +4195,8 @@
 			tasks: [
 				{ id: "5BBD35D61DFC44C4", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:netherite_pack)item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 36.75d
-			y: 86.35d
+			x: -33.1d
+			y: -8.12d
 		}
 		{
 			dependencies: ["58794CC8F86D5CB4"]
@@ -7021,8 +4213,8 @@
 			tasks: [
 				{ id: "7F060222B70D06FB", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:nightsteel_pack)item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 86.35d
+			x: -31.12d
+			y: -7.86d
 		}
 		{
 			dependencies: ["19EAD04269C08BC9"]
@@ -7036,8 +4228,8 @@
 			tasks: [
 				{ id: "30E450F2EB144641", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:tidesteel_pack)item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 66.5d
-			y: 86.35d
+			x: -30.12d
+			y: -9.42d
 		}
 		{
 			dependencies: ["1013CA3A02B36AEA"]
@@ -7051,8 +4243,8 @@
 			tasks: [
 				{ id: "76A21ABEE468E5ED", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:beltium_pack)item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 80.5d
-			y: 86.35d
+			x: -29.29d
+			y: -10.72d
 		}
 		{
 			dependencies: ["779EBA0FC928231E"]
@@ -7069,8 +4261,8 @@
 			tasks: [
 				{ id: "5F484FDB3BF96BA0", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:faultsteel_pack)item(drifterpacks:black_hole_pack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 98.0d
-			y: 86.35d
+			x: -28.37d
+			y: -12.15d
 		}
 		{
 			dependencies: ["7D2D6DFD4B7F44B6"]
@@ -7086,8 +4278,8 @@
 			tasks: [
 				{ id: "5590996C7530CE08", item: { count: 1, id: "drifterpacks:black_hole_pack" }, type: "item" }
 			]
-			x: 127.75d
-			y: 86.35d
+			x: -27.29d
+			y: -13.84d
 		}
 		{
 			dependencies: ["1C49ADF37523BD1D"]
@@ -7103,8 +4295,8 @@
 			tasks: [
 				{ id: "7538EF0E9D7C4AA8", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:tank_plug_1)item(drifterpacks:tank_plug_2)item(drifterpacks:tank_plug_3)item(drifterpacks:tank_plug_4)item(drifterpacks:xp_plug_1)item(drifterpacks:xp_plug_2)item(drifterpacks:xp_plug_3)item(drifterpacks:feed_plug_1)item(drifterpacks:feed_plug_2)item(drifterpacks:feed_plug_3)item(drifterpacks:refill_plug)item(drifterpacks:trash_plug))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.75d
-			y: 88.0d
+			x: -37.74d
+			y: -14.5d
 		}
 		{
 			dependencies: ["7BEB18993990E49C"]
@@ -7117,8 +4309,8 @@
 			tasks: [
 				{ id: "55C4D39754F91976", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:feed_plug_1)item(drifterpacks:feed_plug_2)item(drifterpacks:feed_plug_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 88.0d
+			x: -38.6d
+			y: -15.96d
 		}
 		{
 			dependencies: ["5D7435ED95DB0CF6"]
@@ -7131,8 +4323,8 @@
 			tasks: [
 				{ id: "7076C0B4007ACA5F", item: { count: 1, id: "drifterpacks:feed_plug_3" }, type: "item" }
 			]
-			x: 36.75d
-			y: 88.0d
+			x: -39.38d
+			y: -17.3d
 		}
 		{
 			dependencies: ["7BEB18993990E49C"]
@@ -7145,8 +4337,8 @@
 			tasks: [
 				{ id: "1A4A7BA169302230", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:xp_plug_1)item(drifterpacks:xp_plug_2)item(drifterpacks:xp_plug_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 89.64999999999999d
+			x: -36.11d
+			y: -14.98d
 		}
 		{
 			dependencies: ["584EEA0745FE73CC"]
@@ -7159,8 +4351,8 @@
 			tasks: [
 				{ id: "78E3F3A76C5FF8A9", item: { count: 1, id: "drifterpacks:xp_plug_3" }, type: "item" }
 			]
-			x: 36.75d
-			y: 89.64999999999999d
+			x: -34.62d
+			y: -15.41d
 		}
 		{
 			dependencies: ["7BEB18993990E49C"]
@@ -7173,8 +4365,8 @@
 			tasks: [
 				{ id: "358FBC80244FC494", item: { components: { "ftbfiltersystem:filter": "or(item(drifterpacks:tank_plug_1)item(drifterpacks:tank_plug_2)item(drifterpacks:tank_plug_3)item(drifterpacks:tank_plug_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 91.3d
+			x: -38.95d
+			y: -13.31d
 		}
 		{
 			dependencies: ["39872E95DA288A07"]
@@ -7187,8 +4379,8 @@
 			tasks: [
 				{ id: "5D4BDEA991057069", item: { count: 1, id: "drifterpacks:tank_plug_4" }, type: "item" }
 			]
-			x: 66.5d
-			y: 91.3d
+			x: -40.06d
+			y: -12.23d
 		}
 		{
 			dependencies: ["7BEB18993990E49C"]
@@ -7200,8 +4392,8 @@
 			tasks: [
 				{ id: "174F9E26D293FCAA", item: { count: 1, id: "drifterpacks:refill_plug" }, type: "item" }
 			]
-			x: 3.5d
-			y: 92.94999999999999d
+			x: -39.47d
+			y: -14.73d
 		}
 		{
 			dependencies: ["7BEB18993990E49C"]
@@ -7213,8 +4405,8 @@
 			tasks: [
 				{ id: "747B562D8DAD88EE", item: { count: 1, id: "drifterpacks:trash_plug" }, type: "item" }
 			]
-			x: 3.5d
-			y: 94.6d
+			x: -37.09d
+			y: -16.12d
 		}
 		{
 			dependencies: ["19EAD04269C08BC9"]
@@ -7227,8 +4419,8 @@
 			tasks: [
 				{ id: "73E949DF8BCBB66A", type: "checkmark" }
 			]
-			x: 54.25d
-			y: 88.0d
+			x: -30.51d
+			y: -5.9d
 		}
 		{
 			icon: { id: "starnexus:controller" }
@@ -7243,8 +4435,8 @@
 			tasks: [
 				{ id: "594676552E80D2B5", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 36.75d
-			y: 98.35d
+			x: 35.33d
+			y: 21.06d
 		}
 		{
 			dependencies: ["5C12E7144887620A"]
@@ -7259,8 +4451,8 @@
 			tasks: [
 				{ id: "5CAD0D1F696EE349", item: { count: 1, id: "starnexus:controller" }, type: "item" }
 			]
-			x: 38.5d
-			y: 98.35d
+			x: 33.33d
+			y: 21.06d
 		}
 		{
 			dependencies: ["585A640D301ADA66"]
@@ -7277,8 +4469,8 @@
 			tasks: [
 				{ advancement: "starnexus:nexus_1", criterion: "", id: "7120FE728AC125B1", type: "advancement" }
 			]
-			x: 40.25d
-			y: 98.35d
+			x: 31.55d
+			y: 20.15d
 		}
 		{
 			dependencies: ["5F69E97F21E961E2"]
@@ -7290,8 +4482,8 @@
 			tasks: [
 				{ count: 2L, id: "5EC82F0267C1ABE3", item: { count: 1, id: "starnexus:dock" }, type: "item" }
 			]
-			x: 42.0d
-			y: 103.3d
+			x: 30.93d
+			y: 21.9d
 		}
 		{
 			dependencies: ["11986166E1C889C1"]
@@ -7305,8 +4497,8 @@
 			tasks: [
 				{ advancement: "starnexus:farm", criterion: "", id: "1C901A74CDD2009D", type: "advancement" }
 			]
-			x: 43.75d
-			y: 103.3d
+			x: 32.07d
+			y: 23.02d
 		}
 		{
 			dependencies: ["11986166E1C889C1"]
@@ -7320,8 +4512,8 @@
 			tasks: [
 				{ advancement: "starnexus:supply", criterion: "", id: "32BE5EC51585D9D6", type: "advancement" }
 			]
-			x: 43.75d
-			y: 104.94999999999999d
+			x: 29.34d
+			y: 22.05d
 		}
 		{
 			dependencies: ["5F69E97F21E961E2"]
@@ -7335,8 +4527,8 @@
 			tasks: [
 				{ advancement: "starnexus:million", criterion: "", id: "132D0E6EF163E816", type: "advancement" }
 			]
-			x: 52.5d
-			y: 106.6d
+			x: 29.66d
+			y: 20.33d
 		}
 		{
 			dependencies: ["5F69E97F21E961E2"]
@@ -7353,8 +4545,8 @@
 			tasks: [
 				{ advancement: "starnexus:nexus_2", criterion: "", id: "708145519A092048", type: "advancement" }
 			]
-			x: 52.5d
-			y: 101.64999999999999d
+			x: 34.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["7DA47191A5E5C728"]
@@ -7368,8 +4560,8 @@
 			tasks: [
 				{ advancement: "starnexus:scout", criterion: "", id: "175FB20B95610301", type: "advancement" }
 			]
-			x: 54.25d
-			y: 103.3d
+			x: 36.25d
+			y: 14.42d
 		}
 		{
 			dependencies: ["16711B1752B30AB6"]
@@ -7383,8 +4575,8 @@
 			tasks: [
 				{ advancement: "starnexus:gate", criterion: "", id: "5AEF0264A31416C9", type: "advancement" }
 			]
-			x: 56.0d
-			y: 103.3d
+			x: 37.52d
+			y: 13.52d
 		}
 		{
 			dependencies: ["7DA47191A5E5C728"]
@@ -7397,8 +4589,8 @@
 			tasks: [
 				{ id: "110E4BAA1D65618C", item: { count: 1, id: "starnexus:scanner" }, type: "item" }
 			]
-			x: 54.25d
-			y: 104.94999999999999d
+			x: 33.76d
+			y: 13.93d
 		}
 		{
 			dependencies: ["39B2B3CA94C67F34"]
@@ -7415,8 +4607,8 @@
 			tasks: [
 				{ advancement: "starnexus:builder", criterion: "", id: "178998738F2B08BF", type: "advancement" }
 			]
-			x: 56.0d
-			y: 104.94999999999999d
+			x: 32.86d
+			y: 12.49d
 		}
 		{
 			dependencies: ["7DA47191A5E5C728"]
@@ -7433,8 +4625,8 @@
 			tasks: [
 				{ advancement: "starnexus:nexus_3", criterion: "", id: "5FD74D5E3F04D5B5", type: "advancement" }
 			]
-			x: 98.0d
-			y: 101.64999999999999d
+			x: 36.1d
+			y: 17.17d
 		}
 		{
 			dependencies: ["17559FB033646225"]
@@ -7451,8 +4643,8 @@
 			tasks: [
 				{ advancement: "starnexus:billion", criterion: "", id: "7BBB5EFA1A3AF1E3", type: "advancement" }
 			]
-			x: 115.5d
-			y: 103.3d
+			x: 37.35d
+			y: 18.73d
 		}
 		{
 			dependencies: ["5F69E97F21E961E2"]
@@ -7468,8 +4660,8 @@
 			tasks: [
 				{ id: "1F6B2B59D5B093DC", item: { count: 1, id: "starnexus:hall" }, type: "item" }
 			]
-			x: 42.0d
-			y: 98.35d
+			x: 30.46d
+			y: 18.3d
 		}
 		{
 			dependencies: ["7E98F4DD7C2298C5"]
@@ -7486,8 +4678,8 @@
 			tasks: [
 				{ advancement: "starnexus:hall_1", criterion: "", id: "5BA9B8B3D089F8AD", type: "advancement" }
 			]
-			x: 43.75d
-			y: 98.35d
+			x: 29.08d
+			y: 16.85d
 		}
 		{
 			dependencies: ["127B2C5350CB5364"]
@@ -7498,8 +4690,8 @@
 			tasks: [
 				{ id: "59BF09A9A07B9C85", item: { count: 1, id: "starnexus:pattern" }, type: "item" }
 			]
-			x: 45.5d
-			y: 100.0d
+			x: 28.32d
+			y: 18.37d
 		}
 		{
 			dependencies: ["5F521DDDC2A7D1B1"]
@@ -7516,8 +4708,8 @@
 			tasks: [
 				{ advancement: "starnexus:chip", criterion: "", id: "7A72ACC1DDA62B25", type: "advancement" }
 			]
-			x: 47.25d
-			y: 100.0d
+			x: 27.55d
+			y: 19.89d
 		}
 		{
 			dependencies: ["51C470B248AAFED2"]
@@ -7531,8 +4723,8 @@
 			tasks: [
 				{ advancement: "starnexus:chips", criterion: "", id: "58961E15162DBA5D", type: "advancement" }
 			]
-			x: 49.0d
-			y: 100.0d
+			x: 26.79d
+			y: 21.41d
 		}
 		{
 			dependencies: ["127B2C5350CB5364" "7DA47191A5E5C728"]
@@ -7549,8 +4741,8 @@
 			tasks: [
 				{ advancement: "starnexus:hall_2", criterion: "", id: "5D811C8149ABB508", type: "advancement" }
 			]
-			x: 54.25d
-			y: 106.6d
+			x: 30.77d
+			y: 16.11d
 		}
 		{
 			dependencies: ["1DB3C50FC51252E0" "17559FB033646225"]
@@ -7567,8 +4759,8 @@
 			tasks: [
 				{ advancement: "starnexus:hall_3", criterion: "", id: "15932EFDD958530D", type: "advancement" }
 			]
-			x: 99.75d
-			y: 101.64999999999999d
+			x: 32.61d
+			y: 15.3d
 		}
 		{
 			dependencies: ["127B2C5350CB5364"]
@@ -7580,8 +4772,8 @@
 			tasks: [
 				{ id: "3AD86BC93BF04B29", item: { count: 1, id: "starnexus:blank_rune" }, type: "item" }
 			]
-			x: 45.5d
-			y: 98.35d
+			x: 27.91d
+			y: 15.62d
 		}
 		{
 			dependencies: ["57A294B3E48B1059"]
@@ -7598,8 +4790,8 @@
 			tasks: [
 				{ advancement: "starnexus:pod_1", criterion: "", id: "18E3FDA58F91287A", type: "advancement" }
 			]
-			x: 52.5d
-			y: 98.35d
+			x: 26.33d
+			y: 16.58d
 		}
 		{
 			dependencies: ["51DBB1C73385EE0B"]
@@ -7613,8 +4805,8 @@
 			tasks: [
 				{ id: "31DE8988F6ED7233", item: { components: { "ftbfiltersystem:filter": "or(item(starnexus:rune_source)item(starnexus:rune_blood)item(starnexus:rune_starlight)item(starnexus:rune_aura)item(starnexus:rune_spirit)item(starnexus:rune_alchemy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 54.25d
-			y: 98.35d
+			x: 25.01d
+			y: 17.88d
 		}
 		{
 			dependencies: ["10F98C7ED8E8DDA6"]
@@ -7628,8 +4820,8 @@
 			tasks: [
 				{ advancement: "starnexus:rune", criterion: "", id: "3C46F97B316F60E7", type: "advancement" }
 			]
-			x: 56.0d
-			y: 98.35d
+			x: 24.18d
+			y: 19.19d
 		}
 		{
 			dependencies: ["3FF6A1D7F26B1088" "1DB3C50FC51252E0"]
@@ -7643,8 +4835,8 @@
 			tasks: [
 				{ advancement: "starnexus:pod_2", criterion: "", id: "39F1E2CD1C8C2B11", type: "advancement" }
 			]
-			x: 57.75d
-			y: 98.35d
+			x: 23.35d
+			y: 20.49d
 		}
 		{
 			dependencies: ["16C6653850B773F4" "7A2861F1ADA73548"]
@@ -7661,8 +4853,8 @@
 			tasks: [
 				{ advancement: "starnexus:pod_3", criterion: "", id: "514F0C628C391FE7", type: "advancement" }
 			]
-			x: 101.5d
-			y: 101.64999999999999d
+			x: 22.43d
+			y: 21.93d
 		}
 		{
 			dependencies: ["11FCB36A197507C5"]
@@ -7679,8 +4871,8 @@
 			tasks: [
 				{ advancement: "starnexus:runes", criterion: "", id: "7DC872E41B9FDF21", type: "advancement" }
 			]
-			x: 103.25d
-			y: 101.64999999999999d
+			x: 21.36d
+			y: 23.61d
 		}
 		{
 			icon: { id: "conjunction:galaxy_heart" }
@@ -7695,8 +4887,8 @@
 			tasks: [
 				{ id: "371568F851C19000", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 0.0d
-			y: 110.35d
+			x: -34.64d
+			y: 8.8d
 		}
 		{
 			dependencies: ["51C8A3161A8E7035"]
@@ -7711,8 +4903,8 @@
 			tasks: [
 				{ id: "79F4B52D6DEFA86D", item: { count: 1, id: "conjunction:collider" }, type: "item" }
 			]
-			x: 1.75d
-			y: 110.35d
+			x: -33.64d
+			y: 10.53d
 		}
 		{
 			dependencies: ["51C8A3161A8E7035"]
@@ -7725,8 +4917,8 @@
 			tasks: [
 				{ id: "5A633EF98649EF80", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:catalyst_1)item(conjunction:catalyst_2)item(conjunction:catalyst_3)item(conjunction:catalyst_4)item(conjunction:catalyst_5)item(conjunction:catalyst_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 1.75d
-			y: 112.0d
+			x: -33.72d
+			y: 7.2d
 		}
 		{
 			dependencies: ["33DA2CC6E621F3E7" "3F362B630BEF7228"]
@@ -7743,8 +4935,8 @@
 			tasks: [
 				{ id: "37165DE8917F00AB", item: { count: 1, id: "conjunction:star" }, type: "item" }
 			]
-			x: 3.5d
-			y: 110.35d
+			x: -33.1d
+			y: 12.3d
 		}
 		{
 			dependencies: ["51C8A3161A8E7035"]
@@ -7756,8 +4948,8 @@
 			tasks: [
 				{ count: 24L, id: "13E3E1E4FDABE543", item: { count: 1, id: "conjunction:star_tile" }, type: "item" }
 			]
-			x: 1.75d
-			y: 113.64999999999999d
+			x: -36.49d
+			y: 8.8d
 		}
 		{
 			dependencies: ["1F02371C510CEE1C"]
@@ -7770,8 +4962,8 @@
 			tasks: [
 				{ id: "321A8CA7F9EFC536", item: { count: 1, id: "conjunction:galaxy_heart" }, type: "item" }
 			]
-			x: 3.5d
-			y: 113.64999999999999d
+			x: -38.04d
+			y: 8.8d
 		}
 		{
 			dependencies: ["557C302B7BB98039" "30D4CD41668E54E5"]
@@ -7788,8 +4980,8 @@
 			tasks: [
 				{ advancement: "conjunction:galaxy", criterion: "", id: "1F779F617516435E", type: "advancement" }
 			]
-			x: 5.25d
-			y: 110.35d
+			x: -32.96d
+			y: 14.3d
 		}
 		{
 			dependencies: ["306F237AF4B4C375"]
@@ -7803,8 +4995,8 @@
 			tasks: [
 				{ advancement: "conjunction:sun", criterion: "", id: "305BE1A3C8E6E2E8", type: "advancement" }
 			]
-			x: 36.75d
-			y: 110.35d
+			x: -31.43d
+			y: 15.33d
 		}
 		{
 			dependencies: ["5EF7D156E23C5EEE"]
@@ -7818,8 +5010,8 @@
 			tasks: [
 				{ advancement: "conjunction:giant", criterion: "", id: "7BFCC009DA9D1FDA", type: "advancement" }
 			]
-			x: 52.5d
-			y: 110.35d
+			x: -30.14d
+			y: 16.2d
 		}
 		{
 			dependencies: ["536281BE23BE461B"]
@@ -7836,8 +5028,8 @@
 			tasks: [
 				{ advancement: "conjunction:quasar", criterion: "", id: "35E8A2F7D9A903B3", type: "advancement" }
 			]
-			x: 80.5d
-			y: 110.35d
+			x: -28.61d
+			y: 17.23d
 		}
 		{
 			dependencies: ["316A89067E754D61"]
@@ -7854,8 +5046,8 @@
 			tasks: [
 				{ advancement: "conjunction:nova", criterion: "", id: "533E7232C2955DA8", type: "advancement" }
 			]
-			x: 98.0d
-			y: 110.35d
+			x: -26.95d
+			y: 18.35d
 		}
 		{
 			dependencies: ["306F237AF4B4C375"]
@@ -7869,8 +5061,8 @@
 			tasks: [
 				{ id: "54218764D1D18FB5", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:orbit_2)item(conjunction:orbit_3))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 112.0d
+			x: -34.33d
+			y: 15.53d
 		}
 		{
 			dependencies: ["71F35BCDCD896C0C"]
@@ -7886,8 +5078,8 @@
 			tasks: [
 				{ id: "54CAF268FBA1FEAC", item: { count: 1, id: "conjunction:orbit_3" }, type: "item" }
 			]
-			x: 80.5d
-			y: 112.0d
+			x: -35.6d
+			y: 16.67d
 		}
 		{
 			dependencies: ["13F0F13F7B5D2A5E"]
@@ -7904,8 +5096,8 @@
 			tasks: [
 				{ advancement: "conjunction:full", criterion: "", id: "75FCBB7F4ED7A968", type: "advancement" }
 			]
-			x: 82.25d
-			y: 112.0d
+			x: -37.08d
+			y: 18.01d
 		}
 		{
 			dependencies: ["3F362B630BEF7228"]
@@ -7918,8 +5110,8 @@
 			tasks: [
 				{ id: "1765EEC6CB5F1FA2", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:catalyst_2)item(conjunction:catalyst_3)item(conjunction:catalyst_4)item(conjunction:catalyst_5)item(conjunction:catalyst_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 112.0d
+			x: -32.18d
+			y: 7.01d
 		}
 		{
 			dependencies: ["18ADE1E0D34D2CF5"]
@@ -7933,8 +5125,8 @@
 			tasks: [
 				{ id: "77A4B265D57F5997", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:catalyst_3)item(conjunction:catalyst_4)item(conjunction:catalyst_5)item(conjunction:catalyst_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 112.0d
+			x: -30.64d
+			y: 7.17d
 		}
 		{
 			dependencies: ["73E914F7E73ABE94"]
@@ -7948,8 +5140,8 @@
 			tasks: [
 				{ id: "1A6463B7AD0A5A29", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:catalyst_4)item(conjunction:catalyst_5)item(conjunction:catalyst_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 118.6d
+			x: -29.09d
+			y: 7.33d
 		}
 		{
 			dependencies: ["5EFD2B177948279B"]
@@ -7963,8 +5155,8 @@
 			tasks: [
 				{ id: "7FBED70A6C3CEFD9", item: { components: { "ftbfiltersystem:filter": "or(item(conjunction:catalyst_5)item(conjunction:catalyst_6))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 80.5d
-			y: 118.6d
+			x: -27.55d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1D455D046D3C233C"]
@@ -7980,8 +5172,8 @@
 			tasks: [
 				{ id: "340ED77FC40F5A1D", item: { count: 1, id: "conjunction:catalyst_6" }, type: "item" }
 			]
-			x: 98.0d
-			y: 118.6d
+			x: -25.86d
+			y: 7.67d
 		}
 		{
 			dependencies: ["306F237AF4B4C375"]
@@ -7995,8 +5187,8 @@
 			tasks: [
 				{ advancement: "conjunction:world", criterion: "", id: "5BD65A327C34FE43", type: "advancement" }
 			]
-			x: 7.0d
-			y: 113.64999999999999d
+			x: -31.01d
+			y: 13.66d
 		}
 		{
 			dependencies: ["306F237AF4B4C375"]
@@ -8010,8 +5202,8 @@
 			tasks: [
 				{ advancement: "conjunction:binary", criterion: "", id: "7AA3B9BDAA72AA72", type: "advancement" }
 			]
-			x: 7.0d
-			y: 115.3d
+			x: -32.82d
+			y: 16.34d
 		}
 		{
 			dependencies: ["306F237AF4B4C375"]
@@ -8028,8 +5220,8 @@
 			tasks: [
 				{ advancement: "conjunction:wonder", criterion: "", id: "17FB1CEEAB11D250", type: "advancement" }
 			]
-			x: 7.0d
-			y: 116.94999999999999d
+			x: -34.98d
+			y: 13.94d
 		}
 		{
 			icon: { id: "dwquests:hollow_mark" }
@@ -8044,8 +5236,8 @@
 			tasks: [
 				{ id: "16AC46A07A8BDFA7", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 0.0d
-			y: 122.35d
+			x: -17.04d
+			y: -25.32d
 		}
 		{
 			dependencies: ["5AE9775A932A309B"]
@@ -8058,8 +5250,8 @@
 			tasks: [
 				{ id: "15611248DD03EB3B", type: "checkmark" }
 			]
-			x: 22.75d
-			y: 122.35d
+			x: -15.04d
+			y: -25.32d
 		}
 		{
 			dependencies: ["5B5A70A2165B47A8"]
@@ -8071,8 +5263,8 @@
 			tasks: [
 				{ id: "70C453FED926F6FB", item: { count: 1, id: "dwquests:hollow_mark" }, type: "item" }
 			]
-			x: 36.75d
-			y: 122.35d
+			x: -14.02d
+			y: -26.68d
 		}
 		{
 			dependencies: ["546C0F6D4EA5217A"]
@@ -8085,8 +5277,8 @@
 			tasks: [
 				{ id: "7A36E87766509832", item: { count: 1, id: "dwquests:hollow_seal" }, type: "item" }
 			]
-			x: 52.5d
-			y: 124.0d
+			x: -12.5d
+			y: -26.36d
 		}
 		{
 			dependencies: ["546C0F6D4EA5217A"]
@@ -8097,8 +5289,8 @@
 			tasks: [
 				{ id: "5554E14FB9A6B3A6", item: { count: 1, id: "dwquests:emptiness" }, type: "item" }
 			]
-			x: 52.5d
-			y: 122.35d
+			x: -14.74d
+			y: -28.05d
 		}
 		{
 			dependencies: ["7ACE5EBE4AB8B74A"]
@@ -8109,8 +5301,8 @@
 			tasks: [
 				{ id: "3099801CE9D45F29", type: "checkmark" }
 			]
-			x: 54.25d
-			y: 122.35d
+			x: -15.47d
+			y: -29.41d
 		}
 		{
 			dependencies: ["7129E437C1B2D73F"]
@@ -8123,8 +5315,8 @@
 			tasks: [
 				{ id: "584BB4260CDAD826", type: "checkmark" }
 			]
-			x: 66.5d
-			y: 122.35d
+			x: -16.27d
+			y: -30.92d
 		}
 		{
 			dependencies: ["5AE9775A932A309B"]
@@ -8137,8 +5329,8 @@
 			tasks: [
 				{ id: "163B55C052D09B49", type: "checkmark" }
 			]
-			x: 52.5d
-			y: 125.64999999999999d
+			x: -19.19d
+			y: -25.32d
 		}
 		{
 			dependencies: ["5E8DAF69EB920FE6"]
@@ -8154,8 +5346,8 @@
 			tasks: [
 				{ id: "7894900B8AD73D6D", item: { count: 1, id: "starwrought:unmade_heart" }, type: "item" }
 			]
-			x: 80.5d
-			y: 125.64999999999999d
+			x: -19.31d
+			y: -23.27d
 		}
 		{
 			dependencies: ["5E8DAF69EB920FE6"]
@@ -8171,8 +5363,8 @@
 			tasks: [
 				{ id: "1B0E001100009462", item: { count: 1, id: "starwrought:devourer_fang" }, type: "item" }
 			]
-			x: 80.5d
-			y: 127.3d
+			x: -21.24d
+			y: -25.32d
 		}
 		{
 			dependencies: ["5E8DAF69EB920FE6"]
@@ -8188,8 +5380,8 @@
 			tasks: [
 				{ id: "19EFD8B965608C01", item: { count: 1, id: "starwrought:echo_mirror" }, type: "item" }
 			]
-			x: 80.5d
-			y: 128.95d
+			x: -19.31d
+			y: -27.37d
 		}
 		{
 			dependencies: ["3D62EC6719B0BC00"]
@@ -8205,8 +5397,8 @@
 			tasks: [
 				{ id: "5CB7CE7E185E49BC", item: { count: 1, id: "dwquests:void_ingot" }, type: "item" }
 			]
-			x: 98.0d
-			y: 124.0d
+			x: -10.84d
+			y: -26.0d
 		}
 		{
 			icon: { id: "startouched:rift_forge" }
@@ -8221,8 +5413,8 @@
 			tasks: [
 				{ id: "58D4D7912270955F", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 66.5d
-			y: 132.7d
+			x: -33.05d
+			y: -29.79d
 		}
 		{
 			dependencies: ["5AC0D733771A3C47"]
@@ -8233,8 +5425,8 @@
 			tasks: [
 				{ id: "1FBD4E5302C6AF95", item: { count: 1, id: "starwrought:singularity_press" }, type: "item" }
 			]
-			x: 68.25d
-			y: 134.35d
+			x: -31.15d
+			y: -29.79d
 		}
 		{
 			dependencies: ["5AC0D733771A3C47"]
@@ -8247,8 +5439,8 @@
 			tasks: [
 				{ id: "38A719AEF6984FED", item: { count: 1, id: "startouched:rift_compass" }, type: "item" }
 			]
-			x: 68.25d
-			y: 132.7d
+			x: -34.9d
+			y: -29.79d
 		}
 		{
 			dependencies: ["5099EEFB32B221B9"]
@@ -8265,8 +5457,8 @@
 			tasks: [
 				{ advancement: "startouched:aboard", criterion: "", id: "7FA76E8EEB82B54E", type: "advancement" }
 			]
-			x: 80.5d
-			y: 132.7d
+			x: -35.25d
+			y: -28.13d
 		}
 		{
 			dependencies: ["35C5C843D82496B8"]
@@ -8278,8 +5470,8 @@
 			tasks: [
 				{ advancement: "startouched:met", criterion: "", id: "728B3CB5E2E0FB8F", type: "advancement" }
 			]
-			x: 82.25d
-			y: 132.7d
+			x: -35.22d
+			y: -26.43d
 		}
 		{
 			dependencies: ["561D64C44D9D5EA7" "55C26AEF5BCA0759"]
@@ -8296,8 +5488,8 @@
 			tasks: [
 				{ advancement: "startouched:first_star", criterion: "", id: "5E5DAB2E8FFC7C8C", type: "advancement" }
 			]
-			x: 84.0d
-			y: 132.7d
+			x: -34.81d
+			y: -24.78d
 		}
 		{
 			dependencies: ["7B4E6BC67D3AAD73"]
@@ -8311,8 +5503,8 @@
 			tasks: [
 				{ advancement: "startouched:three_stars", criterion: "", id: "1296930828EB3BC9", type: "advancement" }
 			]
-			x: 98.0d
-			y: 132.7d
+			x: -33.14d
+			y: -24.45d
 		}
 		{
 			dependencies: ["7B4E6BC67D3AAD73"]
@@ -8323,8 +5515,8 @@
 			tasks: [
 				{ id: "360FD39A0D12E434", type: "checkmark" }
 			]
-			x: 85.75d
-			y: 134.35d
+			x: -36.17d
+			y: -23.68d
 		}
 		{
 			dependencies: ["7394A428C89F802E" "372EA42F031B68EB"]
@@ -8341,8 +5533,8 @@
 			tasks: [
 				{ advancement: "startouched:five_stars", criterion: "", id: "32B5AC960CCA8D64", type: "advancement" }
 			]
-			x: 115.5d
-			y: 132.7d
+			x: -31.47d
+			y: -24.13d
 		}
 		{
 			dependencies: ["35576776CA3C07E3"]
@@ -8359,8 +5551,8 @@
 			tasks: [
 				{ advancement: "startouched:awakened", criterion: "", id: "7EE264DE6568447D", type: "advancement" }
 			]
-			x: 127.75d
-			y: 132.7d
+			x: -29.51d
+			y: -23.75d
 		}
 		{
 			dependencies: ["3C9AB8A788EC6F9D"]
@@ -8371,8 +5563,8 @@
 			tasks: [
 				{ id: "382588B91756DB0B", item: { count: 1, id: "startouched:rift_forge" }, type: "item" }
 			]
-			x: 129.5d
-			y: 132.7d
+			x: -27.7d
+			y: -23.39d
 		}
 		{
 			icon: { id: "stararmory:fault_helmet" }
@@ -8387,8 +5579,8 @@
 			tasks: [
 				{ id: "5DF3E6080C25E186", item: { count: 1, id: "ironstar:guide" }, type: "item" }
 			]
-			x: 66.5d
-			y: 138.1d
+			x: -18.52d
+			y: 13.89d
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
@@ -8404,8 +5596,8 @@
 			tasks: [
 				{ count: 24L, id: "7799543A8F23455C", item: { count: 1, id: "ironstar:tidesteel_ingot" }, type: "item" }
 			]
-			x: 68.25d
-			y: 139.75d
+			x: -17.52d
+			y: 15.62d
 		}
 		{
 			dependencies: ["1D75EEFA5A76ED7E"]
@@ -8418,8 +5610,8 @@
 			tasks: [
 				{ id: "15684480BAE550CF", item: { count: 1, id: "stararmory:tide_chestplate" }, type: "item" }
 			]
-			x: 70.0d
-			y: 139.75d
+			x: -17.01d
+			y: 17.24d
 		}
 		{
 			dependencies: ["74ABDEF5148C6940"]
@@ -8439,8 +5631,8 @@
 				{ id: "7162F11534C5C525", item: { count: 1, id: "stararmory:tide_leggings" }, type: "item" }
 				{ id: "1B450EF0D02378C4", item: { count: 1, id: "stararmory:tide_boots" }, type: "item" }
 			]
-			x: 71.75d
-			y: 139.75d
+			x: -16.15d
+			y: 18.71d
 		}
 		{
 			dependencies: ["1D75EEFA5A76ED7E"]
@@ -8456,8 +5648,8 @@
 			tasks: [
 				{ id: "33109FFCC6F51906", item: { count: 1, id: "stararmory:tide_weapon" }, type: "item" }
 			]
-			x: 70.0d
-			y: 141.4d
+			x: -18.88d
+			y: 16.87d
 		}
 		{
 			dependencies: ["7C8F5150383208E3"]
@@ -8470,8 +5662,8 @@
 			tasks: [
 				{ id: "36C48F433CFBC793", item: { count: 1, id: "stararmory:tide_bow" }, type: "item" }
 			]
-			x: 71.75d
-			y: 141.4d
+			x: -18.31d
+			y: 18.52d
 		}
 		{
 			dependencies: ["7C8F5150383208E3"]
@@ -8484,8 +5676,8 @@
 			tasks: [
 				{ id: "7BF83AAC10C2318D", item: { count: 1, id: "stararmory:tide_shield" }, type: "item" }
 			]
-			x: 71.75d
-			y: 143.04999999999998d
+			x: -20.5d
+			y: 17.54d
 		}
 		{
 			dependencies: ["7C8F5150383208E3"]
@@ -8498,8 +5690,8 @@
 			tasks: [
 				{ id: "1C32FC7333D6381C", item: { count: 1, id: "stararmory:tide_mace" }, type: "item" }
 			]
-			x: 71.75d
-			y: 144.7d
+			x: -19.65d
+			y: 15.3d
 		}
 		{
 			dependencies: ["1D75EEFA5A76ED7E"]
@@ -8512,8 +5704,8 @@
 			tasks: [
 				{ id: "15110FF198809DC8", item: { count: 1, id: "stararmory:tide_tool" }, type: "item" }
 			]
-			x: 70.0d
-			y: 144.7d
+			x: -15.78d
+			y: 15.85d
 		}
 		{
 			dependencies: ["1D75EEFA5A76ED7E"]
@@ -8533,8 +5725,8 @@
 				{ id: "7AAB7D7073F32394", item: { count: 1, id: "stararmory:tide_skirt" }, type: "item" }
 				{ id: "78BA7FC45ED0B01A", item: { count: 1, id: "stararmory:tide_shoes" }, type: "item" }
 			]
-			x: 70.0d
-			y: 143.04999999999998d
+			x: -16.53d
+			y: 14.06d
 		}
 		{
 			dependencies: ["1074C83B15FEC76F"]
@@ -8547,8 +5739,8 @@
 			tasks: [
 				{ id: "13E5096EFB5B0680", item: { count: 1, id: "stararmory:tide_book" }, type: "item" }
 			]
-			x: 71.75d
-			y: 146.35d
+			x: -15.61d
+			y: 12.63d
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
@@ -8564,8 +5756,8 @@
 			tasks: [
 				{ count: 24L, id: "74886EF11BBC2BF3", item: { count: 1, id: "ironstar:beltium_ingot" }, type: "item" }
 			]
-			x: 80.5d
-			y: 148.0d
+			x: -16.77d
+			y: 10.86d
 		}
 		{
 			dependencies: ["726A8240741D27E8"]
@@ -8578,8 +5770,8 @@
 			tasks: [
 				{ id: "1E4BB34486045310", item: { count: 1, id: "stararmory:belt_chestplate" }, type: "item" }
 			]
-			x: 82.25d
-			y: 148.0d
+			x: -15.07d
+			y: 10.98d
 		}
 		{
 			dependencies: ["7BD5C2E8956A62B8"]
@@ -8599,8 +5791,8 @@
 				{ id: "3D807BAC63F7E73B", item: { count: 1, id: "stararmory:belt_leggings" }, type: "item" }
 				{ id: "5D1E9752C9025144", item: { count: 1, id: "stararmory:belt_boots" }, type: "item" }
 			]
-			x: 84.0d
-			y: 148.0d
+			x: -13.38d
+			y: 11.09d
 		}
 		{
 			dependencies: ["726A8240741D27E8"]
@@ -8616,8 +5808,8 @@
 			tasks: [
 				{ id: "1FF8B6FB37E2685F", item: { count: 1, id: "stararmory:belt_weapon" }, type: "item" }
 			]
-			x: 82.25d
-			y: 149.65d
+			x: -16.34d
+			y: 9.06d
 		}
 		{
 			dependencies: ["14E9785127300326"]
@@ -8630,8 +5822,8 @@
 			tasks: [
 				{ id: "11CBF63485D36D34", item: { count: 1, id: "stararmory:belt_bow" }, type: "item" }
 			]
-			x: 84.0d
-			y: 149.65d
+			x: -18.02d
+			y: 8.56d
 		}
 		{
 			dependencies: ["14E9785127300326"]
@@ -8644,8 +5836,8 @@
 			tasks: [
 				{ id: "15DABC41890F2D93", item: { count: 1, id: "stararmory:belt_shield" }, type: "item" }
 			]
-			x: 84.0d
-			y: 151.29999999999998d
+			x: -15.94d
+			y: 7.36d
 		}
 		{
 			dependencies: ["14E9785127300326"]
@@ -8658,8 +5850,8 @@
 			tasks: [
 				{ id: "75F91CA7468CC22B", item: { count: 1, id: "stararmory:belt_mace" }, type: "item" }
 			]
-			x: 84.0d
-			y: 152.95d
+			x: -14.62d
+			y: 9.36d
 		}
 		{
 			dependencies: ["726A8240741D27E8"]
@@ -8672,8 +5864,8 @@
 			tasks: [
 				{ id: "1382BC5747F12BEC", item: { count: 1, id: "stararmory:belt_tool" }, type: "item" }
 			]
-			x: 82.25d
-			y: 152.95d
+			x: -18.39d
+			y: 10.09d
 		}
 		{
 			dependencies: ["726A8240741D27E8"]
@@ -8693,8 +5885,8 @@
 				{ id: "571FF08147165535", item: { count: 1, id: "stararmory:belt_skirt" }, type: "item" }
 				{ id: "3CCFE35C3BE2C481", item: { count: 1, id: "stararmory:belt_shoes" }, type: "item" }
 			]
-			x: 82.25d
-			y: 151.29999999999998d
+			x: -18.92d
+			y: 11.81d
 		}
 		{
 			dependencies: ["5BF1C950F7D272C0"]
@@ -8707,8 +5899,8 @@
 			tasks: [
 				{ id: "1A3A369FA035B987", item: { count: 1, id: "stararmory:belt_book" }, type: "item" }
 			]
-			x: 84.0d
-			y: 154.6d
+			x: -20.47d
+			y: 12.5d
 		}
 		{
 			dependencies: ["528433D1E0A70968"]
@@ -8724,8 +5916,8 @@
 			tasks: [
 				{ count: 24L, id: "5F67EE4CFBEA949F", item: { count: 1, id: "ironstar:faultsteel_ingot" }, type: "item" }
 			]
-			x: 98.0d
-			y: 138.1d
+			x: -23.02d
+			y: 13.89d
 		}
 		{
 			dependencies: ["57BEC4CCDCC68848"]
@@ -8738,8 +5930,8 @@
 			tasks: [
 				{ id: "13D96661DC5FD7F8", item: { count: 1, id: "stararmory:fault_chestplate" }, type: "item" }
 			]
-			x: 99.75d
-			y: 138.1d
+			x: -22.61d
+			y: 12.24d
 		}
 		{
 			dependencies: ["3B6400005E21276D"]
@@ -8759,8 +5951,8 @@
 				{ id: "1B943355B14927DA", item: { count: 1, id: "stararmory:fault_leggings" }, type: "item" }
 				{ id: "334D2427EC66C879", item: { count: 1, id: "stararmory:fault_boots" }, type: "item" }
 			]
-			x: 101.5d
-			y: 138.1d
+			x: -22.2d
+			y: 10.59d
 		}
 		{
 			dependencies: ["57BEC4CCDCC68848"]
@@ -8776,8 +5968,8 @@
 			tasks: [
 				{ id: "72B84A860DE86CC2", item: { count: 1, id: "stararmory:fault_weapon" }, type: "item" }
 			]
-			x: 99.75d
-			y: 139.75d
+			x: -24.72d
+			y: 13.16d
 		}
 		{
 			dependencies: ["35BA6312B7CBAB11"]
@@ -8790,8 +5982,8 @@
 			tasks: [
 				{ id: "10408D485FC62D93", item: { count: 1, id: "stararmory:fault_bow" }, type: "item" }
 			]
-			x: 101.5d
-			y: 139.75d
+			x: -25.5d
+			y: 14.72d
 		}
 		{
 			dependencies: ["35BA6312B7CBAB11"]
@@ -8804,8 +5996,8 @@
 			tasks: [
 				{ id: "32BDBFD5B5F4F66A", item: { count: 1, id: "stararmory:fault_shield" }, type: "item" }
 			]
-			x: 101.5d
-			y: 141.4d
+			x: -26.33d
+			y: 12.47d
 		}
 		{
 			dependencies: ["35BA6312B7CBAB11"]
@@ -8818,8 +6010,8 @@
 			tasks: [
 				{ id: "158DF6256BCC8424", item: { count: 1, id: "stararmory:fault_mace" }, type: "item" }
 			]
-			x: 101.5d
-			y: 143.04999999999998d
+			x: -24.12d
+			y: 11.51d
 		}
 		{
 			dependencies: ["57BEC4CCDCC68848"]
@@ -8832,8 +6024,8 @@
 			tasks: [
 				{ id: "3AD4F3FAFA2C9381", item: { count: 1, id: "stararmory:fault_tool" }, type: "item" }
 			]
-			x: 99.75d
-			y: 143.04999999999998d
+			x: -24.06d
+			y: 15.35d
 		}
 		{
 			dependencies: ["57BEC4CCDCC68848"]
@@ -8853,8 +6045,8 @@
 				{ id: "50A3F292614A19DD", item: { count: 1, id: "stararmory:fault_skirt" }, type: "item" }
 				{ id: "3C355994863B0389", item: { count: 1, id: "stararmory:fault_shoes" }, type: "item" }
 			]
-			x: 99.75d
-			y: 141.4d
+			x: -22.45d
+			y: 16.17d
 		}
 		{
 			dependencies: ["5C5FC2253AF42C42"]
@@ -8867,8 +6059,8 @@
 			tasks: [
 				{ id: "56705DEB135AD03D", item: { count: 1, id: "stararmory:fault_book" }, type: "item" }
 			]
-			x: 101.5d
-			y: 144.7d
+			x: -22.04d
+			y: 17.82d
 		}
 		{
 			dependencies: ["34915AC91E40A755" "5108256389798079" "157275A6DB38D4A8"]
@@ -8882,8 +6074,8 @@
 			tasks: [
 				{ id: "55F6EC10D7861FF4", item: { count: 1, id: "starwrought:cosmic_black_hole" }, type: "item" }
 			]
-			x: 127.75d
-			y: 138.1d
+			x: -14.25d
+			y: 20.7d
 		}
 		{
 			dependencies: ["1D5AADFE1CDD0C2B"]
@@ -8899,8 +6091,8 @@
 			tasks: [
 				{ id: "37A8F555E9510EF0", item: { count: 1, id: "stararmory:omni_chestplate" }, type: "item" }
 			]
-			x: 129.5d
-			y: 138.1d
+			x: -12.79d
+			y: 22.06d
 		}
 		{
 			dependencies: ["57FF9825D975F5E3"]
@@ -8913,8 +6105,8 @@
 			tasks: [
 				{ id: "3B818B0C4C9A92B8", item: { count: 1, id: "stararmory:omni_helmet" }, type: "item" }
 			]
-			x: 131.25d
-			y: 138.1d
+			x: -11.54d
+			y: 23.22d
 		}
 		{
 			dependencies: ["57FF9825D975F5E3"]
@@ -8927,8 +6119,8 @@
 			tasks: [
 				{ id: "3ECBE86B57A3A51B", item: { count: 1, id: "stararmory:omni_leggings" }, type: "item" }
 			]
-			x: 131.25d
-			y: 139.75d
+			x: -11.52d
+			y: 20.85d
 		}
 		{
 			dependencies: ["57FF9825D975F5E3"]
@@ -8941,8 +6133,8 @@
 			tasks: [
 				{ id: "151CA8BE97C79F7C", item: { count: 1, id: "stararmory:omni_boots" }, type: "item" }
 			]
-			x: 131.25d
-			y: 141.4d
+			x: -13.9d
+			y: 23.41d
 		}
 		{
 			dependencies: ["57274FE5C7DDCDFF" "19DFDF2C88AEE1CD" "7C41F68777876023"]
@@ -8960,8 +6152,8 @@
 				{ id: "1D8532AC4E257391", item: { count: 1, id: "stararmory:omni_leggings" }, type: "item" }
 				{ id: "32A491D25BCDE118", item: { count: 1, id: "stararmory:omni_boots" }, type: "item" }
 			]
-			x: 134.75d
-			y: 139.75d
+			x: -9.67d
+			y: 24.96d
 		}
 		{
 			dependencies: ["1D5AADFE1CDD0C2B"]
@@ -8977,8 +6169,8 @@
 			tasks: [
 				{ id: "573E4E8A588FB488", item: { count: 1, id: "stararmory:omni_weapon" }, type: "item" }
 			]
-			x: 129.5d
-			y: 139.75d
+			x: -15.75d
+			y: 22.03d
 		}
 		{
 			dependencies: ["5EE4677FC9CFE0E1"]
@@ -8989,8 +6181,8 @@
 			tasks: [
 				{ id: "704897B10A1FBA5A", item: { count: 1, id: "stararmory:omni_bow" }, type: "item" }
 			]
-			x: 131.25d
-			y: 143.04999999999998d
+			x: -15.81d
+			y: 23.78d
 		}
 		{
 			dependencies: ["5EE4677FC9CFE0E1"]
@@ -9001,8 +6193,8 @@
 			tasks: [
 				{ id: "31E16498F3D4E729", item: { count: 1, id: "stararmory:omni_shield" }, type: "item" }
 			]
-			x: 131.25d
-			y: 144.7d
+			x: -17.5d
+			y: 22.07d
 		}
 		{
 			dependencies: ["5EE4677FC9CFE0E1"]
@@ -9013,8 +6205,8 @@
 			tasks: [
 				{ id: "764504FFA63BB174", item: { count: 1, id: "stararmory:omni_mace" }, type: "item" }
 			]
-			x: 131.25d
-			y: 146.35d
+			x: -15.9d
+			y: 20.28d
 		}
 		{
 			dependencies: ["1D5AADFE1CDD0C2B"]
@@ -9025,8 +6217,8 @@
 			tasks: [
 				{ id: "1CC4234D69FC4DF7", item: { count: 1, id: "stararmory:omni_tool" }, type: "item" }
 			]
-			x: 129.5d
-			y: 143.04999999999998d
+			x: -12.04d
+			y: 19.37d
 		}
 		{
 			dependencies: ["1D5AADFE1CDD0C2B"]
@@ -9046,8 +6238,8 @@
 				{ id: "170558B1379442E6", item: { count: 1, id: "stararmory:omni_skirt" }, type: "item" }
 				{ id: "3714E3F3CBD0D0AF", item: { count: 1, id: "stararmory:omni_shoes" }, type: "item" }
 			]
-			x: 129.5d
-			y: 141.4d
+			x: -13.0d
+			y: 17.98d
 		}
 		{
 			dependencies: ["352BF0404FB4CFE9"]
@@ -9058,8 +6250,8 @@
 			tasks: [
 				{ id: "1FA6C349535A11DF", item: { count: 1, id: "stararmory:omni_book" }, type: "item" }
 			]
-			x: 131.25d
-			y: 148.0d
+			x: -12.29d
+			y: 16.43d
 		}
 		{
 			icon: { id: "stellarmobs:drift_whale_spawn_egg" }
@@ -9074,8 +6266,8 @@
 			tasks: [
 				{ advancement: "ironstar:belt", criterion: "", id: "5E6F5E25E81DB358", type: "advancement" }
 			]
-			x: 80.5d
-			y: 158.35d
+			x: -34.38d
+			y: 29.29d
 		}
 		{
 			dependencies: ["7A9A12119075A148"]
@@ -9089,8 +6281,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:breather", criterion: "", id: "330708D9B4E82525", type: "advancement" }
 			]
-			x: 82.25d
-			y: 161.65d
+			x: -32.48d
+			y: 29.29d
 		}
 		{
 			dependencies: ["7A9A12119075A148"]
@@ -9103,8 +6295,8 @@
 			tasks: [
 				{ count: 8L, id: "197007061EA2D4BC", item: { count: 1, id: "ironstar:star_shard" }, type: "item" }
 			]
-			x: 82.25d
-			y: 158.35d
+			x: -35.24d
+			y: 30.93d
 		}
 		{
 			dependencies: ["3B5867F9FA6EBC28"]
@@ -9121,8 +6313,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:whale", criterion: "", id: "345BAE34DE70801C", type: "advancement" }
 			]
-			x: 84.0d
-			y: 158.35d
+			x: -36.04d
+			y: 32.43d
 		}
 		{
 			dependencies: ["7A9A12119075A148"]
@@ -9135,8 +6327,8 @@
 			tasks: [
 				{ entity: "stellarmobs:leech_mite", id: "116F67DE79CB633B", type: "kill", value: 5L }
 			]
-			x: 82.25d
-			y: 160.0d
+			x: -35.24d
+			y: 27.65d
 		}
 		{
 			dependencies: ["3BCD490B1D04C555"]
@@ -9153,8 +6345,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:stalker", criterion: "", id: "3FBE1F8023517E05", type: "advancement" }
 			]
-			x: 84.0d
-			y: 160.0d
+			x: -36.94d
+			y: 27.74d
 		}
 		{
 			icon: { id: "stellarmobs:delver_spawn_egg" }
@@ -9170,8 +6362,8 @@
 			tasks: [
 				{ advancement: "ironstar:deep_fault", criterion: "", id: "3625BBD7B574F8F8", type: "advancement" }
 			]
-			x: 115.5d
-			y: 158.35d
+			x: -29.06d
+			y: 27.3d
 		}
 		{
 			dependencies: ["3B9A047081987244"]
@@ -9185,8 +6377,8 @@
 			tasks: [
 				{ entity: "stellarmobs:delver", id: "1B6F3413F52E3D97", type: "kill", value: 10L }
 			]
-			x: 117.25d
-			y: 158.35d
+			x: -28.9d
+			y: 25.46d
 		}
 		{
 			dependencies: ["3B9A047081987244"]
@@ -9200,8 +6392,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:dripfang", criterion: "", id: "7E1C4B5FEA9142A0", type: "advancement" }
 			]
-			x: 117.25d
-			y: 160.0d
+			x: -29.23d
+			y: 29.19d
 		}
 		{
 			dependencies: ["1B3062486AF3601F" "7604CBFF532BAB10"]
@@ -9218,8 +6410,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:brute", criterion: "", id: "5C64CD6EBED1B202", type: "advancement" }
 			]
-			x: 119.0d
-			y: 158.35d
+			x: -30.59d
+			y: 25.31d
 		}
 		{
 			dependencies: ["7D06A51BB967556B"]
@@ -9236,8 +6428,8 @@
 			tasks: [
 				{ advancement: "stellarmobs:undermaw", criterion: "", id: "3AE8A59E163AEFBE", type: "advancement" }
 			]
-			x: 120.75d
-			y: 158.35d
+			x: -32.59d
+			y: 25.13d
 		}
 		{
 			dependencies: ["557D646FA977EA59"]
@@ -9251,8 +6443,8 @@
 			tasks: [
 				{ id: "34BC2FCF8DF28C55", item: { count: 1, id: "stellarmobs:umbral_cleaver" }, type: "item" }
 			]
-			x: 122.5d
-			y: 158.35d
+			x: -34.58d
+			y: 24.95d
 		}
 	]
 }

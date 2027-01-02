@@ -19,7 +19,7 @@
 	quest.38683752197BC996.title: "Solar engine"
 	quest.3A23615C0A46B089.quest_desc: ["The hull decides how much fits."]
 	quest.3A23615C0A46B089.title: "&6A cart"
-	quest.3B54D1CF15084A5C.quest_desc: ["Water and bone meal."]
+	quest.3B54D1CF15084A5C.quest_desc: ["Water and {*:bone meal}."]
 	quest.3B54D1CF15084A5C.title: "For the field"
 	quest.3F1A45C551C1D583.quest_desc: ["It defends itself."]
 	quest.3F1A45C551C1D583.title: "Shooter"

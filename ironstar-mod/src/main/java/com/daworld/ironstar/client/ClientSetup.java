@@ -29,6 +29,7 @@ import java.util.List;
 
 public final class ClientSetup {
     public static void init(IEventBus bus) {
+        RecipeButton.init(); bus.addListener((FMLClientSetupEvent e) -> e.enqueueWork(com.daworld.ironstar.compat.QuestWords::init)); NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.client.event.RecipesUpdatedEvent e) -> Names.forget());
         com.daworld.ironstar.compat.JeiOrder.mend();
         bus.addListener((net.neoforged.neoforge.client.event.RegisterDimensionSpecialEffectsEvent e) -> { e.register(IronStar.rl("shattered_belt"), new BeltSky()); e.register(IronStar.rl("deep_fault"), new DeepSky()); });
         bus.addListener((RegisterMenuScreensEvent e) -> { e.register(Reg.HEAT_MENU.get(), HeatScreen::new); e.register(Reg.BENCH_MENU.get(), BenchScreen::new); e.register(Reg.RIG_MENU.get(), RigScreen::new); e.register(Reg3.WORKS_MENU.get(), WorksScreen::new); e.register(Reg3.DEPOT_MENU.get(), DepotScreen::new); e.register(Reg3.ROOM_MENU.get(), RoomScreen::new); e.register(Reg3.PLAN_MENU.get(), PlanScreen::new); e.register(com.daworld.ironstar.Reg4.REACTOR_MENU.get(), ReactorScreen::new); e.register(com.daworld.ironstar.Reg5.PLATFORM_MENU.get(), PlatformScreen::new); e.register(com.daworld.ironstar.Reg6.EATER_MENU.get(), EaterScreen::new); e.register(com.daworld.ironstar.Reg7.FAULT_MENU.get(), FaultScreen::new); });

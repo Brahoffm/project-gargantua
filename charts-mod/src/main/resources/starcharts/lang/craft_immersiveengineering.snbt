@@ -1,7 +1,7 @@
 {
 	chapter.39FAC983BD924B12.title: "&6Immersive Engineering"
 	quest.102A4043C975778D.quest_desc: ["Ropes and steel cables, for the looks and for the Skyhook."]
-	quest.102CABB1969EB5F5.quest_desc: ["For Silos, Tanks, Diesel Generators and the rest."]
+	quest.102CABB1969EB5F5.quest_desc: ["For {*:Silos}, Tanks, {*:Diesel Generators} and the rest."]
 	quest.102CABB1969EB5F5.title: "Sheet metal"
 	quest.1131EA3A8C8D6A54.quest_desc: ["For everything with a handle."]
 	quest.1131EA3A8C8D6A54.title: "&6Tools"
@@ -31,10 +31,10 @@
 	quest.1C33D87B2EDF946F.quest_desc: ["A small door for things."]
 	quest.1C4A152DA7C6C323.quest_desc: ["Silver for the undead, fire for the rest. Ten kinds."]
 	quest.1C4A152DA7C6C323.title: "Special shots"
-	quest.1C4B4F1CDF3C61C2.quest_desc: ["Burns twice as long as coal."]
+	quest.1C4B4F1CDF3C61C2.quest_desc: ["Burns twice as long as {*:coal}."]
 	quest.1C4B4F1CDF3C61C2.title: "Coal Coke"
-	quest.1C902F5BA4036045.quest_desc: ["Twelve buckets."]
-	quest.1C97C6B331F9B4D6.quest_desc: ["For the Bottling Machine, Mixer and Assembler."]
+	quest.1C902F5BA4036045.quest_desc: ["Twelve {*:buckets}."]
+	quest.1C97C6B331F9B4D6.quest_desc: ["For the {*:Bottling Machine}, {*:Mixer} and Assembler."]
 	quest.1C97C6B331F9B4D6.title: "Low and strong"
 	quest.1CCCAD1DEEFA42CF.quest_desc: ["For the Metal Press: five blocks of conveyor, piston and steel, and it makes sheets."]
 	quest.1CCCAD1DEEFA42CF.title: "&6Large machines"
@@ -46,7 +46,7 @@
 	quest.31A72948816028EC.quest_desc: ["High voltage. It reaches far, and kills."]
 	quest.31B6ABEB2D94C581.quest_desc: ["A quarter of a windmill, or less."]
 	quest.32D1E6D91FAA4412.quest_desc: ["Charges tools and packs."]
-	quest.330105487D4526DE.quest_desc: ["Three light the Arc Furnace. It makes alloys, and recycles tools."]
+	quest.330105487D4526DE.quest_desc: ["Three light the {*:Arc Furnace}. It makes alloys, and recycles tools."]
 	quest.340C1E1C2A435BF1.quest_desc: ["For those that make power."]
 	quest.342BDF874056F736.quest_desc: ["Makes gears."]
 	quest.34EB9296F88245C3.quest_desc: ["Medium voltage. It hurts when you touch it."]
@@ -58,8 +58,8 @@
 	quest.37E6ABE203B1A7E3.quest_desc: ["A blast does not touch it."]
 	quest.38C5AF05DC31B0C1.quest_desc: ["Between copper and electrum."]
 	quest.38CA574B64F109A5.quest_desc: ["Water beside it, or falling past. Up to three in a row."]
-	quest.3920FB69B34C7B6A.quest_desc: ["Power from hot on one side and cold on the other. Uranium and blue ice do well."]
-	quest.394E6E8E65891041.quest_desc: ["Ten buckets in one hand."]
+	quest.3920FB69B34C7B6A.quest_desc: ["Power from hot on one side and cold on the other. Uranium and {*:blue ice} do well."]
+	quest.394E6E8E65891041.quest_desc: ["Ten {*:buckets} in one hand."]
 	quest.39599DF2B59524CD.quest_desc: ["Stores ten times as much."]
 	quest.39A9568C87B14ABA.quest_desc: ["Pressed out of copper."]
 	quest.39CFB4E13880449B.quest_desc: ["Throws iron rods through anything."]
@@ -119,9 +119,9 @@
 	quest.5B9DC4AD5203E8AA.quest_desc: ["Low voltage. Use it on one connector, then on the next."]
 	quest.5B9DC4AD5203E8AA.title: "&6Wires"
 	quest.5B9E813BC6B6E694.quest_desc: ["Carries wire on, without a machine."]
-	quest.5DFDE28856D3BF85.quest_desc: ["Machines stand in it. The manual shows a Crusher, a Sawmill and an Arc Furnace."]
+	quest.5DFDE28856D3BF85.quest_desc: ["Machines stand in it. The manual shows a Crusher, a Sawmill and an {*:Arc Furnace}."]
 	quest.5E040E80BA7A5DF6.quest_desc: ["Remembers on and off."]
-	quest.5E9DE4E758637E08.quest_desc: ["Three by three by three. Coal and time become coke and creosote."]
+	quest.5E9DE4E758637E08.quest_desc: ["Three by three by three. {*:Coal} and time become coke and creosote."]
 	quest.5E9DE4E758637E08.title: "Coke Oven"
 	quest.5F801778F813DEA7.quest_desc: ["Power for what you hold, on your back."]
 	quest.5FA4A1A26FE0145A.quest_desc: ["Carry two more."]
@@ -164,7 +164,7 @@
 	quest.7BE7C7D3D0051D60.quest_desc: ["Sprays any liquid. Some burn."]
 	quest.7C441E260A5A1FD7.quest_desc: ["A plan. There are several, for parts, moulds and cartridges."]
 	quest.7C5C1CA63E2CC598.quest_desc: ["Sends each thing out of the side you choose."]
-	quest.7CC4F6108C135194.quest_desc: ["Break tall grass for it. It grows two blocks high."]
+	quest.7CC4F6108C135194.quest_desc: ["Break {*:tall grass} for it. It grows two blocks high."]
 	quest.7CC4F6108C135194.title: "&6Hemp"
 	quest.7D11C5497D1206C9.quest_desc: ["Carries tools and wire, and stands where you put it."]
 	quest.7E41BF1A237CCCA5.quest_desc: ["A sprayer that does."]

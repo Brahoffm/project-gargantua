@@ -8,7 +8,7 @@
 	quest.13E5CBA25021291F.quest_desc: ["It comes enchanted."]
 	quest.13E5CBA25021291F.title: "Ironwood"
 	quest.15D9D4C7F67990D0.quest_desc: ["Breaks walls with a note."]
-	quest.170F2A5BA3675875.quest_desc: ["A feather, a torchberry and glowstone."]
+	quest.170F2A5BA3675875.quest_desc: ["A feather, a torchberry and {*:glowstone}."]
 	quest.181E5F0A4AB13C95.quest_desc: ["From a raven, or a wild one's nest."]
 	quest.1859B77F8886E8FA.quest_desc: ["Behind the thorns stands a castle. Nobody has come to the end of it yet."]
 	quest.1859B77F8886E8FA.title: "The castle"
@@ -21,7 +21,7 @@
 	quest.1C83DDE85E5A4B17.quest_desc: ["Shows every place worth finding. Do this first."]
 	quest.1CE4198748B95A72.quest_desc: ["Ten steps of winter."]
 	quest.1D52261C1AE26BCA.quest_desc: ["Twice as long as you."]
-	quest.1FE1F57DA8DC12D4.quest_desc: ["Two by two water, twelve flowers around it, and a diamond thrown in. It is always evening there. Each fight opens the way to the next."]
+	quest.1FE1F57DA8DC12D4.quest_desc: ["Two by two water, twelve flowers around it, and a {*:diamond} thrown in. It is always evening there. Each fight opens the way to the next."]
 	quest.1FE1F57DA8DC12D4.title: "&2The Twilight Forest"
 	quest.300AF6A09BD756B1.quest_desc: ["In the troll caves. It burns away the thorns."]
 	quest.3321BDE374AB85C5.quest_desc: ["A giant's own. It digs sixty-four blocks at once."]
@@ -82,7 +82,7 @@
 	quest.7BFC861DDB7F5BDD.quest_desc: ["Nine of them."]
 	quest.7C7422D0ABBF4C7B.quest_desc: ["Takes things apart again, for levels."]
 	quest.7C7422D0ABBF4C7B.title: "&2Odds and ends"
-	quest.7C8AEE80C19B64C9.quest_desc: ["Liveroot, raw iron and a bit of gold."]
+	quest.7C8AEE80C19B64C9.quest_desc: ["Liveroot, {*:raw iron} and a bit of gold."]
 	quest.7F078F77F736E45B.quest_desc: ["The Ur-Ghast floats above the tower. Lure small ghasts to the traps on the roof."]
 	quest.7FCFC71F4FB032A1.quest_desc: ["In a hidden room of the labyrinth. Nothing else breaks its walls so fast."]
 }

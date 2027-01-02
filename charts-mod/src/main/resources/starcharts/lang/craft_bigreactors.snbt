@@ -11,7 +11,7 @@
 	quest.301801B133D3E062.quest_desc: ["It is nice to look at."]
 	quest.315FF006D6A94F62.quest_desc: ["Its head."]
 	quest.32020A3304A5E528.quest_desc: ["A larger one."]
-	quest.32E271715FC24700.quest_desc: ["Coal, smelted. It is in nearly all of it."]
+	quest.32E271715FC24700.quest_desc: ["{*:Coal}, smelted. It is in nearly all of it."]
 	quest.32E271715FC24700.title: "&eA first reactor"
 	quest.3429ED4ABED2BEE3.quest_desc: ["Out from the shaft. Around the rest of it goes a coil of metal."]
 	quest.351E423008060835.quest_desc: ["Its head."]

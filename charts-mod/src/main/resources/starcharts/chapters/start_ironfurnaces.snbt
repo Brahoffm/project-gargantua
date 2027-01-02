@@ -21,7 +21,7 @@
 				{ id: "7766CF10BFD2E832", item: { count: 1, id: "minecraft:furnace" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EC8147F74837231"]
@@ -34,8 +34,8 @@
 			tasks: [
 				{ id: "7247A216D16DC522", item: { count: 1, id: "ironfurnaces:copper_furnace" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5E467843B5B52C20"]
@@ -49,8 +49,8 @@
 			tasks: [
 				{ id: "1049849C1CDBE705", item: { count: 1, id: "ironfurnaces:iron_furnace" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 7.04d
+			y: 2.72d
 		}
 		{
 			dependencies: ["1FEF1921050ECF51"]
@@ -61,8 +61,8 @@
 			tasks: [
 				{ id: "74D75CD1F7F31819", item: { count: 1, id: "ironfurnaces:silver_furnace" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 8.99d
+			y: 5.13d
 		}
 		{
 			dependencies: ["1FEF1921050ECF51"]
@@ -73,8 +73,8 @@
 			tasks: [
 				{ id: "50C6C31D3238D3D0", item: { count: 1, id: "ironfurnaces:gold_furnace" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 8.52d
+			y: 1.88d
 		}
 		{
 			dependencies: ["13B9FA198913A39B"]
@@ -88,8 +88,8 @@
 			tasks: [
 				{ id: "39DF4DA6C1E467F4", item: { count: 1, id: "ironfurnaces:diamond_furnace" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 9.77d
+			y: 0.73d
 		}
 		{
 			dependencies: ["3AA448586964E3BF"]
@@ -100,8 +100,8 @@
 			tasks: [
 				{ id: "300013E844238B67", item: { count: 1, id: "ironfurnaces:emerald_furnace" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 9.76d
+			y: -0.97d
 		}
 		{
 			dependencies: ["3AA448586964E3BF"]
@@ -112,8 +112,8 @@
 			tasks: [
 				{ id: "786DD0C1512F3EFC", item: { count: 1, id: "ironfurnaces:crystal_furnace" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 11.57d
+			y: 1.19d
 		}
 		{
 			dependencies: ["5F15E9E0AC5D1683"]
@@ -127,8 +127,8 @@
 			tasks: [
 				{ id: "3C4F867F0A14950A", item: { count: 1, id: "ironfurnaces:obsidian_furnace" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 8.1d
+			y: -0.58d
 		}
 		{
 			dependencies: ["76749F25160BB773"]
@@ -144,8 +144,8 @@
 			tasks: [
 				{ id: "7BBFE1440A45898A", item: { count: 1, id: "ironfurnaces:netherite_furnace" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 6.45d
+			y: 0.25d
 		}
 		{
 			dependencies: ["3EC8147F74837231"]
@@ -158,8 +158,8 @@
 			tasks: [
 				{ id: "368494E05F2A74D8", item: { count: 1, id: "ironfurnaces:upgrade_iron" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["594CCAD6B358B307"]
@@ -170,8 +170,8 @@
 			tasks: [
 				{ id: "5D48BB07D7025707", item: { count: 1, id: "ironfurnaces:upgrade_gold" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: -3.26d
+			y: 1.85d
 		}
 		{
 			dependencies: ["594CCAD6B358B307"]
@@ -182,8 +182,8 @@
 			tasks: [
 				{ id: "70D9535EE4C1BA13", item: { count: 1, id: "ironfurnaces:upgrade_diamond" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: -4.7d
+			y: 0.41d
 		}
 		{
 			dependencies: ["594CCAD6B358B307"]
@@ -194,8 +194,8 @@
 			tasks: [
 				{ id: "7D9D0FF3E2FA2D68", item: { count: 1, id: "ironfurnaces:upgrade_emerald" }, type: "item" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: -1.97d
+			y: -1.69d
 		}
 		{
 			dependencies: ["594CCAD6B358B307"]
@@ -209,8 +209,8 @@
 			tasks: [
 				{ id: "3C61DB0913C4D251", item: { count: 1, id: "ironfurnaces:upgrade_obsidian" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -4.07d
+			y: -1.59d
 		}
 		{
 			dependencies: ["7993629F1202E6CB"]
@@ -226,8 +226,8 @@
 			tasks: [
 				{ id: "141FE1FD2251C3D0", item: { count: 1, id: "ironfurnaces:upgrade_netherite" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -5.19d
+			y: -3.05d
 		}
 		{
 			dependencies: ["1FEF1921050ECF51"]
@@ -240,8 +240,8 @@
 			tasks: [
 				{ id: "14EF564FF569F86C", item: { count: 1, id: "ironfurnaces:augment_blasting" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 6.03d
+			y: 5.01d
 		}
 		{
 			dependencies: ["78A1F5B8BACF932D"]
@@ -252,8 +252,8 @@
 			tasks: [
 				{ id: "33C61732041C200D", item: { count: 1, id: "ironfurnaces:augment_smoking" }, type: "item" }
 			]
-			x: 8.75d
-			y: 6.6d
+			x: 5.66d
+			y: 6.87d
 		}
 		{
 			dependencies: ["78A1F5B8BACF932D"]
@@ -267,8 +267,8 @@
 			tasks: [
 				{ id: "5AFA9ADA1CCAF709", item: { count: 1, id: "ironfurnaces:augment_speed" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 4.09d
+			y: 5.48d
 		}
 		{
 			dependencies: ["1E54142553C58B46"]
@@ -279,8 +279,8 @@
 			tasks: [
 				{ id: "55990274411B50BF", item: { count: 1, id: "ironfurnaces:augment_fuel" }, type: "item" }
 			]
-			x: 10.5d
-			y: 6.6d
+			x: 2.44d
+			y: 5.89d
 		}
 		{
 			dependencies: ["78A1F5B8BACF932D"]
@@ -294,8 +294,8 @@
 			tasks: [
 				{ id: "77D5F5DC7807C185", item: { count: 1, id: "ironfurnaces:augment_factory" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 7.65d
+			y: 6.19d
 		}
 		{
 			dependencies: ["78A1F5B8BACF932D"]
@@ -306,8 +306,8 @@
 			tasks: [
 				{ id: "1AD955D97B0D3766", item: { count: 1, id: "ironfurnaces:augment_generator" }, type: "item" }
 			]
-			x: 8.75d
-			y: 8.25d
+			x: 4.85d
+			y: 3.53d
 		}
 		{
 			dependencies: ["35FB86DD21A90131"]
@@ -320,8 +320,8 @@
 			tasks: [
 				{ id: "56A8DE75DA234A90", type: "checkmark" }
 			]
-			x: 10.5d
-			y: 8.25d
+			x: 9.02d
+			y: 7.2d
 		}
 		{
 			dependencies: ["3AA448586964E3BF"]
@@ -335,8 +335,8 @@
 			tasks: [
 				{ id: "58248B3F57068E02", item: { count: 1, id: "ironfurnaces:heater" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 10.87d
+			y: 2.8d
 		}
 		{
 			dependencies: ["76BF9A1EC989A4E2"]
@@ -349,8 +349,8 @@
 			tasks: [
 				{ id: "38C6F70042F2D237", item: { count: 1, id: "ironfurnaces:item_heater" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 11.66d
+			y: 4.3d
 		}
 		{
 			dependencies: ["1DBCCF350996A482"]
@@ -364,8 +364,8 @@
 			tasks: [
 				{ id: "3169C1BEA9070989", item: { count: 1, id: "ironfurnaces:rainbow_plating" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 4.79d
+			y: 1.07d
 		}
 		{
 			dependencies: ["76F7455CA5C5059B"]
@@ -379,8 +379,8 @@
 			tasks: [
 				{ id: "7C3320C0A4331509", item: { count: 1, id: "ironfurnaces:rainbow_core" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 3.13d
+			y: 1.89d
 		}
 		{
 			dependencies: ["53E4873809CE295E"]
@@ -396,8 +396,8 @@
 			tasks: [
 				{ id: "34DA9DFDAACACDBB", item: { count: 1, id: "ironfurnaces:million_furnace" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 1.48d
+			y: 2.72d
 		}
 	]
 }

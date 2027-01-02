@@ -34,5 +34,5 @@
 	quest.72EA088CC9835394.quest_desc: ["Slide down. Ring a bell with it."]
 	quest.76C31A66A3A7C93F.quest_desc: ["Shoot blocks."]
 	quest.77566DE6045804C1.quest_desc: ["It holds what you give it."]
-	quest.7F809A3DFAE09B4A.quest_desc: ["A shulker box for farmers. Too many make you slow."]
+	quest.7F809A3DFAE09B4A.quest_desc: ["A {*:shulker box} for farmers. Too many make you slow."]
 }

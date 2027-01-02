@@ -6,6 +6,28 @@
 	group: "3C8A87CDD4B78339"
 	icon: { id: "computercraft:computer_advanced" }
 	id: "548BC5260DBB767A"
+	images: [
+		{
+			height: 5.833333333333334d
+			id: "1D2C078E9FA8E715"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: 2.85d
+			y: 0.0d
+		}
+		{
+			height: 7.933333333333334d
+			id: "75108D8D92972001"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: -2.85d
+			y: -0.0d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -20,7 +42,7 @@
 				{ id: "723FC5FBA009C0F6", item: { count: 1, id: "computercraft:computer_normal" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["105EBB85F1B03FC1"]
@@ -33,8 +55,8 @@
 			tasks: [
 				{ count: 4L, id: "3FDE7E7F5C9D4CC2", item: { count: 1, id: "computercraft:monitor_normal" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -45,8 +67,8 @@
 			tasks: [
 				{ id: "58D448A6A85BC778", item: { count: 1, id: "computercraft:disk_drive" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 1.83d
+			y: -2.31d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -57,8 +79,8 @@
 			tasks: [
 				{ id: "3C88EB546918E571", item: { count: 1, id: "computercraft:disk" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 4.51d
+			y: -1.9d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -69,8 +91,8 @@
 			tasks: [
 				{ id: "5F35938772E6859F", item: { count: 1, id: "computercraft:wireless_modem_normal" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 5.27d
+			y: -0.71d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -81,8 +103,8 @@
 			tasks: [
 				{ id: "5D11B1787978DCD2", item: { count: 1, id: "computercraft:wired_modem" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.13d
+			y: -1.83d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -93,8 +115,8 @@
 			tasks: [
 				{ count: 8L, id: "306543D7B9E54AE6", item: { count: 1, id: "computercraft:cable" }, type: "item" }
 			]
-			x: 5.25d
-			y: 11.549999999999999d
+			x: 4.51d
+			y: 1.9d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -105,8 +127,8 @@
 			tasks: [
 				{ id: "1570BF49F5D96FB8", item: { count: 1, id: "computercraft:speaker" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 6.07d
+			y: 0.94d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -117,8 +139,8 @@
 			tasks: [
 				{ id: "54A06A16C1840759", item: { count: 1, id: "computercraft:printer" }, type: "item" }
 			]
-			x: 5.25d
-			y: 13.2d
+			x: 1.83d
+			y: 2.31d
 		}
 		{
 			dependencies: ["566E67515F63A396"]
@@ -129,8 +151,8 @@
 			tasks: [
 				{ id: "7E473D9AFDE1D4B3", item: { count: 1, id: "computercraft:redstone_relay" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 3.37d
+			y: -3.36d
 		}
 		{
 			dependencies: ["1BA66493975603DF"]
@@ -144,8 +166,8 @@
 			tasks: [
 				{ id: "5791E82079E8E282", item: { count: 1, id: "computercraft:computer_advanced" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 3.31d
+			y: 2.97d
 		}
 		{
 			dependencies: ["361D989B542D7C8B"]
@@ -156,8 +178,8 @@
 			tasks: [
 				{ count: 4L, id: "580178932441B257", item: { count: 1, id: "computercraft:monitor_advanced" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 3.56d
+			y: 4.65d
 		}
 		{
 			dependencies: ["1D3968DA404D7780"]
@@ -169,8 +191,8 @@
 			tasks: [
 				{ id: "3A00BEE26B38C2C3", item: { components: { "ftbfiltersystem:filter": "or(item(computercraft:pocket_computer_normal)item(computercraft:pocket_computer_advanced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 6.31d
+			y: 2.52d
 		}
 		{
 			dependencies: ["1D3968DA404D7780"]
@@ -184,8 +206,8 @@
 			tasks: [
 				{ id: "551298471BE07FF0", item: { count: 1, id: "computercraft:turtle_normal" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 7.19d
+			y: -0.34d
 		}
 		{
 			dependencies: ["54CCE0D40BC4CCBB"]
@@ -198,8 +220,8 @@
 			tasks: [
 				{ id: "1DB2F62D43B75422", item: { count: 1, id: "computercraft:turtle_advanced" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 8.31d
+			y: -1.62d
 		}
 		{
 			dependencies: ["105EBB85F1B03FC1"]
@@ -212,8 +234,8 @@
 			tasks: [
 				{ id: "5B9DD18FE08352A1", item: { count: 1, id: "advancedperipherals:peripheral_casing" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -224,8 +246,8 @@
 			tasks: [
 				{ id: "1C90330DA78D27F6", item: { count: 1, id: "advancedperipherals:chat_box" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -1.37d
+			y: 3.1d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -236,8 +258,8 @@
 			tasks: [
 				{ id: "7F47640C539F3678", item: { count: 1, id: "advancedperipherals:player_detector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -3.05d
+			y: 3.43d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -248,8 +270,8 @@
 			tasks: [
 				{ id: "316CD5FBACB43889", item: { count: 1, id: "advancedperipherals:environment_detector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: -4.68d
+			y: 2.9d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -260,8 +282,8 @@
 			tasks: [
 				{ id: "3192F195A95349BC", item: { count: 1, id: "advancedperipherals:inventory_manager" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: -5.85d
+			y: 1.66d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -272,8 +294,8 @@
 			tasks: [
 				{ id: "716D57B665018245", item: { count: 1, id: "advancedperipherals:energy_detector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: -5.85d
+			y: -1.66d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -287,8 +309,8 @@
 			tasks: [
 				{ id: "30E00F322E7A26D6", item: { count: 1, id: "advancedperipherals:geo_scanner" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: -4.68d
+			y: -2.9d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -299,8 +321,8 @@
 			tasks: [
 				{ id: "7A305026183F30DE", item: { count: 1, id: "advancedperipherals:nbt_storage" }, type: "item" }
 			]
-			x: 12.25d
-			y: 11.549999999999999d
+			x: -3.05d
+			y: -3.43d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -315,8 +337,8 @@
 			tasks: [
 				{ id: "3DB3EA7696D0058B", item: { components: { "ftbfiltersystem:filter": "or(item(advancedperipherals:me_bridge)item(advancedperipherals:rs_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -4.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["30B24F7E86285F75"]
@@ -327,8 +349,8 @@
 			tasks: [
 				{ id: "14E03F864B2A64BE", item: { count: 1, id: "advancedperipherals:weak_automata_core" }, type: "item" }
 			]
-			x: 12.25d
-			y: 13.2d
+			x: -1.37d
+			y: -3.1d
 		}
 		{
 			dependencies: ["3C74481A4A70CA3B"]
@@ -343,8 +365,8 @@
 			tasks: [
 				{ id: "7231601C32A7D999", item: { components: { "ftbfiltersystem:filter": "or(item(advancedperipherals:end_automata_core)item(advancedperipherals:husbandry_automata_core))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -6.7d
+			y: -0.0d
 		}
 		{
 			dependencies: ["701C7952D8DAB797"]
@@ -355,8 +377,8 @@
 			tasks: [
 				{ id: "1F884FD333E92F54", item: { count: 1, id: "advancedperipherals:chunk_controller" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -7.44d
+			y: 1.59d
 		}
 		{
 			dependencies: ["701C7952D8DAB797"]
@@ -369,8 +391,8 @@
 			tasks: [
 				{ id: "50ABACE178B91B7C", item: { count: 1, id: "advancedperipherals:smart_glasses" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -7.44d
+			y: -1.59d
 		}
 	]
 }

@@ -38,7 +38,7 @@
 	quest.5B8F13C6B9D81AD9.quest_desc: ["The metal of Venus."]
 	quest.5C69D75F676D8847.quest_desc: ["Tells you what the air is like."]
 	quest.5E97CA8912CFC24C.quest_desc: ["The next engine."]
-	quest.5EA87C234CCF90DA.quest_desc: ["Crude oil becomes fuel."]
+	quest.5EA87C234CCF90DA.quest_desc: ["{*:Crude oil} becomes fuel."]
 	quest.5EB61932DCAF9643.quest_desc: ["The largest."]
 	quest.72EF5A9CF283C2EA.quest_desc: ["Venus and Mercury are hot."]
 	quest.72EF5A9CF283C2EA.title: "Netherite space suit"

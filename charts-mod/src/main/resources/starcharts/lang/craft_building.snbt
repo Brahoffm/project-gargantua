@@ -9,7 +9,7 @@
 	quest.1144F1AF1A2729FB.quest_desc: ["Fifteen blocks at a click. Take it as soon as you can."]
 	quest.1144F1AF1A2729FB.title: "&aBy the hundred"
 	quest.115C8422134C0341.quest_desc: ["A smoking chimney. Hay under it makes the smoke go higher."]
-	quest.1193217F3D100AB1.quest_desc: ["Lanterns, chains, bars, redstone lamps."]
+	quest.1193217F3D100AB1.quest_desc: ["Lanterns, chains, bars, {*:redstone lamps}."]
 	quest.11F8527205D75AFB.quest_desc: ["Plants, leaves, mushrooms, vines."]
 	quest.1318CAEA8D875E44.quest_desc: ["One to the left."]
 	quest.14611727D46DC8B9.quest_desc: ["Ars Nouveau's trees come in four colors."]
@@ -18,7 +18,7 @@
 	quest.1510034F7D576BF7.quest_desc: ["Nothing is born where there is any light at all. So light for the look, and hide the rest."]
 	quest.1510034F7D576BF7.title: "&aLight"
 	quest.15BAF068219D8989.quest_desc: ["Like the megatorch, but for animals."]
-	quest.15DEC9D4D318D674.quest_desc: ["A little bone meal and it is a garden."]
+	quest.15DEC9D4D318D674.quest_desc: ["A little {*:bone meal} and it is a garden."]
 	quest.15DEC9D4D318D674.title: "Grass and flowers"
 	quest.1668974B879ACBE9.quest_desc: ["Trapdoors as shutters, buttons as knobs, walls as posts, a barrel as a crate. Look at what a block looks like, not at what it is called."]
 	quest.1668974B879ACBE9.title: "Small things"
@@ -57,7 +57,7 @@
 	quest.3574825A9AF6CAE4.title: "Depth"
 	quest.367E2EECC7720897.quest_desc: ["A box is a box, whatever it is made of. Put two or three boxes of different size and height together, and it is a house."]
 	quest.367E2EECC7720897.title: "&aShape"
-	quest.36A69B5658153D55.quest_desc: ["The plain one. It wastes nothing, a crafting table does."]
+	quest.36A69B5658153D55.quest_desc: ["The plain one. It wastes nothing, a {*:crafting table} does."]
 	quest.3749FAFEDDE6BD89.quest_desc: ["They move, too."]
 	quest.3749FAFEDDE6BD89.title: "Curtains"
 	quest.376466F51BF2C353.quest_desc: ["Turns them after you have placed them."]
@@ -114,7 +114,7 @@
 	quest.590773D3BD182ADD.title: "&aBuilding tips"
 	quest.592835844DFCDF31.quest_desc: ["Blend with neighbors: stone, andesite, gravel, cobblestone. Scatter them where they meet."]
 	quest.592835844DFCDF31.title: "From one to the next"
-	quest.599EC6B49B82CEFE.quest_desc: ["Framed slopes with roof tiles on them look softer than stairs. Try a prism on the ridge."]
+	quest.599EC6B49B82CEFE.quest_desc: ["{*:Framed slopes} with roof tiles on them look softer than stairs. Try a prism on the ridge."]
 	quest.599EC6B49B82CEFE.title: "Roofs that slope"
 	quest.59CEB13A181B2C88.quest_desc: ["Its blocks often join up into one large picture. Lay a whole wall and see."]
 	quest.5A36A3F306188767.quest_desc: ["A door says what kind of house it is."]
@@ -144,7 +144,7 @@
 	quest.78465423E6F6C693.quest_desc: ["Look at the place first. A house that follows the hill looks better than a hill cut flat for a house."]
 	quest.78465423E6F6C693.title: "&aBefore you start"
 	quest.7BD3A0AD8D503414.quest_desc: ["Chipped has a bench for each trade. This one does stone."]
-	quest.7C426A517D864C86.quest_desc: ["A pond with uneven edges, gravel and clay on the floor, a lily pad. Never a square one."]
+	quest.7C426A517D864C86.quest_desc: ["A pond with uneven edges, gravel and clay on the floor, a {*:lily pad}. Never a square one."]
 	quest.7C426A517D864C86.title: "Water"
 	quest.7E06D0F28290B485.quest_desc: ["Froglights and other glowing things."]
 	quest.7E2FB427AD849216.quest_desc: ["Dark below, light above looks steady. The other way round looks as if it might fall on you."]

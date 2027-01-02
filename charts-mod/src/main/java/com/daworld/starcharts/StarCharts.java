@@ -77,7 +77,7 @@ public final class StarCharts {
         for (var e : ours.entrySet()) {
             String name = e.getKey(), stamp = e.getValue(); Path to = chapters.resolve(name + ".snbt"); boolean fresh = !stamp.equals(had.get(name));
             if (fresh || !Files.exists(to)) { Files.write(to, bytes("chapters/" + name + ".snbt")); written++; }
-            CompoundTag words = parse(bytes("lang/" + name + ".snbt"));
+            CompoundTag words = parse(names(bytes("lang/" + name + ".snbt")));
             for (String key : words.getAllKeys()) if (fresh || !lang.contains(key)) { if (!words.get(key).equals(lang.get(key))) texts++; lang.put(key, words.get(key)); }
         }
         // rewards by chance and by choice: one file for each table, and their titles
@@ -126,6 +126,8 @@ public final class StarCharts {
         return false;
     }
 
+    /** {*:Seep Crucible} is a name that a click opens, which IronStar sees to; without it only the name stays */
+    private static byte[] names(byte[] b) { return net.neoforged.fml.ModList.get().isLoaded("ironstar") ? b : new String(b, StandardCharsets.UTF_8).replaceAll("\\{\\*:([^}]*)\\}", "$1").getBytes(StandardCharsets.UTF_8); }
     private static byte[] bytes(String name) throws IOException { try (InputStream in = StarCharts.class.getResourceAsStream("/starcharts/" + name)) { if (in == null) throw new IOException("missing in the mod: " + name); return in.readAllBytes(); } }
     private static List<String> lines(String name) throws IOException { return new String(bytes(name), StandardCharsets.UTF_8).lines().filter(l -> !l.isBlank()).toList(); }
     private static Map<String, String> pairs(List<String> lines) { Map<String, String> m = new LinkedHashMap<>(); for (String l : lines) { int i = l.indexOf(' '); if (i > 0) m.put(l.substring(0, i), l.substring(i + 1).trim()); } return m; }

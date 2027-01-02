@@ -6,6 +6,88 @@
 	group: "77784ED5E07714B9"
 	icon: { id: "immersiveengineering:hammer" }
 	id: "39FAC983BD924B12"
+	images: [
+		{
+			height: 15.866666666666667d
+			id: "5CC0D0C0F5BE9AD9"
+			image: "starcharts:textures/quests/orbit256.png"
+			order: -9
+			rotation: 0.0d
+			width: 15.866666666666667d
+			x: 2.33d
+			y: 1.64d
+		}
+		{
+			height: 10.733333333333333d
+			id: "3B27B4569395FF43"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.733333333333333d
+			x: 4.87d
+			y: 9.79d
+		}
+		{
+			height: 5.833333333333334d
+			id: "320F6A6443B35E2E"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: 16.29d
+			y: 6.78d
+		}
+		{
+			height: 10.733333333333333d
+			id: "75D40F0B5AA45EEE"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.733333333333333d
+			x: 13.88d
+			y: 9.97d
+		}
+		{
+			height: 4.433333333333334d
+			id: "734F17C815F4EAAE"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 13.54d
+			y: -1.33d
+		}
+		{
+			height: 4.433333333333334d
+			id: "374B0C7F372C70FE"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 28.34d
+			y: 13.28d
+		}
+		{
+			height: 4.433333333333334d
+			id: "12DBECCBFB217AA3"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 25.35d
+			y: 11.77d
+		}
+		{
+			height: 4.666666666666667d
+			id: "556977BA2ACEE834"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.666666666666667d
+			x: 21.08d
+			y: -0.75d
+		}
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -20,7 +102,7 @@
 				{ id: "339A01FC48164642", item: { count: 1, id: "immersiveengineering:hammer" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5544ABEDD7BCB706"]
@@ -33,8 +115,8 @@
 			tasks: [
 				{ id: "55FF7B50F5723575", item: { count: 1, id: "immersiveengineering:manual" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.33d
+			y: 1.64d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -45,8 +127,8 @@
 			tasks: [
 				{ id: "1338E1AB47E8A332", item: { count: 1, id: "immersiveengineering:wirecutter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 2.49d
+			y: -5.17d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -57,8 +139,8 @@
 			tasks: [
 				{ id: "3FFA95089C876EC0", item: { count: 1, id: "immersiveengineering:screwdriver" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.93d
+			y: -4.98d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -69,8 +151,8 @@
 			tasks: [
 				{ id: "341BCC0D41AEFBFB", item: { count: 1, id: "immersiveengineering:voltmeter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: -2.45d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -81,8 +163,8 @@
 			tasks: [
 				{ count: 27L, id: "305ACBCDFDFF4E3A", item: { count: 1, id: "immersiveengineering:cokebrick" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: -3.37d
+			y: 5.37d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -94,8 +176,8 @@
 			tasks: [
 				{ count: 8L, id: "5AD88EB9CD4DAE27", item: { components: { "ftbfiltersystem:filter": "item_tag(c:coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: -4.03d
+			y: 4.08d
 		}
 		{
 			dependencies: ["1847977F5FA0BE3E"]
@@ -109,8 +191,8 @@
 			tasks: [
 				{ count: 16L, id: "55C893B957FA4DC7", item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 6.7d
+			y: 4.07d
 		}
 		{
 			dependencies: ["594AEF7B04EFA855"]
@@ -121,8 +203,8 @@
 			tasks: [
 				{ id: "13A09EC7EC316BAE", item: { count: 1, id: "immersiveengineering:crate" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 5.99d
+			y: -5.17d
 		}
 		{
 			dependencies: ["594AEF7B04EFA855"]
@@ -137,8 +219,8 @@
 			tasks: [
 				{ count: 27L, id: "597A4EF0F9DD1AF1", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:blastbrick)item(immersiveengineering:blastbrick_reinforced))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 5.39d
+			y: 0.45d
 		}
 		{
 			dependencies: ["7A14AA66E07F70F5"]
@@ -150,8 +232,8 @@
 			tasks: [
 				{ count: 8L, id: "58C97192824C0568", item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 18.15d
+			x: 5.11d
+			y: 2.33d
 		}
 		{
 			dependencies: ["7A14AA66E07F70F5"]
@@ -162,8 +244,8 @@
 			tasks: [
 				{ count: 27L, id: "318CF37ECBE20D27", item: { count: 1, id: "immersiveengineering:blastbrick_reinforced" }, type: "item" }
 			]
-			x: 10.5d
-			y: 19.799999999999997d
+			x: 3.5d
+			y: 0.28d
 		}
 		{
 			dependencies: ["7A14AA66E07F70F5"]
@@ -179,12 +261,11 @@
 			tasks: [
 				{ count: 2L, id: "73D8A1A01ECC4022", item: { count: 1, id: "immersiveengineering:blastfurnace_preheater" }, type: "item" }
 			]
-			x: 10.5d
-			y: 21.45d
+			x: 5.45d
+			y: -1.45d
 		}
 		{
 			dependencies: ["5544ABEDD7BCB706"]
-			hide_dependency_lines: true
 			id: "7CC4F6108C135194"
 			rewards: [
 				{ id: "776216B281BA5224", type: "xp", xp: 25 }
@@ -194,8 +275,8 @@
 			tasks: [
 				{ id: "3DBEB5D37E4E509E", item: { count: 1, id: "immersiveengineering:seed" }, type: "item" }
 			]
-			x: 56.0d
-			y: 0.0d
+			x: -2.33d
+			y: -1.64d
 		}
 		{
 			dependencies: ["7CC4F6108C135194"]
@@ -206,8 +287,8 @@
 			tasks: [
 				{ count: 9L, id: "3781D6212C9847E9", item: { count: 1, id: "immersiveengineering:hemp_fiber" }, type: "item" }
 			]
-			x: 57.75d
-			y: 0.0d
+			x: -3.84d
+			y: -2.71d
 		}
 		{
 			dependencies: ["7FF4E8E4ED50A849"]
@@ -218,8 +299,8 @@
 			tasks: [
 				{ count: 4L, id: "75C55C7935BDD462", item: { count: 1, id: "immersiveengineering:hemp_fabric" }, type: "item" }
 			]
-			x: 59.5d
-			y: 0.0d
+			x: -5.11d
+			y: -3.6d
 		}
 		{
 			dependencies: ["7CC4F6108C135194"]
@@ -230,8 +311,8 @@
 			tasks: [
 				{ id: "757CEC812958474E", item: { count: 1, id: "immersiveengineering:windmill_blade" }, type: "item" }
 			]
-			x: 57.75d
-			y: 1.65d
+			x: -0.93d
+			y: -2.85d
 		}
 		{
 			dependencies: ["31B6ABEB2D94C581"]
@@ -242,8 +323,8 @@
 			tasks: [
 				{ id: "743DF16933F16DCE", item: { count: 1, id: "immersiveengineering:windmill" }, type: "item" }
 			]
-			x: 59.5d
-			y: 1.65d
+			x: 0.24d
+			y: -3.86d
 		}
 		{
 			dependencies: ["725C918687BA9C62"]
@@ -254,8 +335,8 @@
 			tasks: [
 				{ count: 8L, id: "72ABD03985F6605D", item: { count: 1, id: "immersiveengineering:windmill_sail" }, type: "item" }
 			]
-			x: 61.25d
-			y: 0.0d
+			x: -6.37d
+			y: -4.49d
 		}
 		{
 			dependencies: ["7CC4F6108C135194"]
@@ -266,8 +347,8 @@
 			tasks: [
 				{ count: 4L, id: "1E13E8FCCBAABDF8", item: { count: 1, id: "immersiveengineering:waterwheel_segment" }, type: "item" }
 			]
-			x: 57.75d
-			y: 3.3d
+			x: -3.0d
+			y: 0.08d
 		}
 		{
 			dependencies: ["508D859C14B8EAC7"]
@@ -278,8 +359,8 @@
 			tasks: [
 				{ id: "121837C40D41E0FA", item: { count: 1, id: "immersiveengineering:watermill" }, type: "item" }
 			]
-			x: 59.5d
-			y: 3.3d
+			x: -3.56d
+			y: 1.53d
 		}
 		{
 			dependencies: ["7CC4F6108C135194"]
@@ -293,8 +374,8 @@
 			tasks: [
 				{ id: "18E81A70AA12CD04", item: { count: 1, id: "immersiveengineering:dynamo" }, type: "item" }
 			]
-			x: 57.75d
-			y: 4.949999999999999d
+			x: -4.29d
+			y: -1.05d
 		}
 		{
 			dependencies: ["7CC4F6108C135194"]
@@ -307,8 +388,8 @@
 			tasks: [
 				{ id: "7609FFC7BA638305", item: { count: 1, id: "immersiveengineering:thermoelectric_generator" }, type: "item" }
 			]
-			x: 57.75d
-			y: 6.6d
+			x: -2.43d
+			y: -3.69d
 		}
 		{
 			dependencies: ["594AEF7B04EFA855"]
@@ -321,8 +402,8 @@
 			tasks: [
 				{ count: 4L, id: "168691172E0A46A7", item: { count: 1, id: "immersiveengineering:wirecoil_copper" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 4.87d
+			y: 9.79d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -333,8 +414,8 @@
 			tasks: [
 				{ count: 4L, id: "1EA2EC0FD15C5168", item: { count: 1, id: "immersiveengineering:connector_lv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 6.6d
+			x: 7.69d
+			y: 13.38d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -345,8 +426,8 @@
 			tasks: [
 				{ count: 2L, id: "7033B7F545D51EAC", item: { count: 1, id: "immersiveengineering:connector_lv_relay" }, type: "item" }
 			]
-			x: 10.5d
-			y: 8.25d
+			x: 4.82d
+			y: 14.35d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -357,8 +438,8 @@
 			tasks: [
 				{ id: "77023BCB8B3FF1B2", item: { count: 1, id: "immersiveengineering:capacitor_lv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 9.899999999999999d
+			x: 3.39d
+			y: 14.1d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -369,8 +450,8 @@
 			tasks: [
 				{ count: 4L, id: "1D84E3D33920CD80", item: { count: 1, id: "immersiveengineering:wirecoil_electrum" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 5.63d
+			y: 12.01d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -381,8 +462,8 @@
 			tasks: [
 				{ count: 2L, id: "1F99595E56F427A0", item: { count: 1, id: "immersiveengineering:connector_mv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 5.04d
+			y: 7.44d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -393,8 +474,8 @@
 			tasks: [
 				{ id: "762730030C6066F6", item: { count: 1, id: "immersiveengineering:connector_mv_relay" }, type: "item" }
 			]
-			x: 10.5d
-			y: 11.549999999999999d
+			x: 0.37d
+			y: 9.07d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -405,8 +486,8 @@
 			tasks: [
 				{ id: "70B3FF64F52B8304", item: { count: 1, id: "immersiveengineering:capacitor_mv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 13.2d
+			x: 2.35d
+			y: 5.98d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -417,8 +498,8 @@
 			tasks: [
 				{ count: 4L, id: "5133051375AB9D39", item: { count: 1, id: "immersiveengineering:wirecoil_steel" }, type: "item" }
 			]
-			x: 10.5d
-			y: 14.85d
+			x: 3.68d
+			y: 5.38d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -429,8 +510,8 @@
 			tasks: [
 				{ count: 2L, id: "7ED0199D08EF25B2", item: { count: 1, id: "immersiveengineering:connector_hv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 0.79d
+			y: 7.16d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -441,8 +522,8 @@
 			tasks: [
 				{ id: "5EED7543A2B53091", item: { count: 1, id: "immersiveengineering:connector_hv_relay" }, type: "item" }
 			]
-			x: 10.5d
-			y: 16.5d
+			x: 6.7d
+			y: 5.6d
 		}
 		{
 			dependencies: ["5B9DC4AD5203E8AA"]
@@ -456,8 +537,8 @@
 			tasks: [
 				{ id: "11B2D479EBF4E02C", item: { count: 1, id: "immersiveengineering:capacitor_hv" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 1.45d
+			y: 11.85d
 		}
 		{
 			dependencies: ["7278AA2B1737C572"]
@@ -468,8 +549,8 @@
 			tasks: [
 				{ id: "104D29FD99981198", item: { count: 1, id: "immersiveengineering:transformer" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: 5.16d
+			y: 5.9d
 		}
 		{
 			dependencies: ["7A6FF4F43A20B94F"]
@@ -480,8 +561,8 @@
 			tasks: [
 				{ id: "738F6B04B8947382", item: { count: 1, id: "immersiveengineering:transformer_hv" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: -0.56d
+			y: 8.02d
 		}
 		{
 			dependencies: ["7E7379687BE09C3E"]
@@ -492,8 +573,8 @@
 			tasks: [
 				{ id: "5061CACD72296E4D", item: { count: 1, id: "immersiveengineering:current_transformer" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 1.4d
+			y: 13.6d
 		}
 		{
 			dependencies: ["7E7379687BE09C3E"]
@@ -504,8 +585,8 @@
 			tasks: [
 				{ id: "15E3E7AEC725C1EB", item: { count: 1, id: "immersiveengineering:breaker_switch" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -0.16d
+			y: 12.54d
 		}
 		{
 			dependencies: ["7A6FF4F43A20B94F"]
@@ -516,8 +597,8 @@
 			tasks: [
 				{ id: "33CB8FBBEE13264D", item: { count: 1, id: "immersiveengineering:redstone_breaker" }, type: "item" }
 			]
-			x: 12.25d
-			y: 11.549999999999999d
+			x: 1.01d
+			y: 5.58d
 		}
 		{
 			dependencies: ["34EB9296F88245C3"]
@@ -528,8 +609,8 @@
 			tasks: [
 				{ count: 2L, id: "504DA7FE2169AA01", item: { count: 1, id: "immersiveengineering:wirecoil_electrum_ins" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 6.13d
+			y: 13.48d
 		}
 		{
 			dependencies: ["7E7379687BE09C3E"]
@@ -540,8 +621,8 @@
 			tasks: [
 				{ id: "754D7125B037BA31", item: { count: 1, id: "immersiveengineering:razor_wire" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 1.94d
+			y: 10.17d
 		}
 		{
 			dependencies: ["7E7379687BE09C3E"]
@@ -555,8 +636,8 @@
 			tasks: [
 				{ id: "5AF386A515F678FC", item: { count: 1, id: "immersiveengineering:tesla_coil" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 0.06d
+			y: 10.62d
 		}
 		{
 			dependencies: ["17812B098B17006F"]
@@ -570,8 +651,8 @@
 			tasks: [
 				{ id: "3A79C19EBAB5DDE6", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:armor_faraday_helmet)item(immersiveengineering:armor_faraday_chestplate)item(immersiveengineering:armor_faraday_leggings)item(immersiveengineering:armor_faraday_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -1.21d
+			y: 9.49d
 		}
 		{
 			dependencies: ["594AEF7B04EFA855"]
@@ -584,8 +665,8 @@
 			tasks: [
 				{ count: 4L, id: "341F6007F8834E2B", item: { count: 1, id: "immersiveengineering:component_iron" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 14.64d
+			y: 3.13d
 		}
 		{
 			dependencies: ["765388822443A966"]
@@ -596,8 +677,8 @@
 			tasks: [
 				{ count: 4L, id: "1A5367EBF049C123", item: { count: 1, id: "immersiveengineering:component_steel" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 15.45d
+			y: 1.46d
 		}
 		{
 			dependencies: ["765388822443A966"]
@@ -608,8 +689,8 @@
 			tasks: [
 				{ count: 2L, id: "5A06B3F1D6874706", item: { count: 1, id: "immersiveengineering:basic_engineering" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 16.54d
+			y: 3.16d
 		}
 		{
 			dependencies: ["765388822443A966"]
@@ -623,8 +704,8 @@
 			tasks: [
 				{ count: 4L, id: "701EF3F91DD35D9B", item: { count: 1, id: "immersiveengineering:light_engineering" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 16.29d
+			y: 6.78d
 		}
 		{
 			dependencies: ["5312934560EE730C"]
@@ -635,8 +716,8 @@
 			tasks: [
 				{ count: 2L, id: "37DBE4B5B8254726", item: { count: 1, id: "immersiveengineering:heavy_engineering" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 14.74d
+			y: 0.09d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -647,12 +728,11 @@
 			tasks: [
 				{ count: 2L, id: "12FE5C5C40741637", item: { count: 1, id: "immersiveengineering:rs_engineering" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: 17.23d
+			y: 4.44d
 		}
 		{
 			dependencies: ["765388822443A966"]
-			hide_dependency_lines: true
 			id: "340C1E1C2A435BF1"
 			rewards: [
 				{ id: "396147EB7BA0FD55", type: "xp", xp: 50 }
@@ -660,8 +740,8 @@
 			tasks: [
 				{ count: 2L, id: "39ECBC9B6A43AFD3", item: { count: 1, id: "immersiveengineering:generator" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 13.4d
+			y: 4.57d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -672,8 +752,8 @@
 			tasks: [
 				{ count: 4L, id: "143AB10D59933D58", item: { count: 1, id: "immersiveengineering:radiator" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: 18.34d
+			y: 5.31d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -684,8 +764,8 @@
 			tasks: [
 				{ count: 2L, id: "727ACD9988C1D27D", item: { count: 1, id: "immersiveengineering:coil_lv" }, type: "item" }
 			]
-			x: 31.5d
-			y: 3.3d
+			x: 18.48d
+			y: 8.02d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -696,8 +776,8 @@
 			tasks: [
 				{ count: 2L, id: "3317FA3797AA80D8", item: { count: 1, id: "immersiveengineering:coil_mv" }, type: "item" }
 			]
-			x: 31.5d
-			y: 4.949999999999999d
+			x: 17.47d
+			y: 9.0d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -708,8 +788,8 @@
 			tasks: [
 				{ id: "5FF61632EBF71B30", item: { count: 1, id: "immersiveengineering:coil_hv" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.6d
+			x: 16.09d
+			y: 9.29d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -723,8 +803,8 @@
 			tasks: [
 				{ id: "1CF1A90CF0B99133", item: { count: 1, id: "immersiveengineering:workbench" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: 23.63d
+			y: 6.39d
 		}
 		{
 			dependencies: ["52E5C6043FD089D4"]
@@ -735,8 +815,8 @@
 			tasks: [
 				{ id: "1A00BB1384AACBE0", item: { count: 1, id: "immersiveengineering:blueprint" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: 25.47d
+			y: 8.37d
 		}
 		{
 			dependencies: ["7C441E260A5A1FD7"]
@@ -747,8 +827,8 @@
 			tasks: [
 				{ id: "16F636C35E2DA0CB", item: { count: 1, id: "immersiveengineering:light_bulb" }, type: "item" }
 			]
-			x: 36.75d
-			y: 3.3d
+			x: 28.14d
+			y: 8.48d
 		}
 		{
 			dependencies: ["7C441E260A5A1FD7"]
@@ -759,8 +839,8 @@
 			tasks: [
 				{ count: 2L, id: "113626F9F4CE65A6", item: { count: 1, id: "immersiveengineering:electron_tube" }, type: "item" }
 			]
-			x: 36.75d
-			y: 1.65d
+			x: 26.69d
+			y: 7.41d
 		}
 		{
 			dependencies: ["7C441E260A5A1FD7"]
@@ -771,8 +851,8 @@
 			tasks: [
 				{ count: 2L, id: "7BE180E63A83CAD8", item: { count: 1, id: "immersiveengineering:component_electronic" }, type: "item" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: 25.42d
+			y: 9.92d
 		}
 		{
 			dependencies: ["7C441E260A5A1FD7"]
@@ -783,8 +863,8 @@
 			tasks: [
 				{ count: 2L, id: "525B4FD7BE2BC737", item: { count: 1, id: "immersiveengineering:circuit_board" }, type: "item" }
 			]
-			x: 36.75d
-			y: 4.949999999999999d
+			x: 22.79d
+			y: 8.3d
 		}
 		{
 			dependencies: ["3B7258B43F996893"]
@@ -795,12 +875,11 @@
 			tasks: [
 				{ id: "1EAB4763598F76B7", item: { count: 1, id: "immersiveengineering:component_electronic_adv" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: 25.41d
+			y: 6.45d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
-			hide_dependency_lines: true
 			id: "53E44DD8DD351A02"
 			rewards: [
 				{ id: "3064F710AB08FD70", type: "xp", xp: 50 }
@@ -808,8 +887,8 @@
 			tasks: [
 				{ id: "5E7B3DD15353D5B3", item: { count: 1, id: "immersiveengineering:circuit_table" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: 13.93d
+			y: 7.66d
 		}
 		{
 			dependencies: ["3B7258B43F996893"]
@@ -820,8 +899,8 @@
 			tasks: [
 				{ id: "39663BD140659F18", item: { count: 1, id: "immersiveengineering:logic_unit" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.3d
+			x: 28.25d
+			y: 7.05d
 		}
 		{
 			dependencies: ["52E5C6043FD089D4"]
@@ -834,8 +913,8 @@
 			tasks: [
 				{ id: "519B05099CC05E3D", item: { count: 1, id: "immersiveengineering:toolbox" }, type: "item" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: 28.44d
+			y: 4.54d
 		}
 		{
 			dependencies: ["718946D0C2F285DF"]
@@ -848,8 +927,8 @@
 			tasks: [
 				{ count: 8L, id: "74F68451239764E8", item: { count: 1, id: "immersiveengineering:conveyor_basic" }, type: "item" }
 			]
-			x: 50.75d
-			y: 0.0d
+			x: 13.88d
+			y: 9.97d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -860,8 +939,8 @@
 			tasks: [
 				{ id: "3F4A8FF406673326", item: { count: 1, id: "immersiveengineering:conveyor_redstone" }, type: "item" }
 			]
-			x: 52.5d
-			y: 1.65d
+			x: 18.43d
+			y: 10.46d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -873,8 +952,8 @@
 			tasks: [
 				{ id: "3CAB7E917D2861BB", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:conveyor_vertical)item(immersiveengineering:conveyor_splitter)item(immersiveengineering:conveyor_dropper)item(immersiveengineering:conveyor_extract))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 3.3d
+			x: 18.05d
+			y: 11.86d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -885,8 +964,8 @@
 			tasks: [
 				{ id: "35805F2B0114C7F7", item: { count: 1, id: "immersiveengineering:hatch" }, type: "item" }
 			]
-			x: 52.5d
-			y: 4.949999999999999d
+			x: 17.24d
+			y: 13.07d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -897,8 +976,8 @@
 			tasks: [
 				{ id: "1413AD74C49808B3", item: { count: 1, id: "immersiveengineering:sorter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 6.6d
+			x: 16.1d
+			y: 13.97d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -909,8 +988,8 @@
 			tasks: [
 				{ id: "7EEF08D4DB5ACE0C", item: { count: 1, id: "immersiveengineering:item_batcher" }, type: "item" }
 			]
-			x: 52.5d
-			y: 8.25d
+			x: 14.74d
+			y: 14.47d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -922,8 +1001,8 @@
 			tasks: [
 				{ count: 2L, id: "1A908C8EC2F5052D", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:chute_iron)item(immersiveengineering:chute_steel)item(immersiveengineering:chute_aluminum)item(immersiveengineering:chute_copper))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 52.5d
-			y: 9.899999999999999d
+			x: 13.29d
+			y: 14.51d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -934,8 +1013,8 @@
 			tasks: [
 				{ id: "3DD32603F4043CC3", item: { count: 1, id: "immersiveengineering:turntable" }, type: "item" }
 			]
-			x: 52.5d
-			y: 11.549999999999999d
+			x: 9.68d
+			y: 11.79d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -946,8 +1025,8 @@
 			tasks: [
 				{ count: 8L, id: "39A0B744F8ABB164", item: { count: 1, id: "immersiveengineering:fluid_pipe" }, type: "item" }
 			]
-			x: 52.5d
-			y: 0.0d
+			x: 10.96d
+			y: 13.85d
 		}
 		{
 			dependencies: ["1FEA25B074A260D4"]
@@ -958,8 +1037,8 @@
 			tasks: [
 				{ id: "3E3C44A39EE60E93", item: { count: 1, id: "immersiveengineering:fluid_pump" }, type: "item" }
 			]
-			x: 54.25d
-			y: 0.0d
+			x: 10.54d
+			y: 15.39d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -970,8 +1049,8 @@
 			tasks: [
 				{ id: "1ADEA4A888E2966D", item: { count: 1, id: "immersiveengineering:fluid_placer" }, type: "item" }
 			]
-			x: 52.5d
-			y: 13.2d
+			x: 9.32d
+			y: 10.38d
 		}
 		{
 			dependencies: ["1FEA25B074A260D4"]
@@ -982,8 +1061,8 @@
 			tasks: [
 				{ id: "5E3385C153E5CF8C", item: { count: 1, id: "immersiveengineering:fluid_sorter" }, type: "item" }
 			]
-			x: 54.25d
-			y: 1.65d
+			x: 9.4d
+			y: 13.51d
 		}
 		{
 			dependencies: ["1FEA25B074A260D4"]
@@ -994,8 +1073,8 @@
 			tasks: [
 				{ id: "17366748D1E7A7EC", item: { count: 1, id: "immersiveengineering:pipe_valve" }, type: "item" }
 			]
-			x: 54.25d
-			y: 3.3d
+			x: 11.2d
+			y: 12.26d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -1006,8 +1085,8 @@
 			tasks: [
 				{ id: "7971A57CCFAF2F8C", item: { count: 1, id: "immersiveengineering:wooden_barrel" }, type: "item" }
 			]
-			x: 52.5d
-			y: 14.85d
+			x: 9.42d
+			y: 8.94d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -1018,8 +1097,8 @@
 			tasks: [
 				{ id: "543EF28A2D18C4A8", item: { count: 1, id: "immersiveengineering:metal_barrel" }, type: "item" }
 			]
-			x: 52.5d
-			y: 16.5d
+			x: 9.97d
+			y: 7.59d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -1030,8 +1109,8 @@
 			tasks: [
 				{ id: "12D0B800FECF6BE9", item: { count: 1, id: "immersiveengineering:jerrycan" }, type: "item" }
 			]
-			x: 52.5d
-			y: 18.15d
+			x: 10.91d
+			y: 6.49d
 		}
 		{
 			dependencies: ["3E1428F2DA696096"]
@@ -1044,8 +1123,8 @@
 			tasks: [
 				{ id: "1D05DDF35D4E4D26", item: { count: 1, id: "immersiveengineering:reinforced_crate" }, type: "item" }
 			]
-			x: 52.5d
-			y: 19.799999999999997d
+			x: 12.16d
+			y: 5.73d
 		}
 		{
 			dependencies: ["52030B57DCB91274"]
@@ -1058,8 +1137,8 @@
 			tasks: [
 				{ id: "5D06FA50C35F22BC", item: { count: 1, id: "immersiveengineering:mold_plate" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 13.54d
+			y: -1.33d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1070,8 +1149,8 @@
 			tasks: [
 				{ id: "77BCF3C1A3D4CF3C", item: { count: 1, id: "immersiveengineering:mold_rod" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 11.76d
+			y: -0.84d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1082,8 +1161,8 @@
 			tasks: [
 				{ id: "1A4606064E326EDB", item: { count: 1, id: "immersiveengineering:mold_wire" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: 12.55d
+			y: 0.3d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1094,8 +1173,8 @@
 			tasks: [
 				{ id: "7C79F5051ABD5092", item: { count: 1, id: "immersiveengineering:mold_gear" }, type: "item" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: 11.87d
+			y: -2.22d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1107,8 +1186,8 @@
 			tasks: [
 				{ id: "71848323EF2D3956", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:mold_bullet_casing)item(immersiveengineering:mold_packing_4)item(immersiveengineering:mold_packing_9)item(immersiveengineering:mold_unpacking))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 6.6d
+			x: 12.94d
+			y: -3.13d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1122,8 +1201,8 @@
 			tasks: [
 				{ count: 16L, id: "3EB18EAE9A30A118", item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 14.8d
+			y: -4.05d
 		}
 		{
 			dependencies: ["5DFDE28856D3BF85"]
@@ -1134,8 +1213,8 @@
 			tasks: [
 				{ count: 4L, id: "54D7D3C5370F4B47", item: { count: 1, id: "immersiveengineering:slab_steel_scaffolding_standard" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: 13.26d
+			y: -4.87d
 		}
 		{
 			dependencies: ["5DFDE28856D3BF85"]
@@ -1146,8 +1225,8 @@
 			tasks: [
 				{ id: "3D7CFF89933A1547", item: { count: 1, id: "immersiveengineering:sawblade" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: 15.53d
+			y: -5.64d
 		}
 		{
 			dependencies: ["55797FB60813BFF6"]
@@ -1161,8 +1240,8 @@
 			tasks: [
 				{ count: 3L, id: "3203B6B186FBB174", item: { count: 1, id: "immersiveengineering:graphite_electrode" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 10.12d
+			y: -0.39d
 		}
 		{
 			dependencies: ["330105487D4526DE"]
@@ -1173,8 +1252,8 @@
 			tasks: [
 				{ id: "5A3B828F683BAAD1", item: { count: 1, id: "immersiveengineering:furnace_heater" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 9.68d
+			y: -2.09d
 		}
 		{
 			dependencies: ["330105487D4526DE"]
@@ -1188,8 +1267,8 @@
 			tasks: [
 				{ id: "70ED139840E6736E", item: { count: 1, id: "immersiveengineering:cloche" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 9.04d
+			y: 1.11d
 		}
 		{
 			dependencies: ["768D46890C539CC2"]
@@ -1200,8 +1279,8 @@
 			tasks: [
 				{ count: 4L, id: "587B785B74766F24", item: { count: 1, id: "immersiveengineering:fertilizer" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 10.59d
+			y: 1.94d
 		}
 		{
 			dependencies: ["768D46890C539CC2"]
@@ -1212,8 +1291,8 @@
 			tasks: [
 				{ id: "183744B334486F51", item: { count: 1, id: "immersiveengineering:charging_station" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 8.95d
+			y: 2.86d
 		}
 		{
 			dependencies: ["5DFDE28856D3BF85"]
@@ -1224,8 +1303,8 @@
 			tasks: [
 				{ id: "1CC6C6577D85900B", item: { count: 1, id: "immersiveengineering:sample_drill" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: 16.43d
+			y: -3.41d
 		}
 		{
 			dependencies: ["768D46890C539CC2"]
@@ -1236,8 +1315,8 @@
 			tasks: [
 				{ id: "19FB9B139CCBFC16", item: { count: 1, id: "immersiveengineering:survey_tools" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 7.42d
+			y: 1.77d
 		}
 		{
 			dependencies: ["768D46890C539CC2"]
@@ -1249,8 +1328,8 @@
 			tasks: [
 				{ count: 16L, id: "1485A28A3FF485C8", item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:storage_blocks/steel)item(immersiveengineering:sheetmetal_steel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: 7.76d
+			y: -0.08d
 		}
 		{
 			dependencies: ["1CCCAD1DEEFA42CF"]
@@ -1263,8 +1342,8 @@
 			tasks: [
 				{ id: "3A6AA6A84DD502DD", item: { count: 1, id: "immersiveengineering:ersatz_leather" }, type: "item" }
 			]
-			x: 22.75d
-			y: 8.25d
+			x: 15.31d
+			y: -2.03d
 		}
 		{
 			dependencies: ["37035D2F2918033D"]
@@ -1277,8 +1356,8 @@
 			tasks: [
 				{ count: 4L, id: "5584F53AC2AD1774", item: { count: 1, id: "immersiveengineering:wirecoil_redstone" }, type: "item" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: 25.35d
+			y: 11.77d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1289,8 +1368,8 @@
 			tasks: [
 				{ count: 2L, id: "55BF219EFC8B64A4", item: { count: 1, id: "immersiveengineering:connector_redstone" }, type: "item" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: 28.34d
+			y: 13.28d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1301,8 +1380,8 @@
 			tasks: [
 				{ id: "187FF22BC00F7CB8", item: { count: 1, id: "immersiveengineering:connector_probe" }, type: "item" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: 28.62d
+			y: 11.42d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1313,8 +1392,8 @@
 			tasks: [
 				{ id: "7AFA4A57CC147583", item: { count: 1, id: "immersiveengineering:connector_bundled" }, type: "item" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: 29.83d
+			y: 12.12d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1325,8 +1404,8 @@
 			tasks: [
 				{ id: "3538BCF9CCE26C84", item: { count: 1, id: "immersiveengineering:redstone_switchboard" }, type: "item" }
 			]
-			x: 42.0d
-			y: 3.3d
+			x: 30.22d
+			y: 13.46d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1337,8 +1416,8 @@
 			tasks: [
 				{ id: "3493257B910E53B6", item: { count: 1, id: "immersiveengineering:redstone_state_cell" }, type: "item" }
 			]
-			x: 42.0d
-			y: 4.949999999999999d
+			x: 29.59d
+			y: 14.7d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1349,8 +1428,8 @@
 			tasks: [
 				{ id: "3D355D3B7EC6CCB8", item: { count: 1, id: "immersiveengineering:redstone_timer" }, type: "item" }
 			]
-			x: 42.0d
-			y: 6.6d
+			x: 28.28d
+			y: 15.17d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1361,8 +1440,8 @@
 			tasks: [
 				{ id: "322CD4267FCE624E", item: { count: 1, id: "immersiveengineering:machine_interface" }, type: "item" }
 			]
-			x: 40.25d
-			y: 3.3d
+			x: 27.18d
+			y: 11.23d
 		}
 		{
 			dependencies: ["1C099FA5B5E80539"]
@@ -1373,8 +1452,8 @@
 			tasks: [
 				{ id: "5ACE9A100B3FAF37", item: { count: 1, id: "immersiveengineering:siren" }, type: "item" }
 			]
-			x: 42.0d
-			y: 8.25d
+			x: 27.0d
+			y: 14.62d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1385,8 +1464,8 @@
 			tasks: [
 				{ count: 2L, id: "52F4AEF80D025240", item: { count: 1, id: "immersiveengineering:connector_structural" }, type: "item" }
 			]
-			x: 40.25d
-			y: 4.949999999999999d
+			x: 26.0d
+			y: 13.56d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1397,8 +1476,8 @@
 			tasks: [
 				{ count: 2L, id: "31ACF28AAECE43E2", item: { count: 1, id: "immersiveengineering:wirecoil_structure_rope" }, type: "item" }
 			]
-			x: 40.25d
-			y: 6.6d
+			x: 24.59d
+			y: 13.51d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1412,8 +1491,8 @@
 			tasks: [
 				{ id: "5ACD9032C22D56E6", item: { count: 1, id: "immersiveengineering:skyhook" }, type: "item" }
 			]
-			x: 40.25d
-			y: 1.65d
+			x: 22.59d
+			y: 12.94d
 		}
 		{
 			dependencies: ["5790B08ADF0CAAD1"]
@@ -1425,8 +1504,8 @@
 			tasks: [
 				{ id: "51B40B50E026C733", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_skyhook_insulation)item(immersiveengineering:toolupgrade_skyhook_mace)item(immersiveengineering:toolupgrade_skyhook_slope))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 42.0d
-			y: 9.899999999999999d
+			x: 23.48d
+			y: 14.45d
 		}
 		{
 			dependencies: ["18E73E81827B53CE"]
@@ -1437,8 +1516,8 @@
 			tasks: [
 				{ id: "5CB8EBD672143778", item: { count: 1, id: "immersiveengineering:electromagnet" }, type: "item" }
 			]
-			x: 40.25d
-			y: 8.25d
+			x: 23.57d
+			y: 11.11d
 		}
 		{
 			dependencies: ["5790B08ADF0CAAD1"]
@@ -1449,8 +1528,8 @@
 			tasks: [
 				{ id: "3252503B90D13957", item: { count: 1, id: "immersiveengineering:floodlight" }, type: "item" }
 			]
-			x: 42.0d
-			y: 11.549999999999999d
+			x: 21.6d
+			y: 14.39d
 		}
 		{
 			dependencies: ["5790B08ADF0CAAD1"]
@@ -1461,8 +1540,8 @@
 			tasks: [
 				{ id: "5CFB8E6BCEE2ACAA", item: { count: 1, id: "immersiveengineering:cagelamp" }, type: "item" }
 			]
-			x: 42.0d
-			y: 13.2d
+			x: 20.87d
+			y: 12.66d
 		}
 		{
 			dependencies: ["5790B08ADF0CAAD1"]
@@ -1475,8 +1554,8 @@
 			tasks: [
 				{ id: "12F4BD5A94E8F5FE", item: { count: 1, id: "immersiveengineering:fluorescent_tube" }, type: "item" }
 			]
-			x: 42.0d
-			y: 14.85d
+			x: 22.12d
+			y: 11.26d
 		}
 		{
 			dependencies: ["52E5C6043FD089D4"]
@@ -1489,8 +1568,8 @@
 			tasks: [
 				{ id: "526F8502EA777205", item: { count: 1, id: "immersiveengineering:wooden_grip" }, type: "item" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: 23.55d
+			y: 2.4d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1504,8 +1583,8 @@
 			tasks: [
 				{ id: "1E7850C76A3CEAC6", item: { count: 1, id: "immersiveengineering:drill" }, type: "item" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: 21.08d
+			y: -0.75d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1516,8 +1595,8 @@
 			tasks: [
 				{ id: "10EA6AD77B7B1CED", item: { count: 1, id: "immersiveengineering:drillhead_iron" }, type: "item" }
 			]
-			x: 47.25d
-			y: 1.65d
+			x: 20.01d
+			y: 0.9d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1528,8 +1607,8 @@
 			tasks: [
 				{ id: "58B705CF8575E389", item: { count: 1, id: "immersiveengineering:drillhead_steel" }, type: "item" }
 			]
-			x: 47.25d
-			y: 3.3d
+			x: 19.17d
+			y: -0.26d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1541,8 +1620,8 @@
 			tasks: [
 				{ id: "3593C775496A7A45", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_drill_capacity)item(immersiveengineering:toolupgrade_drill_damage)item(immersiveengineering:toolupgrade_drill_fortune)item(immersiveengineering:toolupgrade_drill_lube)item(immersiveengineering:toolupgrade_drill_waterproof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: 19.61d
+			y: -1.61d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1553,8 +1632,8 @@
 			tasks: [
 				{ id: "58B43C8D1A033A08", item: { count: 1, id: "immersiveengineering:buzzsaw" }, type: "item" }
 			]
-			x: 45.5d
-			y: 6.6d
+			x: 21.42d
+			y: 1.84d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1565,8 +1644,8 @@
 			tasks: [
 				{ id: "7B4AA74C56A965E6", item: { count: 1, id: "immersiveengineering:grindingdisk" }, type: "item" }
 			]
-			x: 47.25d
-			y: 4.949999999999999d
+			x: 20.59d
+			y: -2.65d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1577,8 +1656,8 @@
 			tasks: [
 				{ id: "15FC8103920A8FBA", item: { count: 1, id: "immersiveengineering:rockcutter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 6.6d
+			x: 22.0d
+			y: -2.48d
 		}
 		{
 			dependencies: ["19211218FC15273A"]
@@ -1589,8 +1668,8 @@
 			tasks: [
 				{ id: "35E6A23F426A4B8B", item: { count: 1, id: "immersiveengineering:toolupgrade_buzzsaw_spareblades" }, type: "item" }
 			]
-			x: 47.25d
-			y: 8.25d
+			x: 22.93d
+			y: -1.4d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1604,8 +1683,8 @@
 			tasks: [
 				{ id: "34C76CC0AB35C61D", item: { count: 1, id: "immersiveengineering:revolver" }, type: "item" }
 			]
-			x: 45.5d
-			y: 1.65d
+			x: 25.91d
+			y: -0.84d
 		}
 		{
 			dependencies: ["519BE84FE0BCC937"]
@@ -1617,8 +1696,8 @@
 			tasks: [
 				{ id: "5DD53BE4085D27BD", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:gunpart_barrel)item(immersiveengineering:gunpart_drum)item(immersiveengineering:gunpart_hammer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 11.549999999999999d
+			x: 24.37d
+			y: -1.67d
 		}
 		{
 			dependencies: ["519BE84FE0BCC937"]
@@ -1629,8 +1708,8 @@
 			tasks: [
 				{ count: 8L, id: "3A9B354C56F479ED", item: { count: 1, id: "immersiveengineering:empty_casing" }, type: "item" }
 			]
-			x: 47.25d
-			y: 9.899999999999999d
+			x: 27.49d
+			y: -1.46d
 		}
 		{
 			dependencies: ["39A9568C87B14ABA"]
@@ -1641,8 +1720,8 @@
 			tasks: [
 				{ count: 8L, id: "5355178963D8933C", item: { count: 1, id: "immersiveengineering:bullet_casull" }, type: "item" }
 			]
-			x: 49.0d
-			y: 9.899999999999999d
+			x: 27.59d
+			y: -3.06d
 		}
 		{
 			dependencies: ["39A9568C87B14ABA"]
@@ -1654,8 +1733,8 @@
 			tasks: [
 				{ id: "54A1AD0F0E82FD56", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:bullet_armor_piercing)item(immersiveengineering:bullet_silver)item(immersiveengineering:bullet_he)item(immersiveengineering:bullet_homing)item(immersiveengineering:bullet_potion)item(immersiveengineering:bullet_flare)item(immersiveengineering:bullet_buckshot)item(immersiveengineering:bullet_dragons_breath)item(immersiveengineering:bullet_wolfpack)item(immersiveengineering:bullet_firework))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 49.0d
-			y: 11.549999999999999d
+			x: 28.65d
+			y: -0.36d
 		}
 		{
 			dependencies: ["519BE84FE0BCC937"]
@@ -1666,8 +1745,8 @@
 			tasks: [
 				{ id: "58F6D5243FD200F1", item: { count: 1, id: "immersiveengineering:speedloader" }, type: "item" }
 			]
-			x: 47.25d
-			y: 13.2d
+			x: 26.02d
+			y: -2.58d
 		}
 		{
 			dependencies: ["519BE84FE0BCC937"]
@@ -1679,8 +1758,8 @@
 			tasks: [
 				{ id: "55D6532C9C6BE5BA", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_revolver_bayonet)item(immersiveengineering:toolupgrade_revolver_electro)item(immersiveengineering:toolupgrade_revolver_magazine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 14.85d
+			x: 27.18d
+			y: 0.37d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1694,8 +1773,8 @@
 			tasks: [
 				{ id: "1FCA9436C53D6CB0", item: { count: 1, id: "immersiveengineering:railgun" }, type: "item" }
 			]
-			x: 45.5d
-			y: 3.3d
+			x: 20.78d
+			y: 3.54d
 		}
 		{
 			dependencies: ["39CFB4E13880449B"]
@@ -1707,8 +1786,8 @@
 			tasks: [
 				{ id: "78E42AEE526B424F", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_railgun_capacitors)item(immersiveengineering:toolupgrade_railgun_scope))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 16.5d
+			x: 20.0d
+			y: 5.05d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1719,8 +1798,8 @@
 			tasks: [
 				{ id: "3E1C83E1B06F4F9F", item: { count: 1, id: "immersiveengineering:chemthrower" }, type: "item" }
 			]
-			x: 45.5d
-			y: 4.949999999999999d
+			x: 25.76d
+			y: 3.21d
 		}
 		{
 			dependencies: ["39FFF80F433F05B6"]
@@ -1732,8 +1811,8 @@
 			tasks: [
 				{ id: "54AFB8AAC2E918A8", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_chemthrower_focus)item(immersiveengineering:toolupgrade_chemthrower_multitank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 49.0d
-			y: 0.0d
+			x: 18.28d
+			y: -2.4d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1744,8 +1823,8 @@
 			tasks: [
 				{ id: "5FF9FCEE1E569F72", item: { count: 1, id: "immersiveengineering:shield" }, type: "item" }
 			]
-			x: 45.5d
-			y: 8.25d
+			x: 23.51d
+			y: 0.19d
 		}
 		{
 			dependencies: ["39CFB4E13880449B"]
@@ -1757,8 +1836,8 @@
 			tasks: [
 				{ id: "78D3C005705A3774", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_shield_flash)item(immersiveengineering:toolupgrade_shield_magnet)item(immersiveengineering:toolupgrade_shield_shock))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 18.15d
+			x: 22.48d
+			y: 3.95d
 		}
 		{
 			dependencies: ["1131EA3A8C8D6A54"]
@@ -1769,8 +1848,8 @@
 			tasks: [
 				{ id: "5913E9D5C1493256", item: { count: 1, id: "immersiveengineering:powerpack" }, type: "item" }
 			]
-			x: 45.5d
-			y: 9.899999999999999d
+			x: 25.66d
+			y: 1.76d
 		}
 		{
 			dependencies: ["39CFB4E13880449B"]
@@ -1782,8 +1861,8 @@
 			tasks: [
 				{ id: "37F4F52CA3A96C06", item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:toolupgrade_powerpack_antenna)item(immersiveengineering:toolupgrade_powerpack_induction)item(immersiveengineering:toolupgrade_powerpack_magnet)item(immersiveengineering:toolupgrade_powerpack_tesla))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 47.25d
-			y: 19.799999999999997d
+			x: 21.51d
+			y: 5.14d
 		}
 		{
 			dependencies: ["39CFB4E13880449B"]
@@ -1794,8 +1873,8 @@
 			tasks: [
 				{ id: "514225B392B12063", item: { count: 1, id: "immersiveengineering:glider" }, type: "item" }
 			]
-			x: 47.25d
-			y: 21.45d
+			x: 19.06d
+			y: 3.86d
 		}
 		{
 			dependencies: ["39CFB4E13880449B"]
@@ -1806,8 +1885,8 @@
 			tasks: [
 				{ id: "33A7029C193743B2", item: { count: 1, id: "immersiveengineering:maintenance_kit" }, type: "item" }
 			]
-			x: 47.25d
-			y: 23.099999999999998d
+			x: 19.47d
+			y: 2.38d
 		}
 		{
 			dependencies: ["12F0F788D520C073"]
@@ -1818,8 +1897,8 @@
 			tasks: [
 				{ id: "380D06B0EB9A063B", item: { count: 1, id: "immersiveengineering:turret_gun" }, type: "item" }
 			]
-			x: 49.0d
-			y: 16.5d
+			x: 19.28d
+			y: 6.43d
 		}
 		{
 			dependencies: ["7BE7C7D3D0051D60"]
@@ -1832,8 +1911,8 @@
 			tasks: [
 				{ id: "7B63F0438A330349", item: { count: 1, id: "immersiveengineering:turret_chem" }, type: "item" }
 			]
-			x: 47.25d
-			y: 24.75d
+			x: 27.21d
+			y: 3.75d
 		}
 	]
 }

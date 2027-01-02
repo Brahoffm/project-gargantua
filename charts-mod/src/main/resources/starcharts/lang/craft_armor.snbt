@@ -198,7 +198,7 @@
 	quest.5F71B564773BA942.title: "Cinder"
 	quest.7048706D2BD0CEF2.quest_desc: ["From below."]
 	quest.7048706D2BD0CEF2.title: "Deepsilver"
-	quest.72E403CE3DC16B59.quest_desc: ["Diamonds, lit from inside."]
+	quest.72E403CE3DC16B59.quest_desc: ["{*:Diamonds}, lit from inside."]
 	quest.72E403CE3DC16B59.title: "Starlit diamond"
 	quest.730A46E635096566.quest_desc: ["Half mage, half engineer."]
 	quest.730A46E635096566.title: "Artificer"
@@ -260,6 +260,6 @@
 	quest.7DECBCB2DF6471C8.title: "Cryomancer"
 	quest.7E83FDF6EC331275.quest_desc: ["The same, with the other breath."]
 	quest.7E83FDF6EC331275.title: "Ice dragonsteel"
-	quest.7F824D5C6F1B1680.quest_desc: ["Smith it from diamond with an upgrade template. It does not burn in lava."]
+	quest.7F824D5C6F1B1680.quest_desc: ["Smith it from {*:diamond} with an upgrade template. It does not burn in lava."]
 	quest.7F824D5C6F1B1680.title: "Netherite"
 }

@@ -6,6 +6,18 @@
 	group: "357BB426A4371FCE"
 	icon: { id: "rootsclassic:crystal_staff" }
 	id: "7E4398116C32A64A"
+	images: [
+		{
+			height: 6.066666666666667d
+			id: "5132DD78AF391559"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.066666666666667d
+			x: -7.37d
+			y: 0.6d
+		}
+	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "7BA7B9B0BB1FC556", item: { count: 1, id: "rootsclassic:pestle" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["792F9DB45E55F7BB"]
@@ -34,8 +46,8 @@
 			tasks: [
 				{ id: "14444E9333D12DBE", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:old_root)item(rootsclassic:verdant_sprig)item(rootsclassic:dragons_eye)item(rootsclassic:infernal_bulb))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["3FFD6A0E481EFA2C"]
@@ -47,8 +59,8 @@
 			tasks: [
 				{ id: "5C70EF91DA073DA1", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:oak_bark)item(rootsclassic:spruce_bark)item(rootsclassic:birch_bark)item(rootsclassic:jungle_bark)item(rootsclassic:acacia_bark)item(rootsclassic:dark_oak_bark))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -1.59d
+			y: 2.62d
 		}
 		{
 			dependencies: ["3FFD6A0E481EFA2C"]
@@ -59,8 +71,8 @@
 			tasks: [
 				{ id: "34B30801807064EA", item: { count: 1, id: "rootsclassic:bark_knife" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -3.01d
+			y: 2.91d
 		}
 		{
 			dependencies: ["3FFD6A0E481EFA2C"]
@@ -74,8 +86,8 @@
 			tasks: [
 				{ id: "3D309BE7B82DA2A6", item: { count: 1, id: "rootsclassic:mortar" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: -6.24d
+			y: -0.87d
 		}
 		{
 			dependencies: ["73996A84289F520C"]
@@ -86,8 +98,8 @@
 			tasks: [
 				{ id: "78A13BCDC5367346", item: { count: 1, id: "rootsclassic:spell_powder" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: -7.69d
+			y: -1.86d
 		}
 		{
 			dependencies: ["73996A84289F520C"]
@@ -101,8 +113,8 @@
 			tasks: [
 				{ id: "592C06E8E794BB2E", item: { count: 1, id: "rootsclassic:staff" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: -5.29d
+			y: -2.45d
 		}
 		{
 			dependencies: ["7BA52AAF2E5D7B2B"]
@@ -113,8 +125,8 @@
 			tasks: [
 				{ id: "3FF6F3A79AC9DDC3", item: { count: 1, id: "rootsclassic:growth_powder" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -6.27d
+			y: -3.9d
 		}
 		{
 			dependencies: ["3FFD6A0E481EFA2C"]
@@ -126,8 +138,8 @@
 			tasks: [
 				{ id: "753FB47CB7860ED0", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:healing_poultice)item(rootsclassic:rooty_stew)item(rootsclassic:fruit_salad))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -1.59d
+			y: -2.62d
 		}
 		{
 			dependencies: ["7BA52AAF2E5D7B2B"]
@@ -141,8 +153,8 @@
 			tasks: [
 				{ id: "78C06BEA8006BFCD", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:nightshade)item(rootsclassic:blackcurrant)item(rootsclassic:redcurrant)item(rootsclassic:whitecurrant)item(rootsclassic:elderberry))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: -3.55d
+			y: -2.27d
 		}
 		{
 			dependencies: ["73996A84289F520C"]
@@ -156,8 +168,8 @@
 			tasks: [
 				{ id: "1D97BD109ACD427E", item: { count: 1, id: "rootsclassic:altar" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -7.37d
+			y: 0.6d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -168,8 +180,8 @@
 			tasks: [
 				{ count: 2L, id: "7C964A705BF29E54", item: { count: 1, id: "rootsclassic:brazier" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: -4.74d
+			y: 0.3d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -180,8 +192,8 @@
 			tasks: [
 				{ count: 4L, id: "119DD0068CBDC396", item: { count: 1, id: "rootsclassic:mundane_standing_stone" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: -4.97d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -192,8 +204,8 @@
 			tasks: [
 				{ count: 2L, id: "31B9749B5E7F8A3C", item: { count: 1, id: "rootsclassic:attuned_standing_stone" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -6.48d
+			y: 2.05d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -204,8 +216,8 @@
 			tasks: [
 				{ id: "373BA38D0DAE4B49", item: { count: 1, id: "rootsclassic:imbuer" }, type: "item" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: -7.46d
+			y: 3.24d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -217,8 +229,8 @@
 			tasks: [
 				{ id: "51B99AEF081892E4", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:radiant_daisy)item(rootsclassic:flare_orchid)item(rootsclassic:midnight_bloom))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: -8.83d
+			y: 2.8d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -230,8 +242,8 @@
 			tasks: [
 				{ id: "71B338FCAA5BDAA8", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:living_pickaxe)item(rootsclassic:living_axe)item(rootsclassic:living_sword)item(rootsclassic:living_hoe)item(rootsclassic:living_shovel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: -9.77d
+			y: 1.71d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -243,8 +255,8 @@
 			tasks: [
 				{ id: "1F58975DD734BA9A", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:sylvan_hood)item(rootsclassic:sylvan_robe)item(rootsclassic:sylvan_tunic)item(rootsclassic:sylvan_boots)item(rootsclassic:wildwood_mask)item(rootsclassic:wildwood_plate)item(rootsclassic:wildwood_leggings)item(rootsclassic:wildwood_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 11.549999999999999d
+			x: -9.34d
+			y: -1.17d
 		}
 		{
 			dependencies: ["5DC5EBDECC668517"]
@@ -258,8 +270,8 @@
 			tasks: [
 				{ id: "36ECBE88DFDC8363", item: { count: 1, id: "rootsclassic:crystal_staff" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -10.19d
+			y: 0.18d
 		}
 		{
 			dependencies: ["333BCC1F905EEE5E"]
@@ -271,8 +283,8 @@
 			tasks: [
 				{ id: "710FB7B81D0830A5", item: { components: { "ftbfiltersystem:filter": "or(item(rootsclassic:vacuum_standing_stone)item(rootsclassic:repulsor_standing_stone)item(rootsclassic:accelerator_standing_stone)item(rootsclassic:grower_standing_stone)item(rootsclassic:healer_standing_stone)item(rootsclassic:entangler_standing_stone)item(rootsclassic:igniter_standing_stone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -5.67d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5873E6CE2B77D67D"]
@@ -285,8 +297,8 @@
 			tasks: [
 				{ id: "374DAAFB8DDCA8BD", item: { count: 1, id: "rootsclassic:engraved_blade" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -11.87d
+			y: -0.07d
 		}
 	]
 }

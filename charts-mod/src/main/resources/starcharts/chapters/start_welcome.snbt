@@ -7,6 +7,28 @@
 	group: "538559BEC52CED6F"
 	icon: { id: "minecraft:compass" }
 	id: "5006A7F68887F4B6"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "770CB8635D9361F4"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -0.57d
+			y: 4.25d
+		}
+		{
+			height: 5.366666666666666d
+			id: "5E791F763FDBB4F1"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: -2.73d
+			y: -2.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -22,7 +44,7 @@
 				{ id: "1B571B6438FA651D", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["74B23C7A55E51ED9"]
@@ -36,8 +58,8 @@
 			tasks: [
 				{ id: "54D00876A2557DA9", type: "checkmark" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.73d
+			y: -0.83d
 		}
 		{
 			dependencies: ["79646422BB575EA7"]
@@ -51,8 +73,8 @@
 			tasks: [
 				{ id: "72F389E7AD2C29CE", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 2.25d
+			y: -2.78d
 		}
 		{
 			dependencies: ["76191E303417F81D"]
@@ -64,8 +86,8 @@
 			tasks: [
 				{ id: "3CA0E3EED34DBF7F", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 0.52d
+			y: -2.51d
 		}
 		{
 			dependencies: ["76191E303417F81D"]
@@ -77,8 +99,8 @@
 			tasks: [
 				{ id: "59CCF30E321B8056", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: 3.16d
+			y: -4.27d
 		}
 		{
 			dependencies: ["79646422BB575EA7"]
@@ -90,8 +112,8 @@
 			tasks: [
 				{ id: "7FF8250E52359E04", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 3.37d
+			y: 0.9d
 		}
 		{
 			dependencies: ["5FC9A8FC0495AE64"]
@@ -104,8 +126,8 @@
 			tasks: [
 				{ id: "56F5E7FF9A970125", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 9.899999999999999d
+			x: 3.91d
+			y: 2.36d
 		}
 		{
 			dependencies: ["74B23C7A55E51ED9"]
@@ -119,8 +141,8 @@
 			tasks: [
 				{ id: "3102102D54EC149F", type: "checkmark" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -1.45d
+			y: 2.46d
 		}
 		{
 			dependencies: ["5187F03A75852703"]
@@ -134,8 +156,8 @@
 			tasks: [
 				{ id: "766157AE4BBE828A", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -3.39d
+			y: 1.97d
 		}
 		{
 			dependencies: ["5F14C39D29B9B3A9"]
@@ -147,8 +169,8 @@
 			tasks: [
 				{ id: "77DB98527DC51458", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -4.29d
+			y: 0.47d
 		}
 		{
 			dependencies: ["5F14C39D29B9B3A9"]
@@ -160,8 +182,8 @@
 			tasks: [
 				{ id: "3C87DE74B3AE81CC", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -3.94d
+			y: 3.58d
 		}
 		{
 			dependencies: ["32939E049A101196"]
@@ -176,8 +198,8 @@
 			tasks: [
 				{ id: "523600FC8440AE99", type: "checkmark" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -4.5d
+			y: 5.19d
 		}
 		{
 			dependencies: ["79646422BB575EA7"]
@@ -191,8 +213,8 @@
 			tasks: [
 				{ id: "786EB629D511F4BE", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.64d
+			y: -1.42d
 		}
 		{
 			dependencies: ["3C43B61671B82DF2"]
@@ -204,8 +226,8 @@
 			tasks: [
 				{ id: "770EB9AC2C5CCE51", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 4.23d
+			y: -3.12d
 		}
 		{
 			dependencies: ["3C43B61671B82DF2"]
@@ -217,8 +239,8 @@
 			tasks: [
 				{ id: "5873F7F021885215", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 5.25d
+			y: 0.23d
 		}
 		{
 			dependencies: ["3C43B61671B82DF2"]
@@ -232,8 +254,8 @@
 			tasks: [
 				{ id: "50ABF5F4E2BDD42C", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 6.41d
+			y: -1.96d
 		}
 		{
 			dependencies: ["79EE34B6E9EB11C5"]
@@ -246,8 +268,8 @@
 			tasks: [
 				{ id: "17DAE8870B0DFD88", type: "checkmark" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 8.03d
+			y: -2.45d
 		}
 		{
 			dependencies: ["5187F03A75852703"]
@@ -261,8 +283,8 @@
 			tasks: [
 				{ id: "14D4E273B32CE62D", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -0.57d
+			y: 4.25d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -274,8 +296,8 @@
 			tasks: [
 				{ id: "74D7F8AE81AF344B", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 0.78d
+			y: 2.93d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -287,8 +309,8 @@
 			tasks: [
 				{ id: "5CD03BC9276F9068", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 1.32d
+			y: 4.22d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -300,8 +322,8 @@
 			tasks: [
 				{ id: "70050A32BF08BF33", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 0.83d
+			y: 5.53d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -313,8 +335,8 @@
 			tasks: [
 				{ id: "382F29368129FA6E", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: -0.43d
+			y: 6.14d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -326,8 +348,8 @@
 			tasks: [
 				{ id: "7E2D4CBF1E846761", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: -1.76d
+			y: 5.72d
 		}
 		{
 			dependencies: ["18DC1DE5AAD5E96C"]
@@ -340,8 +362,8 @@
 			tasks: [
 				{ id: "50A45DDF596F72F5", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 11.549999999999999d
+			x: -2.44d
+			y: 4.5d
 		}
 		{
 			dependencies: ["74B23C7A55E51ED9"]
@@ -355,8 +377,8 @@
 			tasks: [
 				{ id: "32799D6487028ED1", type: "checkmark" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -2.73d
+			y: -2.5d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -368,8 +390,8 @@
 			tasks: [
 				{ id: "57661A985F50DDB6", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -2.89d
+			y: -0.22d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -381,8 +403,8 @@
 			tasks: [
 				{ id: "159D885CED5F9CDF", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -4.41d
+			y: -0.96d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -394,8 +416,8 @@
 			tasks: [
 				{ id: "33679F2EA9A288DD", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -5.01d
+			y: -2.53d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -407,8 +429,8 @@
 			tasks: [
 				{ id: "19E836F3B276A718", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: -4.37d
+			y: -4.09d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -420,8 +442,8 @@
 			tasks: [
 				{ id: "509C4CB20F521D32", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: -2.83d
+			y: -4.79d
 		}
 		{
 			dependencies: ["391649C86199D863"]
@@ -436,8 +458,8 @@
 			tasks: [
 				{ id: "1D15D6BF806C6E55", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 8.25d
+			x: -1.23d
+			y: -4.23d
 		}
 	]
 }

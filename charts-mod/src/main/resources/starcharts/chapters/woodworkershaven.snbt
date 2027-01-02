@@ -37,7 +37,7 @@
 			tasks: [
 				{ count: 8L, id: "70CE867B66BACBC7", item: { count: 1, id: "woodworkershaven:plank" }, type: "item" }
 			]
-			x: 2.0d
+			x: 1.9d
 			y: 0.0d
 		}
 		{
@@ -50,8 +50,8 @@
 			tasks: [
 				{ id: "3B00B5DB12059EC1", item: { count: 1, id: "woodworkershaven:carpenters_bench" }, type: "item" }
 			]
-			x: 2.0d
-			y: 1.5d
+			x: -1.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["12B7E61D713EBE1E"]
@@ -66,8 +66,8 @@
 				{ id: "567B119A05B03A73", item: { count: 1, id: "woodworkershaven:chisel" }, type: "item" }
 				{ id: "19CD6F77EB440642", item: { count: 1, id: "woodworkershaven:mallet" }, type: "item" }
 			]
-			x: 4.0d
-			y: 1.5d
+			x: -1.99d
+			y: 1.54d
 		}
 		{
 			dependencies: ["7B2CFE04DEA9B92E" "330B7C4A0F792076"]
@@ -82,8 +82,8 @@
 				{ count: 4L, id: "3520ADEC6E5BFC95", item: { count: 1, id: "woodworkershaven:leg" }, type: "item" }
 				{ count: 2L, id: "511B7A10D50E3D18", item: { count: 1, id: "woodworkershaven:front" }, type: "item" }
 			]
-			x: 6.0d
-			y: 0.0d
+			x: -1.77d
+			y: 3.08d
 		}
 		{
 			dependencies: ["12B7E61D713EBE1E"]
@@ -95,8 +95,8 @@
 			tasks: [
 				{ id: "118EF6BDAEE4966C", item: { count: 1, id: "woodworkershaven:pattern_book" }, type: "item" }
 			]
-			x: 6.0d
-			y: 1.5d
+			x: -2.98d
+			y: -1.13d
 		}
 		{
 			dependencies: ["3CCFD69747E13500" "50DB1EDE47A590FF"]
@@ -109,8 +109,8 @@
 			tasks: [
 				{ id: "313EDF65C783F865", type: "checkmark" }
 			]
-			x: 8.0d
-			y: 0.0d
+			x: -1.11d
+			y: 4.81d
 		}
 		{
 			dependencies: ["7516A9A9F512909C"]
@@ -122,8 +122,8 @@
 			tasks: [
 				{ count: 4L, id: "3D78F4B6B0DFD083", item: { count: 1, id: "woodworkershaven:cloth" }, type: "item" }
 			]
-			x: 10.0d
-			y: -1.5d
+			x: 0.67d
+			y: 4.29d
 		}
 		{
 			dependencies: ["7516A9A9F512909C"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ count: 4L, id: "71F71A62E14B6C25", item: { count: 1, id: "woodworkershaven:fitting" }, type: "item" }
 			]
-			x: 10.0d
-			y: 0.0d
+			x: -0.43d
+			y: 6.58d
 		}
 		{
 			dependencies: ["7516A9A9F512909C"]
@@ -148,8 +148,8 @@
 			tasks: [
 				{ id: "1492C8BDF6F4FAFB", item: { count: 1, id: "woodworkershaven:top" }, type: "item" }
 			]
-			x: 10.0d
-			y: 1.5d
+			x: -2.77d
+			y: 5.61d
 		}
 		{
 			dependencies: ["53407B33943FCD67"]
@@ -161,8 +161,8 @@
 			tasks: [
 				{ id: "1D5C5B53927E006A", item: { count: 1, id: "woodworkershaven:bulb" }, type: "item" }
 			]
-			x: 12.0d
-			y: -1.5d
+			x: 2.16d
+			y: 3.86d
 		}
 		{
 			dependencies: ["54E2186DA93DFC64"]
@@ -176,8 +176,8 @@
 				{ id: "376D30819F811A9D", item: { count: 1, id: "woodworkershaven:works" }, type: "item" }
 				{ id: "180F53CC15C2DC21", item: { count: 1, id: "woodworkershaven:enamel" }, type: "item" }
 			]
-			x: 12.0d
-			y: 1.5d
+			x: -4.16d
+			y: 6.29d
 		}
 		{
 			dependencies: ["5B36FBC7FF3AE1FD" "39FAC9545F370964" "1FE384A2319B20C9"]
@@ -190,8 +190,8 @@
 			tasks: [
 				{ id: "386B139930D6A72F", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 3.94d
+			y: 3.35d
 		}
 	]
 }

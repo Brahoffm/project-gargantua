@@ -7,6 +7,68 @@
 	group: "1D4B5A6E983D3482"
 	icon: { id: "minecraft:ender_eye" }
 	id: "51D6C6C2101FE6C9"
+	images: [
+		{
+			height: 7.933333333333334d
+			id: "336703D73844B865"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: 3.65d
+			y: 1.24d
+		}
+		{
+			height: 7.933333333333334d
+			id: "1DB76455E29C7854"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: 8.33d
+			y: 2.38d
+		}
+		{
+			height: 5.6000000000000005d
+			id: "7E49682206322225"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.6000000000000005d
+			x: -3.83d
+			y: -7.42d
+		}
+		{
+			height: 7.933333333333334d
+			id: "3D0E4F3874122C0F"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: -0.62d
+			y: 5.31d
+		}
+		{
+			height: 5.833333333333334d
+			id: "1F1479CE9C235836"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: -3.17d
+			y: 7.72d
+		}
+		{
+			height: 6.066666666666667d
+			id: "5570A7586050B055"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.066666666666667d
+			x: 3.13d
+			y: -4.34d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -22,7 +84,7 @@
 				{ id: "366C365431020D75", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
@@ -36,8 +98,8 @@
 			tasks: [
 				{ dimension: "twilightforest:twilight_forest", id: "122420CD97063467", type: "dimension" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 3.65d
+			y: 1.24d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -49,8 +111,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_under_the_evening_sky", id: "3BBE79613647F2C8", type: "biome" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 3.12d
+			y: -2.11d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -62,8 +124,8 @@
 			tasks: [
 				{ biome: "twilightforest:firefly_forest", id: "5111355601D9F539", type: "biome" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 4.56d
+			y: -2.03d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -75,8 +137,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_mushroom_forest", id: "1DDD47F30330E22C", type: "biome" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 3.82d
+			y: 4.62d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -88,8 +150,8 @@
 			tasks: [
 				{ biome: "twilightforest:enchanted_forest", id: "1E9AA8EB32FF5363", type: "biome" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 2.39d
+			y: 4.39d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -101,8 +163,8 @@
 			tasks: [
 				{ biome: "twilightforest:spooky_forest", id: "757C84F887965C3C", type: "biome" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 1.19d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3375DAA6C485152B"]
@@ -117,8 +179,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_hollow_hill", id: "38DB0AC05D1D301F", type: "structure" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 5.63d
+			y: 1.46d
 		}
 		{
 			dependencies: ["34B3C11814361E72"]
@@ -130,8 +192,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_hollow_tree", id: "1FE89D9C43758500", type: "structure" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 5.0d
+			y: -0.17d
 		}
 		{
 			dependencies: ["34B3C11814361E72"]
@@ -143,8 +205,8 @@
 			tasks: [
 				{ structure: "twilightforest:hedge_maze", id: "3CF9AA14FCD3B56F", type: "structure" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 6.85d
+			y: 0.2d
 		}
 		{
 			dependencies: ["34B3C11814361E72"]
@@ -156,8 +218,8 @@
 			tasks: [
 				{ structure: "twilightforest:quest_grove", id: "1FFACAC63220BDCD", type: "structure" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 5.82d
+			y: 3.2d
 		}
 		{
 			dependencies: ["34B3C11814361E72"]
@@ -172,8 +234,8 @@
 			tasks: [
 				{ structure: "twilightforest:naga_courtyard", id: "7D57E76818327A19", type: "structure" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 8.33d
+			y: 2.38d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -185,8 +247,8 @@
 			tasks: [
 				{ structure: "twilightforest:lich_tower", id: "3CEF6332E84AB655", type: "structure" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 7.93d
+			y: -1.03d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -198,8 +260,8 @@
 			tasks: [
 				{ structure: "twilightforest:labyrinth", id: "5777CC8CBF5721C7", type: "structure" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 9.63d
+			y: -0.79d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -211,8 +273,8 @@
 			tasks: [
 				{ structure: "twilightforest:hydra_lair", id: "303DFA698860AEA9", type: "structure" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 11.0d
+			y: 0.23d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -224,8 +286,8 @@
 			tasks: [
 				{ structure: "twilightforest:knight_stronghold", id: "769385347F90283E", type: "structure" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 11.71d
+			y: 1.79d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -237,8 +299,8 @@
 			tasks: [
 				{ structure: "twilightforest:dark_tower", id: "3CB626A9AA0F13E9", type: "structure" }
 			]
-			x: 10.5d
-			y: 6.6d
+			x: 11.58d
+			y: 3.49d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -250,8 +312,8 @@
 			tasks: [
 				{ structure: "twilightforest:yeti_cave", id: "33F78B417E5AAF5D", type: "structure" }
 			]
-			x: 10.5d
-			y: 8.25d
+			x: 10.63d
+			y: 4.92d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -263,8 +325,8 @@
 			tasks: [
 				{ structure: "twilightforest:aurora_palace", id: "536CD5EFC2F8F3F1", type: "structure" }
 			]
-			x: 10.5d
-			y: 9.899999999999999d
+			x: 9.12d
+			y: 5.72d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -276,8 +338,8 @@
 			tasks: [
 				{ structure: "twilightforest:troll_cave", id: "5E6215DCA248F443", type: "structure" }
 			]
-			x: 10.5d
-			y: 11.549999999999999d
+			x: 7.41d
+			y: 5.69d
 		}
 		{
 			dependencies: ["3DB50323B5D3C321"]
@@ -293,8 +355,8 @@
 			tasks: [
 				{ structure: "twilightforest:final_castle", id: "51B53081C9B28298", type: "structure" }
 			]
-			x: 10.5d
-			y: 13.2d
+			x: 5.93d
+			y: 4.83d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
@@ -308,8 +370,8 @@
 			tasks: [
 				{ dimension: "aether:the_aether", id: "7ABB67141F5429B8", type: "dimension" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -5.4d
+			y: 2.26d
 		}
 		{
 			dependencies: ["1F10F08079FB52EA"]
@@ -321,8 +383,8 @@
 			tasks: [
 				{ biome: "aether:skyroot_meadow", id: "32CDC42C8C26233E", type: "biome" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -5.06d
+			y: 4.13d
 		}
 		{
 			dependencies: ["1F10F08079FB52EA"]
@@ -334,8 +396,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_skyroot_woods", id: "58E909324FCCAC78", type: "biome" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: -6.95d
+			y: 3.35d
 		}
 		{
 			dependencies: ["1F10F08079FB52EA"]
@@ -347,8 +409,8 @@
 			tasks: [
 				{ structure: "aether:large_aercloud", id: "3EBB419DFE4C7414", type: "structure" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: -5.24d
+			y: 0.36d
 		}
 		{
 			dependencies: ["1F10F08079FB52EA"]
@@ -363,8 +425,8 @@
 			tasks: [
 				{ structure: "aether:bronze_dungeon", id: "3A9D01BD0ADA13F5", type: "structure" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -7.13d
+			y: 1.26d
 		}
 		{
 			dependencies: ["586A7A99769AB3DE"]
@@ -376,8 +438,8 @@
 			tasks: [
 				{ structure: "aether:silver_dungeon", id: "1D269AD154F706B9", type: "structure" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -8.56d
+			y: 2.27d
 		}
 		{
 			dependencies: ["586A7A99769AB3DE"]
@@ -391,12 +453,11 @@
 			tasks: [
 				{ structure: "aether:gold_dungeon", id: "573CF9C4BBEFB1DC", type: "structure" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: -6.99d
+			y: -0.48d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
-			hide_dependency_lines: true
 			icon: { id: "undergarden:catalyst" }
 			id: "7D5B0E88334ECC69"
 			rewards: [
@@ -407,8 +468,8 @@
 			tasks: [
 				{ dimension: "undergarden:undergarden", id: "1F71BA3C8DBA3CF5", type: "dimension" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -3.83d
+			y: -7.42d
 		}
 		{
 			dependencies: ["7D5B0E88334ECC69"]
@@ -420,8 +481,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_smogstem_forest", id: "30828F6193A19700", type: "biome" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: -2.83d
+			y: -5.26d
 		}
 		{
 			dependencies: ["7D5B0E88334ECC69"]
@@ -433,8 +494,8 @@
 			tasks: [
 				{ biome: "undergarden:wigglewood_forest", id: "11FDAC0F913C07DE", type: "biome" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: -4.26d
+			y: -5.08d
 		}
 		{
 			dependencies: ["7D5B0E88334ECC69"]
@@ -446,8 +507,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_gronglegrowth", id: "3247412FFA6237EF", type: "biome" }
 			]
-			x: 14.0d
-			y: 11.549999999999999d
+			x: -4.44d
+			y: -9.72d
 		}
 		{
 			dependencies: ["7D5B0E88334ECC69"]
@@ -459,8 +520,8 @@
 			tasks: [
 				{ biome: "undergarden:rogdorium_grove", id: "7B5C0B737EEEDED9", type: "biome" }
 			]
-			x: 14.0d
-			y: 13.2d
+			x: -3.01d
+			y: -9.65d
 		}
 		{
 			dependencies: ["7D5B0E88334ECC69"]
@@ -475,8 +536,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_mushroom_bogs", id: "55300E31857BB6FF", type: "biome" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: -6.33d
+			y: -7.32d
 		}
 		{
 			dependencies: ["72DFB69100D8A4F6"]
@@ -488,8 +549,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_frostfields", id: "19063AF82B1A1576", type: "biome" }
 			]
-			x: 15.75d
-			y: 8.25d
+			x: -6.03d
+			y: -5.6d
 		}
 		{
 			dependencies: ["72DFB69100D8A4F6"]
@@ -501,8 +562,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_ancient_sea", id: "19A24DE5757978B1", type: "biome" }
 			]
-			x: 15.75d
-			y: 9.899999999999999d
+			x: -7.76d
+			y: -6.32d
 		}
 		{
 			dependencies: ["72DFB69100D8A4F6"]
@@ -514,8 +575,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_smog_spires", id: "5C308C09161F5D2D", type: "biome" }
 			]
-			x: 15.75d
-			y: 11.549999999999999d
+			x: -6.17d
+			y: -9.06d
 		}
 		{
 			dependencies: ["72DFB69100D8A4F6"]
@@ -530,8 +591,8 @@
 			tasks: [
 				{ structure: "undergarden:denizen_camp", id: "7D196BDFEC49EFF6", type: "structure" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: -7.92d
+			y: -8.25d
 		}
 		{
 			dependencies: ["3E6C1DF96738318F"]
@@ -543,8 +604,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_what_they_left", id: "550E53F758979E0E", type: "structure" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: -9.36d
+			y: -7.25d
 		}
 		{
 			dependencies: ["3E6C1DF96738318F"]
@@ -558,8 +619,8 @@
 			tasks: [
 				{ structure: "undergarden:catacombs", id: "7D31E16D26EC4EE1", type: "structure" }
 			]
-			x: 17.5d
-			y: 8.25d
+			x: -7.76d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
@@ -573,8 +634,8 @@
 			tasks: [
 				{ dimension: "the_bumblezone:the_bumblezone", id: "745F1FAE1180E31A", type: "dimension" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -0.62d
+			y: 5.31d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -586,8 +647,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_hive_wall", id: "5670C3B01889FAB5", type: "biome" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 2.59d
+			y: 6.42d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -599,8 +660,8 @@
 			tasks: [
 				{ biome: "the_bumblezone:sugar_water_floor", id: "50EBE7CA3330CE99", type: "biome" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 1.83d
+			y: 7.65d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -612,8 +673,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_pollinated_fields", id: "15F5B5C3DBDFC4A5", type: "biome" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 0.63d
+			y: 8.46d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -625,8 +686,8 @@
 			tasks: [
 				{ biome: "the_bumblezone:floral_meadow", id: "5EDC2AF9FFC07D18", type: "biome" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: -3.69d
+			y: 3.88d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -638,8 +699,8 @@
 			tasks: [
 				{ biome: "the_bumblezone:crystal_canyon", id: "7CC2E31CD64A97BC", type: "biome" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: -2.81d
+			y: 2.73d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -651,8 +712,8 @@
 			tasks: [
 				{ biome: "the_bumblezone:howling_constructs", id: "7EEC55781AD26072", type: "biome" }
 			]
-			x: 21.0d
-			y: 9.899999999999999d
+			x: -1.54d
+			y: 2.05d
 		}
 		{
 			dependencies: ["370DA18971AC2B65"]
@@ -667,8 +728,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_honey_running", id: "3C75A26770102999", type: "structure" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -3.17d
+			y: 7.72d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -680,8 +741,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_guests", id: "1D8A1B7004A65071", type: "structure" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: -0.84d
+			y: 8.7d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -693,8 +754,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_shrines_of_the_hive", id: "366B1F73C064CADE", type: "structure" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: -1.74d
+			y: 9.79d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -706,8 +767,8 @@
 			tasks: [
 				{ structure: "the_bumblezone:pirate_ship", id: "33164A29AF0214FB", type: "structure" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: -3.07d
+			y: 10.24d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -719,8 +780,8 @@
 			tasks: [
 				{ structure: "the_bumblezone:cell_maze", id: "155D505180ADBB9B", type: "structure" }
 			]
-			x: 22.75d
-			y: 6.6d
+			x: -4.44d
+			y: 9.89d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -732,8 +793,8 @@
 			tasks: [
 				{ structure: "the_bumblezone:subway", id: "14E946FC7C004E2F", type: "structure" }
 			]
-			x: 22.75d
-			y: 8.25d
+			x: -5.68d
+			y: 7.48d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -745,8 +806,8 @@
 			tasks: [
 				{ structure: "the_bumblezone:dance_floor", id: "180AA73EE016FA96", type: "structure" }
 			]
-			x: 22.75d
-			y: 9.899999999999999d
+			x: -5.16d
+			y: 6.17d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -758,8 +819,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_games", id: "14EA5E984A046CEF", type: "structure" }
 			]
-			x: 22.75d
-			y: 11.549999999999999d
+			x: -4.01d
+			y: 5.34d
 		}
 		{
 			dependencies: ["76B564929CF0D18C"]
@@ -774,8 +835,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_high_places", id: "328C809C5D7ED2E1", type: "structure" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -5.7d
+			y: 9.01d
 		}
 		{
 			dependencies: ["5077835328E78760"]
@@ -787,8 +848,8 @@
 			tasks: [
 				{ structure: "the_bumblezone:throne_pillar", id: "727C866E278FAD02", type: "structure" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -5.64d
+			y: 10.76d
 		}
 		{
 			dependencies: ["5077835328E78760"]
@@ -802,8 +863,8 @@
 			tasks: [
 				{ structure: "#starcharts:find_sempiternal_sanctum", id: "3E1D3F771ED74347", type: "structure" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -7.08d
+			y: 7.94d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
@@ -817,8 +878,8 @@
 			tasks: [
 				{ dimension: "eternal_starlight:starlight", id: "36965E107158817F", type: "dimension" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 3.13d
+			y: -4.34d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -830,8 +891,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_starlight_forest", id: "5148330CF70CBEAA", type: "biome" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 1.55d
+			y: -2.22d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -843,8 +904,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_permafrost", id: "1392626FB24DF095", type: "biome" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 0.67d
+			y: -3.36d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -856,8 +917,8 @@
 			tasks: [
 				{ biome: "eternal_starlight:dark_swamp", id: "70143C433905E52A", type: "biome" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: 4.11d
+			y: -6.8d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -869,8 +930,8 @@
 			tasks: [
 				{ biome: "eternal_starlight:scarlet_forest", id: "3C25A209600395CD", type: "biome" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: 5.25d
+			y: -5.92d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -882,8 +943,8 @@
 			tasks: [
 				{ biome: "eternal_starlight:torreya_forest", id: "35E1A2D864A4ABB0", type: "biome" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: 5.76d
+			y: -4.57d
 		}
 		{
 			dependencies: ["39117DFC81A57A16"]
@@ -898,8 +959,8 @@
 			tasks: [
 				{ biome: "eternal_starlight:crystallized_desert", id: "5CD57223A94166E9", type: "biome" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 1.01d
+			y: -6.46d
 		}
 		{
 			dependencies: ["55E154B5567311A8"]
@@ -911,8 +972,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_umbral_plains", id: "5A252BEE5C7F9531", type: "biome" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 0.11d
+			y: -4.96d
 		}
 		{
 			dependencies: ["55E154B5567311A8"]
@@ -924,8 +985,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_starlit_sea", id: "5D29C9283A33D2C2", type: "biome" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: -0.73d
+			y: -6.25d
 		}
 		{
 			dependencies: ["55E154B5567311A8"]
@@ -937,8 +998,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_the_abyss", id: "572AF02DF45A8341", type: "biome" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: 1.22d
+			y: -8.2d
 		}
 		{
 			dependencies: ["55E154B5567311A8"]
@@ -950,8 +1011,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_isles", id: "5636DC584FB54E15", type: "biome" }
 			]
-			x: 29.75d
-			y: 6.6d
+			x: 2.51d
+			y: -7.36d
 		}
 		{
 			dependencies: ["55E154B5567311A8"]
@@ -966,8 +1027,8 @@
 			tasks: [
 				{ structure: "eternal_starlight:golem_forge", id: "5F2F602D773687E9", type: "structure" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -0.3d
+			y: -7.77d
 		}
 		{
 			dependencies: ["398C50FB0B711926"]
@@ -979,8 +1040,8 @@
 			tasks: [
 				{ structure: "eternal_starlight:cursed_garden", id: "1E5408DF4ADE2CEF", type: "structure" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -1.95d
+			y: -7.17d
 		}
 		{
 			dependencies: ["398C50FB0B711926"]
@@ -994,12 +1055,11 @@
 			tasks: [
 				{ structure: "eternal_starlight:stranghoul_den", id: "71428DBB17EF5088", type: "structure" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: 0.3d
+			y: -9.41d
 		}
 		{
 			dependencies: ["3D6A4BA1AFA17D92"]
-			hide_dependency_lines: true
 			icon: { id: "deeperdarker:heart_of_the_deep" }
 			id: "3C0243066293EBF0"
 			rewards: [
@@ -1010,8 +1070,8 @@
 			tasks: [
 				{ dimension: "deeperdarker:otherside", id: "34E52C549EAD747D", type: "dimension" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -5.62d
+			y: -1.64d
 		}
 		{
 			dependencies: ["3C0243066293EBF0"]
@@ -1023,8 +1083,8 @@
 			tasks: [
 				{ biome: "deeperdarker:echoing_forest", id: "302495F891253509", type: "biome" }
 			]
-			x: 28.0d
-			y: 9.899999999999999d
+			x: -7.64d
+			y: -1.95d
 		}
 		{
 			dependencies: ["3C0243066293EBF0"]
@@ -1036,8 +1096,8 @@
 			tasks: [
 				{ biome: "deeperdarker:blooming_caverns", id: "3013373D47A5CE4D", type: "biome" }
 			]
-			x: 28.0d
-			y: 11.549999999999999d
+			x: -6.19d
+			y: -3.61d
 		}
 		{
 			dependencies: ["3C0243066293EBF0"]
@@ -1049,8 +1109,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_deeplands", id: "70B7863BCC585FBA", type: "biome" }
 			]
-			x: 28.0d
-			y: 13.2d
+			x: -4.07d
+			y: -2.99d
 		}
 		{
 			dependencies: ["3C0243066293EBF0"]
@@ -1066,8 +1126,8 @@
 			tasks: [
 				{ structure: "deeperdarker:ancient_temple", id: "74BEFC32B59C9D51", type: "structure" }
 			]
-			x: 28.0d
-			y: 14.85d
+			x: -3.74d
+			y: -0.81d
 		}
 	]
 }

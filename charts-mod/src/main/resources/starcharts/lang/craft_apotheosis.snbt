@@ -43,7 +43,7 @@
 	quest.37C55241BE64DEF4.quest_desc: ["From common loot."]
 	quest.37C55241BE64DEF4.title: "Common"
 	quest.385B58D991AD9386.quest_desc: ["It keeps things steady."]
-	quest.399226B985932ED4.quest_desc: ["The heart of the sea, in a shelf."]
+	quest.399226B985932ED4.quest_desc: ["The {*:heart of the sea}, in a shelf."]
 	quest.39F2E60B5AA12D89.quest_desc: ["Prismarine in the wood."]
 	quest.3AEA697E7B6361D9.quest_desc: ["Take loot apart."]
 	quest.3AEA697E7B6361D9.title: "&dAffixes and gems"

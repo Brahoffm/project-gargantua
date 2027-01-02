@@ -38,7 +38,7 @@
 	quest.1D112F8BF5CBDF7D.title: "Games"
 	quest.1E7147B608D8B176.quest_desc: ["You will sneeze."]
 	quest.1E7147B608D8B176.title: "Pollinated Fields"
-	quest.1F10F08079FB52EA.quest_desc: ["Water in a glowstone gate. Step carefully: it is a long way down."]
+	quest.1F10F08079FB52EA.quest_desc: ["Water in a {*:glowstone} gate. Step carefully: it is a long way down."]
 	quest.1F10F08079FB52EA.title: "&bThe Aether"
 	quest.306C119D2A0DC52C.quest_desc: ["Taller than the trees."]
 	quest.306C119D2A0DC52C.title: "Mushroom Forest"
@@ -48,7 +48,7 @@
 	quest.32DC29E89A71919E.title: "Smogstem Forest"
 	quest.32E00A7D4FF7B39B.quest_desc: ["Something floats at the very top."]
 	quest.32E00A7D4FF7B39B.title: "Dark Tower"
-	quest.3375DAA6C485152B.quest_desc: ["Flowers around a pool, and a diamond."]
+	quest.3375DAA6C485152B.quest_desc: ["Flowers around a pool, and a {*:diamond}."]
 	quest.3375DAA6C485152B.title: "&2The Twilight Forest"
 	quest.34B3C11814361E72.quest_desc: ["The hill is full of ore, and of those who dug it out."]
 	quest.34B3C11814361E72.title: "Hollow Hill"

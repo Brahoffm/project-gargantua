@@ -1,6 +1,6 @@
 {
 	chapter.33A21E46735F01DA.title: "&4Neo Vitae"
-	quest.132DF708249FAE8D.quest_desc: ["Second altar. An emerald."]
+	quest.132DF708249FAE8D.quest_desc: ["Second altar. An {*:emerald}."]
 	quest.15C947E9990297A9.quest_desc: ["Out."]
 	quest.1849437259E07213.quest_desc: ["One stone, a block on top, and something small happens."]
 	quest.18B5DE8E1C620FFA.quest_desc: ["Of the one nobody names."]
@@ -19,7 +19,7 @@
 	quest.1C60D4257176B44B.quest_desc: ["For anything."]
 	quest.1CB4D402A8B66437.quest_desc: ["Holds the place."]
 	quest.1D6D0035443637B5.quest_desc: ["More at a time."]
-	quest.1DE926F31CB12EBD.quest_desc: ["Water without a bucket, a leap, a light, a magnet. Each use costs blood."]
+	quest.1DE926F31CB12EBD.quest_desc: ["Water without a {*:bucket}, a leap, a light, a magnet. Each use costs blood."]
 	quest.1DE926F31CB12EBD.title: "Sigils"
 	quest.3086A17E1442C584.quest_desc: ["Stone, soaked."]
 	quest.30A1B540A27C3BD2.quest_desc: ["A furnace that burns you."]
@@ -76,7 +76,7 @@
 	quest.75249E46E787B74C.quest_desc: ["For stone, for trees, for a whole vein."]
 	quest.75249E46E787B74C.title: "Charges"
 	quest.7A0B2E4375ECB9F1.quest_desc: ["For liquids."]
-	quest.7B5A49EB12DE301B.quest_desc: ["A diamond. It ties the altar to you."]
+	quest.7B5A49EB12DE301B.quest_desc: ["A {*:diamond}. It ties the altar to you."]
 	quest.7C3367C77729DFA8.quest_desc: ["Swaps two places, blocks and all."]
 	quest.7C43560F22FD5082.quest_desc: ["One runs them all."]
 	quest.7C740BD51E090270.quest_desc: ["Draws the sign of air on a stone."]

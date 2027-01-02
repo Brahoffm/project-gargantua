@@ -16,7 +16,7 @@
 	quest.1612E1255F70E62B.title: "&dArs Nouveau"
 	quest.1614DE3B505C7996.quest_desc: ["Up you go."]
 	quest.16397F68744FC982.quest_desc: ["Fill its shelves."]
-	quest.166090265C29B9D3.quest_desc: ["The third. It wants a Nether Star and more."]
+	quest.166090265C29B9D3.quest_desc: ["The third. It wants a {*:Nether Star} and more."]
 	quest.166BFE6CD40FDB44.quest_desc: ["Throws them."]
 	quest.16B0ED2109498777.quest_desc: ["In the middle."]
 	quest.16B0ED2109498777.title: "Arcanist"
@@ -60,7 +60,7 @@
 	quest.3DF0A24E5EDF56C8.quest_desc: ["Three at a time."]
 	quest.3EDBECC764DB4487.quest_desc: ["Blocks from a spell carry it on."]
 	quest.50C96EF85D16E750.quest_desc: ["Carry the sun."]
-	quest.50F7F14CB55170D9.quest_desc: ["Sends Source on. Set the way with a Dominion Wand."]
+	quest.50F7F14CB55170D9.quest_desc: ["Sends Source on. Set the way with a {*:Dominion Wand}."]
 	quest.510DEFBDA12F44FC.quest_desc: ["Eight sips."]
 	quest.532DBFC766CF9884.quest_desc: ["A small world on a table, with your real one in it."]
 	quest.53A716718F57229C.quest_desc: ["Light, and full of magic."]
@@ -73,7 +73,7 @@
 	quest.55B58AF3C6E073AF.quest_desc: ["Calls what no one should call. The Chimera drops what the third book needs."]
 	quest.55F522A91D18E59E.quest_desc: ["Pulls more than fish."]
 	quest.56CF26CA63681DCE.quest_desc: ["For scrolls."]
-	quest.589F42DA0E667614.quest_desc: ["Potions, by the bucket."]
+	quest.589F42DA0E667614.quest_desc: ["Potions, by the {*:bucket}."]
 	quest.58DEACF723DA4E8C.quest_desc: ["Burns fuel, best of all archwood."]
 	quest.5944ACACF86E4517.quest_desc: ["Sews threads into armour."]
 	quest.59B03CF0F111B209.quest_desc: ["Bends a flying spell."]
@@ -104,7 +104,7 @@
 	quest.7843115EA78A5B02.quest_desc: ["A level in your pocket."]
 	quest.78AD343769119D3A.quest_desc: ["Shoots spells."]
 	quest.79184F01E348E4CE.quest_desc: ["Tends amethyst."]
-	quest.791F1F652213AA81.quest_desc: ["Give a wild one a gold nugget. It carries your things from chest to chest."]
+	quest.791F1F652213AA81.quest_desc: ["Give a wild one a {*:gold nugget}. It carries your things from chest to chest."]
 	quest.791F1F652213AA81.title: "&dFriends"
 	quest.7A01734E7C07ABDE.quest_desc: ["Fly, as long as it burns."]
 	quest.7A963A1AE768D11E.quest_desc: ["Lives in the lectern and brings what you ask."]

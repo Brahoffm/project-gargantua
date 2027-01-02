@@ -6,6 +6,18 @@
 	group: "77784ED5E07714B9"
 	icon: { id: "productivemetalworks:black_foundry_controller" }
 	id: "7D10B72DC175622A"
+	images: [
+		{
+			height: 7.933333333333334d
+			id: "5574CC078D24007D"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: 2.19d
+			y: 1.83d
+		}
+	]
 	order_index: 14
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ count: 8L, id: "5C8A78E1313DA4EE", item: { count: 1, id: "productivemetalworks:fire_clay" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7EC5D283B1ECF794"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ count: 8L, id: "3E0F5AC7C4B789EE", item: { count: 1, id: "productivemetalworks:fire_brick" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.19d
+			y: 1.83d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -46,8 +58,8 @@
 			tasks: [
 				{ count: 16L, id: "53905B1E16D7B1C0", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_fire_bricks)item(productivemetalworks:white_fire_bricks))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 1.85d
+			y: -1.59d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -62,8 +74,8 @@
 			tasks: [
 				{ id: "336490D988F2DB83", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_controller)item(productivemetalworks:white_foundry_controller))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 3.54d
+			y: -1.33d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -75,8 +87,8 @@
 			tasks: [
 				{ id: "3A0C13F90FA7E90E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_tank)item(productivemetalworks:white_foundry_tank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 4.89d
+			y: -0.28d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -88,8 +100,8 @@
 			tasks: [
 				{ id: "1842E7576CAE299E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_drain)item(productivemetalworks:white_foundry_drain))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 5.58d
+			y: 1.29d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -101,8 +113,8 @@
 			tasks: [
 				{ id: "31D9524750D64E0F", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:black_foundry_window)item(productivemetalworks:white_foundry_window))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 4.45d
+			y: 4.41d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -113,8 +125,8 @@
 			tasks: [
 				{ id: "79E4A19F96627375", item: { count: 1, id: "productivemetalworks:foundry_tap" }, type: "item" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 2.92d
+			y: 5.18d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
@@ -128,12 +140,11 @@
 			tasks: [
 				{ id: "7353CCCC6294B1EC", item: { count: 1, id: "productivemetalworks:casting_table" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 5.95d
+			y: 3.18d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
-			hide_dependency_lines: true
 			id: "78205B627C9D19EE"
 			rewards: [
 				{ id: "36F4BBB48511B537", type: "xp", xp: 50 }
@@ -141,8 +152,8 @@
 			tasks: [
 				{ id: "17FEFD73B945D334", item: { count: 1, id: "productivemetalworks:casting_basin" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 1.21d
+			y: 5.12d
 		}
 		{
 			dependencies: ["7AF4224C28FCE8B4"]
@@ -153,8 +164,8 @@
 			tasks: [
 				{ id: "15E55C91D74C30CF", item: { count: 1, id: "productivemetalworks:ingot_cast" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 7.22d
+			y: 2.06d
 		}
 		{
 			dependencies: ["7AF4224C28FCE8B4"]
@@ -166,12 +177,11 @@
 			tasks: [
 				{ id: "77B8F42998034A9E", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:gem_cast)item(productivemetalworks:plate_cast)item(productivemetalworks:rod_cast)item(productivemetalworks:gear_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 6.0d
+			y: 4.93d
 		}
 		{
 			dependencies: ["3C424CFBFD525ADD"]
-			hide_dependency_lines: true
 			icon: { id: "productivemetalworks:powered_heating_coil" }
 			id: "1A08D8139FC6C082"
 			rewards: [
@@ -183,8 +193,8 @@
 			tasks: [
 				{ id: "306CAD4438486BCF", item: { components: { "ftbfiltersystem:filter": "or(item(productivemetalworks:liquid_heating_coil)item(productivemetalworks:powered_heating_coil)item(productivemetalworks:high_powered_heating_coil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: -0.26d
+			y: 4.24d
 		}
 		{
 			dependencies: ["1F2F5A70334C189A"]
@@ -197,8 +207,8 @@
 			tasks: [
 				{ id: "5251F1EE79F49545", item: { count: 1, id: "productivemetalworks:meat_ingot" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 8.38d
+			y: 1.03d
 		}
 		{
 			dependencies: ["7EC5D283B1ECF794"]
@@ -212,8 +222,8 @@
 			tasks: [
 				{ id: "54E1FDA74E6CB485", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:pickaxe_cast)item(sgearmetalworks:axe_cast)item(sgearmetalworks:shovel_cast)item(sgearmetalworks:sword_cast)item(sgearmetalworks:hoe_cast)item(sgearmetalworks:hammer_cast)item(sgearmetalworks:katana_cast)item(sgearmetalworks:spear_cast)item(sgearmetalworks:dagger_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -2.19d
+			y: -1.83d
 		}
 		{
 			dependencies: ["1DDE706CC6B54355"]
@@ -225,8 +235,8 @@
 			tasks: [
 				{ id: "16A73C23269EE086", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:helmet_cast)item(sgearmetalworks:chestplate_cast)item(sgearmetalworks:leggings_cast)item(sgearmetalworks:boots_cast)item(sgearmetalworks:shield_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -2.99d
+			y: -0.1d
 		}
 		{
 			dependencies: ["1DDE706CC6B54355"]
@@ -240,8 +250,8 @@
 			tasks: [
 				{ id: "552B69E3D636B0ED", item: { components: { "ftbfiltersystem:filter": "or(item(sgearmetalworks:ring_cast)item(sgearmetalworks:bracelet_cast)item(sgearmetalworks:necklace_cast))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -3.0d
+			y: -3.55d
 		}
 	]
 }

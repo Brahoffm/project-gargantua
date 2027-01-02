@@ -10,7 +10,7 @@
 	quest.141C36853D6EAE45.quest_desc: ["All in one box."]
 	quest.143DE0AA928FDBE1.quest_desc: ["Cut grass for straw, and much more."]
 	quest.143DE0AA928FDBE1.title: "&aFarmer's Delight"
-	quest.15C714BA55991E12.quest_desc: ["Rice and a bowl. It goes with everything."]
+	quest.15C714BA55991E12.quest_desc: ["{*:Rice} and a bowl. It goes with everything."]
 	quest.15C714BA55991E12.title: "&aFrom the pot"
 	quest.163B405A65BCF02E.quest_desc: ["With meat and milk."]
 	quest.1724C22996D945DB.quest_desc: ["Cut it up."]
@@ -35,11 +35,11 @@
 	quest.31A359EB1471D812.quest_desc: ["They stay when you craft."]
 	quest.31A359EB1471D812.title: "Kitchen tools"
 	quest.32D434180F3BD829.quest_desc: ["Whatever the field gives."]
-	quest.33D09A37E3403702.quest_desc: ["Onion, tomato, beetroot. No meat."]
+	quest.33D09A37E3403702.quest_desc: ["{*:Onion}, tomato, beetroot. No meat."]
 	quest.34CD12323A39C5C1.quest_desc: ["Mind the thorns."]
 	quest.362A820D6CFDFAFD.quest_desc: ["For when you are ill."]
 	quest.364574815B20EABC.quest_desc: ["On the stove. Bowls beside it."]
-	quest.36B3A82EED729EA5.quest_desc: ["Flour, dough, butter, cheese."]
+	quest.36B3A82EED729EA5.quest_desc: ["{*:Flour}, dough, butter, cheese."]
 	quest.36B3A82EED729EA5.title: "The basics"
 	quest.39C70C6578BD72E2.quest_desc: ["Plants grow on their own here."]
 	quest.3BD5782D01AA67B9.quest_desc: ["Fold it well, and it is worth more."]
@@ -63,9 +63,9 @@
 	quest.59E243D1774690D3.quest_desc: ["Each for something."]
 	quest.59E243D1774690D3.title: "Hooks"
 	quest.5ABC9C87D83B9499.quest_desc: ["It takes time."]
-	quest.5B04E0FFAA63E156.quest_desc: ["Rice, seaweed, fish."]
+	quest.5B04E0FFAA63E156.quest_desc: ["{*:Rice}, seaweed, fish."]
 	quest.5B04E0FFAA63E156.title: "Sushi Go Crafting"
-	quest.5B3DFA33043128C0.quest_desc: ["Pasta, egg, pork and kelp."]
+	quest.5B3DFA33043128C0.quest_desc: ["{*:Pasta}, egg, pork and kelp."]
 	quest.5BC19EEF70F7FC96.quest_desc: ["Each water has its own."]
 	quest.5BC19EEF70F7FC96.title: "Fish"
 	quest.5BE32D7381F2973F.quest_desc: ["A rod that takes hook, line and bait."]

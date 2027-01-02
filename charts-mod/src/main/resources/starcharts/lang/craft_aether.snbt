@@ -11,9 +11,9 @@
 	quest.18751A7A3ECBB0AB.quest_desc: ["It lies at the bottom of islands."]
 	quest.18C51B3BC6B4FC83.quest_desc: ["Move the sun."]
 	quest.1AF6F8D2B3CDE64D.quest_desc: ["Stone of the islands."]
-	quest.1C237EC93B591041.quest_desc: ["Build a gate of glowstone like one to the Nether, and pour water in. Mind the edge."]
+	quest.1C237EC93B591041.quest_desc: ["Build a gate of {*:glowstone} like one to the Nether, and pour water in. Mind the edge."]
 	quest.1C237EC93B591041.title: "&bThe Aether"
-	quest.1DBF09B45831E7F5.quest_desc: ["Wood that gives twice as much to a Skyroot axe."]
+	quest.1DBF09B45831E7F5.quest_desc: ["Wood that gives twice as much to a {*:Skyroot axe}."]
 	quest.1DBF09B45831E7F5.title: "&bHigh ground"
 	quest.1DF9E3AEF0700BEC.quest_desc: ["Moas love it."]
 	quest.1E32F9E8774E1B4C.quest_desc: ["The more worn, the harder."]
@@ -47,6 +47,6 @@
 	quest.72402300A96B59D5.quest_desc: ["Never go without one."]
 	quest.72402300A96B59D5.title: "Parachute"
 	quest.72EE502478396A41.quest_desc: ["Then their queen will fight you."]
-	quest.7516D8C44DC8B63C.quest_desc: ["A dart in a skyroot bucket of poison."]
+	quest.7516D8C44DC8B63C.quest_desc: ["A dart in a skyroot {*:bucket} of poison."]
 	quest.78F0C78A5BB30C8E.quest_desc: ["Mends and changes things, for ambrosium."]
 }

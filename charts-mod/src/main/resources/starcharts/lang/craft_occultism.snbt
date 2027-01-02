@@ -20,7 +20,7 @@
 	quest.1B535617671629B7.title: "Helpers"
 	quest.1B88FE9F5CBF2300.quest_desc: ["Digs what other tools cannot."]
 	quest.1D68F6ACF12AE62D.quest_desc: ["Fire and pride."]
-	quest.1E8407602E94F8F6.quest_desc: ["Black dye in spirit fire."]
+	quest.1E8407602E94F8F6.quest_desc: ["{*:Black dye} in spirit fire."]
 	quest.1E9355FEA44A055D.quest_desc: ["Next."]
 	quest.1EEFE17012FD6B11.quest_desc: ["What burns down to white."]
 	quest.30C0232274A5B113.quest_desc: ["It takes the essence of an Afrit."]
@@ -30,7 +30,7 @@
 	quest.379AD97A6E71C076.quest_desc: ["Brings ore from deep down."]
 	quest.38358DECF8115B35.quest_desc: ["A finer mill."]
 	quest.38DCB4547E7ED8F0.quest_desc: ["The foot."]
-	quest.3C30B30AC444F415.quest_desc: ["Shows your Ender Chest."]
+	quest.3C30B30AC444F415.quest_desc: ["Shows your {*:Ender Chest}."]
 	quest.3C32A99E284266FF.quest_desc: ["From below."]
 	quest.3DDE4B3AF34FF862.quest_desc: ["Do not ask what he is."]
 	quest.3EE894FC54C2682A.quest_desc: ["More."]
@@ -72,7 +72,7 @@
 	quest.71B814272097E801.quest_desc: ["Far larger than it looks."]
 	quest.71CC3C4ABB597A35.quest_desc: ["A feather in spirit fire."]
 	quest.71ED04218E357CD7.quest_desc: ["The most, for a long time."]
-	quest.7245E5D389CC2D9C.quest_desc: ["A diamond in spirit fire."]
+	quest.7245E5D389CC2D9C.quest_desc: ["A {*:diamond} in spirit fire."]
 	quest.72F3A3564B09383A.quest_desc: ["Clean it in spirit fire."]
 	quest.72F3A3564B09383A.title: "&5Circles"
 	quest.74AA8501B7772C36.quest_desc: ["Call spirits, and give them work. This book tells you how, step by step: a chalk circle, a few bowls, and the right name."]

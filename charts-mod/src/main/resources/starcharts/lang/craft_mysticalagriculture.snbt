@@ -22,7 +22,7 @@
 	quest.150C4E897F55BF24.quest_desc: ["Ender IO's second."]
 	quest.15767B3FFA0023F4.quest_desc: ["Reaps the field."]
 	quest.1624BAB18B948F57.quest_desc: ["Faster with every upgrade."]
-	quest.1641EA877229A66F.quest_desc: ["Iron, or a diamond, with shards around it."]
+	quest.1641EA877229A66F.quest_desc: ["Iron, or a {*:diamond}, with shards around it."]
 	quest.1641EA877229A66F.title: "&6Metal and gems"
 	quest.177C2ABBA5AEBFED.quest_desc: ["Better."]
 	quest.178BE049261DC70C.quest_desc: ["Werewolves will not."]
@@ -52,7 +52,7 @@
 	quest.300A6D76C86D4CB7.title: "Upgrades"
 	quest.3017CFD39FBD2FED.quest_desc: ["Better than netherite."]
 	quest.3017CFD39FBD2FED.title: "Tools of Imperium"
-	quest.304E16106783FBEA.quest_desc: ["Kill with it, and a Soul Jar fills."]
+	quest.304E16106783FBEA.quest_desc: ["Kill with it, and a {*:Soul Jar} fills."]
 	quest.3093C47049F35F39.quest_desc: ["Armour can hold what a staff does."]
 	quest.3093C47049F35F39.title: "Staffs"
 	quest.30BF66E74EB36A49.quest_desc: ["For the reactor."]
@@ -107,13 +107,13 @@
 	quest.3D76C4C6844DE0D8.quest_desc: ["A reef at home."]
 	quest.3E08EE0248058196.quest_desc: ["Flowers, vines, cactus and all that grows."]
 	quest.3E08EE0248058196.title: "&6Prudentium seeds"
-	quest.3E8920FD067022C5.quest_desc: ["No obsidian was harmed."]
+	quest.3E8920FD067022C5.quest_desc: ["No {*:obsidian} was harmed."]
 	quest.3F7FD6301327AEF3.quest_desc: ["Five colours, one plant."]
 	quest.3FBACD2B0D075439.quest_desc: ["Dragons are watching."]
 	quest.3FE2A4513FDF6156.quest_desc: ["For Powah, green."]
 	quest.3FF24BF1236E6B7C.quest_desc: ["Wear all four."]
 	quest.3FF24BF1236E6B7C.title: "Awakened armour"
-	quest.508DCE045BBDED40.quest_desc: ["End Stone and Chorus, close to home."]
+	quest.508DCE045BBDED40.quest_desc: ["{*:End Stone} and Chorus, close to home."]
 	quest.50D95F4EDAA694DF.quest_desc: ["No lava needed."]
 	quest.50E2B598338B05FB.quest_desc: ["The best soil there is."]
 	quest.50F96882D970CB2D.quest_desc: ["For Actually Additions."]
@@ -182,7 +182,7 @@
 	quest.7021DD16FF3F5935.quest_desc: ["Someone lives in it."]
 	quest.7021DD16FF3F5935.title: "Soulium metal"
 	quest.70B45BDF09C5483E.quest_desc: ["A greater altar."]
-	quest.70E392FDB64C1CDB.quest_desc: ["Lies in soul sand valleys."]
+	quest.70E392FDB64C1CDB.quest_desc: ["Lies in {*:soul sand} valleys."]
 	quest.70E392FDB64C1CDB.title: "&6Souls"
 	quest.7114C6072D1E1C4F.quest_desc: ["Knights not included."]
 	quest.71C691A2227E1DAD.quest_desc: ["Skulls, in the end."]
@@ -212,7 +212,7 @@
 	quest.7982D419D42377DE.quest_desc: ["You need not go down there again."]
 	quest.79A63978CA0D4040.quest_desc: ["Essence, from a field."]
 	quest.7A673DCB997651D5.quest_desc: ["In the middle."]
-	quest.7A914F16E114FB3F.quest_desc: ["Better than diamond."]
+	quest.7A914F16E114FB3F.quest_desc: ["Better than {*:diamond}."]
 	quest.7A914F16E114FB3F.title: "Tools of Prudentium"
 	quest.7B29BABA1C4CDB03.quest_desc: ["Bees were not asked."]
 	quest.7B31033D995A2875.quest_desc: ["Ink."]
@@ -223,7 +223,7 @@
 	quest.7C6EB283133D596C.quest_desc: ["Enchants with essence, and you choose."]
 	quest.7C861B33871C3C5D.quest_desc: ["Stone of every sort."]
 	quest.7CA31E5D748AD66E.quest_desc: ["Never dig for fuel again."]
-	quest.7CBD1F108E27F0B7.quest_desc: ["For gunpowder, and worse."]
+	quest.7CBD1F108E27F0B7.quest_desc: ["For {*:gunpowder}, and worse."]
 	quest.7CE3B9E2AB2845FF.quest_desc: ["Yes, dirt. And grass, clay and mud."]
 	quest.7D02043025C8F557.quest_desc: ["For Mekanism's armour."]
 	quest.7D9492E560D2837E.quest_desc: ["For Powah, hotter."]

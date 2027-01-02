@@ -7,6 +7,18 @@
 	group: "538559BEC52CED6F"
 	icon: { id: "minecraft:lantern" }
 	id: "79BBD554F1503AB7"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "1321A70D3230DE25"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 2.99d
+			y: 5.88d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -22,7 +34,7 @@
 				{ id: "188E8E1E2AE797AF", type: "checkmark" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3366FABFE6F5AC2F"]
@@ -36,8 +48,8 @@
 			tasks: [
 				{ id: "153FBC452C31DD7A", type: "checkmark" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 1.85d
+			y: -4.48d
 		}
 		{
 			dependencies: ["7283203BF4BB88FA"]
@@ -51,8 +63,8 @@
 			tasks: [
 				{ id: "768631A74D751C58", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -0.54d
+			y: -3.74d
 		}
 		{
 			dependencies: ["7EEC4F03B5658969"]
@@ -64,8 +76,8 @@
 			tasks: [
 				{ id: "5689B9621331EB03", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: -2.16d
+			y: -3.24d
 		}
 		{
 			dependencies: ["7283203BF4BB88FA"]
@@ -77,8 +89,8 @@
 			tasks: [
 				{ id: "58250ABA174D5B7D", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: -0.29d
+			y: -5.32d
 		}
 		{
 			dependencies: ["7283203BF4BB88FA"]
@@ -92,8 +104,8 @@
 			tasks: [
 				{ id: "77AA9A2FF1BAF580", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 3.8d
+			y: -4.04d
 		}
 		{
 			dependencies: ["54B0A9B06F0E97D1"]
@@ -105,8 +117,8 @@
 			tasks: [
 				{ id: "185E4044B4A9211C", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 9.899999999999999d
+			x: 5.28d
+			y: -4.98d
 		}
 		{
 			dependencies: ["54B0A9B06F0E97D1"]
@@ -119,8 +131,8 @@
 			tasks: [
 				{ id: "508C74A760CB6C97", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 11.549999999999999d
+			x: 3.57d
+			y: -2.31d
 		}
 		{
 			dependencies: ["3366FABFE6F5AC2F"]
@@ -134,8 +146,8 @@
 			tasks: [
 				{ id: "5358F44E7A6F59F6", type: "checkmark" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 2.07d
+			y: 1.96d
 		}
 		{
 			dependencies: ["7A8E087C1F6BE376"]
@@ -147,8 +159,8 @@
 			tasks: [
 				{ id: "5C801B9C40F4037A", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 3.71d
+			y: 2.93d
 		}
 		{
 			dependencies: ["7A8E087C1F6BE376"]
@@ -162,8 +174,8 @@
 			tasks: [
 				{ id: "77E4C50626898F5E", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 1.82d
+			y: 4.44d
 		}
 		{
 			dependencies: ["7A8E087C1F6BE376"]
@@ -175,8 +187,8 @@
 			tasks: [
 				{ id: "525E758BC34268FC", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 0.28d
+			y: 2.58d
 		}
 		{
 			dependencies: ["3B3E8E3DF3988E05"]
@@ -188,8 +200,8 @@
 			tasks: [
 				{ id: "1A571D7866C7A04C", item: { components: { "ftbfiltersystem:filter": "or(item(crafting_on_a_stick:crafting_table)item(crafting_on_a_stick:smithing_table)item(crafting_on_a_stick:stonecutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 0.07d
+			y: 4.42d
 		}
 		{
 			dependencies: ["3B3E8E3DF3988E05"]
@@ -203,8 +215,8 @@
 			tasks: [
 				{ id: "546806FDFCB63DB3", item: { count: 1, id: "toolbelt:belt" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 2.99d
+			y: 5.88d
 		}
 		{
 			dependencies: ["380490908F65042A"]
@@ -215,8 +227,8 @@
 			tasks: [
 				{ id: "3425B19F6556F83C", item: { count: 1, id: "toolbelt:pouch" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 4.29d
+			y: 4.49d
 		}
 		{
 			dependencies: ["380490908F65042A"]
@@ -227,8 +239,8 @@
 			tasks: [
 				{ id: "7A2A82D2A8C596E9", item: { count: 1, id: "utilityvest:leather_utility_vest" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 4.79d
+			y: 6.47d
 		}
 		{
 			dependencies: ["380490908F65042A"]
@@ -239,8 +251,8 @@
 			tasks: [
 				{ id: "3A1D7AFBDE168D58", item: { count: 1, id: "utilityvest:iron_utility_vest" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 3.21d
+			y: 7.76d
 		}
 		{
 			dependencies: ["380490908F65042A"]
@@ -256,8 +268,8 @@
 			tasks: [
 				{ id: "5F95D695B427F05A", item: { count: 1, id: "utilityvest:netherite_utility_vest" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 1.37d
+			y: 6.87d
 		}
 		{
 			dependencies: ["7283203BF4BB88FA"]
@@ -271,8 +283,8 @@
 			tasks: [
 				{ id: "18D6075DA4D87D3F", type: "checkmark" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 2.24d
+			y: -6.45d
 		}
 		{
 			dependencies: ["125760AD09EAB8AA"]
@@ -284,8 +296,8 @@
 			tasks: [
 				{ id: "59F37E88CE25AD6B", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 0.49d
+			y: -6.56d
 		}
 		{
 			dependencies: ["125760AD09EAB8AA"]
@@ -297,8 +309,8 @@
 			tasks: [
 				{ id: "1E3482F38C477FD3", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 1.6d
+			y: -8.08d
 		}
 		{
 			dependencies: ["125760AD09EAB8AA"]
@@ -310,8 +322,8 @@
 			tasks: [
 				{ id: "7C1B07937E478DAC", type: "checkmark" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 3.9d
+			y: -5.88d
 		}
 		{
 			dependencies: ["125760AD09EAB8AA"]
@@ -326,8 +338,8 @@
 			tasks: [
 				{ id: "3A7F9E25AA8F4A8A", item: { components: { "ftbfiltersystem:filter": "or(item(simplemagnets:basicmagnet)item(simplemagnets:advancedmagnet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 3.52d
+			y: -7.78d
 		}
 		{
 			dependencies: ["7B8C3C5344EAC5E1"]
@@ -338,8 +350,8 @@
 			tasks: [
 				{ id: "5AD447E3582FF1FB", item: { count: 1, id: "simplemagnets:advancedmagnet" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 2.88d
+			y: -9.41d
 		}
 		{
 			dependencies: ["7B8C3C5344EAC5E1"]
@@ -353,8 +365,8 @@
 			tasks: [
 				{ id: "38DFB9CCDFE3812C", item: { components: { "ftbfiltersystem:filter": "or(item(simplemagnets:basic_demagnetization_coil)item(simplemagnets:advanced_demagnetization_coil))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 5.17d
+			y: -7.22d
 		}
 		{
 			dependencies: ["7A8E087C1F6BE376"]
@@ -368,8 +380,8 @@
 			tasks: [
 				{ id: "3FE3494B933833CA", type: "checkmark" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 3.85d
+			y: 0.75d
 		}
 		{
 			dependencies: ["303BF28515A7EA03"]
@@ -383,8 +395,8 @@
 			tasks: [
 				{ id: "58931C78DB1ABB43", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 2.83d
+			y: -0.97d
 		}
 		{
 			dependencies: ["303BF28515A7EA03"]
@@ -396,8 +408,8 @@
 			tasks: [
 				{ id: "1589C4F0CB3C7F6A", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 4.98d
+			y: 2.21d
 		}
 		{
 			dependencies: ["303BF28515A7EA03"]
@@ -409,8 +421,8 @@
 			tasks: [
 				{ id: "1EDC9A6655C93831", type: "checkmark" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 5.42d
+			y: -0.32d
 		}
 		{
 			dependencies: ["7754EB526A6E6474"]
@@ -422,8 +434,8 @@
 			tasks: [
 				{ id: "1658EE3F13D1CDF8", type: "checkmark" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: 1.95d
+			y: -2.43d
 		}
 		{
 			dependencies: ["5268FD335028F367"]
@@ -436,8 +448,8 @@
 			tasks: [
 				{ id: "143F738ABBBEABD3", type: "checkmark" }
 			]
-			x: 15.75d
-			y: 8.25d
+			x: 5.92d
+			y: 3.44d
 		}
 		{
 			dependencies: ["3366FABFE6F5AC2F"]
@@ -451,8 +463,8 @@
 			tasks: [
 				{ id: "179481768E870316", type: "checkmark" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -2.91d
+			y: 2.52d
 		}
 		{
 			dependencies: ["566875DAFECA13D6"]
@@ -464,8 +476,8 @@
 			tasks: [
 				{ id: "76A3CC1791566CF2", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -1.37d
+			y: 4.36d
 		}
 		{
 			dependencies: ["566875DAFECA13D6"]
@@ -479,8 +491,8 @@
 			tasks: [
 				{ id: "7CA3A9D8BD7BD507", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -4.65d
+			y: 0.72d
 		}
 		{
 			dependencies: ["566875DAFECA13D6"]
@@ -492,8 +504,8 @@
 			tasks: [
 				{ id: "1AB395242731B1BE", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: -5.31d
+			y: 2.35d
 		}
 		{
 			dependencies: ["566875DAFECA13D6"]
@@ -507,8 +519,8 @@
 			tasks: [
 				{ id: "76C52D777D34679D", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: -2.99d
+			y: 0.12d
 		}
 		{
 			dependencies: ["3C2561500B178482"]
@@ -521,8 +533,8 @@
 			tasks: [
 				{ id: "7972B0283C9F4EBA", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: -5.83d
+			y: -0.5d
 		}
 		{
 			dependencies: ["3366FABFE6F5AC2F"]
@@ -536,8 +548,8 @@
 			tasks: [
 				{ id: "365323F3721C2397", item: { components: { "ftbfiltersystem:filter": "or(item(trashcans:item_trash_can)item(trashcans:liquid_trash_can)item(trashcans:energy_trash_can)item(trashcans:ultimate_trash_can))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: -5.59d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1817749DB8296FCC"]
@@ -548,8 +560,8 @@
 			tasks: [
 				{ id: "352013E21D28858E", item: { count: 1, id: "trashcans:ultimate_trash_can" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: -7.26d
+			y: -1.81d
 		}
 		{
 			dependencies: ["1817749DB8296FCC"]
@@ -563,8 +575,8 @@
 			tasks: [
 				{ id: "72090F526F4A84D6", item: { count: 1, id: "multipiston:multipistonblock" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: -6.35d
+			y: -4.91d
 		}
 		{
 			dependencies: ["1817749DB8296FCC"]
@@ -575,8 +587,8 @@
 			tasks: [
 				{ id: "51ED4AE7A1D11CB5", item: { count: 1, id: "torchmaster:megatorch" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -7.37d
+			y: -3.52d
 		}
 		{
 			dependencies: ["5429022DBC5B9AE8"]
@@ -587,8 +599,8 @@
 			tasks: [
 				{ id: "5E12A410671FA918", item: { count: 1, id: "torchmaster:frozen_pearl" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: -8.86d
+			y: -3.95d
 		}
 		{
 			dependencies: ["1817749DB8296FCC"]
@@ -602,8 +614,8 @@
 			tasks: [
 				{ id: "3BF5B8E52CA204B3", item: { count: 1, id: "rangedpumps:pump" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -4.59d
+			y: -4.73d
 		}
 		{
 			dependencies: ["1817749DB8296FCC"]
@@ -614,8 +626,8 @@
 			tasks: [
 				{ id: "55B72B5AB648C10E", item: { count: 1, id: "shrink:shrinking_device" }, type: "item" }
 			]
-			x: 24.5d
-			y: 6.6d
+			x: -3.56d
+			y: -3.28d
 		}
 		{
 			dependencies: ["349B437EC1E285C6"]
@@ -628,8 +640,8 @@
 			tasks: [
 				{ id: "78F70FC70C97BA06", type: "checkmark" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -3.73d
+			y: -6.2d
 		}
 		{
 			dependencies: ["566875DAFECA13D6"]
@@ -643,8 +655,8 @@
 			tasks: [
 				{ id: "1A4C925DF4873A51", type: "checkmark" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -4.28d
+			y: 5.19d
 		}
 		{
 			dependencies: ["7034300DDC817919"]
@@ -656,8 +668,8 @@
 			tasks: [
 				{ id: "57219645C78DB1F0", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: -2.57d
+			y: 5.59d
 		}
 		{
 			dependencies: ["7034300DDC817919"]
@@ -669,8 +681,8 @@
 			tasks: [
 				{ id: "5A79AAB5A7BF5B69", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: -3.54d
+			y: 6.78d
 		}
 		{
 			dependencies: ["7034300DDC817919"]
@@ -682,8 +694,8 @@
 			tasks: [
 				{ id: "52699FA37FC8587E", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: -5.07d
+			y: 6.75d
 		}
 		{
 			dependencies: ["7034300DDC817919"]
@@ -695,8 +707,8 @@
 			tasks: [
 				{ id: "3B93BD18CDB76137", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 6.6d
+			x: -5.99d
+			y: 5.52d
 		}
 		{
 			dependencies: ["7034300DDC817919"]
@@ -709,8 +721,8 @@
 			tasks: [
 				{ id: "506C3002E6DBE2E1", type: "checkmark" }
 			]
-			x: 21.0d
-			y: 8.25d
+			x: -5.6d
+			y: 4.04d
 		}
 	]
 }

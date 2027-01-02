@@ -6,6 +6,18 @@
 	group: "77784ED5E07714B9"
 	icon: { id: "xycraft_machines:fabricator" }
 	id: "5BC940AF22C2A805"
+	images: [
+		{
+			height: 7.933333333333334d
+			id: "320DF9A3B29E31F8"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 7.933333333333334d
+			x: -4.68d
+			y: -2.38d
+		}
+	]
 	order_index: 13
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "5EB0B251814512C1", item: { count: 1, id: "xycraft_machines:aluminum_wrench" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7683C64A690BC799"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ id: "5F04820D83FB4557", item: { count: 1, id: "xycraft_machines:stake" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["39B264942800EF4C"]
@@ -45,8 +57,8 @@
 			tasks: [
 				{ count: 8L, id: "5862ED30098031D5", item: { count: 1, id: "xycraft_machines:resin_ball" }, type: "item" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: -3.25d
+			y: 1.81d
 		}
 		{
 			dependencies: ["700ACD4DFB79F690"]
@@ -57,8 +69,8 @@
 			tasks: [
 				{ id: "7CC65C945618DBFD", item: { count: 1, id: "xycraft_machines:resin_block" }, type: "item" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: -3.59d
+			y: 3.32d
 		}
 		{
 			dependencies: ["39B264942800EF4C"]
@@ -69,8 +81,8 @@
 			tasks: [
 				{ count: 4L, id: "3EB889178066DF48", item: { count: 1, id: "xycraft_machines:polymer_resin" }, type: "item" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: -4.7d
+			y: 0.41d
 		}
 		{
 			dependencies: ["39B264942800EF4C"]
@@ -81,8 +93,8 @@
 			tasks: [
 				{ count: 4L, id: "511536C41FE1EB49", item: { count: 1, id: "xycraft_machines:foil" }, type: "item" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: -1.97d
+			y: -1.69d
 		}
 		{
 			dependencies: ["39B264942800EF4C"]
@@ -96,8 +108,8 @@
 			tasks: [
 				{ count: 4L, id: "7352E47CB6AAB7E9", item: { count: 1, id: "xycraft_machines:machine_base" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: -4.68d
+			y: -2.38d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -108,8 +120,8 @@
 			tasks: [
 				{ id: "55DE606EBD0BAB11", item: { count: 1, id: "xycraft_machines:charger" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: -6.1d
+			y: 0.72d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -120,8 +132,8 @@
 			tasks: [
 				{ id: "398540E1103AB366", item: { count: 1, id: "xycraft_machines:flare_rod" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: -7.07d
+			y: -4.81d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -133,8 +145,8 @@
 			tasks: [
 				{ id: "5241912D218F12EC", item: { components: { "ftbfiltersystem:filter": "or(item(xycraft_machines:light_field)item(xycraft_machines:illumination_field))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: -5.85d
+			y: -5.58d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -147,8 +159,8 @@
 			tasks: [
 				{ id: "3C789D529BBDD4E8", item: { count: 1, id: "xycraft_machines:ignition_plate" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: -1.31d
+			y: -2.96d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -161,8 +173,8 @@
 			tasks: [
 				{ id: "1C6BF8EA1A0487B8", item: { count: 1, id: "xycraft_machines:extractor" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: -6.65d
+			y: -2.03d
 		}
 		{
 			dependencies: ["3D32DC67D6A866CA"]
@@ -176,8 +188,8 @@
 			tasks: [
 				{ id: "7A9DD5540377F1A4", item: { count: 1, id: "xycraft_machines:hydro_pump" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: -8.62d
+			y: -1.69d
 		}
 		{
 			dependencies: ["705937F97B54E61A"]
@@ -188,8 +200,8 @@
 			tasks: [
 				{ id: "18D8AA9536CB305C", item: { count: 1, id: "xycraft_machines:collector" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: -7.96d
+			y: -0.07d
 		}
 		{
 			dependencies: ["705937F97B54E61A"]
@@ -200,8 +212,8 @@
 			tasks: [
 				{ id: "122CFECF1ADB9315", item: { count: 1, id: "xycraft_machines:planter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: -8.55d
+			y: -3.44d
 		}
 		{
 			dependencies: ["705937F97B54E61A"]
@@ -215,8 +227,8 @@
 			tasks: [
 				{ id: "5E901EB5A3CCA9C4", item: { count: 1, id: "xycraft_machines:fabricator" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: -10.44d
+			y: -1.37d
 		}
 		{
 			dependencies: ["7235ADF541EE3E5E"]
@@ -227,8 +239,8 @@
 			tasks: [
 				{ id: "506CCA1BE9E2132E", item: { count: 1, id: "xycraft_machines:isolator" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -9.73d
+			y: 0.23d
 		}
 		{
 			dependencies: ["7235ADF541EE3E5E"]
@@ -239,8 +251,8 @@
 			tasks: [
 				{ id: "196EDDE65B8B93C2", item: { count: 1, id: "xycraft_machines:buffer" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: -11.26d
+			y: 0.18d
 		}
 		{
 			dependencies: ["7235ADF541EE3E5E"]
@@ -251,8 +263,8 @@
 			tasks: [
 				{ id: "1F892927E42455A0", item: { count: 1, id: "xycraft_machines:void_container" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: -12.16d
+			y: -1.07d
 		}
 		{
 			dependencies: ["7235ADF541EE3E5E"]
@@ -263,8 +275,8 @@
 			tasks: [
 				{ id: "1560EB8E0D2AF861", item: { count: 1, id: "xycraft_machines:fluid_void" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: -11.74d
+			y: -2.54d
 		}
 		{
 			dependencies: ["7235ADF541EE3E5E"]
@@ -277,8 +289,8 @@
 			tasks: [
 				{ id: "76E8CD40086341D4", item: { count: 1, id: "xycraft_machines:soaryn_box" }, type: "item" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: -10.31d
+			y: -3.11d
 		}
 		{
 			dependencies: ["53D29737AF7F4D3A"]
@@ -291,8 +303,8 @@
 			tasks: [
 				{ id: "135261EC5207CBA8", item: { count: 1, id: "xycraft_machines:valve" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -2.92d
+			y: -5.41d
 		}
 		{
 			dependencies: ["3EAC62BCE9A5B5D6"]
@@ -303,8 +315,8 @@
 			tasks: [
 				{ count: 4L, id: "16CCFCEAF765FA55", item: { count: 1, id: "xycraft_machines:port_fluid" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: -4.66d
+			y: -4.64d
 		}
 		{
 			dependencies: ["3EAC62BCE9A5B5D6"]
@@ -315,8 +327,8 @@
 			tasks: [
 				{ count: 4L, id: "3CEE2FA9CA7B08B9", item: { count: 1, id: "xycraft_machines:port_item" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: -3.25d
+			y: -7.28d
 		}
 		{
 			dependencies: ["3EAC62BCE9A5B5D6"]
@@ -327,8 +339,8 @@
 			tasks: [
 				{ count: 4L, id: "52321E5A43A182E4", item: { count: 1, id: "xycraft_machines:port_energy" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -4.56d
+			y: -6.28d
 		}
 		{
 			dependencies: ["3EAC62BCE9A5B5D6"]
@@ -339,8 +351,8 @@
 			tasks: [
 				{ count: 4L, id: "3F0C36BB7AFC62B7", item: { count: 1, id: "xycraft_machines:port_chemical" }, type: "item" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: -1.03d
+			y: -5.28d
 		}
 		{
 			dependencies: ["16D0D03C33D6663A"]
@@ -351,8 +363,8 @@
 			tasks: [
 				{ count: 6L, id: "15D1C49EA3D5B266", item: { count: 1, id: "xycraft_machines:pipe_energy" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -5.92d
+			y: -7.01d
 		}
 		{
 			dependencies: ["3EAC62BCE9A5B5D6"]
@@ -366,8 +378,8 @@
 			tasks: [
 				{ id: "7C542F44022D23DC", item: { count: 1, id: "xycraft_machines:hover_pylon" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: -1.58d
+			y: -6.9d
 		}
 		{
 			dependencies: ["3DBDB49B2D66B992"]
@@ -383,8 +395,8 @@
 			tasks: [
 				{ id: "176A6C135F04A5A3", item: { count: 1, id: "xycraft_machines:hover_pack" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -0.35d
+			y: -8.27d
 		}
 	]
 }

@@ -60,7 +60,7 @@
 	quest.3A5A16DDC1A43913.quest_desc: ["A line on the ground to where you want to go."]
 	quest.3ABA4FB2F2DBEF04.quest_desc: ["Reaps and plants the field around it."]
 	quest.3BE78C97EE5B85B5.quest_desc: ["In the chamber, no blast needed."]
-	quest.3CAF450A3D0FAB03.quest_desc: ["Set it over an oil lake, with Drill Pipes below, and it drinks the lake up."]
+	quest.3CAF450A3D0FAB03.quest_desc: ["Set it over an oil lake, with {*:Drill Pipes} below, and it drinks the lake up."]
 	quest.3CAF450A3D0FAB03.title: "&7Oil"
 	quest.3CC040C64AA68126.quest_desc: ["Hard, and heavy enough to keep you standing."]
 	quest.3CC040C64AA68126.title: "&7What to wear"
@@ -77,7 +77,7 @@
 	quest.50B00CE43CB739F7.quest_desc: ["How much is in there?"]
 	quest.50CE27BA5BE98ECE.quest_desc: ["Fly, stomp and climb."]
 	quest.51D9D74741F5636E.quest_desc: ["Stirs two liquids together."]
-	quest.524E6C79888BC710.quest_desc: ["Lets it out into the air. Vortex Tubes blow on it."]
+	quest.524E6C79888BC710.quest_desc: ["Lets it out into the air. {*:Vortex Tubes} blow on it."]
 	quest.5286AD7E6A95BE31.quest_desc: ["Turns as the air goes by."]
 	quest.535FF920C122EA75.quest_desc: ["Your own buttons on a screen, for all your drones."]
 	quest.541B28F599A1579F.quest_desc: ["See monsters through walls."]
@@ -87,7 +87,7 @@
 	quest.545ED9427F89C280.quest_desc: ["Turns air into power."]
 	quest.54FABBAC9141B959.quest_desc: ["Fills your tools from your chest."]
 	quest.5534B325563C931A.quest_desc: ["Turns and takes down everything. Fill it with air first."]
-	quest.55627B8CA34C2345.quest_desc: ["Burns coal and presses air."]
+	quest.55627B8CA34C2345.quest_desc: ["Burns {*:coal} and presses air."]
 	quest.564E565E7BB7DB65.quest_desc: ["Name the floors."]
 	quest.574F0500DB6FFECF.quest_desc: ["Light prints a circuit on a blank board."]
 	quest.575C210CFC14A184.quest_desc: ["Two to four on top of each other. With four: diesel, kerosene, gasoline and gas."]

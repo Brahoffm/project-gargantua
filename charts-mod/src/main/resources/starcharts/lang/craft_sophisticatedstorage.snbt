@@ -14,7 +14,7 @@
 	quest.1987E96C5C29BEF1.title: "Diamond"
 	quest.1CA662398B504501.quest_desc: ["On a chest that is full already."]
 	quest.1CA662398B504501.title: "Tier upgrade"
-	quest.1E59A839BE623D2B.quest_desc: ["Dimensional Storage. Diamond, iron and redstone."]
+	quest.1E59A839BE623D2B.quest_desc: ["Dimensional Storage. {*:Diamond}, iron and redstone."]
 	quest.1E59A839BE623D2B.title: "&6The same chest, twice"
 	quest.3142B06B7FE38808.quest_desc: ["Larger."]
 	quest.3142B06B7FE38808.title: "Copper"
@@ -41,7 +41,7 @@
 	quest.5EDAE7C47E3B33D0.quest_desc: ["Many times as much."]
 	quest.5EDAE7C47E3B33D0.title: "Stack upgrades"
 	quest.7034C6B28EDE8F09.quest_desc: ["The same for liquids."]
-	quest.708AE32EC916644C.quest_desc: ["The largest, for a Nether Star."]
+	quest.708AE32EC916644C.quest_desc: ["The largest, for a {*:Nether Star}."]
 	quest.731FB13F6E037A5B.quest_desc: ["Backpacks have a tab of their own."]
 	quest.731FB13F6E037A5B.title: "And on the way?"
 	quest.7750CF464440B61B.quest_desc: ["The same tricks as a backpack."]

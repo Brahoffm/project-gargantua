@@ -3,7 +3,7 @@
 	quest.100D2B002FE10DB2.quest_desc: ["Takes a curse, or an enchantment, off a thing."]
 	quest.108CE2C88DCF04E0.quest_desc: ["Worse."]
 	quest.11709248D6EB8E78.quest_desc: ["A bowl."]
-	quest.1206564AE5EDFE1E.quest_desc: ["Flint and steel on it."]
+	quest.1206564AE5EDFE1E.quest_desc: ["{*:Flint and steel} on it."]
 	quest.1345D556ED4AB8A3.quest_desc: ["It dries when it does not rain."]
 	quest.158D67B82390009D.quest_desc: ["Burns long."]
 	quest.15BD375F39E85367.quest_desc: ["An orb, full."]
@@ -21,7 +21,7 @@
 	quest.328AE49061033E9C.quest_desc: ["Pushes them away."]
 	quest.3468C50996201C9C.quest_desc: ["Feeds plants, somehow."]
 	quest.3538089C74A4B76F.quest_desc: ["Run."]
-	quest.39AC512DDF8B9B4C.quest_desc: ["A Dark Gem, soaked."]
+	quest.39AC512DDF8B9B4C.quest_desc: ["A {*:Dark Gem}, soaked."]
 	quest.39AC512DDF8B9B4C.title: "&4Dark power"
 	quest.39FED8045132D877.quest_desc: ["An old altar takes the weather. With blood you make your own."]
 	quest.39FED8045132D877.title: "The Accumulator"

@@ -49,8 +49,8 @@ public final class JeiPages implements IModPlugin {
     }
     @Override public void registerRecipeCatalysts(IRecipeCatalystRegistration r) { for (Making.Kind k : Making.Kind.values()) r.addRecipeCatalyst(new ItemStack(machine(k)), PAGE.get(k)); r.addRecipeCatalyst(new ItemStack(Reg.POWERED_CRUSHER), PAGE.get(Making.Kind.CRUSHER)); r.addRecipeCatalyst(new ItemStack(Reg3.AUTO_BENCH), PAGE.get(Making.Kind.BENCH)); r.addRecipeCatalyst(new ItemStack(Reg.KILN), mezz.jei.api.constants.RecipeTypes.BLASTING); }
 
-    @Override public void onRuntimeAvailable(mezz.jei.api.runtime.IJeiRuntime rt) { com.daworld.ironstar.client.GuideScreen.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.INPUT, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); }
-    @Override public void onRuntimeUnavailable() { com.daworld.ironstar.client.GuideScreen.jei = null; }
+    @Override public void onRuntimeAvailable(mezz.jei.api.runtime.IJeiRuntime rt) { com.daworld.ironstar.client.GuideScreen.jei = (s, make) -> rt.getRecipesGui().show(rt.getJeiHelpers().getFocusFactory().createFocus(make ? RecipeIngredientRole.OUTPUT : RecipeIngredientRole.INPUT, mezz.jei.api.constants.VanillaTypes.ITEM_STACK, s)); com.daworld.ironstar.client.Recipes.source = new JeiRows(rt); }
+    @Override public void onRuntimeUnavailable() { com.daworld.ironstar.client.GuideScreen.jei = null; com.daworld.ironstar.client.Recipes.source = com.daworld.ironstar.client.Recipes.plain(); }
 
     static final class Page implements IRecipeCategory<Making> {
         private final Making.Kind kind; private final IDrawable icon; private final IDrawableStatic slot, arrow;

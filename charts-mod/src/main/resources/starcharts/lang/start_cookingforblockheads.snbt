@@ -19,7 +19,7 @@
 	quest.392CDFCADFF02BFC.quest_desc: ["For the brooms."]
 	quest.392CDFCADFF02BFC.title: "A tall one"
 	quest.3CC968D0712F4D65.quest_desc: ["Put it in the fridge, and the last of each thing stays. Never plant from nothing again."]
-	quest.549CF5A5305DC8A6.quest_desc: ["Put it in the oven, and it runs on power, not coal."]
+	quest.549CF5A5305DC8A6.quest_desc: ["Put it in the oven, and it runs on power, not {*:coal}."]
 	quest.549CF5A5305DC8A6.title: "&aA better kitchen"
 	quest.55DE16F324F3F0E3.quest_desc: ["A drawer with a shelf of books above it."]
 	quest.55DE16F324F3F0E3.title: "Cookbooks"

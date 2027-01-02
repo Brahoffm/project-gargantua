@@ -57,6 +57,11 @@ New in version 1.2.0 of the mod and 1.4.0 of the modpack. Source in `nexus-mod/`
 - **Pressure:** the Deep Fault presses harder the deeper you go, and each tier of the Goliath Suit bears more of it. A Pressure Pump fills a closed room with air.
 - **Nine ruins** in the Belt, the Deep Fault and the Hollow, among them a broken station, a stair that falls apart under you, and an archive that opens only in the right order.
 
+### Recipes at a click
+Names of items in the Gargantua Guide and in our quests are underlined. Click one and our own recipe window shows how it is made, what it makes and what it is used in. Our machines have a button for it too. The quest pages are laid out like star systems.
+
+New in version 1.6.0 of the mod.
+
 ### Airtight doors
 Bulkhead Doors for a hole one wide and two high, and square Star Doors for holes of 2x2 and 3x3, with a film that keeps the air in while you walk through. Link two with a Rig Hammer and they are an airlock: never both open.
 

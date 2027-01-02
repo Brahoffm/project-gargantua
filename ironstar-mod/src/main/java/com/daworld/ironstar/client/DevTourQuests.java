@@ -31,9 +31,17 @@ int n = 0; for (Object c : ours) { int k = n++; at(5, () -> gui = call(cls(), "o
     }
     /** the big page of our own mods, stage by stage, and some of the other chapters */
     private static void near(Object book, List<Object> ours) {
-        Object page = ours.get(0); view(page, -4, 55, 25, "page_all"); double[][] at = {{12, 5}, {34, 5}, {45, 8}, {62, 30}, {90, 30}, {45, 105}, {70, 140}, {120, 145}}; for (int i = 0; i < at.length; i++) view(page, 0, at[i][0], at[i][1], "page_" + i);
+        Object page = ours.get(0); view(page, -4, 0, 0, "page_all"); words(page); double[][] at = {{0, 0}, {22, -12}, {26, 2}, {-18, -4}, {-14, 14}, {8, 18}, {26, 18}, {-30, -24}}; for (int i = 0; i < at.length; i++) view(page, 0, at[i][0], at[i][1], "page_" + i);
         List<Object> all = new ArrayList<>(); for (Object g : (Collection<?>) call(book, "getChapterGroups")) all.addAll((Collection<?>) call(g, "getChapters"));
-        for (Object c : all) { String t = ((net.minecraft.network.chat.Component) call(c, "getTitle")).getString(), n = t.replaceAll("[^A-Za-z]+", "_"); if (List.of("Chapter 1: First Light", "Chapter 2: The Road to the Stars", "Chapter 3: The Cosmic Black Hole", "Create", "Mystical Agriculture", "Welcome", "Hungry Mimics").contains(t)) view(c, -2, 14, 8, "tab_" + n); }
+        for (Object c : all) { String t = ((net.minecraft.network.chat.Component) call(c, "getTitle")).getString(), n = t.replaceAll("[^A-Za-z]+", "_"); if (List.of("Chapter 1: First Light", "Chapter 2: The Road to the Stars", "Chapter 3: The Cosmic Black Hole", "Create", "Mystical Agriculture", "Welcome", "Hungry Mimics").contains(t)) view(c, -3, 0, 0, "tab_" + n); }
+    }
+    /** a quest with names in its text, and what a click on one does */
+    private static void words(Object page) {
+        Object q = null; for (Object o : (Collection<?>) call(page, "getQuests")) if (String.valueOf(call(o, "getRawDescription")).contains("{*:Seep}")) { q = o; break; } log("QUESTS with names: {}", q); Object quest = q; if (q == null) return;
+        at(2, () -> { try { var c = (net.minecraft.network.chat.Component) call(Class.forName("dev.ftb.mods.ftblibrary.util.client.ClientTextComponentUtils"), "parse", "Look for {*:Seep} here"); c.visit((st, x) -> { log("QUESTS text '{}' click {}", x, st.getClickEvent()); return Optional.empty(); }, net.minecraft.network.chat.Style.EMPTY); } catch (ClassNotFoundException e) { log("QUESTS no parser"); }
+            for (String s : new String[]{"ironstar:seep_crucible", "minecraft:iron_ingot", "minecraft:crafting_table"}) { var i = new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(net.minecraft.resources.ResourceLocation.parse(s))); for (Recipes.Ask a : Recipes.Ask.values()) { long z = System.nanoTime(); int n = Recipes.source.find(i, a, null).size(); log("QUESTS 2 {} {} {} lines in {} ms", s, a, n, (System.nanoTime() - z) / 1000000); } } });
+        at(5, () -> call(gui, "viewQuest", quest)); at(15, () -> shot("q_words")); at(5, () -> { var c = com.daworld.ironstar.compat.QuestWords.class; try { var w = c.getDeclaredMethod("word", String.class); w.setAccessible(true); var s = (net.minecraft.network.chat.Component) w.invoke(null, "*:Seep Crucible"); log("QUESTS click {}", Minecraft.getInstance().screen.handleComponentClicked(s.getStyle())); } catch (ReflectiveOperationException e) { log("QUESTS no words: {}", e.toString()); } });
+        at(10, () -> { window("after a name in a quest"); shot("q_words_click"); Minecraft.getInstance().screen.onClose(); }); at(5, () -> window("back at the quests"));
     }
     private static void view(Object c, int zoom, double x, double y, String name) {
         at(5, () -> gui = call(cls(), "openGui")); at(8, () -> call(gui, "selectChapter", c)); at(8, () -> { mouse(780, 20); list(false); for (int z = 0; z < Math.abs(zoom); z++) call(gui, "addZoom", zoom > 0 ? 1d : -1d); });

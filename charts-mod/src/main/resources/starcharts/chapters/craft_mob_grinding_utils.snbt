@@ -6,6 +6,18 @@
 	group: "1D3B51E0C0F93158"
 	icon: { id: "mob_grinding_utils:saw" }
 	id: "30FD59FBA0BA86ED"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "3BD71DCF13FEDD14"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -3.63d
+			y: -3.15d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ count: 16L, id: "516158EC9BB11150", item: { count: 1, id: "minecraft:rotten_flesh" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["56640688B0020076"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ id: "3CD9C28D48C58232", item: { count: 1, id: "mob_grinding_utils:fan" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 0.4d
+			y: 2.82d
 		}
 		{
 			dependencies: ["311830E6F6B97870"]
@@ -45,8 +57,8 @@
 			tasks: [
 				{ id: "5504E3531E292384", item: { count: 1, id: "mob_grinding_utils:spikes" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 2.25d
+			y: 2.95d
 		}
 		{
 			dependencies: ["12B375CBA2432338"]
@@ -60,8 +72,8 @@
 			tasks: [
 				{ id: "7CA1E50B7ED21683", item: { count: 1, id: "mob_grinding_utils:saw" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 3.92d
+			y: 2.68d
 		}
 		{
 			dependencies: ["5C27F73FE81876E8"]
@@ -73,8 +85,8 @@
 			tasks: [
 				{ id: "58CCF2195DB62DF3", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:saw_upgrade_sharpness)item(mob_grinding_utils:saw_upgrade_looting)item(mob_grinding_utils:saw_upgrade_fire)item(mob_grinding_utils:saw_upgrade_beheading)item(mob_grinding_utils:saw_upgrade_smite))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 3.15d
+			y: 1.08d
 		}
 		{
 			dependencies: ["5C27F73FE81876E8"]
@@ -85,8 +97,8 @@
 			tasks: [
 				{ count: 8L, id: "57DB06DA77DBC2D9", item: { count: 1, id: "mob_grinding_utils:entity_conveyor" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 3.69d
+			y: 4.45d
 		}
 		{
 			dependencies: ["5C27F73FE81876E8"]
@@ -100,8 +112,8 @@
 			tasks: [
 				{ id: "14CA27CEBE50552A", item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 6.74d
+			y: 2.23d
 		}
 		{
 			dependencies: ["5B3D705A6763E065"]
@@ -112,8 +124,8 @@
 			tasks: [
 				{ id: "1A13E53D4C4AB92F", item: { count: 1, id: "mob_grinding_utils:tank" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 7.1d
+			y: 3.89d
 		}
 		{
 			dependencies: ["5B3D705A6763E065"]
@@ -124,8 +136,8 @@
 			tasks: [
 				{ id: "54CD5C65C69B9C98", item: { count: 1, id: "mob_grinding_utils:xp_tap" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 8.47d
+			y: 1.96d
 		}
 		{
 			dependencies: ["744DE135ED27835B"]
@@ -136,8 +148,8 @@
 			tasks: [
 				{ id: "5E756A2DA812E603", item: { count: 1, id: "mob_grinding_utils:tank_sink" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 8.66d
+			y: 4.24d
 		}
 		{
 			dependencies: ["5B3D705A6763E065"]
@@ -152,8 +164,8 @@
 			tasks: [
 				{ id: "7CE960087C6FC5DE", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:dreadful_dirt)item(mob_grinding_utils:delightful_dirt))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 6.55d
+			y: 0.39d
 		}
 		{
 			dependencies: ["1563C6A6D54A8A9E"]
@@ -165,8 +177,8 @@
 			tasks: [
 				{ id: "3C6FD2D5E856FDDB", item: { components: { "ftbfiltersystem:filter": "or(item(mob_grinding_utils:wither_muffler)item(mob_grinding_utils:dragon_muffler))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 4.85d
+			y: 0.79d
 		}
 		{
 			dependencies: ["1563C6A6D54A8A9E"]
@@ -177,8 +189,8 @@
 			tasks: [
 				{ id: "743A85B99DC4265B", item: { count: 1, id: "mob_grinding_utils:ender_inhibitor_on" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 5.47d
+			y: -0.98d
 		}
 		{
 			dependencies: ["1563C6A6D54A8A9E"]
@@ -189,8 +201,8 @@
 			tasks: [
 				{ id: "374DD873362BBACB", item: { count: 1, id: "mob_grinding_utils:mob_swab" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: 7.34d
+			y: -1.17d
 		}
 		{
 			dependencies: ["1563C6A6D54A8A9E"]
@@ -201,8 +213,8 @@
 			tasks: [
 				{ id: "5DAB340FFEDE3C44", item: { count: 1, id: "mob_grinding_utils:entity_spawner" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: 8.3d
+			y: 0.45d
 		}
 		{
 			dependencies: ["744DE135ED27835B"]
@@ -215,8 +227,8 @@
 			tasks: [
 				{ id: "51F26817D3039013", item: { count: 1, id: "mob_grinding_utils:xpsolidifier" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 5.83d
+			y: 4.86d
 		}
 		{
 			dependencies: ["56640688B0020076"]
@@ -230,8 +242,8 @@
 			tasks: [
 				{ id: "318DE3EBA453A581", item: { components: { "ftbfiltersystem:filter": "or(item(pylons:infusion_pylon)item(pylons:expulsion_pylon)item(pylons:interdiction_pylon)item(pylons:harvester_pylon)item(pylons:protection_pylon))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: -0.4d
+			y: -2.82d
 		}
 		{
 			dependencies: ["578826CA2A02B920"]
@@ -243,8 +255,8 @@
 			tasks: [
 				{ id: "368AB243E29B6590", item: { components: { "ftbfiltersystem:filter": "or(item(pylons:potion_filter)item(pylons:mob_filter)item(pylons:player_filter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 1.45d
+			y: -3.25d
 		}
 		{
 			dependencies: ["578826CA2A02B920"]
@@ -258,8 +270,8 @@
 			tasks: [
 				{ id: "58141B49BAC1872B", item: { count: 1, id: "easy_villagers:villager" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: -2.0d
+			y: -4.02d
 		}
 		{
 			dependencies: ["558438C8CF241E35"]
@@ -270,8 +282,8 @@
 			tasks: [
 				{ id: "758E8E975E6BCBBE", item: { count: 1, id: "easy_villagers:trader" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: -1.64d
+			y: -5.74d
 		}
 		{
 			dependencies: ["558438C8CF241E35"]
@@ -285,8 +297,8 @@
 			tasks: [
 				{ id: "52AFE40837DBC463", item: { count: 1, id: "easy_villagers:auto_trader" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: -3.63d
+			y: -3.15d
 		}
 		{
 			dependencies: ["315FB3E756C044A2"]
@@ -297,8 +309,8 @@
 			tasks: [
 				{ id: "704A565539635108", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: -2.35d
+			y: -1.74d
 		}
 		{
 			dependencies: ["315FB3E756C044A2"]
@@ -309,8 +321,8 @@
 			tasks: [
 				{ id: "77DD52596EAE5FA8", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: -3.96d
+			y: -1.28d
 		}
 		{
 			dependencies: ["315FB3E756C044A2"]
@@ -321,8 +333,8 @@
 			tasks: [
 				{ id: "379FA0ABF287BA63", item: { count: 1, id: "easy_villagers:incubator" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: -5.31d
+			y: -2.26d
 		}
 		{
 			dependencies: ["315FB3E756C044A2"]
@@ -333,8 +345,8 @@
 			tasks: [
 				{ id: "5377835A72C63004", item: { count: 1, id: "easy_villagers:converter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: -5.37d
+			y: -3.93d
 		}
 		{
 			dependencies: ["315FB3E756C044A2"]
@@ -350,8 +362,8 @@
 			tasks: [
 				{ id: "3DBE48DFDF6348B8", item: { count: 1, id: "easy_villagers:iron_farm" }, type: "item" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: -4.09d
+			y: -5.0d
 		}
 	]
 }

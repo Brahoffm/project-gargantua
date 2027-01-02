@@ -1,9 +1,9 @@
-"""Our own quests for FTB Quests. Those of all the mods inside Project Gargantua stand on one page, from left to right by stage of the game (AT below), with a band for each mod; Hungry Mimics and Woodworker's Haven are files of their own and have a tab each.
+"""Our own quests for FTB Quests. Those of all the mods inside Project Gargantua stand on one page, each mod as a system of its own round the black hole; Hungry Mimics and Woodworker's Haven are files of their own and have a tab each.
 The quests of the newer mods are in newer_quests.py, chapters 3 and 4 of the main questline in main_quests.py, and where everything stands is worked out in quest_page.py.
 Run from the repo root. Writes them into the Star Charts mod (charts-mod).
 The mod adds them to the quest book when a world starts, and again whenever one of them has changed here; see StarCharts.java."""
 import glob, hashlib, json, os, re
-import newer_quests, quest_page
+import newer_quests, quest_names, quest_page
 OUT = 'charts-mod/src/main/resources/starcharts/'      # the Star Charts mod puts them into the quest book
 def names(mod, folder): return {'.'.join(k.split('.')[1:]) for k in json.load(open(f'{folder}/src/main/resources/assets/{mod}/lang/en_us.json', encoding='utf-8')) if k.startswith(('item.', 'block.'))}
 KNOWN = {m: names(m, f) for m, f in (('ironstar', 'ironstar-mod'), ('starhold', 'starhold-mod'), ('starwrought', 'machines-mod'), ('dwquests', 'mod'), ('startouched', 'startouched-mod'), ('stararmory', 'armory-mod'), ('stellarores', 'stellarores-mod'), ('stellarmobs', 'stellarmobs-mod'), *newer_quests.FOLDERS.items())}
@@ -212,13 +212,13 @@ def ironstar():
         a, k = A[n], stage(n); code = 'opened' in a['criteria']; goal = a['display']['frame'] == 'goal'; t = lang[f'advancement.ironstar.{n}']; text = lang[f'advancement.ironstar.{n}.text'] + '.'
         if n in first: text = f'{STAGES[k][1]}&r\\n\\n{text}'
         Q[n] = (*at[n], [up[n] or 'book'], 'adv:ironstar:' + n if code else list(a['criteria']), STAGES[k][2] * (2 if goal else 1), GIFTS.get(n, []), t, text, 'gear' if n in first else 'big' if goal else '', a['display']['icon']['id'])
-    assert set(GIFTS) <= set(Q) and len(at) == len(A); AT['ironstar'] = {n: stage(n) + 1 for n in A}; return Q
+    assert set(GIFTS) <= set(Q) and len(at) == len(A); return Q
 
 def pictures(images, new):
     """images behind the quests: (texture, x, y, width, height)"""
     if not images: return []
     out = ['\timages: [']
-    for n, (t, x, y, w, h) in enumerate(images): out += ['\t\t{', f'\t\t\theight: {float(h)}d', f'\t\t\tid: "{new("image" + str(n))}"', f'\t\t\timage: "{t}"', f'\t\t\torder: {-9 if t.endswith(("band.png", "dark.png")) else -1}', '\t\t\trotation: 0.0d', f'\t\t\twidth: {float(w)}d', f'\t\t\tx: {float(x)}d', f'\t\t\ty: {float(y)}d', '\t\t}']
+    for n, (t, x, y, w, h) in enumerate(images): out += ['\t\t{', f'\t\t\theight: {float(h)}d', f'\t\t\tid: "{new("image" + str(n))}"', f'\t\t\timage: "{t}"', f'\t\t\torder: {-9 if "/orbit" in t or t.endswith("black_hole.png") else -1}', '\t\t\trotation: 0.0d', f'\t\t\twidth: {float(w)}d', f'\t\t\tx: {float(x)}d', f'\t\t\ty: {float(y)}d', '\t\t}']
     return out + ['\t]']
 
 import rewards
@@ -242,9 +242,7 @@ def plain(t): return re.sub(r'(?<!\\)&(?![0-9a-fk-or#])', r'\\\\&', t)      # a 
 
 def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images=(), page=False):
     """page: the quests of several mods on one page, named 'mod/quest'. They keep the ids they had in the tabs of their mods"""
-    hide = ()
-    if not page and quest_page.backwards(Q): Q, hide = quest_page.flow(Q)
-    assert not quest_page.backwards(Q), mod
+    if not page: Q, images = quest_page.system(Q)
     base = base or mod; ids = set(); P = '' if page else mod + '/'
     def item(i):
         i = i if ':' in i else f'{base}:{i}'; m, n = i.split(':'); assert m not in KNOWN or f'{m}.{n}' in KNOWN[m], i; return i
@@ -256,6 +254,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
     me = uid(mod + '/chapter'); ids.add(me)
     c = ['{', *(['\tprogression_mode: "flexible"'] if mod.startswith(('explore_', 'start_')) else []), f'\tautofocus_id: "{uid(P + next(iter(Q)))}"', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: "{mod}"', f'\tgroup: "{group}"', f'\ticon: {{ id: "{item(icon)}" }}', f'\tid: "{me}"', *pictures(images, new), f'\torder_index: {order}', '\tquest_links: [ ]', '\tquests: [']
     L = {f'chapter.{me}.title': f'"{plain(title)}"', **(extra or {})}; spots = set()
+    mods = {i.replace('comb ', '').split(':')[0] for q in Q.values() if isinstance(q[3], list) for w in q[3] for i in [w[0] if isinstance(w, tuple) else w] if ':' in i and ' ' not in i}      # whose things this tab is about
     for k, q in Q.items():
         if page: base = k.split('/')[0]
         x, y, needs, want, xp, gifts, name, text = q[:8]; look = q[8] if len(q) > 8 else ''; icon = q[9] if len(q) > 9 else None; assert all(n in Q for n in needs), k; assert (x, y) not in spots, ('two in one place', k); spots.add((x, y))
@@ -272,7 +271,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
                     if not i.startswith('any '): whole = i if ':' in i else f'{base}:{i}'; icon = icon or whole; name = name or SHARED[whole][1]; assert name, whole; SWAPPED.append((mod, k))
         u = new(k); c.append('\t\t{')
         if needs: c.append('\t\t\tdependencies: [' + ' '.join(f'"{uid(P + n)}"' for n in needs) + ']')
-        if k in hide or not page and any(abs(Q[n][0] - x) > 40 or abs(Q[n][1] - y) > 20 for n in needs): c.append('\t\t\thide_dependency_lines: true')
+        if len(needs) >= quest_page.GATHER: c.append('\t\t\thide_dependency_lines: true')
         if icon: c.append(f'\t\t\ticon: {stack(icon) if icon.startswith("comb ") or " {" in icon else chr(123) + " id: " + chr(34) + item(icon) + chr(34) + " " + chr(125)}')
         c.append(f'\t\t\tid: "{u}"'); c.append('\t\t\trewards: [')
         for n, (i, count) in enumerate(gifts): c.append(f'\t\t\t\t{{ count: {count}, id: "{new(k + "/gift" + str(n))}", item: {stack(i)}, type: "item" }}')
@@ -299,7 +298,7 @@ def write(mod, title, icon, Q, order, extra=None, group=GROUP, base=None, images
                     c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {{ components: {{ "ftbfiltersystem:filter": "{f}" }}, count: 1, id: "ftbfiltersystem:smart_filter" }}, type: "item" }}'); continue
                 c.append(f'\t\t\t\t{{ {f"count: {count}L, " if count > 1 else ""}id: "{new(k + "/task" + str(n))}", item: {stack(i)}, {"match_components: " + chr(34) + "fuzzy" + chr(34) + ", " if i.startswith("comb ") else ""}type: "item" }}')
         c.append('\t\t\t]'); c.append(f'\t\t\tx: {float(x)}d'); c.append(f'\t\t\ty: {float(y)}d'); c.append('\t\t}')
-        L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + plain(t.replace("\\'", "'").replace('"', '\\"')) + '"' for t in text.split('\\n')) + ']'
+        L[f'quest.{u}.quest_desc'] = '[' + ' '.join('"' + plain(t.replace("\\'", "'").replace('"', '\\"')) + '"' for t in quest_names.mark(text, mods).split('\\n')) + ']'
         if name: L[f'quest.{u}.title'] = '"' + plain(name.replace('"', '\\"')) + '"'
     c += ['\t]', '}']
     for p, t in {f'chapters/{mod}.snbt': c, f'lang/{mod}.snbt': ['{'] + [f'\t{k}: {v}' for k, v in sorted(L.items())] + ['}']}.items():
@@ -345,27 +344,14 @@ MOBS = {
 }
 
 INSIDE = ('starnexus', 'conjunction', 'drifterpacks', 'starhewn')
-# the stage of the game (1 to 9) from which on a quest can be done. What follows from a quest is never earlier, so only the steps up are here; IronStar's come from its own stages
-AT = {
- 'starwrought': {'casing': 2, 'kiln': 2, 'rune': 2, 'fuser': 3, 'salvage': 4, 'foundry': 4, 'orrery': 4, 'collector': 5, 'singularity': 6, 'tidal': 6, 'light': 6, 'living': 6, 'soul': 6, 'heart': 6, 'fang': 6, 'mirror': 6, 'forge': 6, 'rift': 6, 'seal': 6, 'reactor': 7, 'folded_space': 7, 'first_spark': 7, 'voidingot': 7, 'rift_shard': 7, 'fallen_core': 7, 'eternal_seed': 7, 'drifter_compass': 7, 'undying_ember': 7, 'captured_horizon': 8, 'cosmic': 8, 'hole1': 9, 'armour': 9, 'blade': 9, 'breaker': 9, 'last': 9},
- 'starhold': {'start': 1, 'kit2': 3, 'kit3': 4, 'kit4': 5, 'kit5': 7, 'silo': 3, 'stand': 6, 'dock': 2, 'key': 4, 'chip4': 5, 'chip5': 7, 'dock4': 5, 'dock5': 7, 'belt2': 3, 'belt3': 4, 'belt4': 5, 'belt5': 7},
- 'stellarores': {'steel': 2, 'bronze': 2, 'brass': 2, 'lead': 2, 'nickel': 2, 'silver': 2, 'osmium': 2, 'uranium': 2, 'gems': 2, 'star': 3, 'nether': 3, 'lumium': 3, 'signalum': 3, 'platinum': 4, 'iridium': 4, 'enderium': 4},
- 'drifterpacks': {'gold': 2, 'diamond': 2, 'netherite': 3, 'nightsteel': 4, 'tidesteel': 5, 'beltium': 6, 'faultsteel': 7, 'black_hole': 9, 'feed_top': 3, 'xp_top': 3, 'tank_top': 5},
- 'starnexus': {'start': 3, 'two': 4, 'million': 4, 'three': 7, 'billion': 8, 'hall': 3, 'pod': 4},
- 'conjunction': {'sun': 3, 'giant': 4, 'quasar': 6, 'nova': 7, 'orbit_two': 2, 'orbit_three': 6, 'four': 4, 'five': 6, 'six': 7},
- 'dwquests': {'start': 1, 'merchant': 2, 'mark': 3, 'emptiness': 4, 'seal': 4, 'mantle': 5, 'rift': 4, 'unmade': 6, 'devourer': 6, 'echo': 6, 'ingot': 7},
- 'startouched': {'press': 5, 'compass': 5, 'aboard': 6, 'three': 7, 'relic': 6, 'five': 8, 'awake': 9},
- 'stararmory': {'tide_metal': 5, 'belt_metal': 6, 'fault_metal': 7, 'hole': 9},
- 'stellarmobs': {'belt': 6, 'deep': 8},
-}
 def main():
     import main_quests, mod_quests
     places = uid('daworld/group/places'); firsts = uid('daworld/group/firsts')
-    N = newer_quests.ALL; quests, images = quest_page.one_page([(m, title, colour, Q, AT.get(m, {})) for m, title, colour, Q in (('ironstar', 'IronStar Industries', (242, 163, 58), ironstar()), ('starwrought', 'Starwrought', (226, 142, 84), STARWROUGHT), ('starhold', 'Starhold', (160, 134, 246), STARHOLD), ('stellarores', 'Stellar Ores', (236, 214, 130), STELLAR), *((m, N[m][0], c, N[m][2]) for m, c in (('starhewn', (176, 184, 196)), ('drifterpacks', (206, 152, 104)), ('starnexus', (104, 196, 240)), ('conjunction', (250, 226, 120)))), ('dwquests', 'Hollow Void', (190, 112, 240), HOLLOW), ('startouched', 'Star Touched', (236, 130, 220), TOUCHED), ('stararmory', 'Star Armory', (110, 220, 180), ARMORY), ('stellarmobs', 'Stellar Mobs', (110, 206, 220), MOBS))])
+    N = newer_quests.ALL; quests, images = quest_page.one_page([('ironstar', 'IronStar Industries', (242, 163, 58), ironstar()), ('starwrought', 'Starwrought', (226, 142, 84), STARWROUGHT), ('starhold', 'Starhold', (160, 134, 246), STARHOLD), ('stellarores', 'Stellar Ores', (236, 214, 130), STELLAR), *((m, N[m][0], c, N[m][2]) for m, c in (('starhewn', (176, 184, 196)), ('drifterpacks', (206, 152, 104)), ('starnexus', (104, 196, 240)), ('conjunction', (250, 226, 120)))), ('dwquests', 'Hollow Void', (190, 112, 240), HOLLOW), ('startouched', 'Star Touched', (236, 130, 220), TOUCHED), ('stararmory', 'Star Armory', (110, 220, 180), ARMORY), ('stellarmobs', 'Stellar Mobs', (110, 206, 220), MOBS)])
     own = [m for m in N if m not in INSIDE]      # mods of our own that come as a file of their own, and may be missing
     all = [write('gargantua', 'Project Gargantua', 'ironstar:guide', quests, 0, images=images, page=True), *(write(m, N[m][0], N[m][1], N[m][2], 1 + n) for n, m in enumerate(own)), *main_quests.chapters(write), *mod_quests.chapters(write, uid), *mod_quests.places(write, places), *mod_quests.firsts(write, firsts)]
     print('quests that take any version of a shared part:', len(SWAPPED))
-    assert len(set().union(*all)) == sum(map(len, all)); write_tables()
+    assert len(set().union(*all)) == sum(map(len, all)); write_tables(); quest_page.save()
     # which tabs there are, with a stamp that changes when a tab does, and our groups with their places
     import hashlib
     names = sorted(f[:-5] for f in os.listdir(OUT + 'chapters')); assert len(names) == len(all), 'an old tab lies about'

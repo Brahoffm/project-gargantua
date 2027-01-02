@@ -38,7 +38,7 @@
 	quest.1FA86E983BD4F05A.quest_desc: ["Arrows do not drop."]
 	quest.304CEA06B18B5CA3.quest_desc: ["The shield comes back sooner."]
 	quest.3240D778E8613EAB.quest_desc: ["Hits harder."]
-	quest.32E33ED1AC95B62E.quest_desc: ["What you dig goes straight into your Ender Chest."]
+	quest.32E33ED1AC95B62E.quest_desc: ["What you dig goes straight into your {*:Ender Chest}."]
 	quest.33D6D4CF358569E8.quest_desc: ["Around it, facing in. One thing on each, and power."]
 	quest.343383A8F5C91507.quest_desc: ["More of it."]
 	quest.343383A8F5C91507.title: "Wyvern crystals"
@@ -88,7 +88,7 @@
 	quest.59D467BB85944D9F.quest_desc: ["Eats for you."]
 	quest.5A4FB0245CC274F9.quest_desc: ["For the next one."]
 	quest.5A791B65C05B481A.quest_desc: ["The bow shoots by itself."]
-	quest.5A7FA93AB44296F0.quest_desc: ["A Nether Star goes in."]
+	quest.5A7FA93AB44296F0.quest_desc: ["A {*:Nether Star} goes in."]
 	quest.5A956DD3BD405EA1.quest_desc: ["The last one."]
 	quest.5AF2E8C1455D4BD2.quest_desc: ["A blank for modules."]
 	quest.5AF2E8C1455D4BD2.title: "&5Gear and modules"
@@ -133,7 +133,7 @@
 	quest.786330CCE6244B02.quest_desc: ["Walk up blocks."]
 	quest.786E9F59DF98C14D.quest_desc: ["Room for more power."]
 	quest.786E9F59DF98C14D.title: "&5Draconic modules"
-	quest.794F9AC054C219AA.quest_desc: ["Burns coal. Everybody starts small."]
+	quest.794F9AC054C219AA.quest_desc: ["Burns {*:coal}. Everybody starts small."]
 	quest.799C6147573E7371.quest_desc: ["A wider hole, and a wider blow."]
 	quest.79BDA903E8009709.quest_desc: ["A fusion of the heart, cores and blocks of Draconium."]
 	quest.7A753F0097230955.quest_desc: ["Arrows hit harder."]
@@ -145,12 +145,12 @@
 	quest.7D44DD91FF2D610C.quest_desc: ["Arrows do not drop."]
 	quest.7DCF9EDD3AEC8030.quest_desc: ["The heart of a capacitor."]
 	quest.7DCF9EDD3AEC8030.title: "&5Cores and links"
-	quest.7E18EF577A63591E.quest_desc: ["Diamond, gold and Draconium."]
+	quest.7E18EF577A63591E.quest_desc: ["{*:Diamond}, gold and Draconium."]
 	quest.7E84CB9606FB98D2.quest_desc: ["Arrows fly faster."]
 	quest.7EAD1306282103E9.quest_desc: ["Arrows go through."]
 	quest.7ED308CB4E5CA09B.quest_desc: ["A wider hole, and a wider blow."]
-	quest.7F870E5925057C3B.quest_desc: ["Call her back with End Crystals. Each leaves a heart."]
+	quest.7F870E5925057C3B.quest_desc: ["Call her back with {*:End Crystals}. Each leaves a heart."]
 	quest.7F870E5925057C3B.title: "&5Dragon hunting"
 	quest.7FB2F4D07154B499.quest_desc: ["For liquids."]
-	quest.7FF25B8022DA3850.quest_desc: ["What you dig goes straight into your Ender Chest."]
+	quest.7FF25B8022DA3850.quest_desc: ["What you dig goes straight into your {*:Ender Chest}."]
 }

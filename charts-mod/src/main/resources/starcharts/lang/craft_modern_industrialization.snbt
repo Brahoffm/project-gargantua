@@ -37,7 +37,7 @@
 	quest.19D90D16B51F9F27.quest_desc: ["The first of five."]
 	quest.19E26B1BB83201E4.quest_desc: ["A house full of steam."]
 	quest.1A4786E5F7492448.quest_desc: ["Power without loss."]
-	quest.1B101CAA94F37DDA.quest_desc: ["Water without a bucket."]
+	quest.1B101CAA94F37DDA.quest_desc: ["Water without a {*:bucket}."]
 	quest.1B1148A9DD6B3428.quest_desc: ["A whole engine room."]
 	quest.1B4DC178F6CEA5C8.quest_desc: ["A large field."]
 	quest.1B58B7887728093F.quest_desc: ["Cut from a block."]
@@ -53,7 +53,7 @@
 	quest.300C7DAAFF5CB37A.quest_desc: ["Yes, no and both."]
 	quest.300C7DAAFF5CB37A.title: "&7The quantum age"
 	quest.304A222DDDA2608B.quest_desc: ["Apart."]
-	quest.30A2C7DD8857D344.quest_desc: ["The Steam Quarry, on power."]
+	quest.30A2C7DD8857D344.quest_desc: ["The {*:Steam Quarry}, on power."]
 	quest.30D142FFC4C2FC4E.quest_desc: ["More from diesel."]
 	quest.313A5B3EF8C5F28F.quest_desc: ["Turns machines and shapes pipes."]
 	quest.316A19F1EB2D2BF1.quest_desc: ["Very high voltage."]
@@ -69,7 +69,7 @@
 	quest.341229B886A7451C.quest_desc: ["In all that moves."]
 	quest.351D4663FC5276DF.quest_desc: ["Faster."]
 	quest.36C7FF0101F7FFD1.quest_desc: ["Turns helium plasma into power."]
-	quest.375CDA330FF74C30.quest_desc: ["Coal and water become steam."]
+	quest.375CDA330FF74C30.quest_desc: ["{*:Coal} and water become steam."]
 	quest.376EFCB8A26DE02D.quest_desc: ["A machine with this knows no limit."]
 	quest.387C5341A774EF9B.quest_desc: ["A larger pump."]
 	quest.388134DCDE6FE229.quest_desc: ["For the next one."]
@@ -80,7 +80,7 @@
 	quest.3AF3F196D2116DA6.quest_desc: ["A cell, water and the sun."]
 	quest.3AF3F196D2116DA6.title: "Panels"
 	quest.3B5D7FC581995827.quest_desc: ["A switch without a lever."]
-	quest.3B70EAC65A8D1191.quest_desc: ["Bricks in a cube. Coal becomes coke."]
+	quest.3B70EAC65A8D1191.quest_desc: ["Bricks in a cube. {*:Coal} becomes coke."]
 	quest.3BCDB780BBAF5C30.quest_desc: ["Wire around a rod."]
 	quest.3C1289144746CC02.quest_desc: ["A small coil that sends power through the air."]
 	quest.3C1289144746CC02.title: "&7Tesla"
@@ -151,11 +151,11 @@
 	quest.73A9B21212788085.quest_desc: ["High voltage."]
 	quest.73EC95A10CD3782C.quest_desc: ["Turns any bronze machine into a steel one."]
 	quest.74022BFCE7FFF30C.quest_desc: ["Steam under pressure."]
-	quest.745080F2BE950ED6.quest_desc: ["Paper, wire and coal."]
+	quest.745080F2BE950ED6.quest_desc: ["Paper, wire and {*:coal}."]
 	quest.745D9C6BEA5BC7A7.quest_desc: ["Makes a weak signal strong."]
 	quest.745D9C6BEA5BC7A7.title: "&7The digital age"
 	quest.7467BF88A6A037EE.quest_desc: ["Puts parts together."]
-	quest.74B3B855FDE50965.quest_desc: ["Made by a Polarizer, or by redstone."]
+	quest.74B3B855FDE50965.quest_desc: ["Made by a {*:Polarizer}, or by redstone."]
 	quest.751F45C8D36EF9AF.quest_desc: ["A beacon on power."]
 	quest.7534E48B199BC263.quest_desc: ["Splits water, salts and dusts."]
 	quest.753A091C27BFC1E8.quest_desc: ["Holds water, or heavy water."]
@@ -166,9 +166,9 @@
 	quest.75CB9D4C7A30D96D.quest_desc: ["Aluminium, stainless steel and much more. Better coils melt more."]
 	quest.76FCDF04BB5A0A9B.quest_desc: ["One for each voltage."]
 	quest.76FCDF04BB5A0A9B.title: "Larger turbines"
-	quest.7771FE41EEC2371C.quest_desc: ["Keeps the sparks in. Rubber trees are not needed: coal and a chemical reactor do it later."]
+	quest.7771FE41EEC2371C.quest_desc: ["Keeps the sparks in. Rubber trees are not needed: {*:coal} and a chemical reactor do it later."]
 	quest.7771FE41EEC2371C.title: "&7First power"
-	quest.77DC42523696F5D4.quest_desc: ["Digs three by three. Fill it with water and coal."]
+	quest.77DC42523696F5D4.quest_desc: ["Digs three by three. Fill it with water and {*:coal}."]
 	quest.78591D1C4DB2CD4D.quest_desc: ["Plates."]
 	quest.78BA72A094D9D080.quest_desc: ["Remembers where."]
 	quest.79D28F080CF1DF84.quest_desc: ["A very dense thing, pressed out of denser ones. Not one of ours."]
@@ -182,5 +182,5 @@
 	quest.7EC77082F6431538.quest_desc: ["More power still."]
 	quest.7F7BEAB5422FD948.quest_desc: ["In all that turns."]
 	quest.7F864DC1BDAAB4AF.quest_desc: ["For a sea of steam."]
-	quest.7FB7B21229EEBABB.quest_desc: ["Fire clay bricks, 3 by 3 and 4 high. Iron and coke become steel."]
+	quest.7FB7B21229EEBABB.quest_desc: ["{*:Fire clay bricks}, 3 by 3 and 4 high. Iron and coke become steel."]
 }

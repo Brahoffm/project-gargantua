@@ -6,6 +6,18 @@
 	group: "1D3B51E0C0F93158"
 	icon: { id: "productivetrees:time_traveller_display" }
 	id: "1000867597218D8F"
+	images: [
+		{
+			height: 6.533333333333333d
+			id: "5840CF53E930B45E"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.533333333333333d
+			x: -6.79d
+			y: 2.82d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -20,7 +32,7 @@
 				{ id: "370E3064EF79446F", item: { count: 1, id: "minecraft:oak_sapling" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["569AAC8C41BF1C07"]
@@ -33,8 +45,8 @@
 			tasks: [
 				{ id: "1B2E95CE6348A0A5", item: { count: 1, id: "productivetrees:pollen" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 6.9d
+			y: 2.55d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
@@ -47,12 +59,11 @@
 			tasks: [
 				{ id: "1325601B12A2D108", item: { count: 1, id: "productivetrees:upgrade_pollen_sieve" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 12.42d
+			y: -9.97d
 		}
 		{
 			dependencies: ["569AAC8C41BF1C07"]
-			hide_dependency_lines: true
 			id: "181851283B23E48D"
 			rewards: [
 				{ id: "5451906503B56262", type: "xp", xp: 100 }
@@ -62,8 +73,8 @@
 			tasks: [
 				{ id: "7DDA3AF02E540081", item: { count: 1, id: "productivetrees:stripper" }, type: "item" }
 			]
-			x: 59.5d
-			y: 0.0d
+			x: -9.29d
+			y: -1.04d
 		}
 		{
 			dependencies: ["181851283B23E48D"]
@@ -77,8 +88,8 @@
 			tasks: [
 				{ id: "74B1D9EC69CB6F75", item: { count: 1, id: "productivetrees:sawmill" }, type: "item" }
 			]
-			x: 61.25d
-			y: 0.0d
+			x: -11.08d
+			y: -1.93d
 		}
 		{
 			dependencies: ["16C9E30DC7A8D71B"]
@@ -92,8 +103,8 @@
 			tasks: [
 				{ id: "3DEBD682DB432484", item: { count: 1, id: "productivetrees:time_traveller_display" }, type: "item" }
 			]
-			x: 63.0d
-			y: 0.0d
+			x: -12.74d
+			y: -2.75d
 		}
 		{
 			dependencies: ["7314123A4D8F5102"]
@@ -107,12 +118,11 @@
 			tasks: [
 				{ count: 4L, id: "37A41D018A3EDB42", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:sawdust)item_tag(c:dusts/wood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 64.75d
-			y: 0.0d
+			x: -14.26d
+			y: -3.51d
 		}
 		{
 			dependencies: ["569AAC8C41BF1C07"]
-			hide_dependency_lines: true
 			icon: { id: "productivetrees:soul_tree_sapling" }
 			id: "5DB821B9940B4449"
 			rewards: [
@@ -124,8 +134,8 @@
 			tasks: [
 				{ id: "59CDAFD9E887CD6C", type: "checkmark" }
 			]
-			x: 59.5d
-			y: 1.65d
+			x: -3.82d
+			y: -4.43d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
@@ -138,8 +148,8 @@
 			tasks: [
 				{ id: "3E75C12971497B93", item: { count: 1, id: "productivetrees:silver_lime_sapling" }, type: "item" }
 			]
-			x: 7.0d
-			y: 0.0d
+			x: 11.32d
+			y: 8.16d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -150,8 +160,8 @@
 			tasks: [
 				{ id: "3655A1C82A5D1BDE", item: { count: 1, id: "productivetrees:walnut_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 6.6d
+			x: 12.58d
+			y: 6.8d
 		}
 		{
 			dependencies: ["554FE85FB5B5F50C"]
@@ -162,8 +172,8 @@
 			tasks: [
 				{ id: "30ED8070F098ED09", item: { count: 1, id: "productivetrees:butternut_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 11.549999999999999d
+			x: 11.98d
+			y: 5.32d
 		}
 		{
 			dependencies: ["554FE85FB5B5F50C"]
@@ -174,8 +184,8 @@
 			tasks: [
 				{ id: "54811721F811681D", item: { count: 1, id: "productivetrees:sweet_chestnut_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 13.2d
+			x: 14.11d
+			y: 7.29d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -186,8 +196,8 @@
 			tasks: [
 				{ id: "195378BC36C8646C", item: { count: 1, id: "productivetrees:wild_cherry_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 8.57d
+			y: 8.88d
 		}
 		{
 			dependencies: ["3067FF9FB55399BE"]
@@ -198,8 +208,8 @@
 			tasks: [
 				{ id: "185480E510DE9207", item: { count: 1, id: "productivetrees:papaya_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 6.6d
+			x: 7.07d
+			y: 9.27d
 		}
 		{
 			dependencies: ["363E8AFC24B4DFA2"]
@@ -210,8 +220,8 @@
 			tasks: [
 				{ id: "1E843A97C47B6B1D", item: { count: 1, id: "productivetrees:date_palm_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 8.25d
+			x: 5.57d
+			y: 9.66d
 		}
 		{
 			dependencies: ["3677BE74903A1370"]
@@ -222,8 +232,8 @@
 			tasks: [
 				{ id: "7E5C4593DEADC5BE", item: { count: 1, id: "productivetrees:asai_palm_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 9.899999999999999d
+			x: 4.07d
+			y: 10.05d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -234,8 +244,8 @@
 			tasks: [
 				{ id: "195C161224591BC5", item: { count: 1, id: "productivetrees:ash_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 7.51d
+			y: 7.66d
 		}
 		{
 			dependencies: ["100DF0EFA7E0CFA0"]
@@ -246,8 +256,8 @@
 			tasks: [
 				{ id: "150F040FD347C6D0", item: { count: 1, id: "productivetrees:elm_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 9.899999999999999d
+			x: 8.12d
+			y: 6.18d
 		}
 		{
 			dependencies: ["100DF0EFA7E0CFA0"]
@@ -258,8 +268,8 @@
 			tasks: [
 				{ id: "5528702BECC3743F", item: { count: 1, id: "productivetrees:whitebeam_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 8.25d
+			x: 6.03d
+			y: 8.13d
 		}
 		{
 			dependencies: ["50001A06AB3E55BF"]
@@ -270,8 +280,8 @@
 			tasks: [
 				{ id: "7AB30BF54C62D5A9", item: { count: 1, id: "productivetrees:hornbeam_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 9.899999999999999d
+			x: 4.55d
+			y: 8.59d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -282,8 +292,8 @@
 			tasks: [
 				{ id: "5EAE917D12F0CC2B", item: { count: 1, id: "productivetrees:white_willow_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 0.0d
+			x: 11.38d
+			y: 11.51d
 		}
 		{
 			dependencies: ["7B9A8CF45BAA24FB"]
@@ -294,8 +304,8 @@
 			tasks: [
 				{ id: "5C2D08524EA6BD2A", item: { count: 1, id: "productivetrees:white_poplar_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 9.84d
+			y: 11.67d
 		}
 		{
 			dependencies: ["733947C9DFCF4CE2"]
@@ -306,8 +316,8 @@
 			tasks: [
 				{ id: "1844FF2485707A21", item: { count: 1, id: "productivetrees:zebrano_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 8.29d
+			y: 11.83d
 		}
 		{
 			dependencies: ["7B9A8CF45BAA24FB"]
@@ -318,8 +328,8 @@
 			tasks: [
 				{ id: "390B8845DD8A6140", item: { count: 1, id: "productivetrees:sour_cherry_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 12.49d
+			y: 12.59d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -330,8 +340,8 @@
 			tasks: [
 				{ id: "13B1D3DE6C3C8059", item: { count: 1, id: "productivetrees:dogwood_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 8.25d
+			x: 6.13d
+			y: 11.09d
 		}
 		{
 			dependencies: ["7687B73F7B20386D"]
@@ -342,8 +352,8 @@
 			tasks: [
 				{ id: "3A3242AB3B02CFEF", item: { count: 1, id: "productivetrees:red_maple_sapling" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 19.17d
+			y: 8.07d
 		}
 		{
 			dependencies: ["303142C147D0D058"]
@@ -354,8 +364,8 @@
 			tasks: [
 				{ id: "39F00D850D721171", item: { count: 1, id: "productivetrees:sugar_maple_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 3.3d
+			x: 19.29d
+			y: 6.53d
 		}
 		{
 			dependencies: ["3922CEF94CBAB4C4"]
@@ -366,8 +376,8 @@
 			tasks: [
 				{ id: "5D9AEA00562DD97E", item: { count: 1, id: "productivetrees:sweetgum_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 17.76d
+			y: 6.32d
 		}
 		{
 			dependencies: ["17C12E09905ABE34"]
@@ -378,8 +388,8 @@
 			tasks: [
 				{ id: "5BB7B152C39E6943", item: { count: 1, id: "productivetrees:rubber_tree_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 16.22d
+			y: 6.11d
 		}
 		{
 			dependencies: ["3922CEF94CBAB4C4"]
@@ -390,8 +400,8 @@
 			tasks: [
 				{ id: "75A576038AD2121A", item: { count: 1, id: "productivetrees:sycamore_fig_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 19.41d
+			y: 4.98d
 		}
 		{
 			dependencies: ["109D7EA8BB224815"]
@@ -402,8 +412,8 @@
 			tasks: [
 				{ id: "1C568F18CD975612", item: { count: 1, id: "productivetrees:breadfruit_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 19.53d
+			y: 3.43d
 		}
 		{
 			dependencies: ["3E39DC0CE556AEBC"]
@@ -414,8 +424,8 @@
 			tasks: [
 				{ id: "77E8F3FE9FA0D30F", item: { count: 1, id: "productivetrees:cempedak_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 13.2d
+			x: 19.65d
+			y: 1.89d
 		}
 		{
 			dependencies: ["7F7BD134910F4563"]
@@ -426,8 +436,8 @@
 			tasks: [
 				{ id: "39816651A3A0D51C", item: { count: 1, id: "productivetrees:jackfruit_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 13.2d
+			x: 19.76d
+			y: 0.34d
 		}
 		{
 			dependencies: ["3922CEF94CBAB4C4"]
@@ -438,8 +448,8 @@
 			tasks: [
 				{ id: "755F84347E5B8761", item: { count: 1, id: "productivetrees:sweet_crabapple_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 20.84d
+			y: 6.55d
 		}
 		{
 			dependencies: ["3F4E92F90CE279C4"]
@@ -450,8 +460,8 @@
 			tasks: [
 				{ id: "74CA3EDDEEEEF06E", item: { count: 1, id: "productivetrees:flowering_crabapple_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: 22.39d
+			y: 6.58d
 		}
 		{
 			dependencies: ["303142C147D0D058"]
@@ -464,8 +474,8 @@
 			tasks: [
 				{ id: "7242435D39B002BC", item: { count: 1, id: "productivetrees:padauk_sapling" }, type: "item" }
 			]
-			x: 10.5d
-			y: 4.949999999999999d
+			x: 20.32d
+			y: 9.19d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
@@ -478,8 +488,8 @@
 			tasks: [
 				{ id: "56BCF6D86C2F37AE", item: { count: 1, id: "productivetrees:beech_sapling" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 0.33d
+			y: 13.94d
 		}
 		{
 			dependencies: ["7B14AA1AA2DD65F0"]
@@ -490,8 +500,8 @@
 			tasks: [
 				{ id: "175B8F4CE51A1F96", item: { count: 1, id: "productivetrees:pecan_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 3.3d
+			x: 0.59d
+			y: 12.11d
 		}
 		{
 			dependencies: ["15DA88E7E5A6FE40"]
@@ -502,8 +512,8 @@
 			tasks: [
 				{ id: "1C5975030B1BBC0D", item: { count: 1, id: "productivetrees:sugar_apple_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 6.6d
+			x: 0.81d
+			y: 10.57d
 		}
 		{
 			dependencies: ["18D9F9A1CD03B6AF"]
@@ -514,8 +524,8 @@
 			tasks: [
 				{ id: "3A6FF9CE837131AA", item: { count: 1, id: "productivetrees:soursop_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 9.899999999999999d
+			x: 1.03d
+			y: 9.04d
 		}
 		{
 			dependencies: ["7B14AA1AA2DD65F0"]
@@ -526,8 +536,8 @@
 			tasks: [
 				{ id: "132FCD9CF8025804", item: { count: 1, id: "productivetrees:brazil_nut_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 1.65d
+			x: -1.13d
+			y: 15.08d
 		}
 		{
 			dependencies: ["5945D8F1F3659C24"]
@@ -538,8 +548,8 @@
 			tasks: [
 				{ id: "197188A7D37CA0B9", item: { count: 1, id: "productivetrees:coconut_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: -2.35d
+			y: 16.04d
 		}
 		{
 			dependencies: ["718DD0F2D055C231"]
@@ -550,8 +560,8 @@
 			tasks: [
 				{ id: "1189A5AFE2FD71FE", item: { count: 1, id: "productivetrees:pandanus_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: -3.56d
+			y: 17.0d
 		}
 		{
 			dependencies: ["7A5E0C1B7E5FD685"]
@@ -562,8 +572,8 @@
 			tasks: [
 				{ id: "7150D1B3254A1071", item: { count: 1, id: "productivetrees:salak_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 11.549999999999999d
+			x: -4.78d
+			y: 17.96d
 		}
 		{
 			dependencies: ["7B14AA1AA2DD65F0"]
@@ -576,12 +586,11 @@
 			tasks: [
 				{ id: "1E812695B194A569", item: { count: 1, id: "productivetrees:copper_beech_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 4.949999999999999d
+			x: 2.07d
+			y: 12.04d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
-			hide_dependency_lines: true
 			id: "5068EBB6337F83A4"
 			rewards: [
 				{ id: "58FB3BA32DC2A272", type: "xp", xp: 100 }
@@ -591,8 +600,8 @@
 			tasks: [
 				{ id: "51B24C51C2FC2C9E", item: { count: 1, id: "productivetrees:european_larch_sapling" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: 7.61d
+			y: -1.54d
 		}
 		{
 			dependencies: ["5068EBB6337F83A4"]
@@ -603,8 +612,8 @@
 			tasks: [
 				{ id: "7897CDC451B2B46F", item: { count: 1, id: "productivetrees:bull_pine_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 6.6d
+			x: 6.01d
+			y: -0.61d
 		}
 		{
 			dependencies: ["7425345899DA83B8"]
@@ -615,8 +624,8 @@
 			tasks: [
 				{ id: "5083693689165D33", item: { count: 1, id: "productivetrees:lawson_cypress_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 8.25d
+			x: 4.67d
+			y: 0.16d
 		}
 		{
 			dependencies: ["35B31388606DB0E5"]
@@ -627,8 +636,8 @@
 			tasks: [
 				{ id: "5F1F8DEEE2F534E2", item: { count: 1, id: "productivetrees:cork_oak_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 11.549999999999999d
+			x: 3.33d
+			y: 0.94d
 		}
 		{
 			dependencies: ["7425345899DA83B8"]
@@ -639,8 +648,8 @@
 			tasks: [
 				{ id: "767945C0C3E2566E", item: { count: 1, id: "productivetrees:loblolly_pine_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 9.899999999999999d
+			x: 6.73d
+			y: 0.81d
 		}
 		{
 			dependencies: ["7425345899DA83B8"]
@@ -651,8 +660,8 @@
 			tasks: [
 				{ id: "7F98A9D06E486C33", item: { count: 1, id: "productivetrees:sequoia_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 11.549999999999999d
+			x: 5.12d
+			y: -1.95d
 		}
 		{
 			dependencies: ["5068EBB6337F83A4"]
@@ -665,8 +674,8 @@
 			tasks: [
 				{ id: "5A2AD02347EEFCF2", item: { count: 1, id: "productivetrees:yew_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 8.25d
+			x: 7.93d
+			y: -3.41d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
@@ -679,8 +688,8 @@
 			tasks: [
 				{ id: "52DAC14278E8DC7B", item: { count: 1, id: "productivetrees:teak_sapling" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: 20.53d
+			y: -4.06d
 		}
 		{
 			dependencies: ["7BF79439643F98D7"]
@@ -691,8 +700,8 @@
 			tasks: [
 				{ id: "3FF3F75BC0550FF1", item: { count: 1, id: "productivetrees:kapok_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: 19.23d
+			y: -7.69d
 		}
 		{
 			dependencies: ["7BF79439643F98D7"]
@@ -703,8 +712,8 @@
 			tasks: [
 				{ id: "5232CDE8082B2C17", item: { count: 1, id: "productivetrees:ipe_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: 18.81d
+			y: -3.36d
 		}
 		{
 			dependencies: ["7A8B174FFE425402"]
@@ -715,8 +724,8 @@
 			tasks: [
 				{ id: "138D6F77BEBC255E", item: { count: 1, id: "productivetrees:aquilaria_sapling" }, type: "item" }
 			]
-			x: 36.75d
-			y: 3.3d
+			x: 17.22d
+			y: -3.44d
 		}
 		{
 			dependencies: ["7A8B174FFE425402"]
@@ -727,8 +736,8 @@
 			tasks: [
 				{ id: "38A9D0D8D27DB18D", item: { count: 1, id: "productivetrees:white_ipe_sapling" }, type: "item" }
 			]
-			x: 36.75d
-			y: 1.65d
+			x: 19.75d
+			y: -2.13d
 		}
 		{
 			dependencies: ["1737B76092D19EF5"]
@@ -739,8 +748,8 @@
 			tasks: [
 				{ id: "1FEA0FAE2BB4F3ED", item: { count: 1, id: "productivetrees:pink_ipe_sapling" }, type: "item" }
 			]
-			x: 38.5d
-			y: 4.949999999999999d
+			x: 20.69d
+			y: -0.89d
 		}
 		{
 			dependencies: ["38C9ED6887F52467"]
@@ -751,8 +760,8 @@
 			tasks: [
 				{ id: "153EC81894400CF2", item: { count: 1, id: "productivetrees:purple_ipe_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 8.25d
+			x: 21.63d
+			y: 0.34d
 		}
 		{
 			dependencies: ["7BF79439643F98D7"]
@@ -765,12 +774,11 @@
 			tasks: [
 				{ id: "547E33A497D24EE3", item: { count: 1, id: "productivetrees:cashew_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: 14.96d
+			y: -4.45d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
-			hide_dependency_lines: true
 			id: "5A2321745E525521"
 			rewards: [
 				{ count: 8, id: "34929F727A4BFE64", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
@@ -782,12 +790,11 @@
 			tasks: [
 				{ id: "3F992CA56BA6D406", item: { count: 1, id: "productivetrees:cacao_sapling" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -5.07d
+			y: 9.18d
 		}
 		{
 			dependencies: ["5D5E3367F6503129"]
-			hide_dependency_lines: true
 			id: "716B3227B37EB3D8"
 			rewards: [
 				{ id: "57489CBDCAB8589D", type: "xp", xp: 100 }
@@ -797,8 +804,8 @@
 			tasks: [
 				{ id: "5AEEEC8F43D527C9", item: { count: 1, id: "productivetrees:red_delicious_apple_sapling" }, type: "item" }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: 1.02d
+			y: 4.37d
 		}
 		{
 			dependencies: ["716B3227B37EB3D8"]
@@ -809,8 +816,8 @@
 			tasks: [
 				{ id: "5908EE00AFF9B500", item: { count: 1, id: "productivetrees:granny_smith_apple_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 4.949999999999999d
+			x: -0.78d
+			y: 4.81d
 		}
 		{
 			dependencies: ["711DA0F53643EE91"]
@@ -821,8 +828,8 @@
 			tasks: [
 				{ id: "7A01A974FA26BC9A", item: { count: 1, id: "productivetrees:golden_delicious_apple_sapling" }, type: "item" }
 			]
-			x: 36.75d
-			y: 4.949999999999999d
+			x: -2.28d
+			y: 5.18d
 		}
 		{
 			dependencies: ["750DB3273BC2DEA8"]
@@ -833,8 +840,8 @@
 			tasks: [
 				{ id: "7DD4B1EA9AC4D7EB", item: { count: 1, id: "productivetrees:beliy_naliv_apple_sapling" }, type: "item" }
 			]
-			x: 38.5d
-			y: 6.6d
+			x: -3.79d
+			y: 5.55d
 		}
 		{
 			dependencies: ["716B3227B37EB3D8"]
@@ -845,8 +852,8 @@
 			tasks: [
 				{ id: "5B42901F3B168559", item: { count: 1, id: "productivetrees:prairie_crabapple_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 8.25d
+			x: 0.46d
+			y: 2.55d
 		}
 		{
 			dependencies: ["716B3227B37EB3D8"]
@@ -857,8 +864,8 @@
 			tasks: [
 				{ id: "7BCBCE1A1588CC63", item: { count: 1, id: "productivetrees:sand_pear_sapling" }, type: "item" }
 			]
-			x: 35.0d
-			y: 6.6d
+			x: 2.75d
+			y: 3.72d
 		}
 		{
 			dependencies: ["7FC82783EEB8C3DA"]
@@ -871,8 +878,8 @@
 			tasks: [
 				{ id: "5B02658300FE7F8F", item: { count: 1, id: "productivetrees:cultivated_pear_sapling" }, type: "item" }
 			]
-			x: 36.75d
-			y: 6.6d
+			x: 4.2d
+			y: 3.17d
 		}
 		{
 			dependencies: ["5DB821B9940B4449"]
@@ -885,8 +892,8 @@
 			tasks: [
 				{ id: "51DD1F3AB5D0B0CD", item: { count: 1, id: "productivetrees:soul_tree_sapling" }, type: "item" }
 			]
-			x: 61.25d
-			y: 1.65d
+			x: -5.96d
+			y: -4.59d
 		}
 		{
 			dependencies: ["7B62FB5E8BC1CCEE"]
@@ -897,8 +904,8 @@
 			tasks: [
 				{ id: "3F1BCD15C830BE98", item: { count: 1, id: "productivetrees:black_ember_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 1.65d
+			x: -7.45d
+			y: -5.7d
 		}
 		{
 			dependencies: ["7B8CD6B0EFB27E87"]
@@ -909,8 +916,8 @@
 			tasks: [
 				{ id: "3910C034D1DF3A78", item: { count: 1, id: "productivetrees:cave_dweller_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 1.65d
+			x: -8.69d
+			y: -6.62d
 		}
 		{
 			dependencies: ["1E38925F2645F588"]
@@ -921,8 +928,8 @@
 			tasks: [
 				{ id: "3442E8D2D9A1BD9C", item: { count: 1, id: "productivetrees:foggy_blast_sapling" }, type: "item" }
 			]
-			x: 66.5d
-			y: 1.65d
+			x: -9.93d
+			y: -7.55d
 		}
 		{
 			dependencies: ["7B62FB5E8BC1CCEE"]
@@ -933,8 +940,8 @@
 			tasks: [
 				{ id: "791277038F8CB869", item: { count: 1, id: "productivetrees:firecracker_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 3.3d
+			x: -5.86d
+			y: -2.74d
 		}
 		{
 			dependencies: ["3ABA08423E8CF630"]
@@ -945,8 +952,8 @@
 			tasks: [
 				{ id: "388F9D61472795F2", item: { count: 1, id: "productivetrees:thunder_bolt_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 3.3d
+			x: -4.37d
+			y: -2.15d
 		}
 		{
 			dependencies: ["3ABA08423E8CF630"]
@@ -957,8 +964,8 @@
 			tasks: [
 				{ id: "3A647E2CF49BF986", item: { count: 1, id: "productivetrees:sparkle_cherry_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 4.949999999999999d
+			x: -7.27d
+			y: -1.98d
 		}
 		{
 			dependencies: ["7B62FB5E8BC1CCEE"]
@@ -969,8 +976,8 @@
 			tasks: [
 				{ id: "30B181C4600555FD", item: { count: 1, id: "productivetrees:flickering_sun_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 4.949999999999999d
+			x: -7.64d
+			y: -3.69d
 		}
 		{
 			dependencies: ["7B62FB5E8BC1CCEE"]
@@ -983,8 +990,8 @@
 			tasks: [
 				{ id: "3338C3E528B45419", item: { count: 1, id: "productivetrees:brown_amber_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 6.6d
+			x: -5.58d
+			y: -6.45d
 		}
 		{
 			dependencies: ["5DB821B9940B4449"]
@@ -997,8 +1004,8 @@
 			tasks: [
 				{ id: "39B1457B5EB03E6E", item: { count: 1, id: "productivetrees:blue_yonder_sapling" }, type: "item" }
 			]
-			x: 61.25d
-			y: 3.3d
+			x: -2.32d
+			y: -5.97d
 		}
 		{
 			dependencies: ["3BB50AD33964D697"]
@@ -1009,8 +1016,8 @@
 			tasks: [
 				{ id: "3EEDD522F31A528D", item: { count: 1, id: "productivetrees:water_wonder_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 11.549999999999999d
+			x: -0.61d
+			y: -6.8d
 		}
 		{
 			dependencies: ["3BB50AD33964D697"]
@@ -1021,8 +1028,8 @@
 			tasks: [
 				{ id: "7C9E4272D48CA8F5", item: { count: 1, id: "productivetrees:rippling_willow_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 8.25d
+			x: -3.03d
+			y: -7.68d
 		}
 		{
 			dependencies: ["10D657A7ECE2E143"]
@@ -1033,8 +1040,8 @@
 			tasks: [
 				{ id: "16E72955CD4E2527", item: { count: 1, id: "productivetrees:slimy_delight_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 8.25d
+			x: -4.63d
+			y: -7.75d
 		}
 		{
 			dependencies: ["10D657A7ECE2E143"]
@@ -1045,8 +1052,8 @@
 			tasks: [
 				{ id: "5ACB3FE2300AFB07", item: { count: 1, id: "productivetrees:time_traveller_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 9.899999999999999d
+			x: -1.94d
+			y: -8.86d
 		}
 		{
 			dependencies: ["3BB50AD33964D697"]
@@ -1057,8 +1064,8 @@
 			tasks: [
 				{ id: "1628764914CA1605", item: { count: 1, id: "productivetrees:purple_spiral_sapling" }, type: "item" }
 			]
-			x: 63.0d
-			y: 9.899999999999999d
+			x: -1.42d
+			y: -4.35d
 		}
 		{
 			dependencies: ["573774C77586C587"]
@@ -1071,8 +1078,8 @@
 			tasks: [
 				{ id: "5169287D3D1FBA94", item: { count: 1, id: "productivetrees:night_fuchsia_sapling" }, type: "item" }
 			]
-			x: 64.75d
-			y: 11.549999999999999d
+			x: -0.67d
+			y: -3.0d
 		}
 		{
 			dependencies: ["58A214AFD3435634"]
@@ -1085,8 +1092,8 @@
 			tasks: [
 				{ id: "171DD2545EC57FD6", item: { count: 1, id: "productivetrees:citron_sapling" }, type: "item" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 15.36d
+			y: 14.32d
 		}
 		{
 			dependencies: ["1866B8DF737C908E"]
@@ -1097,8 +1104,8 @@
 			tasks: [
 				{ id: "3B05EBE97E0D4DE5", item: { count: 1, id: "productivetrees:plum_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 16.97d
+			y: 11.97d
 		}
 		{
 			dependencies: ["7220FC392C7B51FB"]
@@ -1109,8 +1116,8 @@
 			tasks: [
 				{ id: "174882C5C3C28A71", item: { count: 1, id: "productivetrees:cherry_plum_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 9.899999999999999d
+			x: 15.98d
+			y: 10.71d
 		}
 		{
 			dependencies: ["7220FC392C7B51FB"]
@@ -1121,8 +1128,8 @@
 			tasks: [
 				{ id: "15122A744ADBA556", item: { count: 1, id: "productivetrees:blackthorn_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 18.52d
+			y: 12.02d
 		}
 		{
 			dependencies: ["5F486B3FD830206F"]
@@ -1133,8 +1140,8 @@
 			tasks: [
 				{ id: "788195C0A3564649", item: { count: 1, id: "productivetrees:purple_blackthorn_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: 20.07d
+			y: 12.07d
 		}
 		{
 			dependencies: ["7220FC392C7B51FB"]
@@ -1145,8 +1152,8 @@
 			tasks: [
 				{ id: "77FFCF838D14A5C1", item: { count: 1, id: "productivetrees:almond_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 6.6d
+			x: 15.46d
+			y: 12.32d
 		}
 		{
 			dependencies: ["1FBBA157779A77B9"]
@@ -1157,8 +1164,8 @@
 			tasks: [
 				{ id: "31F2D7E153C2BEF1", item: { count: 1, id: "productivetrees:pistachio_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: 13.95d
+			y: 12.67d
 		}
 		{
 			dependencies: ["7220FC392C7B51FB"]
@@ -1169,8 +1176,8 @@
 			tasks: [
 				{ id: "7CBE8FC7F263A11B", item: { count: 1, id: "productivetrees:peach_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 8.25d
+			x: 17.67d
+			y: 10.58d
 		}
 		{
 			dependencies: ["71B48FB736863FCF"]
@@ -1181,8 +1188,8 @@
 			tasks: [
 				{ id: "5318B8F88FF46900", item: { count: 1, id: "productivetrees:apricot_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 8.25d
+			x: 16.69d
+			y: 9.32d
 		}
 		{
 			dependencies: ["71B48FB736863FCF"]
@@ -1193,8 +1200,8 @@
 			tasks: [
 				{ id: "3871DCA1F4C48758", item: { count: 1, id: "productivetrees:nectarine_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 9.899999999999999d
+			x: 19.27d
+			y: 10.64d
 		}
 		{
 			dependencies: ["1866B8DF737C908E"]
@@ -1205,8 +1212,8 @@
 			tasks: [
 				{ id: "3A337CC3180777E0", item: { count: 1, id: "productivetrees:pomelo_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 16.94d
+			y: 15.27d
 		}
 		{
 			dependencies: ["142F53036DB6E3F2"]
@@ -1217,8 +1224,8 @@
 			tasks: [
 				{ id: "54D2BF82AD89E4E9", item: { count: 1, id: "productivetrees:lemon_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 17.36d
+			y: 13.36d
 		}
 		{
 			dependencies: ["142F53036DB6E3F2"]
@@ -1229,8 +1236,8 @@
 			tasks: [
 				{ id: "50C84EE13FB2FCB6", item: { count: 1, id: "productivetrees:lime_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 15.44d
+			y: 16.54d
 		}
 		{
 			dependencies: ["142F53036DB6E3F2"]
@@ -1241,8 +1248,8 @@
 			tasks: [
 				{ id: "381B7134651A403B", item: { count: 1, id: "productivetrees:mandarin_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 19.55d
+			y: 16.85d
 		}
 		{
 			dependencies: ["321BE831744C51AA"]
@@ -1253,8 +1260,8 @@
 			tasks: [
 				{ id: "51DD983C9EE6BF9C", item: { count: 1, id: "productivetrees:orange_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 20.99d
+			y: 16.27d
 		}
 		{
 			dependencies: ["10350E822459572B"]
@@ -1265,8 +1272,8 @@
 			tasks: [
 				{ id: "50D98B1CFA613CF2", item: { count: 1, id: "productivetrees:grapefruit_sapling" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 22.59d
+			y: 16.37d
 		}
 		{
 			dependencies: ["10350E822459572B"]
@@ -1277,8 +1284,8 @@
 			tasks: [
 				{ id: "38D80D9D13AAAF0B", item: { count: 1, id: "productivetrees:mango_sapling" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 20.07d
+			y: 15.03d
 		}
 		{
 			dependencies: ["79FA22188985A2E0"]
@@ -1289,8 +1296,8 @@
 			tasks: [
 				{ id: "3744380CD307B92E", item: { count: 1, id: "productivetrees:star_fruit_sapling" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 19.14d
+			y: 13.79d
 		}
 		{
 			dependencies: ["321BE831744C51AA"]
@@ -1301,8 +1308,8 @@
 			tasks: [
 				{ id: "77FAB8773A8793F0", item: { count: 1, id: "productivetrees:kumquat_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 18.43d
+			y: 17.92d
 		}
 		{
 			dependencies: ["702708F3899A5E6F"]
@@ -1313,8 +1320,8 @@
 			tasks: [
 				{ id: "795DAAE476878B38", item: { count: 1, id: "productivetrees:satsuma_sapling" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: 18.94d
+			y: 19.43d
 		}
 		{
 			dependencies: ["702708F3899A5E6F"]
@@ -1325,8 +1332,8 @@
 			tasks: [
 				{ id: "5ECF4891FB5B9B75", item: { count: 1, id: "productivetrees:tangerine_sapling" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 16.94d
+			y: 17.33d
 		}
 		{
 			dependencies: ["321BE831744C51AA"]
@@ -1337,8 +1344,8 @@
 			tasks: [
 				{ id: "772759FD3574275A", item: { count: 1, id: "productivetrees:buddhas_hand_sapling" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: 20.27d
+			y: 18.28d
 		}
 		{
 			dependencies: ["1866B8DF737C908E"]
@@ -1349,8 +1356,8 @@
 			tasks: [
 				{ id: "7387C5A6149AA9DB", item: { count: 1, id: "productivetrees:key_lime_sapling" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 14.03d
+			y: 16.84d
 		}
 		{
 			dependencies: ["193475C78C54150C"]
@@ -1363,8 +1370,8 @@
 			tasks: [
 				{ id: "1AA5048E0CD6344C", item: { count: 1, id: "productivetrees:finger_lime_sapling" }, type: "item" }
 			]
-			x: 15.75d
-			y: 11.549999999999999d
+			x: 13.31d
+			y: 18.21d
 		}
 		{
 			dependencies: ["7B14AA1AA2DD65F0"]
@@ -1377,8 +1384,8 @@
 			tasks: [
 				{ id: "15F322DA4C616506", item: { count: 1, id: "productivetrees:alder_sapling" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 2.85d
+			y: 16.57d
 		}
 		{
 			dependencies: ["7C6FECEDCB73FE18"]
@@ -1389,8 +1396,8 @@
 			tasks: [
 				{ id: "12800C9BFBB93E21", item: { count: 1, id: "productivetrees:aspen_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 5.05d
+			y: 15.75d
 		}
 		{
 			dependencies: ["1F9F579F6DE41B07"]
@@ -1401,8 +1408,8 @@
 			tasks: [
 				{ id: "77E225C03098FEB4", item: { count: 1, id: "productivetrees:rowan_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: 6.6d
+			y: 15.85d
 		}
 		{
 			dependencies: ["789E394B2A911AC4"]
@@ -1413,8 +1420,8 @@
 			tasks: [
 				{ id: "5D155AD58C522690", item: { count: 1, id: "productivetrees:hawthorn_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 6.64d
+			y: 17.44d
 		}
 		{
 			dependencies: ["789E394B2A911AC4"]
@@ -1425,8 +1432,8 @@
 			tasks: [
 				{ id: "598B7F75EA592FA5", item: { count: 1, id: "productivetrees:holly_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 7.76d
+			y: 14.82d
 		}
 		{
 			dependencies: ["73253613A58BECB8"]
@@ -1437,8 +1444,8 @@
 			tasks: [
 				{ id: "5AB3E5A8C7A8655B", item: { count: 1, id: "productivetrees:boxwood_sapling" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: 7.31d
+			y: 13.28d
 		}
 		{
 			dependencies: ["73253613A58BECB8"]
@@ -1449,8 +1456,8 @@
 			tasks: [
 				{ id: "35C7ADA29F5A5B46", item: { count: 1, id: "productivetrees:pomegranate_sapling" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: 9.23d
+			y: 15.46d
 		}
 		{
 			dependencies: ["1F9F579F6DE41B07"]
@@ -1461,8 +1468,8 @@
 			tasks: [
 				{ id: "5910844CC758C5DA", item: { count: 1, id: "productivetrees:elderberry_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 4.13d
+			y: 14.51d
 		}
 		{
 			dependencies: ["34B8FB94A7D1A8F5"]
@@ -1473,8 +1480,8 @@
 			tasks: [
 				{ id: "34A77CD885DE68F9", item: { count: 1, id: "productivetrees:juniper_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: 3.21d
+			y: 13.26d
 		}
 		{
 			dependencies: ["1F9F579F6DE41B07"]
@@ -1485,8 +1492,8 @@
 			tasks: [
 				{ id: "5D172FF2F36A4028", item: { count: 1, id: "productivetrees:hazel_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 5.35d
+			y: 13.82d
 		}
 		{
 			dependencies: ["1F9F579F6DE41B07"]
@@ -1497,8 +1504,8 @@
 			tasks: [
 				{ id: "3D3BE231837A2104", item: { count: 1, id: "productivetrees:great_sallow_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: 5.12d
+			y: 17.7d
 		}
 		{
 			dependencies: ["7C6FECEDCB73FE18"]
@@ -1509,8 +1516,8 @@
 			tasks: [
 				{ id: "77F3420C6F6C7591", item: { count: 1, id: "productivetrees:balsam_fir_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 1.2d
+			y: 17.42d
 		}
 		{
 			dependencies: ["7756D83340817660"]
@@ -1521,8 +1528,8 @@
 			tasks: [
 				{ id: "16D138F5DB6FA8EE", item: { count: 1, id: "productivetrees:silver_fir_sapling" }, type: "item" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: -0.18d
+			y: 18.12d
 		}
 		{
 			dependencies: ["1273C33E71FBB27D"]
@@ -1533,8 +1540,8 @@
 			tasks: [
 				{ id: "7CF2A9E30300FD3E", item: { count: 1, id: "productivetrees:cedar_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 8.25d
+			x: 0.47d
+			y: 19.59d
 		}
 		{
 			dependencies: ["1273C33E71FBB27D"]
@@ -1545,8 +1552,8 @@
 			tasks: [
 				{ id: "7AABDC502929960F", item: { count: 1, id: "productivetrees:douglas_fir_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 9.899999999999999d
+			x: -0.99d
+			y: 16.74d
 		}
 		{
 			dependencies: ["1273C33E71FBB27D"]
@@ -1557,8 +1564,8 @@
 			tasks: [
 				{ id: "38FA31147F0B0C0B", item: { count: 1, id: "productivetrees:western_hemlock_sapling" }, type: "item" }
 			]
-			x: 29.75d
-			y: 6.6d
+			x: -1.56d
+			y: 18.83d
 		}
 		{
 			dependencies: ["5CF5DD70890D402C"]
@@ -1569,8 +1576,8 @@
 			tasks: [
 				{ id: "1ADC5B9C372FD50E", item: { count: 1, id: "productivetrees:monkey_puzzle_sapling" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.6d
+			x: -2.93d
+			y: 19.53d
 		}
 		{
 			dependencies: ["7C6FECEDCB73FE18"]
@@ -1583,8 +1590,8 @@
 			tasks: [
 				{ id: "7D7C76EB4C8C9D24", item: { count: 1, id: "productivetrees:olive_sapling" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: 3.62d
+			y: 18.31d
 		}
 		{
 			dependencies: ["7BF79439643F98D7"]
@@ -1597,8 +1604,8 @@
 			tasks: [
 				{ id: "787D8C4917D98F99", item: { count: 1, id: "productivetrees:balsa_sapling" }, type: "item" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: 24.16d
+			y: -4.44d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1609,8 +1616,8 @@
 			tasks: [
 				{ id: "7DEF35A25F02FD18", item: { count: 1, id: "productivetrees:blue_mahoe_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 4.949999999999999d
+			x: 25.79d
+			y: -5.41d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1621,8 +1628,8 @@
 			tasks: [
 				{ id: "5A6FB187F96B6D46", item: { count: 1, id: "productivetrees:iroko_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 6.6d
+			x: 25.23d
+			y: -2.87d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1633,8 +1640,8 @@
 			tasks: [
 				{ id: "34A36AA679C48AB7", item: { count: 1, id: "productivetrees:cocobolo_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 0.0d
+			x: 25.97d
+			y: -4.04d
 		}
 		{
 			dependencies: ["5159E4487ED29FD9"]
@@ -1645,8 +1652,8 @@
 			tasks: [
 				{ id: "568971C381C8D002", item: { count: 1, id: "productivetrees:wenge_sapling" }, type: "item" }
 			]
-			x: 50.75d
-			y: 0.0d
+			x: 27.36d
+			y: -3.38d
 		}
 		{
 			dependencies: ["5580BE766A31B897"]
@@ -1657,8 +1664,8 @@
 			tasks: [
 				{ id: "7D75C90F3EF4B63B", item: { count: 1, id: "productivetrees:socotra_dragon_sapling" }, type: "item" }
 			]
-			x: 52.5d
-			y: 1.65d
+			x: 27.86d
+			y: -4.9d
 		}
 		{
 			dependencies: ["5580BE766A31B897"]
@@ -1669,8 +1676,8 @@
 			tasks: [
 				{ id: "156EAB27C04289B5", item: { count: 1, id: "productivetrees:grandidiers_baobab_sapling" }, type: "item" }
 			]
-			x: 52.5d
-			y: 3.3d
+			x: 28.95d
+			y: -3.57d
 		}
 		{
 			dependencies: ["5580BE766A31B897"]
@@ -1681,8 +1688,8 @@
 			tasks: [
 				{ id: "5B5814170B6E2834", item: { count: 1, id: "productivetrees:avocado_sapling" }, type: "item" }
 			]
-			x: 52.5d
-			y: 4.949999999999999d
+			x: 26.5d
+			y: -2.03d
 		}
 		{
 			dependencies: ["5580BE766A31B897"]
@@ -1693,8 +1700,8 @@
 			tasks: [
 				{ id: "59B0597E449F8391", item: { count: 1, id: "productivetrees:ginkgo_sapling" }, type: "item" }
 			]
-			x: 52.5d
-			y: 0.0d
+			x: 28.19d
+			y: -2.06d
 		}
 		{
 			dependencies: ["3B6872AA80CB8DC9"]
@@ -1705,8 +1712,8 @@
 			tasks: [
 				{ id: "5C30A59BFDACB079", item: { count: 1, id: "productivetrees:candlenut_sapling" }, type: "item" }
 			]
-			x: 54.25d
-			y: 0.0d
+			x: 29.01d
+			y: -0.75d
 		}
 		{
 			dependencies: ["79E561A6DE607DFF"]
@@ -1717,8 +1724,8 @@
 			tasks: [
 				{ id: "5123A25C909B53E8", item: { count: 1, id: "productivetrees:copoazu_sapling" }, type: "item" }
 			]
-			x: 56.0d
-			y: 0.0d
+			x: 29.83d
+			y: 0.56d
 		}
 		{
 			dependencies: ["170834AC5A5F6790"]
@@ -1729,8 +1736,8 @@
 			tasks: [
 				{ id: "1B563B16029B8AA1", item: { count: 1, id: "productivetrees:carob_sapling" }, type: "item" }
 			]
-			x: 57.75d
-			y: 0.0d
+			x: 30.66d
+			y: 1.88d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1741,8 +1748,8 @@
 			tasks: [
 				{ id: "3A5659802839F648", item: { count: 1, id: "productivetrees:rose_gum_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 1.65d
+			x: 24.66d
+			y: -6.22d
 		}
 		{
 			dependencies: ["7292B2412BFE81D5"]
@@ -1753,8 +1760,8 @@
 			tasks: [
 				{ id: "33AD692CE9CC057F", item: { count: 1, id: "productivetrees:rainbow_gum_sapling" }, type: "item" }
 			]
-			x: 50.75d
-			y: 1.65d
+			x: 25.08d
+			y: -7.71d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1765,8 +1772,8 @@
 			tasks: [
 				{ id: "3DB50B9121DD06B5", item: { count: 1, id: "productivetrees:black_locust_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 8.25d
+			x: 22.65d
+			y: -3.28d
 		}
 		{
 			dependencies: ["138651E352D34A99"]
@@ -1777,8 +1784,8 @@
 			tasks: [
 				{ id: "5123A52905005ACE", item: { count: 1, id: "productivetrees:banana_sapling" }, type: "item" }
 			]
-			x: 49.0d
-			y: 3.3d
+			x: 23.79d
+			y: -2.12d
 		}
 		{
 			dependencies: ["33F93E2878E0D3AF"]
@@ -1789,8 +1796,8 @@
 			tasks: [
 				{ id: "315A6B9E09E4E9EE", item: { count: 1, id: "productivetrees:plantain_sapling" }, type: "item" }
 			]
-			x: 50.75d
-			y: 3.3d
+			x: 25.11d
+			y: -1.22d
 		}
 		{
 			dependencies: ["33F93E2878E0D3AF"]
@@ -1803,8 +1810,8 @@
 			tasks: [
 				{ id: "5BB3B54EF2DD4F6F", item: { count: 1, id: "productivetrees:red_banana_sapling" }, type: "item" }
 			]
-			x: 50.75d
-			y: 4.949999999999999d
+			x: 22.25d
+			y: -1.68d
 		}
 		{
 			dependencies: ["30C1D9AB1F26C3AE"]
@@ -1817,8 +1824,8 @@
 			tasks: [
 				{ id: "17640955F2B23C4E", item: { count: 1, id: "productivetrees:ceylon_ebony_sapling" }, type: "item" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: 19.01d
+			y: -9.52d
 		}
 		{
 			dependencies: ["585438611F21E367"]
@@ -1829,8 +1836,8 @@
 			tasks: [
 				{ id: "54B4D7D14F456A21", item: { count: 1, id: "productivetrees:yellow_meranti_sapling" }, type: "item" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: 19.31d
+			y: -11.35d
 		}
 		{
 			dependencies: ["3F03883809FBD7BB"]
@@ -1841,8 +1848,8 @@
 			tasks: [
 				{ id: "77E7374EB0B65EC0", item: { count: 1, id: "productivetrees:mahogany_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 1.65d
+			x: 18.4d
+			y: -12.61d
 		}
 		{
 			dependencies: ["1E55D862FC7A81F4"]
@@ -1853,8 +1860,8 @@
 			tasks: [
 				{ id: "32A0470F38F3698A", item: { count: 1, id: "productivetrees:greenheart_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 6.6d
+			x: 16.92d
+			y: -13.2d
 		}
 		{
 			dependencies: ["1E55D862FC7A81F4"]
@@ -1865,8 +1872,8 @@
 			tasks: [
 				{ id: "7EC9BD9460E43FE2", item: { count: 1, id: "productivetrees:brazilwood_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: 18.29d
+			y: -14.65d
 		}
 		{
 			dependencies: ["1CE4245D4B342EC0"]
@@ -1877,8 +1884,8 @@
 			tasks: [
 				{ id: "34A3CDD5C24E0230", item: { count: 1, id: "productivetrees:sandalwood_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 3.3d
+			x: 16.69d
+			y: -14.66d
 		}
 		{
 			dependencies: ["1CE4245D4B342EC0"]
@@ -1889,8 +1896,8 @@
 			tasks: [
 				{ id: "18FD721EBE15107B", item: { count: 1, id: "productivetrees:purpleheart_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 4.949999999999999d
+			x: 18.2d
+			y: -16.25d
 		}
 		{
 			dependencies: ["1CE4245D4B342EC0"]
@@ -1901,8 +1908,8 @@
 			tasks: [
 				{ id: "35C64B6EB2EDF886", item: { count: 1, id: "productivetrees:pink_ivory_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 6.6d
+			x: 19.88d
+			y: -14.84d
 		}
 		{
 			dependencies: ["1E55D862FC7A81F4"]
@@ -1913,8 +1920,8 @@
 			tasks: [
 				{ id: "500C03607605A0EA", item: { count: 1, id: "productivetrees:rosewood_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 3.3d
+			x: 21.09d
+			y: -14.05d
 		}
 		{
 			dependencies: ["372623F23E9750E0"]
@@ -1925,8 +1932,8 @@
 			tasks: [
 				{ id: "7A56B40E0FDF1B36", item: { count: 1, id: "productivetrees:logwood_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 8.25d
+			x: 21.0d
+			y: -15.65d
 		}
 		{
 			dependencies: ["372623F23E9750E0"]
@@ -1937,8 +1944,8 @@
 			tasks: [
 				{ id: "7A3C9E2889DDEA44", item: { count: 1, id: "productivetrees:cinnamon_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 9.899999999999999d
+			x: 22.37d
+			y: -13.09d
 		}
 		{
 			dependencies: ["1E55D862FC7A81F4"]
@@ -1949,8 +1956,8 @@
 			tasks: [
 				{ id: "3309D6CD74ED3745", item: { count: 1, id: "productivetrees:old_fustic_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 4.949999999999999d
+			x: 17.27d
+			y: -11.55d
 		}
 		{
 			dependencies: ["36D400847C7E4B8C"]
@@ -1961,8 +1968,8 @@
 			tasks: [
 				{ id: "15BF7C6B30D4CB9E", item: { count: 1, id: "productivetrees:osage_orange_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 11.549999999999999d
+			x: 16.14d
+			y: -10.49d
 		}
 		{
 			dependencies: ["3F03883809FBD7BB"]
@@ -1973,8 +1980,8 @@
 			tasks: [
 				{ id: "393A4E273E024C5B", item: { count: 1, id: "productivetrees:swamp_gum_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 3.3d
+			x: 20.9d
+			y: -11.23d
 		}
 		{
 			dependencies: ["585438611F21E367"]
@@ -1985,8 +1992,8 @@
 			tasks: [
 				{ id: "16F5C6FD99D05AAA", item: { count: 1, id: "productivetrees:black_cherry_sapling" }, type: "item" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: 17.16d
+			y: -9.44d
 		}
 		{
 			dependencies: ["50472FDFB64F8318"]
@@ -1997,8 +2004,8 @@
 			tasks: [
 				{ id: "7FAB6AC5965F5C4C", item: { count: 1, id: "productivetrees:coffea_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: 17.58d
+			y: -7.95d
 		}
 		{
 			dependencies: ["58E1CBFDB7A21CD2"]
@@ -2009,8 +2016,8 @@
 			tasks: [
 				{ id: "18F8E807CE8C0BE7", item: { count: 1, id: "productivetrees:clove_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: 17.99d
+			y: -6.45d
 		}
 		{
 			dependencies: ["7CD217E825E34AAE"]
@@ -2021,8 +2028,8 @@
 			tasks: [
 				{ id: "542F6DA3F799B312", item: { count: 1, id: "productivetrees:nutmeg_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 1.65d
+			x: 16.78d
+			y: -5.41d
 		}
 		{
 			dependencies: ["7CD217E825E34AAE"]
@@ -2033,8 +2040,8 @@
 			tasks: [
 				{ id: "5795C66A1FCEE7CC", item: { count: 1, id: "productivetrees:allspice_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: 19.52d
+			y: -6.2d
 		}
 		{
 			dependencies: ["7079AC7F39E6015F"]
@@ -2045,8 +2052,8 @@
 			tasks: [
 				{ id: "345CF2130902936F", item: { count: 1, id: "productivetrees:star_anise_sapling" }, type: "item" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: 21.05d
+			y: -5.95d
 		}
 		{
 			dependencies: ["585438611F21E367"]
@@ -2057,8 +2064,8 @@
 			tasks: [
 				{ id: "5EF81B76C953ECEB", item: { count: 1, id: "productivetrees:purple_crepe_myrtle_sapling" }, type: "item" }
 			]
-			x: 38.5d
-			y: 3.3d
+			x: 21.85d
+			y: -9.27d
 		}
 		{
 			dependencies: ["326FAE23CFED7EAD"]
@@ -2069,8 +2076,8 @@
 			tasks: [
 				{ id: "1E8DB5A1F85A3E6B", item: { count: 1, id: "productivetrees:persimmon_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 6.6d
+			x: 22.37d
+			y: -7.81d
 		}
 		{
 			dependencies: ["78D2534B5DE54C23"]
@@ -2081,8 +2088,8 @@
 			tasks: [
 				{ id: "7C83D13CC876A269", item: { count: 1, id: "productivetrees:myrtle_ebony_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 9.899999999999999d
+			x: 22.9d
+			y: -6.35d
 		}
 		{
 			dependencies: ["326FAE23CFED7EAD"]
@@ -2093,8 +2100,8 @@
 			tasks: [
 				{ id: "526F3014EF2F9504", item: { count: 1, id: "productivetrees:red_crepe_myrtle_sapling" }, type: "item" }
 			]
-			x: 40.25d
-			y: 4.949999999999999d
+			x: 22.62d
+			y: -10.61d
 		}
 		{
 			dependencies: ["35385D2E15663C1A"]
@@ -2105,8 +2112,8 @@
 			tasks: [
 				{ id: "18E8A3E897ECC5F9", item: { count: 1, id: "productivetrees:tuscarora_crepe_myrtle_sapling" }, type: "item" }
 			]
-			x: 42.0d
-			y: 8.25d
+			x: 23.4d
+			y: -11.95d
 		}
 		{
 			dependencies: ["1AF0782D1374F0EC"]
@@ -2119,12 +2126,11 @@
 			tasks: [
 				{ id: "17DE7A549CDCB44F", item: { count: 1, id: "productivetrees:moonlight_magic_crepe_myrtle_sapling" }, type: "item" }
 			]
-			x: 43.75d
-			y: 13.2d
+			x: 24.18d
+			y: -13.29d
 		}
 		{
 			dependencies: ["569AAC8C41BF1C07"]
-			hide_dependency_lines: true
 			id: "7171E03B0068871E"
 			rewards: [
 				{ id: "1765D1E29C27CF25", type: "xp", xp: 100 }
@@ -2134,8 +2140,8 @@
 			tasks: [
 				{ id: "3A7E2AFB81AC9C25", item: { count: 1, id: "productivetrees:pollen_sifter" }, type: "item" }
 			]
-			x: 59.5d
-			y: 3.3d
+			x: -6.79d
+			y: 2.82d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2147,8 +2153,8 @@
 			tasks: [
 				{ count: 8L, id: "1AC2D0689BF8D798", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:walnut)item(productivetrees:hazelnut)item(productivetrees:almond)item(productivetrees:pecan)item(productivetrees:cashew)item(productivetrees:chestnut)item(productivetrees:pistachio)item(productivetrees:brazil_nut))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 61.25d
-			y: 4.949999999999999d
+			x: -3.95d
+			y: 2.91d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2160,8 +2166,8 @@
 			tasks: [
 				{ count: 8L, id: "19C4C8AA246E24AF", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:lemon)item(productivetrees:lime)item(productivetrees:orange)item(productivetrees:mandarin)item(productivetrees:grapefruit)item(productivetrees:pomelo))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 61.25d
-			y: 6.6d
+			x: -4.35d
+			y: 4.27d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2172,8 +2178,8 @@
 			tasks: [
 				{ count: 8L, id: "5D57A8D2A0FAB7C9", item: { count: 1, id: "productivetrees:roasted_coffee_bean" }, type: "item" }
 			]
-			x: 61.25d
-			y: 8.25d
+			x: -5.35d
+			y: 5.27d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2184,8 +2190,8 @@
 			tasks: [
 				{ id: "563912086C9F3477", item: { count: 1, id: "productivetrees:rubber" }, type: "item" }
 			]
-			x: 61.25d
-			y: 9.899999999999999d
+			x: -6.71d
+			y: 5.66d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2196,8 +2202,8 @@
 			tasks: [
 				{ id: "7F3538D5E8E18727", item: { count: 1, id: "productivetrees:cork" }, type: "item" }
 			]
-			x: 61.25d
-			y: 11.549999999999999d
+			x: -8.09d
+			y: 5.34d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2208,8 +2214,8 @@
 			tasks: [
 				{ id: "328235751CA4FE9F", item: { count: 1, id: "productivetrees:maple_syrup" }, type: "item" }
 			]
-			x: 61.25d
-			y: 13.2d
+			x: -9.15d
+			y: 4.4d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2220,8 +2226,8 @@
 			tasks: [
 				{ id: "16E971711852D639", item: { count: 1, id: "productivetrees:sandalwood_oil" }, type: "item" }
 			]
-			x: 61.25d
-			y: 14.85d
+			x: -9.61d
+			y: 3.06d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2232,8 +2238,8 @@
 			tasks: [
 				{ id: "5C557D3757D40140", item: { count: 1, id: "productivetrees:planet_peach" }, type: "item" }
 			]
-			x: 61.25d
-			y: 16.5d
+			x: -9.38d
+			y: 1.66d
 		}
 		{
 			dependencies: ["7171E03B0068871E"]
@@ -2247,8 +2253,8 @@
 			tasks: [
 				{ id: "781E2DAEA83482C1", item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:fustic)item(productivetrees:haematoxylin))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 61.25d
-			y: 18.15d
+			x: -8.49d
+			y: 0.56d
 		}
 	]
 }

@@ -7,6 +7,138 @@
 	group: "1D4B5A6E983D3482"
 	icon: { id: "naturescompass:naturescompass" }
 	id: "1EBF9DCDA4B914C4"
+	images: [
+		{
+			height: 9.1d
+			id: "566E25822554A562"
+			image: "starcharts:textures/quests/orbit128.png"
+			order: -9
+			rotation: 0.0d
+			width: 9.1d
+			x: 9.36d
+			y: -7.27d
+		}
+		{
+			height: 4.433333333333334d
+			id: "5A68CDC84612CCBB"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 7.06d
+			y: -9.19d
+		}
+		{
+			height: 10.033333333333333d
+			id: "165C097B8AEA973C"
+			image: "starcharts:textures/quests/orbit192.png"
+			order: -9
+			rotation: 0.0d
+			width: 10.033333333333333d
+			x: 5.53d
+			y: 1.92d
+		}
+		{
+			height: 5.366666666666666d
+			id: "17BDC18BFAFB5A4A"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.366666666666666d
+			x: 5.79d
+			y: 5.91d
+		}
+		{
+			height: 4.2d
+			id: "5EF5F91A944D3EC1"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.2d
+			x: 7.68d
+			y: 8.04d
+		}
+		{
+			height: 4.433333333333334d
+			id: "78E1151ED15814A7"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 0.26d
+			y: 7.95d
+		}
+		{
+			height: 4.433333333333334d
+			id: "1F4CAF60D4553C41"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -0.23d
+			y: 11.27d
+		}
+		{
+			height: 4.666666666666667d
+			id: "358C5FF519A3726A"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.666666666666667d
+			x: -10.39d
+			y: -3.12d
+		}
+		{
+			height: 5.133333333333334d
+			id: "1EF019F34FF34533"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.133333333333334d
+			x: -5.31d
+			y: 5.18d
+		}
+		{
+			height: 5.833333333333334d
+			id: "7696FEAE65F78E6B"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.833333333333334d
+			x: -6.66d
+			y: -5.68d
+		}
+		{
+			height: 5.6000000000000005d
+			id: "7F1EF37006AF2AEB"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.6000000000000005d
+			x: -9.24d
+			y: 3.4d
+		}
+		{
+			height: 4.433333333333334d
+			id: "7429930378E707D3"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: -12.24d
+			y: 3.28d
+		}
+		{
+			height: 6.300000000000001d
+			id: "78DF2CB46A5AE5C6"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 6.300000000000001d
+			x: 8.52d
+			y: -0.96d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -21,7 +153,7 @@
 				{ id: "5FA999FA55EB3CE4", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
@@ -35,8 +167,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_open_country", id: "3E4207654B1D1AEF", type: "biome" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 9.36d
+			y: -7.27d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -48,8 +180,8 @@
 			tasks: [
 				{ biome: "minecraft:meadow", id: "79F029718B2FFC1C", type: "biome" }
 			]
-			x: 5.25d
-			y: 4.949999999999999d
+			x: 5.66d
+			y: -6.13d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -61,8 +193,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_too_many_flowers", id: "32C686C2B489D7ED", type: "biome" }
 			]
-			x: 5.25d
-			y: 6.6d
+			x: 9.82d
+			y: -11.11d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -74,8 +206,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_prairie", id: "1C70709CAD05C6A4", type: "biome" }
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 11.2d
+			y: -10.67d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -87,8 +219,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:barley_fields", id: "1D02D6D2E8474CAF", type: "biome" }
 			]
-			x: 5.25d
-			y: 9.899999999999999d
+			x: 12.26d
+			y: -4.71d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -103,8 +235,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_a_red_field", id: "55685B7C3EF504D3", type: "biome" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 7.06d
+			y: -9.19d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -116,8 +248,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:allium_shrubland", id: "777618DD72825151", type: "biome" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 6.36d
+			y: -7.43d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -129,8 +261,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:amaranth_grassland", id: "7728168F5505745A", type: "biome" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 5.35d
+			y: -8.39d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -142,8 +274,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:coconino_meadow", id: "7F59A1BD5E5DAA41", type: "biome" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 6.16d
+			y: -10.85d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -155,8 +287,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:clover_plains", id: "3A927B6F3CA00272", type: "biome" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: 7.54d
+			y: -11.02d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -168,8 +300,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_pumpkins", id: "3295F0E321915640", type: "biome" }
 			]
-			x: 7.0d
-			y: 9.899999999999999d
+			x: 8.66d
+			y: -10.19d
 		}
 		{
 			dependencies: ["399EE6A35AE6EF84"]
@@ -184,8 +316,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_savanna", id: "1FCF81B7AAF90A3A", type: "biome" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 4.35d
+			y: -10.08d
 		}
 		{
 			dependencies: ["11913123626ACA24"]
@@ -197,8 +329,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:araucaria_savanna", id: "17D15780B4D922F1", type: "biome" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 3.71d
+			y: -8.45d
 		}
 		{
 			dependencies: ["11913123626ACA24"]
@@ -210,8 +342,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_under_a_baobab", id: "15F8FF7EE7DA89EB", type: "biome" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 2.69d
+			y: -10.63d
 		}
 		{
 			dependencies: ["11913123626ACA24"]
@@ -225,8 +357,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:steppe", id: "1BC0464F790558D8", type: "biome" }
 			]
-			x: 8.75d
-			y: 4.949999999999999d
+			x: 4.8d
+			y: -11.77d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
@@ -240,8 +372,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_woods", id: "3C1D1F0A1FCD0D53", type: "biome" }
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 5.53d
+			y: 1.92d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -253,8 +385,8 @@
 			tasks: [
 				{ biome: "minecraft:old_growth_birch_forest", id: "78FE362777E9C4DA", type: "biome" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 4.71d
+			y: -2.28d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -266,8 +398,8 @@
 			tasks: [
 				{ biome: "minecraft:dark_forest", id: "57B87D8D5C97C455", type: "biome" }
 			]
-			x: 12.25d
-			y: 3.3d
+			x: 9.68d
+			y: 2.91d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -279,8 +411,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:silver_birch_forest", id: "7F8B75D64CA4791B", type: "biome" }
 			]
-			x: 12.25d
-			y: 4.949999999999999d
+			x: 9.11d
+			y: 4.25d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -292,8 +424,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_broad_leaves", id: "1F25D2AD6F20DEB8", type: "biome" }
 			]
-			x: 12.25d
-			y: 6.6d
+			x: 2.29d
+			y: 4.7d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -308,8 +440,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_autumn", id: "52697E11CB76273E", type: "biome" }
 			]
-			x: 12.25d
-			y: 0.0d
+			x: 5.79d
+			y: 5.91d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -321,8 +453,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:zelkova_forest", id: "3A8DD522B28B236B", type: "biome" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 7.42d
+			y: 4.22d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -334,8 +466,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:golden_boreal_taiga", id: "7BC16465F9E6DE9B", type: "biome" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 8.1d
+			y: 5.48d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -347,8 +479,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_orchard", id: "1BA9E52BA4452F1D", type: "biome" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 5.09d
+			y: 8.15d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -360,8 +492,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_temperate_grove", id: "75B1F949A565125F", type: "biome" }
 			]
-			x: 14.0d
-			y: 6.6d
+			x: 3.92d
+			y: 7.33d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -373,8 +505,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:ebony_woods", id: "7D41D7A3EAEBEF1E", type: "biome" }
 			]
-			x: 14.0d
-			y: 8.25d
+			x: 3.44d
+			y: 5.97d
 		}
 		{
 			dependencies: ["51D1A1BB39D20D7E"]
@@ -389,8 +521,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:black_forest", id: "1A28B415ADA5FD86", type: "biome" }
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 7.68d
+			y: 8.04d
 		}
 		{
 			dependencies: ["3040912639E493DB"]
@@ -402,8 +534,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:forgotten_forest", id: "76C540DA9F60C689", type: "biome" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 8.83d
+			y: 6.72d
 		}
 		{
 			dependencies: ["3040912639E493DB"]
@@ -415,8 +547,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:overgrowth_woodlands", id: "761750F1B528C9CC", type: "biome" }
 			]
-			x: 15.75d
-			y: 1.65d
+			x: 9.37d
+			y: 8.52d
 		}
 		{
 			dependencies: ["3040912639E493DB"]
@@ -428,8 +560,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:weeping_witch_forest", id: "5CBE1A1EDC0C9602", type: "biome" }
 			]
-			x: 15.75d
-			y: 3.3d
+			x: 7.96d
+			y: 9.77d
 		}
 		{
 			dependencies: ["3040912639E493DB"]
@@ -443,8 +575,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:aspen_boreal", id: "74F1CFF987DF3B62", type: "biome" }
 			]
-			x: 15.75d
-			y: 4.949999999999999d
+			x: 6.23d
+			y: 9.02d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
@@ -458,8 +590,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_north", id: "146E6742B982B911", type: "biome" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: 1.27d
+			y: 6.22d
 		}
 		{
 			dependencies: ["12F98E3F7562AC24"]
@@ -471,8 +603,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_old_giants", id: "740F4492106032FB", type: "biome" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: 0.62d
+			y: 4.44d
 		}
 		{
 			dependencies: ["12F98E3F7562AC24"]
@@ -487,8 +619,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_redwoods", id: "10DCB5B1C363EC29", type: "biome" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: 0.26d
+			y: 7.95d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -500,8 +632,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:blackwood_taiga", id: "519C6356480C2A3D", type: "biome" }
 			]
-			x: 28.0d
-			y: 1.65d
+			x: 2.11d
+			y: 8.34d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -513,8 +645,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:coniferous_forest", id: "1E099A943735E060", type: "biome" }
 			]
-			x: 28.0d
-			y: 3.3d
+			x: 1.35d
+			y: 9.5d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -526,8 +658,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:canadian_shield", id: "70D5D17D6E2CE327", type: "biome" }
 			]
-			x: 28.0d
-			y: 4.949999999999999d
+			x: -1.22d
+			y: 9.12d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -539,8 +671,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:cika_woods", id: "7D3A06885C6E1C2C", type: "biome" }
 			]
-			x: 28.0d
-			y: 6.6d
+			x: -1.62d
+			y: 7.78d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -552,8 +684,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:pine_slopes", id: "3DB18898733CEEFB", type: "biome" }
 			]
-			x: 28.0d
-			y: 8.25d
+			x: -0.99d
+			y: 6.54d
 		}
 		{
 			dependencies: ["3E04B16F867D0D5F"]
@@ -568,8 +700,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_snow", id: "178F15CABE976910", type: "biome" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -0.23d
+			y: 11.27d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -581,8 +713,8 @@
 			tasks: [
 				{ biome: "minecraft:ice_spikes", id: "377BB3C4A9B4651A", type: "biome" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: 1.63d
+			y: 10.94d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -594,8 +726,8 @@
 			tasks: [
 				{ biome: "minecraft:grove", id: "199D224EA51855CF", type: "biome" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: 1.35d
+			y: 12.31d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -607,8 +739,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_tundra", id: "13C42915F5747F33", type: "biome" }
 			]
-			x: 29.75d
-			y: 3.3d
+			x: 0.2d
+			y: 13.11d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -620,8 +752,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_frosted_woods", id: "163112498DE59B55", type: "biome" }
 			]
-			x: 29.75d
-			y: 4.949999999999999d
+			x: -1.18d
+			y: 12.9d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -633,8 +765,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:crimson_tundra", id: "5C5211EC9AA1D8B3", type: "biome" }
 			]
-			x: 29.75d
-			y: 6.6d
+			x: -2.04d
+			y: 11.81d
 		}
 		{
 			dependencies: ["7CE8B19C473A76A2"]
@@ -648,8 +780,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:shattered_glacier", id: "7B81C77845DB5321", type: "biome" }
 			]
-			x: 29.75d
-			y: 8.25d
+			x: -1.92d
+			y: 10.41d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
@@ -663,8 +795,8 @@
 			tasks: [
 				{ biome: "minecraft:desert", id: "5200DE8BB3FA63DF", type: "biome" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: 0.56d
+			y: -4.82d
 		}
 		{
 			dependencies: ["1F36F660765D2D89"]
@@ -676,8 +808,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_badlands", id: "1725BBB0985470AD", type: "biome" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: 0.16d
+			y: -2.64d
 		}
 		{
 			dependencies: ["1F36F660765D2D89"]
@@ -689,8 +821,8 @@
 			tasks: [
 				{ biome: "minecraft:eroded_badlands", id: "39FD4F4DA4861B08", type: "biome" }
 			]
-			x: 33.25d
-			y: 3.3d
+			x: -1.09d
+			y: -3.34d
 		}
 		{
 			dependencies: ["1F36F660765D2D89"]
@@ -702,8 +834,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:atacama_outback", id: "7661AB4B3F97BB9F", type: "biome" }
 			]
-			x: 33.25d
-			y: 4.949999999999999d
+			x: 2.33d
+			y: -6.16d
 		}
 		{
 			dependencies: ["1F36F660765D2D89"]
@@ -718,8 +850,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_joshua_trees", id: "7DE7A9091BE3CFC4", type: "biome" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -0.71d
+			y: -6.36d
 		}
 		{
 			dependencies: ["7C36E2E6F2C434B1"]
@@ -731,8 +863,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:saguaro_desert", id: "3253F2C380A4649F", type: "biome" }
 			]
-			x: 35.0d
-			y: 1.65d
+			x: -1.9d
+			y: -5.08d
 		}
 		{
 			dependencies: ["7C36E2E6F2C434B1"]
@@ -744,8 +876,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:windswept_desert", id: "35FD39BA4CA0C679", type: "biome" }
 			]
-			x: 35.0d
-			y: 3.3d
+			x: -2.37d
+			y: -6.9d
 		}
 		{
 			dependencies: ["7C36E2E6F2C434B1"]
@@ -757,8 +889,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_far_badlands", id: "35FDBE470221765A", type: "biome" }
 			]
-			x: 35.0d
-			y: 4.949999999999999d
+			x: 0.78d
+			y: -7.29d
 		}
 		{
 			dependencies: ["7C36E2E6F2C434B1"]
@@ -773,8 +905,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_red_rock", id: "70D1D0D8AE348576", type: "biome" }
 			]
-			x: 35.0d
-			y: 0.0d
+			x: -0.99d
+			y: -8.69d
 		}
 		{
 			dependencies: ["7B10B9CEDE3841D6"]
@@ -786,8 +918,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_bush", id: "550FD3A02BBC47EE", type: "biome" }
 			]
-			x: 36.75d
-			y: 0.0d
+			x: -2.69d
+			y: -8.26d
 		}
 		{
 			dependencies: ["7B10B9CEDE3841D6"]
@@ -799,8 +931,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:arid_mountains", id: "70C0D1E20B7F9216", type: "biome" }
 			]
-			x: 36.75d
-			y: 1.65d
+			x: -2.1d
+			y: -10.05d
 		}
 		{
 			dependencies: ["7B10B9CEDE3841D6"]
@@ -812,8 +944,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:ironwood_gour", id: "7C1D46944A2AFFEB", type: "biome" }
 			]
-			x: 36.75d
-			y: 3.3d
+			x: -0.24d
+			y: -10.27d
 		}
 		{
 			dependencies: ["7B10B9CEDE3841D6"]
@@ -827,12 +959,11 @@
 			tasks: [
 				{ biome: "#starcharts:land_chaparral", id: "53A9355CE87895E6", type: "biome" }
 			]
-			x: 36.75d
-			y: 4.949999999999999d
+			x: 0.76d
+			y: -8.68d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
-			hide_dependency_lines: true
 			icon: { id: "minecraft:jungle_sapling" }
 			id: "3944B8002F9EE9AA"
 			rewards: [
@@ -843,8 +974,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_hot_and_green", id: "380B6EE603BDC8B0", type: "biome" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -10.39d
+			y: -3.12d
 		}
 		{
 			dependencies: ["3944B8002F9EE9AA"]
@@ -856,8 +987,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_bamboo", id: "31509888BF07E4C4", type: "biome" }
 			]
-			x: 33.25d
-			y: 8.25d
+			x: -9.02d
+			y: -1.63d
 		}
 		{
 			dependencies: ["3944B8002F9EE9AA"]
@@ -869,8 +1000,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_rainforest", id: "3761787B3165C4FB", type: "biome" }
 			]
-			x: 33.25d
-			y: 9.899999999999999d
+			x: -10.34d
+			y: -1.1d
 		}
 		{
 			dependencies: ["3944B8002F9EE9AA"]
@@ -882,8 +1013,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:jacaranda_jungle", id: "5CDC8B9D33F6CABA", type: "biome" }
 			]
-			x: 33.25d
-			y: 11.549999999999999d
+			x: -11.83d
+			y: -4.56d
 		}
 		{
 			dependencies: ["3944B8002F9EE9AA"]
@@ -895,8 +1026,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:fragment_jungle", id: "1380D70959AF6126", type: "biome" }
 			]
-			x: 33.25d
-			y: 13.2d
+			x: -10.53d
+			y: -5.15d
 		}
 		{
 			dependencies: ["3944B8002F9EE9AA"]
@@ -911,8 +1042,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:crag_gardens", id: "3488EA2072493630", type: "biome" }
 			]
-			x: 33.25d
-			y: 6.6d
+			x: -12.69d
+			y: -2.14d
 		}
 		{
 			dependencies: ["3006C9A52A79916F"]
@@ -924,8 +1055,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:eucalyptus_forest", id: "796D88B88A29EDD8", type: "biome" }
 			]
-			x: 35.0d
-			y: 6.6d
+			x: -11.79d
+			y: -0.63d
 		}
 		{
 			dependencies: ["3006C9A52A79916F"]
@@ -937,8 +1068,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_tropics", id: "5431A20DE235A010", type: "biome" }
 			]
-			x: 35.0d
-			y: 8.25d
+			x: -13.67d
+			y: -0.69d
 		}
 		{
 			dependencies: ["3006C9A52A79916F"]
@@ -950,8 +1081,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:rainbow_beach", id: "7614450E4AABD800", type: "biome" }
 			]
-			x: 35.0d
-			y: 9.899999999999999d
+			x: -14.41d
+			y: -2.42d
 		}
 		{
 			dependencies: ["3006C9A52A79916F"]
@@ -965,8 +1096,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_dark_shores", id: "39AAE7A39204053D", type: "biome" }
 			]
-			x: 35.0d
-			y: 11.549999999999999d
+			x: -13.16d
+			y: -3.82d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
@@ -980,8 +1111,8 @@
 			tasks: [
 				{ biome: "minecraft:swamp", id: "50AC03510F7E4D22", type: "biome" }
 			]
-			x: 38.5d
-			y: 0.0d
+			x: -3.32d
+			y: 5.41d
 		}
 		{
 			dependencies: ["7FB1761477B7DC2E"]
@@ -993,8 +1124,8 @@
 			tasks: [
 				{ biome: "minecraft:mangrove_swamp", id: "1BD2D12122D4D1AC", type: "biome" }
 			]
-			x: 40.25d
-			y: 1.65d
+			x: -3.04d
+			y: 7.29d
 		}
 		{
 			dependencies: ["7FB1761477B7DC2E"]
@@ -1006,8 +1137,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:white_mangrove_marshes", id: "1BD4E9B4A47DAB42", type: "biome" }
 			]
-			x: 40.25d
-			y: 3.3d
+			x: -2.62d
+			y: 3.64d
 		}
 		{
 			dependencies: ["7FB1761477B7DC2E"]
@@ -1022,8 +1153,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_bayou", id: "7A24FC94083E75BA", type: "biome" }
 			]
-			x: 40.25d
-			y: 0.0d
+			x: -5.31d
+			y: 5.18d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1035,8 +1166,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_cypress_swamps", id: "55138E146A2756BA", type: "biome" }
 			]
-			x: 42.0d
-			y: 0.0d
+			x: -4.75d
+			y: 7.31d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1048,8 +1179,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_marsh_and_fen", id: "3DC04EB06573520D", type: "biome" }
 			]
-			x: 42.0d
-			y: 1.65d
+			x: -6.15d
+			y: 7.22d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1061,8 +1192,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:fungal_fen", id: "5A24C84B98795839", type: "biome" }
 			]
-			x: 42.0d
-			y: 3.3d
+			x: -7.21d
+			y: 6.3d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1074,8 +1205,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:pale_bog", id: "340C34499A585535", type: "biome" }
 			]
-			x: 42.0d
-			y: 4.949999999999999d
+			x: -7.5d
+			y: 4.93d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1087,8 +1218,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:ancient_delta", id: "781DE6D007318AB1", type: "biome" }
 			]
-			x: 42.0d
-			y: 6.6d
+			x: -6.91d
+			y: 3.66d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1100,8 +1231,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_rivers", id: "12C893ACFAA7D7C3", type: "biome" }
 			]
-			x: 42.0d
-			y: 8.25d
+			x: -5.66d
+			y: 3.0d
 		}
 		{
 			dependencies: ["34BABDE4A5095A82"]
@@ -1115,12 +1246,11 @@
 			tasks: [
 				{ biome: "regions_unexplored:willow_forest", id: "5CCFD8DF488C5A7D", type: "biome" }
 			]
-			x: 42.0d
-			y: 9.899999999999999d
+			x: -4.28d
+			y: 3.23d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
-			hide_dependency_lines: true
 			icon: { id: "minecraft:stone" }
 			id: "5527A31B42227DB7"
 			rewards: [
@@ -1131,8 +1261,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_high_ground", id: "7C90B72E9F27818B", type: "biome" }
 			]
-			x: 38.5d
-			y: 1.65d
+			x: -4.95d
+			y: -6.72d
 		}
 		{
 			dependencies: ["5527A31B42227DB7"]
@@ -1144,8 +1274,8 @@
 			tasks: [
 				{ biome: "minecraft:stony_peaks", id: "1A4D925B61C4E4BC", type: "biome" }
 			]
-			x: 40.25d
-			y: 6.6d
+			x: -4.67d
+			y: -8.6d
 		}
 		{
 			dependencies: ["5527A31B42227DB7"]
@@ -1160,8 +1290,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_the_roof_of_the_world", id: "5BF2641CED92252A", type: "biome" }
 			]
-			x: 40.25d
-			y: 4.949999999999999d
+			x: -6.66d
+			y: -5.68d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1173,8 +1303,8 @@
 			tasks: [
 				{ biome: "minecraft:snowy_slopes", id: "30A8283E8C65B565", type: "biome" }
 			]
-			x: 42.0d
-			y: 11.549999999999999d
+			x: -4.59d
+			y: -4.24d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1186,8 +1316,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_highlands", id: "5689E2E59B790A5D", type: "biome" }
 			]
-			x: 42.0d
-			y: 13.2d
+			x: -5.69d
+			y: -3.36d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1199,8 +1329,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:chalk_cliffs", id: "774DF678B590A20D", type: "biome" }
 			]
-			x: 42.0d
-			y: 14.85d
+			x: -7.09d
+			y: -3.2d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1212,8 +1342,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_towers_of_stone", id: "36010C31710146D3", type: "biome" }
 			]
-			x: 42.0d
-			y: 16.5d
+			x: -8.36d
+			y: -3.82d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1225,8 +1355,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_mountains", id: "51F519A26DD9115B", type: "biome" }
 			]
-			x: 42.0d
-			y: 18.15d
+			x: -9.09d
+			y: -5.03d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1238,8 +1368,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:howling_peaks", id: "5AF4766E52E9D51E", type: "biome" }
 			]
-			x: 42.0d
-			y: 19.799999999999997d
+			x: -9.06d
+			y: -6.44d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1251,8 +1381,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:dacite_ridges", id: "11E954848086BBBD", type: "biome" }
 			]
-			x: 42.0d
-			y: 21.45d
+			x: -8.28d
+			y: -7.61d
 		}
 		{
 			dependencies: ["1374E6A819518977"]
@@ -1266,12 +1396,11 @@
 			tasks: [
 				{ biome: "biomeswevegone:lush_stacks", id: "78A78CFD57674181", type: "biome" }
 			]
-			x: 42.0d
-			y: 23.099999999999998d
+			x: -6.99d
+			y: -8.18d
 		}
 		{
 			dependencies: ["349313CF5E557C0A"]
-			hide_dependency_lines: true
 			icon: { id: "minecraft:sandstone" }
 			id: "1447575BF1602CA2"
 			rewards: [
@@ -1282,8 +1411,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_the_sea", id: "5E882D04BC715B06", type: "biome" }
 			]
-			x: 43.75d
-			y: 0.0d
+			x: -9.24d
+			y: 3.4d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1295,8 +1424,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_cold_coasts", id: "103DF87DF28D21C5", type: "biome" }
 			]
-			x: 45.5d
-			y: 1.65d
+			x: -9.13d
+			y: 5.78d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1308,8 +1437,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_open_sea", id: "10A2E55F7C452735", type: "biome" }
 			]
-			x: 45.5d
-			y: 3.3d
+			x: -10.52d
+			y: 5.41d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1321,8 +1450,8 @@
 			tasks: [
 				{ biome: "minecraft:warm_ocean", id: "78253C20CCD7C569", type: "biome" }
 			]
-			x: 45.5d
-			y: 4.949999999999999d
+			x: -10.36d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1334,8 +1463,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_lukewarm_sea", id: "7A5784FD9DD1548A", type: "biome" }
 			]
-			x: 45.5d
-			y: 6.6d
+			x: -8.95d
+			y: 1.04d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1347,8 +1476,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_cold_sea", id: "31A23CAD357692D3", type: "biome" }
 			]
-			x: 45.5d
-			y: 8.25d
+			x: -7.64d
+			y: 1.64d
 		}
 		{
 			dependencies: ["1447575BF1602CA2"]
@@ -1363,8 +1492,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_frozen_sea", id: "78814FE5524A586F", type: "biome" }
 			]
-			x: 45.5d
-			y: 0.0d
+			x: -12.24d
+			y: 3.28d
 		}
 		{
 			dependencies: ["590F017929DB4FBE"]
@@ -1376,8 +1505,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:rocky_reef", id: "1DA1E2DCB23AC7AE", type: "biome" }
 			]
-			x: 47.25d
-			y: 0.0d
+			x: -12.07d
+			y: 5.17d
 		}
 		{
 			dependencies: ["590F017929DB4FBE"]
@@ -1389,8 +1518,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:hyacinth_deeps", id: "7B84DAF1B05E3382", type: "biome" }
 			]
-			x: 47.25d
-			y: 1.65d
+			x: -13.88d
+			y: 4.24d
 		}
 		{
 			dependencies: ["590F017929DB4FBE"]
@@ -1402,8 +1531,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:dead_sea", id: "5C5160BFFB82533E", type: "biome" }
 			]
-			x: 47.25d
-			y: 3.3d
+			x: -13.8d
+			y: 2.2d
 		}
 		{
 			dependencies: ["590F017929DB4FBE"]
@@ -1419,8 +1548,8 @@
 			tasks: [
 				{ biome: "minecraft:mushroom_fields", id: "560B2302CD17C76A", type: "biome" }
 			]
-			x: 47.25d
-			y: 4.949999999999999d
+			x: -11.92d
+			y: 1.41d
 		}
 		{
 			dependencies: ["1CF7BE8C5CB0BCBF"]
@@ -1434,8 +1563,8 @@
 			tasks: [
 				{ biome: "minecraft:lush_caves", id: "11F51C89205DE2C4", type: "biome" }
 			]
-			x: 5.25d
-			y: 3.3d
+			x: 12.46d
+			y: -7.82d
 		}
 		{
 			dependencies: ["53D6E8DC62A9A226"]
@@ -1447,8 +1576,8 @@
 			tasks: [
 				{ biome: "minecraft:dripstone_caves", id: "5AEF68E7A168353B", type: "biome" }
 			]
-			x: 7.0d
-			y: 13.2d
+			x: 12.24d
+			y: -9.71d
 		}
 		{
 			dependencies: ["53D6E8DC62A9A226"]
@@ -1460,8 +1589,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:bioshroom_caves", id: "134ED62F3B675EFB", type: "biome" }
 			]
-			x: 7.0d
-			y: 14.85d
+			x: 12.9d
+			y: -5.97d
 		}
 		{
 			dependencies: ["53D6E8DC62A9A226"]
@@ -1476,8 +1605,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:prismachasm", id: "3523AD7F75F43F7E", type: "biome" }
 			]
-			x: 7.0d
-			y: 11.549999999999999d
+			x: 14.43d
+			y: -8.17d
 		}
 		{
 			dependencies: ["30AD780F8B648147"]
@@ -1489,8 +1618,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:redstone_caves", id: "3F74C69F97D8EA1A", type: "biome" }
 			]
-			x: 8.75d
-			y: 11.549999999999999d
+			x: 14.2d
+			y: -10.06d
 		}
 		{
 			dependencies: ["30AD780F8B648147"]
@@ -1502,8 +1631,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:scorching_caves", id: "542000250527A1D0", type: "biome" }
 			]
-			x: 8.75d
-			y: 13.2d
+			x: 16.3d
+			y: -8.51d
 		}
 		{
 			dependencies: ["30AD780F8B648147"]
@@ -1519,8 +1648,8 @@
 			tasks: [
 				{ biome: "minecraft:deep_dark", id: "5F838B33530076FF", type: "biome" }
 			]
-			x: 8.75d
-			y: 14.85d
+			x: 14.87d
+			y: -6.33d
 		}
 		{
 			dependencies: ["737233C94C6A1D90"]
@@ -1534,8 +1663,8 @@
 			tasks: [
 				{ biome: "ars_nouveau:archwood_forest", id: "51F52B962E42185C", type: "biome" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 8.52d
+			y: -0.96d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1547,8 +1676,8 @@
 			tasks: [
 				{ biome: "ars_elemental:blazing_forest", id: "71B8832E6E9B1685", type: "biome" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 7.25d
+			y: -3.33d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1560,8 +1689,8 @@
 			tasks: [
 				{ biome: "ars_elemental:cascading_forest", id: "1D041BACFA70353B", type: "biome" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: 8.65d
+			y: -3.64d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1573,8 +1702,8 @@
 			tasks: [
 				{ biome: "ars_elemental:flashing_forest", id: "5077E1FDD1A4A485", type: "biome" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 10.3d
+			y: 1.06d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1586,8 +1715,8 @@
 			tasks: [
 				{ biome: "ars_elemental:flourishing_forest", id: "787792C2A0CFFD3E", type: "biome" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: 9.01d
+			y: 1.69d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1599,8 +1728,8 @@
 			tasks: [
 				{ biome: "integrateddynamics:meneglin", id: "1E721D39A16D1463", type: "biome" }
 			]
-			x: 19.25d
-			y: 8.25d
+			x: 7.57d
+			y: 1.56d
 		}
 		{
 			dependencies: ["7514CFB89E544BA9"]
@@ -1615,8 +1744,8 @@
 			tasks: [
 				{ biome: "#starcharts:land_pink_rain", id: "32C5A7661B3E24A5", type: "biome" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 10.88d
+			y: -1.78d
 		}
 		{
 			dependencies: ["38B5425EF11D4D34"]
@@ -1628,8 +1757,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:skyris_vale", id: "52B02D2C66B187BA", type: "biome" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: 10.09d
+			y: -3.34d
 		}
 		{
 			dependencies: ["38B5425EF11D4D34"]
@@ -1641,8 +1770,8 @@
 			tasks: [
 				{ biome: "biomeswevegone:enchanted_tangle", id: "39492B63306600AD", type: "biome" }
 			]
-			x: 21.0d
-			y: 3.3d
+			x: 11.96d
+			y: -3.16d
 		}
 		{
 			dependencies: ["38B5425EF11D4D34"]
@@ -1654,8 +1783,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:magnolia_woodland", id: "3D0E56757A8861B3", type: "biome" }
 			]
-			x: 21.0d
-			y: 4.949999999999999d
+			x: 11.24d
+			y: -0.07d
 		}
 		{
 			dependencies: ["38B5425EF11D4D34"]
@@ -1670,8 +1799,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:alpha_grove", id: "5978EFCC85F66C98", type: "biome" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 12.68d
+			y: -1.36d
 		}
 		{
 			dependencies: ["199FFC7C3640E36E"]
@@ -1685,8 +1814,8 @@
 			tasks: [
 				{ biome: "regions_unexplored:ashen_woodland", id: "75D40EE1FBA9A975", type: "biome" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 14.34d
+			y: -0.97d
 		}
 	]
 }

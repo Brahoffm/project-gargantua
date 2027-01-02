@@ -8,7 +8,7 @@
 	quest.12A79EE2AF580746.quest_desc: ["Meat and metal."]
 	quest.13648545E4B43256.quest_desc: ["With ether gas."]
 	quest.1595363F64097AB9.quest_desc: ["Smelts, and keeps the experience."]
-	quest.1640E7410962F655.quest_desc: ["Dragon's breath."]
+	quest.1640E7410962F655.quest_desc: ["{*:Dragon's breath}."]
 	quest.179B5376010596A3.quest_desc: ["Shears, milks and takes ink."]
 	quest.179B5376010596A3.title: "&dAnimals and monsters"
 	quest.17BBF07940BAD1CF.quest_desc: ["For trees."]
@@ -24,7 +24,7 @@
 	quest.1F13E45C94F9BCC1.quest_desc: ["Moves an enchantment to a book."]
 	quest.1F13E45C94F9BCC1.title: "&dMagic, by machine"
 	quest.1F41044CB4C640D0.quest_desc: ["Moves the small ones out, or the large ones."]
-	quest.31D7CC21BE25B32C.quest_desc: ["Nether Stars."]
+	quest.31D7CC21BE25B32C.quest_desc: ["{*:Nether Stars}."]
 	quest.3214A567EE0BB7E2.quest_desc: ["Feeds them, and there will be more."]
 	quest.3215DD73DB90CAA8.quest_desc: ["They cannot move, and nothing hurts them. A Wither, for one."]
 	quest.32E15DCC2C1F75F8.quest_desc: ["Red things of the Nether."]
@@ -72,7 +72,7 @@
 	quest.5C9C0797C8F42FC0.quest_desc: ["Points at a Laser Base, up to four at once."]
 	quest.5C9C0797C8F42FC0.title: "&dOut of thin air"
 	quest.5CFD32B42A1E7599.quest_desc: ["Brews all bottles in a row."]
-	quest.5DD6707457D22B57.quest_desc: ["With Pink Slime."]
+	quest.5DD6707457D22B57.quest_desc: ["With {*:Pink Slime}."]
 	quest.5E0517CE7F4DCCA6.quest_desc: ["Lava and redstone."]
 	quest.702947D4EBFCCC5D.quest_desc: ["A flat belt. Upgrades change what it does."]
 	quest.718C80FCC5835CFD.quest_desc: ["Enchanted things."]
@@ -83,7 +83,7 @@
 	quest.748B3DE218D8818B.quest_desc: ["Let it stand a while. Two, three, four or five for one."]
 	quest.74FDF4DADCB365C9.quest_desc: ["A single plant, that grows very fast on ether."]
 	quest.76251C13763F3AA9.quest_desc: ["Sets them down."]
-	quest.765D34B7832BA082.quest_desc: ["Iron in Pink Slime."]
+	quest.765D34B7832BA082.quest_desc: ["Iron in {*:Pink Slime}."]
 	quest.76EF8D5EB2C9781A.quest_desc: ["All of them running at once wake this one."]
 	quest.77E01F0F660D0F11.quest_desc: ["Feeds the field."]
 	quest.77F6D719105CD937.quest_desc: ["Pull, push, notice, throw, drop or jump."]

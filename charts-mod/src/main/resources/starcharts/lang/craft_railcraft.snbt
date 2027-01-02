@@ -35,7 +35,7 @@
 	quest.3B58A4ABB509D88B.title: "&6Coke and steel"
 	quest.3B89CD3143CEB860.quest_desc: ["Cheap, and slow."]
 	quest.3B89CD3143CEB860.title: "Strap iron"
-	quest.3E6BB069A9EF50F8.quest_desc: ["Water, coal, and a whistle."]
+	quest.3E6BB069A9EF50F8.quest_desc: ["Water, {*:coal}, and a whistle."]
 	quest.3E6BB069A9EF50F8.title: "&6Engines and carts"
 	quest.50B006FA5BF14042.quest_desc: ["What just went by?"]
 	quest.50B006FA5BF14042.title: "Detectors"

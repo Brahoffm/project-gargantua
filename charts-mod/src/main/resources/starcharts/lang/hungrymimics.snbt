@@ -26,7 +26,7 @@
 	quest.5F68DA42863B5364.title: "The whole family"
 	quest.5FD393C1B1A26F35.quest_desc: ["It has fangs, a long tongue, and it wants to be fed. Place it on a heat source such as a campfire. The &6Book&r button in its window shows every recipe."]
 	quest.5FD393C1B1A26F35.title: "&6Hungry Mimics"
-	quest.731F2E4E50C978DB.quest_desc: ["A Perfect Beef Stew. Beef is the favorite of the Copper Pot, and its favorite makes a meal one quality better."]
+	quest.731F2E4E50C978DB.quest_desc: ["A Perfect {*:Beef Stew}. Beef is the favorite of the {*:Copper Pot}, and its favorite makes a meal one quality better."]
 	quest.731F2E4E50C978DB.title: "&6Perfect!"
 	quest.79E828D5C3A68379.quest_desc: ["Invite everyone."]
 	quest.79E828D5C3A68379.title: "&6A feast"

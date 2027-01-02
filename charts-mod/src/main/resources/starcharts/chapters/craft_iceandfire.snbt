@@ -6,6 +6,28 @@
 	group: "119CCB87A5BD723B"
 	icon: { id: "iceandfire:dragonegg_red" }
 	id: "3115D3BAA5B2E206"
+	images: [
+		{
+			height: 4.433333333333334d
+			id: "572C9F7F86B7BC5F"
+			image: "starcharts:textures/quests/orbit64.png"
+			order: -9
+			rotation: 0.0d
+			width: 4.433333333333334d
+			x: 4.53d
+			y: -1.09d
+		}
+		{
+			height: 5.133333333333334d
+			id: "3984D048546B6223"
+			image: "starcharts:textures/quests/orbit96.png"
+			order: -9
+			rotation: 0.0d
+			width: 5.133333333333334d
+			x: -6.77d
+			y: 1.88d
+		}
+	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -20,7 +42,7 @@
 				{ count: 3L, id: "73B70B2461865EFD", item: { count: 1, id: "iceandfire:manuscript" }, type: "item" }
 			]
 			x: 0.0d
-			y: 1.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["729DB3225D4BBCAC"]
@@ -33,8 +55,8 @@
 			tasks: [
 				{ id: "787C86590C089BA9", item: { count: 1, id: "iceandfire:lectern" }, type: "item" }
 			]
-			x: 3.5d
-			y: 1.65d
+			x: 2.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7949BB82BD95F935"]
@@ -48,8 +70,8 @@
 			tasks: [
 				{ id: "1FB88865BCB05B0B", item: { count: 1, id: "iceandfire:bestiary" }, type: "item" }
 			]
-			x: 5.25d
-			y: 1.65d
+			x: 4.53d
+			y: -1.09d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -61,8 +83,8 @@
 			tasks: [
 				{ count: 4L, id: "5DFEA3822A6CC3D8", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:silver_ingot)item_tag(c:ingots/silver))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 1.65d
+			x: 6.82d
+			y: 0.34d
 		}
 		{
 			dependencies: ["3ABD504B0121C12C"]
@@ -74,8 +96,8 @@
 			tasks: [
 				{ id: "79843343039C1610", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:silver_sword)item(iceandfire:silver_pickaxe)item(iceandfire:silver_axe)item(iceandfire:silver_shovel)item(iceandfire:silver_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 8.75d
-			y: 3.3d
+			x: 6.62d
+			y: 1.93d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -87,8 +109,8 @@
 			tasks: [
 				{ id: "3AB8E5D68DD7F4F8", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:sapphire_gem)item_tag(c:gems/sapphire))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 3.3d
+			x: 3.05d
+			y: -2.27d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -100,8 +122,8 @@
 			tasks: [
 				{ id: "1AFF9F6E1DA08759", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:fire_lily)item(iceandfire:frost_lily)item(iceandfire:lightning_lily))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 7.0d
-			y: 4.949999999999999d
+			x: 5.62d
+			y: -2.63d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -112,8 +134,8 @@
 			tasks: [
 				{ id: "1BFA8E51192B36C8", item: { count: 1, id: "iceandfire:blindfold" }, type: "item" }
 			]
-			x: 7.0d
-			y: 6.6d
+			x: 6.38d
+			y: -1.46d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -126,8 +148,8 @@
 			tasks: [
 				{ id: "1957F7640C5785E9", item: { count: 1, id: "iceandfire:earplugs" }, type: "item" }
 			]
-			x: 7.0d
-			y: 8.25d
+			x: 5.01d
+			y: 0.74d
 		}
 		{
 			dependencies: ["729DB3225D4BBCAC"]
@@ -140,8 +162,8 @@
 			tasks: [
 				{ count: 2L, id: "3D92F0DA02B1ECA1", item: { count: 1, id: "iceandfire:pixie_dust" }, type: "item" }
 			]
-			x: 24.5d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["1D53593707FC04F3"]
@@ -152,8 +174,8 @@
 			tasks: [
 				{ id: "3F8A99CF082D0295", item: { count: 1, id: "iceandfire:pixie_wand" }, type: "item" }
 			]
-			x: 26.25d
-			y: 1.65d
+			x: -1.69d
+			y: 2.51d
 		}
 		{
 			dependencies: ["1D53593707FC04F3"]
@@ -164,8 +186,8 @@
 			tasks: [
 				{ id: "300614C2C2DA7A73", item: { count: 1, id: "iceandfire:hippogryph_egg" }, type: "item" }
 			]
-			x: 26.25d
-			y: 3.3d
+			x: -3.11d
+			y: 2.75d
 		}
 		{
 			dependencies: ["1D53593707FC04F3"]
@@ -177,8 +199,8 @@
 			tasks: [
 				{ id: "5229AE1A2351CF2A", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:iron_hippogryph_armor)item(iceandfire:gold_hippogryph_armor)item(iceandfire:diamond_hippogryph_armor)item(iceandfire:netherite_hippogryph_armor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 26.25d
-			y: 4.949999999999999d
+			x: -1.69d
+			y: -2.51d
 		}
 		{
 			dependencies: ["1D53593707FC04F3"]
@@ -192,8 +214,8 @@
 			tasks: [
 				{ id: "3ACFAA35A1B3FE8F", item: { count: 1, id: "iceandfire:cyclops_eye" }, type: "item" }
 			]
-			x: 26.25d
-			y: 0.0d
+			x: -4.78d
+			y: -0.52d
 		}
 		{
 			dependencies: ["188BEA5591A6E4FD"]
@@ -207,8 +229,8 @@
 			tasks: [
 				{ id: "31E0EF59099A058C", item: { count: 1, id: "iceandfire:gorgon_head" }, type: "item" }
 			]
-			x: 28.0d
-			y: 0.0d
+			x: -6.54d
+			y: 0.05d
 		}
 		{
 			dependencies: ["1EB423BDACB66DCE"]
@@ -219,8 +241,8 @@
 			tasks: [
 				{ id: "3F1FFD39F503121D", item: { count: 1, id: "iceandfire:siren_tear" }, type: "item" }
 			]
-			x: 29.75d
-			y: 1.65d
+			x: -7.7d
+			y: -1.2d
 		}
 		{
 			dependencies: ["106B847FB385981C"]
@@ -231,8 +253,8 @@
 			tasks: [
 				{ id: "1A9885A88EBA2C03", item: { count: 1, id: "iceandfire:siren_flute" }, type: "item" }
 			]
-			x: 31.5d
-			y: 11.549999999999999d
+			x: -8.75d
+			y: -2.34d
 		}
 		{
 			dependencies: ["1EB423BDACB66DCE"]
@@ -246,8 +268,8 @@
 			tasks: [
 				{ id: "181FD9FDE4482701", item: { count: 1, id: "iceandfire:hydra_heart" }, type: "item" }
 			]
-			x: 29.75d
-			y: 0.0d
+			x: -6.77d
+			y: 1.88d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -258,8 +280,8 @@
 			tasks: [
 				{ id: "59B43BF0CB5A2F64", item: { count: 1, id: "iceandfire:cockatrice_scepter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 1.65d
+			x: -4.63d
+			y: 1.34d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -271,8 +293,8 @@
 			tasks: [
 				{ id: "37F916167846DECE", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:troll_leather_forest)item(iceandfire:troll_leather_frost)item(iceandfire:troll_leather_mountain))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 3.3d
+			x: -4.74d
+			y: 2.74d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -284,8 +306,8 @@
 			tasks: [
 				{ id: "70590BF2D2BEC1B4", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:troll_weapon_axe)item(iceandfire:troll_weapon_hammer)item(iceandfire:troll_weapon_column)item(iceandfire:troll_weapon_trunk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 4.949999999999999d
+			x: -5.67d
+			y: 3.79d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -296,8 +318,8 @@
 			tasks: [
 				{ count: 4L, id: "1684BBF6AD7FA165", item: { count: 1, id: "iceandfire:stymphalian_bird_feather" }, type: "item" }
 			]
-			x: 31.5d
-			y: 6.6d
+			x: -8.31d
+			y: 3.46d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -308,8 +330,8 @@
 			tasks: [
 				{ count: 4L, id: "5DCF03A0771D2E56", item: { count: 1, id: "iceandfire:amphithere_feather" }, type: "item" }
 			]
-			x: 31.5d
-			y: 8.25d
+			x: -8.95d
+			y: 2.21d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -320,8 +342,8 @@
 			tasks: [
 				{ id: "5B5A8ACC2D3A1C96", item: { count: 1, id: "iceandfire:shiny_scales" }, type: "item" }
 			]
-			x: 31.5d
-			y: 9.899999999999999d
+			x: -8.71d
+			y: 0.83d
 		}
 		{
 			dependencies: ["3EDC7C93EA0EFE70"]
@@ -336,8 +358,8 @@
 			tasks: [
 				{ count: 4L, id: "32AA010FE680A1DB", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:sea_serpent_scales_bronze)item(iceandfire:sea_serpent_scales_deepblue)item(iceandfire:sea_serpent_scales_teal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 31.5d
-			y: 0.0d
+			x: -7.12d
+			y: 4.71d
 		}
 		{
 			dependencies: ["3735380CAF69F233"]
@@ -348,8 +370,8 @@
 			tasks: [
 				{ id: "74FAFDB6ECBC857B", item: { count: 1, id: "iceandfire:tide_trident" }, type: "item" }
 			]
-			x: 33.25d
-			y: 0.0d
+			x: -5.64d
+			y: 5.64d
 		}
 		{
 			dependencies: ["3735380CAF69F233"]
@@ -363,8 +385,8 @@
 			tasks: [
 				{ id: "7D0CB767881ECD6B", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:deathworm_egg)item(iceandfire:deathworm_egg_giant))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 33.25d
-			y: 1.65d
+			x: -8.79d
+			y: 5.25d
 		}
 		{
 			dependencies: ["5B08C126465B2468"]
@@ -378,8 +400,8 @@
 			tasks: [
 				{ count: 8L, id: "5805494734B46B27", item: { count: 1, id: "iceandfire:dragonbone" }, type: "item" }
 			]
-			x: 15.75d
-			y: 0.0d
+			x: 4.06d
+			y: -4.41d
 		}
 		{
 			dependencies: ["73E69A40E326E4AB"]
@@ -391,8 +413,8 @@
 			tasks: [
 				{ count: 8L, id: "18BEE636E0103816", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_red)item(iceandfire:dragonscales_green)item(iceandfire:dragonscales_bronze)item(iceandfire:dragonscales_gray)item(iceandfire:dragonscales_blue)item(iceandfire:dragonscales_white)item(iceandfire:dragonscales_sapphire)item(iceandfire:dragonscales_silver)item(iceandfire:dragonscales_electric)item(iceandfire:dragonscales_amethyst)item(iceandfire:dragonscales_copper)item(iceandfire:dragonscales_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 1.65d
+			x: 5.72d
+			y: -4.78d
 		}
 		{
 			dependencies: ["34394D30FF59F94E"]
@@ -404,8 +426,8 @@
 			tasks: [
 				{ id: "3E691E9ED1A22D62", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:armor_red_helmet)item(iceandfire:armor_green_helmet)item(iceandfire:armor_bronze_helmet)item(iceandfire:armor_gray_helmet)item(iceandfire:armor_blue_helmet)item(iceandfire:armor_white_helmet)item(iceandfire:armor_sapphire_helmet)item(iceandfire:armor_silver_helmet)item(iceandfire:armor_electric_helmet)item(iceandfire:armor_amethyst_helmet)item(iceandfire:armor_copper_helmet)item(iceandfire:armor_black_helmet)item(iceandfire:armor_red_chestplate)item(iceandfire:armor_green_chestplate)item(iceandfire:armor_bronze_chestplate)item(iceandfire:armor_gray_chestplate)item(iceandfire:armor_blue_chestplate)item(iceandfire:armor_white_chestplate)item(iceandfire:armor_sapphire_chestplate)item(iceandfire:armor_silver_chestplate)item(iceandfire:armor_electric_chestplate)item(iceandfire:armor_amethyst_chestplate)item(iceandfire:armor_copper_chestplate)item(iceandfire:armor_black_chestplate)item(iceandfire:armor_red_leggings)item(iceandfire:armor_green_leggings)item(iceandfire:armor_bronze_leggings)item(iceandfire:armor_gray_leggings)item(iceandfire:armor_blue_leggings)item(iceandfire:armor_white_leggings)item(iceandfire:armor_sapphire_leggings)item(iceandfire:armor_silver_leggings)item(iceandfire:armor_electric_leggings)item(iceandfire:armor_amethyst_leggings)item(iceandfire:armor_copper_leggings)item(iceandfire:armor_black_leggings)item(iceandfire:armor_red_boots)item(iceandfire:armor_green_boots)item(iceandfire:armor_bronze_boots)item(iceandfire:armor_gray_boots)item(iceandfire:armor_blue_boots)item(iceandfire:armor_white_boots)item(iceandfire:armor_sapphire_boots)item(iceandfire:armor_silver_boots)item(iceandfire:armor_electric_boots)item(iceandfire:armor_amethyst_boots)item(iceandfire:armor_copper_boots)item(iceandfire:armor_black_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 8.25d
+			x: 7.23d
+			y: -5.11d
 		}
 		{
 			dependencies: ["73E69A40E326E4AB"]
@@ -417,8 +439,8 @@
 			tasks: [
 				{ id: "59047A0BC2CF27DF", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonbone_sword)item(iceandfire:dragonbone_pickaxe)item(iceandfire:dragonbone_axe)item(iceandfire:dragonbone_shovel)item(iceandfire:dragonbone_hoe)item(iceandfire:dragonbone_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 3.3d
+			x: 1.63d
+			y: -2.78d
 		}
 		{
 			dependencies: ["73E69A40E326E4AB"]
@@ -433,8 +455,8 @@
 			tasks: [
 				{ id: "17AC34BE723519B0", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonegg_red)item(iceandfire:dragonegg_green)item(iceandfire:dragonegg_bronze)item(iceandfire:dragonegg_gray)item(iceandfire:dragonegg_blue)item(iceandfire:dragonegg_white)item(iceandfire:dragonegg_sapphire)item(iceandfire:dragonegg_silver)item(iceandfire:dragonegg_electric)item(iceandfire:dragonegg_amethyst)item(iceandfire:dragonegg_copper)item(iceandfire:dragonegg_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 17.5d
-			y: 0.0d
+			x: 2.92d
+			y: -5.86d
 		}
 		{
 			dependencies: ["364AD8C7867F256D"]
@@ -445,8 +467,8 @@
 			tasks: [
 				{ count: 4L, id: "76A4EAF45E463118", item: { count: 1, id: "iceandfire:dragon_meal" }, type: "item" }
 			]
-			x: 19.25d
-			y: 1.65d
+			x: 1.84d
+			y: -4.48d
 		}
 		{
 			dependencies: ["364AD8C7867F256D"]
@@ -457,8 +479,8 @@
 			tasks: [
 				{ id: "558A373D25AFA120", item: { count: 1, id: "iceandfire:dragon_stick" }, type: "item" }
 			]
-			x: 19.25d
-			y: 3.3d
+			x: 1.17d
+			y: -5.85d
 		}
 		{
 			dependencies: ["73E69A40E326E4AB"]
@@ -469,8 +491,8 @@
 			tasks: [
 				{ id: "1D85D6943F33A7B1", item: { count: 1, id: "iceandfire:dragon_horn" }, type: "item" }
 			]
-			x: 17.5d
-			y: 4.949999999999999d
+			x: 6.21d
+			y: -6.39d
 		}
 		{
 			dependencies: ["73E69A40E326E4AB"]
@@ -481,8 +503,8 @@
 			tasks: [
 				{ id: "34A46CD901A4ACE9", item: { count: 1, id: "iceandfire:dragon_flute" }, type: "item" }
 			]
-			x: 17.5d
-			y: 6.6d
+			x: 6.85d
+			y: -3.52d
 		}
 		{
 			dependencies: ["364AD8C7867F256D"]
@@ -494,8 +516,8 @@
 			tasks: [
 				{ id: "525CA0E96A7F7116", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonarmor_iron_head)item(iceandfire:dragonarmor_gold_head)item(iceandfire:dragonarmor_diamond_head)item(iceandfire:dragonarmor_copper_head)item(iceandfire:dragonarmor_silver_head)item(iceandfire:dragonarmor_netherite_head)item(iceandfire:dragonarmor_iron_neck)item(iceandfire:dragonarmor_gold_neck)item(iceandfire:dragonarmor_diamond_neck)item(iceandfire:dragonarmor_copper_neck)item(iceandfire:dragonarmor_silver_neck)item(iceandfire:dragonarmor_netherite_neck)item(iceandfire:dragonarmor_iron_body)item(iceandfire:dragonarmor_gold_body)item(iceandfire:dragonarmor_diamond_body)item(iceandfire:dragonarmor_copper_body)item(iceandfire:dragonarmor_silver_body)item(iceandfire:dragonarmor_netherite_body)item(iceandfire:dragonarmor_iron_tail)item(iceandfire:dragonarmor_gold_tail)item(iceandfire:dragonarmor_diamond_tail)item(iceandfire:dragonarmor_copper_tail)item(iceandfire:dragonarmor_silver_tail)item(iceandfire:dragonarmor_netherite_tail))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 4.949999999999999d
+			x: 3.33d
+			y: -7.56d
 		}
 		{
 			dependencies: ["364AD8C7867F256D"]
@@ -509,8 +531,8 @@
 			tasks: [
 				{ id: "79A21C1ADE217E90", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:summoning_crystal_fire)item(iceandfire:summoning_crystal_ice)item(iceandfire:summoning_crystal_lightning))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 6.6d
+			x: 4.51d
+			y: -6.58d
 		}
 		{
 			dependencies: ["364AD8C7867F256D"]
@@ -524,8 +546,8 @@
 			tasks: [
 				{ id: "79ECC481E5648966", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:fire_dragon_blood)item(iceandfire:ice_dragon_blood)item(iceandfire:lightning_dragon_blood))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 19.25d
-			y: 0.0d
+			x: 1.37d
+			y: -7.82d
 		}
 		{
 			dependencies: ["3E0878D18F3A637D"]
@@ -540,8 +562,8 @@
 			tasks: [
 				{ id: "1230503055A360C8", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonforge_fire_core_disabled)item(iceandfire:dragonforge_ice_core_disabled)item(iceandfire:dragonforge_lightning_core_disabled))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 0.0d
+			x: 2.27d
+			y: -9.61d
 		}
 		{
 			dependencies: ["34510CAE53FBE47A"]
@@ -553,8 +575,8 @@
 			tasks: [
 				{ id: "1DFED2AEAF2DC061", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonforge_fire_input)item(iceandfire:dragonforge_ice_input)item(iceandfire:dragonforge_lightning_input))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 0.0d
+			x: 3.03d
+			y: -11.13d
 		}
 		{
 			dependencies: ["3E0878D18F3A637D"]
@@ -569,8 +591,8 @@
 			tasks: [
 				{ id: "7DFE26F3B5759537", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_ingot)item(iceandfire:dragonsteel_ice_ingot)item(iceandfire:dragonsteel_lightning_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 21.0d
-			y: 1.65d
+			x: -0.58d
+			y: -7.36d
 		}
 		{
 			dependencies: ["3F4B89859C0F9259"]
@@ -582,8 +604,8 @@
 			tasks: [
 				{ id: "13E0F3A3DC794D17", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_sword)item(iceandfire:dragonsteel_ice_sword)item(iceandfire:dragonsteel_lightning_sword)item(iceandfire:dragonsteel_fire_pickaxe)item(iceandfire:dragonsteel_ice_pickaxe)item(iceandfire:dragonsteel_lightning_pickaxe)item(iceandfire:dragonsteel_fire_axe)item(iceandfire:dragonsteel_ice_axe)item(iceandfire:dragonsteel_lightning_axe)item(iceandfire:dragonsteel_fire_shovel)item(iceandfire:dragonsteel_ice_shovel)item(iceandfire:dragonsteel_lightning_shovel)item(iceandfire:dragonsteel_fire_hoe)item(iceandfire:dragonsteel_ice_hoe)item(iceandfire:dragonsteel_lightning_hoe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 1.65d
+			x: -0.25d
+			y: -5.49d
 		}
 		{
 			dependencies: ["3F4B89859C0F9259"]
@@ -595,8 +617,8 @@
 			tasks: [
 				{ id: "5FB88B4970F0C191", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_helmet)item(iceandfire:dragonsteel_ice_helmet)item(iceandfire:dragonsteel_lightning_helmet)item(iceandfire:dragonsteel_fire_chestplate)item(iceandfire:dragonsteel_ice_chestplate)item(iceandfire:dragonsteel_lightning_chestplate)item(iceandfire:dragonsteel_fire_leggings)item(iceandfire:dragonsteel_ice_leggings)item(iceandfire:dragonsteel_lightning_leggings)item(iceandfire:dragonsteel_fire_boots)item(iceandfire:dragonsteel_ice_boots)item(iceandfire:dragonsteel_lightning_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 3.3d
+			x: -2.43d
+			y: -6.93d
 		}
 		{
 			dependencies: ["3F4B89859C0F9259"]
@@ -613,8 +635,8 @@
 			tasks: [
 				{ id: "3DFA6C68514B2764", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonarmor_dragon_steel_fire_head)item(iceandfire:dragonarmor_dragon_steel_ice_head)item(iceandfire:dragonarmor_dragon_steel_lightning_head)item(iceandfire:dragonarmor_dragon_steel_fire_neck)item(iceandfire:dragonarmor_dragon_steel_ice_neck)item(iceandfire:dragonarmor_dragon_steel_lightning_neck)item(iceandfire:dragonarmor_dragon_steel_fire_body)item(iceandfire:dragonarmor_dragon_steel_ice_body)item(iceandfire:dragonarmor_dragon_steel_lightning_body)item(iceandfire:dragonarmor_dragon_steel_fire_tail)item(iceandfire:dragonarmor_dragon_steel_ice_tail)item(iceandfire:dragonarmor_dragon_steel_lightning_tail))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 22.75d
-			y: 4.949999999999999d
+			x: -1.12d
+			y: -9.19d
 		}
 		{
 			dependencies: ["3ABD504B0121C12C"]
@@ -627,8 +649,8 @@
 			tasks: [
 				{ count: 2L, id: "1BC05240725ADE1D", item: { count: 1, id: "iceandfire:ectoplasm" }, type: "item" }
 			]
-			x: 8.75d
-			y: 1.65d
+			x: 8.37d
+			y: -0.67d
 		}
 		{
 			dependencies: ["5BD812AF7582581C"]
@@ -639,8 +661,8 @@
 			tasks: [
 				{ id: "1C0E8556D1A49EDF", item: { count: 1, id: "iceandfire:ghost_ingot" }, type: "item" }
 			]
-			x: 10.5d
-			y: 1.65d
+			x: 9.92d
+			y: -1.67d
 		}
 		{
 			dependencies: ["70609A655EC76592"]
@@ -654,8 +676,8 @@
 			tasks: [
 				{ id: "17D6706C825CF30B", item: { count: 1, id: "iceandfire:ghost_sword" }, type: "item" }
 			]
-			x: 12.25d
-			y: 1.65d
+			x: 11.35d
+			y: -2.6d
 		}
 		{
 			dependencies: ["5D6E41B3BB00DD5D"]
@@ -666,8 +688,8 @@
 			tasks: [
 				{ count: 4L, id: "71AA35FFC93E5D79", item: { count: 1, id: "iceandfire:dread_shard" }, type: "item" }
 			]
-			x: 14.0d
-			y: 1.65d
+			x: 10.48d
+			y: -4.12d
 		}
 		{
 			dependencies: ["5D6E41B3BB00DD5D"]
@@ -679,8 +701,8 @@
 			tasks: [
 				{ id: "14E146EEDD44EDC8", item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dread_sword)item(iceandfire:dread_knight_sword)item(iceandfire:lich_staff))" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }
 			]
-			x: 14.0d
-			y: 3.3d
+			x: 12.81d
+			y: -3.55d
 		}
 		{
 			dependencies: ["5D6E41B3BB00DD5D"]
@@ -693,8 +715,8 @@
 			tasks: [
 				{ id: "5FB6FE71AF8B9615", item: { count: 1, id: "iceandfire:dread_key" }, type: "item" }
 			]
-			x: 14.0d
-			y: 4.949999999999999d
+			x: 12.38d
+			y: -1.19d
 		}
 	]
 }

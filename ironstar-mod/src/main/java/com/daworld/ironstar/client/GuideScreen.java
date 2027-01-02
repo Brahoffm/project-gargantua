@@ -92,6 +92,17 @@ public final class GuideScreen extends Screen {
     }
     private static Page recipes(List<String> m) { return new Page(null, null, null, null, null, 0, List.of(), m, new JsonObject()); }
 
+    static boolean hasBook(String mod) { return BOOKS.containsKey(mod); }
+    /** the chapter and page about an item, or null: a page that shows it, unless a chapter is named after it */
+    static int[] about(ItemStack s) {
+        var all = chapters(); var id = BuiltInRegistries.ITEM.getKey(s.getItem()); for (int n = 0; n < all.size(); n++) if (all.get(n).icon.is(s.getItem()) && all.get(n).title().getString().equals(s.getHoverName().getString())) return new int[]{n, 0};
+        int[] other = null; for (int n = 0; n < all.size(); n++) for (int p = 0; p < all.get(n).pages.size(); p++) if (all.get(n).pages.get(p).items.stream().anyMatch(i -> i.is(s.getItem()))) { if (all.get(n).id.startsWith(id.getNamespace() + ":")) return new int[]{n, p}; if (other == null) other = new int[]{n, p}; }
+        if (other != null) return other; Integer n = BLOCKS.get(id.toString()); return n == null ? null : new int[]{n, 0};
+    }
+    /** how the guide begins about an item that has a chapter of its own, or null */
+    static String first(ItemStack s) {
+        for (Chapter c : chapters()) if (c.icon.is(s.getItem()) && c.title().getString().equals(s.getHoverName().getString())) for (Page p : c.pages) if (p.text != null) return Component.translatable(p.text).getString().split("\n")[0].replace("*", ""); return null;
+    }
     public static void open() { Minecraft.getInstance().setScreen(new GuideScreen()); }
     static void open(int c, int p) { chapter = c; page = p; scroll = 0; open(); }
     static int find(String id) { if (id.indexOf(':') < 0) id = IronStar.MODID + ":" + id; for (int n = 0; n < chapters().size(); n++) if (chapters().get(n).id.equals(id)) return n; return 0; }
@@ -143,7 +154,7 @@ public final class GuideScreen extends Screen {
         Ui.box(g, x0 + 7, y0 + H - 21, NAV - 11, 15, Ui.DARK, search != null && search.isFocused() ? Ui.AMBER : 0xFF3E4A54);
     }
     @Override public void render(GuiGraphics g, int mx, int my, float pt) {
-        super.render(g, mx, my, pt); mouseX = mx; mouseY = my; spots.clear(); Component tip = null; Component head = title.copy().withColor(Ui.AMBER).append(Component.literal("  " + books.get(now().book).name.getString()).withColor(Ui.DIM)); g.drawString(font, head, x0 + 9, y0 + 5, Ui.AMBER, false); List<Tab> tabs = books.get(now().book).tabs;
+        super.render(g, mx, my, pt); mouseX = mx; mouseY = my; spots.clear(); runs.clear(); Component tip = null; Component head = title.copy().withColor(Ui.AMBER).append(Component.literal("  " + books.get(now().book).name.getString()).withColor(Ui.DIM)); g.drawString(font, head, x0 + 9, y0 + 5, Ui.AMBER, false); List<Tab> tabs = books.get(now().book).tabs;
         // the bookmarks, one for each mod
         if (books.size() > 1) for (int n = 0; n < books.size(); n++) { int step = Math.min(23, (H - TOP) / books.size()), y = y0 + TOP + n * step; boolean on = now().book == n, over = Ui.in(mx, my, x0 - 22, y, 24, step - 1); Ui.box(g, x0 - (on ? 24 : 20), y, on ? 26 : 21, step - 1, on ? 0xFF33291A : Ui.DARK, on ? Ui.AMBER : over ? 0xFFFFFFFF : 0xFF3E4A54); g.renderItem(books.get(n).icon, x0 - (on ? 20 : 18), y + (step - 17) / 2); if (over) tip = books.get(n).name; }
         // the tabs
@@ -160,7 +171,8 @@ public final class GuideScreen extends Screen {
         // the page
         Page p = pages.get(page); int x = x0 + NAV + 9, y = y0 + TOP; draw(g, p, x, y);
         String n = page + 1 + " / " + pages.size(); int cy = y0 + H - 16; g.drawString(font, n, x + (CW - font.width(n)) / 2, cy, Ui.DIM, false); arrow(g, "<", x + CW / 2 - 40, cy, mx, my, chapter > 0 || page > 0); arrow(g, ">", x + CW / 2 + 30, cy, mx, my, chapter < chapters().size() - 1 || page < pages.size() - 1);
-        for (Spot s : spots) if (Ui.in(mx, my, s.x, s.y, s.w, 16)) { List<Component> t = new ArrayList<>(s.stack.isEmpty() ? List.of() : s.more.isEmpty() ? getTooltipFromItem(minecraft, s.stack) : List.of()); t.addAll(s.more); if (jei != null && !s.stack.isEmpty()) t.add(Ui.tr("guide.jei").withColor(0x93A0AA)); g.renderComponentTooltip(font, t, mx, my); return; }
+        for (Spot s : spots) if (Ui.in(mx, my, s.x, s.y, s.w, 16)) { List<Component> t = new ArrayList<>(s.stack.isEmpty() ? List.of() : s.more.isEmpty() ? getTooltipFromItem(minecraft, s.stack) : List.of()); t.addAll(s.more); if (!s.stack.isEmpty()) t.add(Ui.tr("guide.jei").withColor(0x93A0AA)); g.renderComponentTooltip(font, t, mx, my); return; }
+        Run r = run(mx, my); if (r != null) { if (!r.link.stack().isEmpty()) ItemScreen.note(g, font, r.link.stack(), mx, my, width, height); else g.renderComponentTooltip(font, List.of(chapters().get(r.link.chapter()).title(), Ui.tr("guide.chapter").withColor(Ui.AMBER)), mx, my); return; }
         if (tip != null) g.renderTooltip(font, tip, mx, my);
     }
     private static boolean hit(double mx, double my, int x, int y) { return Ui.in(mx, my, x - 4, y - 3, 14, 13); }
@@ -177,16 +189,28 @@ public final class GuideScreen extends Screen {
         if (p.more.has("who")) { Ui.box(g, x, y, CW, 99, 0xFF08050E, Ui.VIOLET); Others.somebody(g, p.more, x + 1, y + 1, CW - 2, 97, mouseX, mouseY); y += 102; }
         if (p.more.has("layers")) return layers(g, p, x, y) - y1; if (p.more.has("wares")) return Others.wares(g, font, x, y, CW) - y1;
         if (p.more.has("need")) { for (JsonElement e : p.more.getAsJsonArray("need")) { ItemStack s = stack(e.getAsJsonArray().get(0).getAsString()); row(g, s, e.getAsJsonArray().get(1).getAsInt(), x, y); y += 20; } if (p.text != null) y += 4; }
-        if (p.giant != null) { y = words(g, Ui.tr(p.giant + ".what." + p.stage), x, y); parts(g, switch (p.giant) { case "leviathan" -> Blueprint.LEVIATHAN; case "worldeater" -> Blueprint.worldeater(); default -> Blueprint.faultbreaker(); }, p.stage - 1, x, y + 3); return y + 3 + 38 - y1; }
+        if (p.giant != null) { y = words(g, Ui.tr(p.giant + ".what." + p.stage).getString(), x, y); parts(g, switch (p.giant) { case "leviathan" -> Blueprint.LEVIATHAN; case "worldeater" -> Blueprint.worldeater(); default -> Blueprint.faultbreaker(); }, p.stage - 1, x, y + 3); return y + 3 + 38 - y1; }
         if (p.plan != null) return plan(g, p.plan, x, y) - y1;
-        if (p.text != null) y = words(g, amber(Component.translatable(p.text).getString()), x, y);
+        if (p.text != null) y = words(g, Component.translatable(p.text).getString(), x, y);
         if (!p.items.isEmpty()) { y += 3; int k = 0; for (ItemStack s : p.items) { int ix = x + 1 + k++ * 20; Ui.slot(g, ix, y + 1); item(g, s, ix, y + 1); } y += 18; }
         for (String m : p.make) { recipe(g, m, x, y); y += tall(m); }
         return y - y1;
     }
-    /** *a word between stars* in amber */
-    private static Component amber(String s) { var c = Component.empty(); String[] l = s.split("\\*", -1); for (int k = 0; k < l.length; k++) if (!l[k].isEmpty()) c.append(k % 2 == 1 ? Component.literal(l[k]).withColor(Ui.AMBER) : Component.literal(l[k])); return c; }
-    private int words(GuiGraphics g, Component t, int x, int y) { for (var line : font.split(t, CW)) { boolean gap = font.width(line) == 0; if (!gap) g.drawString(font, line, x, y, Ui.TEXT, false); y += gap ? 5 : 10; } return y; }
+    /** a piece of a line that names something, which a click opens; "n" tells two mentions apart */
+    private record Run(int x, int y, int w, int n, Names.Link link) { }
+    private final List<Run> runs = new ArrayList<>();
+    private Run run(double mx, double my) { for (Run r : runs) if (Ui.in(mx, my, r.x - 1, r.y - 1, r.w + 1, 11)) return r; return null; }
+    /** *a word between stars* in amber, and a line under everything that can be opened */
+    private int words(GuiGraphics g, String s, int x, int y) {
+        Names.Text t = Names.read(s); var lines = font.split(t.text(), CW); int from = runs.size(), ly = y;
+        for (var line : lines) {
+            int[] at = {x, -1, x}; int yy = ly; line.accept((i, st, c) -> { int w = font.width(net.minecraft.util.FormattedCharSequence.codepoint(c, st)), n = st.getInsertion() == null ? -1 : Integer.parseInt(st.getInsertion()); if (n != at[1]) { if (at[1] >= 0) runs.add(new Run(at[2], yy, at[0] - at[2], at[1], t.links().get(at[1]))); at[1] = n; at[2] = at[0]; } at[0] += w; return true; });
+            if (at[1] >= 0) runs.add(new Run(at[2], yy, at[0] - at[2], at[1], t.links().get(at[1]))); ly += font.width(line) == 0 ? 5 : 10;
+        }
+        Run on = null; for (Run r : runs.subList(from, runs.size())) if (Ui.in(mouseX, mouseY, r.x - 1, r.y - 1, r.w + 1, 11)) on = r; int hot = on == null ? -1 : on.n;
+        for (Run r : runs.subList(from, runs.size())) { if (r.n == hot) g.fill(r.x - 1, r.y - 1, r.x + r.w, r.y + 9, 0x46F2A33A); g.fill(r.x, r.y + 9, r.x + r.w - 1, r.y + 10, 0xFF8A6430); }
+        for (var line : lines) { boolean gap = font.width(line) == 0; if (!gap) g.drawString(font, out -> line.accept((i, st, c) -> out.accept(i, hot >= 0 && String.valueOf(hot).equals(st.getInsertion()) ? st.withColor(0xFFFFFF) : st, c)), x, y, Ui.TEXT, false); y += gap ? 5 : 10; } return y;
+    }
     private void picture(GuiGraphics g, String n, int x, int y) { Ui.box(g, x, y, CW, 91, Ui.DARK, Ui.EDGE); g.blit(ResourceLocation.parse(n.indexOf(':') < 0 ? IronStar.MODID + ":textures/gui/guide/" + n + ".png" : n.replace(":", ":textures/gui/guide/") + ".png"), x + 1, y + 1, CW - 2, 89, 0, 0, 448, 184, 448, 184); }
     private static Plan plan(String id) { return Plan.all().stream().filter(q -> q.id().equals(id)).findFirst().orElseThrow(() -> new IllegalStateException("no plan " + id)); }
     private void model(GuiGraphics g, String id, int x, int y) {
@@ -257,7 +281,8 @@ public final class GuideScreen extends Screen {
         List<Integer> l = list(); for (int r = scroll; r < Math.min(l.size(), scroll + ROWS); r++) if (Ui.in(mx, my, x0 + 6, y0 + TOP + (r - scroll) * ROW, NAV - 9, ROW)) { go(l.get(r), 0, true); return true; }
         int x = x0 + NAV + 9, cy = y0 + H - 16; if (hit(mx, my, x + CW / 2 - 40, cy)) { turn(-1); return true; } if (hit(mx, my, x + CW / 2 + 30, cy)) { turn(1); return true; }
         if (pages.get(page).more.has("layers")) { int n = Others.tall(pages.get(page).more("layers")) + 1, d = hit(mx, my, x + 6, layerY) ? -1 : hit(mx, my, x + 110, layerY) ? 1 : 0; if (d != 0) { layers = Math.floorMod(layers + d, n); return true; } }
-        if (jei != null && b < 2) for (Spot s : spots) if (!s.stack.isEmpty() && Ui.in(mx, my, s.x, s.y, s.w, 16)) { jei.accept(s.stack, b == 0); return true; }
+        if (b < 2) for (Spot s : spots) if (!s.stack.isEmpty() && Ui.in(mx, my, s.x, s.y, s.w, 16)) { ItemScreen.open(s.stack, b == 0 ? null : Recipes.Ask.USED); return true; }
+        Run r = b < 2 ? run(mx, my) : null; if (r != null) { if (!r.link.stack().isEmpty()) ItemScreen.open(r.link.stack(), b == 0 ? null : Recipes.Ask.USED); else { go(r.link.chapter(), 0, true); search.setValue(""); show(); } return true; }
         boolean typed = super.mouseClicked(mx, my, b); if (!typed) { search.setFocused(false); setFocused(null); } return typed;
     }
     @Override public boolean mouseDragged(double mx, double my, int b, double dx, double dy) {

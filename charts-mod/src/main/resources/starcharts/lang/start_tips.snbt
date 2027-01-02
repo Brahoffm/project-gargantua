@@ -6,7 +6,7 @@
 	quest.125760AD09EAB8AA.title: "&eA whole vein at once"
 	quest.12DB4CF0C866951F.quest_desc: ["Ctrl and O hides the list, and brings it back."]
 	quest.12DB4CF0C866951F.title: "Too much on the screen?"
-	quest.1643B3FA04EB9B74.quest_desc: ["Room for more. It goes on through gold and diamond."]
+	quest.1643B3FA04EB9B74.quest_desc: ["Room for more. It goes on through gold and {*:diamond}."]
 	quest.1817749DB8296FCC.quest_desc: ["One block that eats what you do not want. There is one for items, one for liquids and gases, and one for power."]
 	quest.1817749DB8296FCC.title: "&eBlocks worth knowing"
 	quest.185E84263AB27609.quest_desc: ["Hold the button and draw over slots to share a stack out. With Shift, everything you pass over jumps across. The mouse wheel moves things one at a time."]
@@ -20,7 +20,7 @@
 	quest.1971010EC833DC6D.quest_desc: ["Whole hotbars, worn on your chest. Save the one you build with, load the one you fight with. X fills up what you used."]
 	quest.19ACF0FF4F24B5D3.quest_desc: ["On the claim map, Shift and a click keep a square of land awake while you are far away. Machines there go on working. Use few of them, for the server feels every one."]
 	quest.19ACF0FF4F24B5D3.title: "Leave the lights on"
-	quest.1F9D5F4DF5F16D4E.quest_desc: ["A crafting table on a stick. It opens anywhere."]
+	quest.1F9D5F4DF5F16D4E.quest_desc: ["A {*:crafting table} on a stick. It opens anywhere."]
 	quest.1F9D5F4DF5F16D4E.title: "A bench in your pocket"
 	quest.1FC9E535D5004DB3.quest_desc: ["One more place on the belt."]
 	quest.303BF28515A7EA03.quest_desc: ["Type these in the chat, with the slash."]
@@ -71,7 +71,7 @@
 	quest.566875DAFECA13D6.title: "&eLook closer"
 	quest.5A8C922F9888DC0A.quest_desc: ["Hold Z."]
 	quest.5A8C922F9888DC0A.title: "Zoom"
-	quest.5BD6D619C2E3EC66.quest_desc: ["Shrink an animal instead, and a glass bottle picks it up."]
+	quest.5BD6D619C2E3EC66.quest_desc: ["Shrink an animal instead, and a {*:glass bottle} picks it up."]
 	quest.5BD6D619C2E3EC66.title: "In a bottle"
 	quest.7034300DDC817919.quest_desc: ["Nine times out of ten it is one of these."]
 	quest.7034300DDC817919.title: "&eWhen it does not work"

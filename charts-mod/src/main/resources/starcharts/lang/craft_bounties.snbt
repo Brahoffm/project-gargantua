@@ -284,7 +284,7 @@
 	quest.798F2DDCA328DC41.title: "Soul Enderman"
 	quest.7A6848564A1A854F.quest_desc: ["Its name tells you where to look."]
 	quest.7A6848564A1A854F.title: "Swamp creeper"
-	quest.7B058D3E1A31C202.quest_desc: ["They fear warped fungus."]
+	quest.7B058D3E1A31C202.quest_desc: ["They fear {*:warped fungus}."]
 	quest.7B058D3E1A31C202.title: "Hoglins: more"
 	quest.7B1E2222A33ED686.quest_desc: ["Hit, step back, hit."]
 	quest.7B1E2222A33ED686.title: "Creepers"

@@ -4,7 +4,7 @@
 	quest.1278F19B66FF0BDE.title: "Take it back"
 	quest.1358A44DA3B1BE47.quest_desc: ["They blink, and you are a few steps back."]
 	quest.1358A44DA3B1BE47.title: "A quick way out"
-	quest.155386B044A9B5E6.quest_desc: ["Put an Ender Pearl to the key on a crafting table. Now hold the button, and it takes you straight there."]
+	quest.155386B044A9B5E6.quest_desc: ["Put an {*:Ender Pearl} to the key on a {*:crafting table}. Now hold the button, and it takes you straight there."]
 	quest.155386B044A9B5E6.title: "The quick way"
 	quest.15B9D26A205910D6.quest_desc: ["When you fall, everything you had goes into a grave on that spot. Nothing is lost, and it does not run out of time."]
 	quest.15B9D26A205910D6.title: "&8Graves"
@@ -46,10 +46,10 @@
 	quest.5DF7610F2EA68941.quest_desc: ["Takes you to your bed."]
 	quest.5E16295F152071A9.quest_desc: ["It takes you somewhere rich. Few came back. Do not go in your good armor."]
 	quest.5EDDF5C40140A54A.quest_desc: ["Takes enchantments off, and gives them to you as books."]
-	quest.75E33E78C12F2DB2.quest_desc: ["With a name on it, from an anvil and an iron ingot."]
+	quest.75E33E78C12F2DB2.quest_desc: ["With a name on it, from an anvil and an {*:iron ingot}."]
 	quest.76CD937E3227A77A.quest_desc: ["Hold the book in your other hand and the tool in this one, and click a soul. The tool is whole again."]
 	quest.76CD937E3227A77A.title: "&8Books"
-	quest.77CB9102FEC40C48.quest_desc: ["A diamond full of dust."]
+	quest.77CB9102FEC40C48.quest_desc: ["A {*:diamond} full of dust."]
 	quest.79F101593389FB94.quest_desc: ["Takes a thing apart, and gives back what it was made of."]
 	quest.7CB3CE941EB1AF8A.quest_desc: ["Washes off what is bad for you."]
 	quest.7D50E3CE043DD47D.quest_desc: ["Dust and stone."]

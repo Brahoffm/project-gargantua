@@ -19,8 +19,8 @@
 			tasks: [
 				{ id: "77C58F73CE7EFAB5", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }
 			]
-			x: -5.55d
-			y: 3.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["331431E9027FBF18"]
@@ -33,8 +33,8 @@
 			tasks: [
 				{ count: 2L, id: "34C36A37AC1FBF04", item: { count: 1, id: "envirocore:litherite_powder" }, type: "item" }
 			]
-			x: -4.05d
-			y: 0.0d
+			x: -2.85d
+			y: -0.0d
 		}
 		{
 			dependencies: ["70F3654F148E3B2A"]
@@ -45,8 +45,8 @@
 			tasks: [
 				{ count: 4L, id: "3A5E05752081CA12", item: { count: 1, id: "envirocore:litherite" }, type: "item" }
 			]
-			x: -2.45d
-			y: -4.5d
+			x: -2.6d
+			y: 1.88d
 		}
 		{
 			dependencies: ["70F3654F148E3B2A"]
@@ -57,8 +57,8 @@
 			tasks: [
 				{ count: 8L, id: "755ABA6D7704FA88", item: { count: 1, id: "envirocore:litherite_frame" }, type: "item" }
 			]
-			x: -2.45d
-			y: -3.0d
+			x: -4.45d
+			y: 1.02d
 		}
 		{
 			dependencies: ["70F3654F148E3B2A"]
@@ -69,8 +69,8 @@
 			tasks: [
 				{ id: "56D78858CBC2ACC8", item: { count: 1, id: "envirocore:litherite_interconnect" }, type: "item" }
 			]
-			x: -2.45d
-			y: -1.5d
+			x: -2.6d
+			y: -1.88d
 		}
 		{
 			dependencies: ["70F3654F148E3B2A"]
@@ -84,8 +84,8 @@
 			tasks: [
 				{ id: "510492971911A565", item: { count: 1, id: "envirotech:litherite_void_miner_ccu" }, type: "item" }
 			]
-			x: -2.45d
-			y: 2.25d
+			x: -4.54d
+			y: -1.07d
 		}
 		{
 			dependencies: ["59736A272447F692"]
@@ -99,8 +99,8 @@
 			tasks: [
 				{ id: "334D22014EBF0C60", item: { count: 1, id: "envirocore:erodium_crystal" }, type: "item" }
 			]
-			x: -0.85d
-			y: 2.25d
+			x: -6.39d
+			y: -1.06d
 		}
 		{
 			dependencies: ["799F48A5080CE4C0"]
@@ -111,8 +111,8 @@
 			tasks: [
 				{ id: "38C2035F7005328D", item: { count: 1, id: "envirotech:erodium_void_miner_ccu" }, type: "item" }
 			]
-			x: 0.75d
-			y: 1.5d
+			x: -8.14d
+			y: -1.04d
 		}
 		{
 			dependencies: ["799F48A5080CE4C0"]
@@ -123,8 +123,8 @@
 			tasks: [
 				{ id: "1E4E7447A1FE193D", item: { count: 1, id: "envirocore:kyronite_crystal" }, type: "item" }
 			]
-			x: 0.75d
-			y: 0.0d
+			x: -6.5d
+			y: -2.75d
 		}
 		{
 			dependencies: ["7A72AB50198EFFC2"]
@@ -135,8 +135,8 @@
 			tasks: [
 				{ id: "13C94AF758ED3069", item: { count: 1, id: "envirotech:kyronite_void_miner_ccu" }, type: "item" }
 			]
-			x: 2.35d
-			y: 0.0d
+			x: -6.6d
+			y: -4.3d
 		}
 		{
 			dependencies: ["799F48A5080CE4C0"]
@@ -147,8 +147,8 @@
 			tasks: [
 				{ id: "309392B5C6479E8B", item: { count: 1, id: "envirocore:pladium_crystal" }, type: "item" }
 			]
-			x: 0.75d
-			y: 3.75d
+			x: -6.47d
+			y: 0.64d
 		}
 		{
 			dependencies: ["7A9A2528D28A6708"]
@@ -162,8 +162,8 @@
 			tasks: [
 				{ id: "750D4A891AEA0DFD", item: { count: 1, id: "envirotech:pladium_void_miner_ccu" }, type: "item" }
 			]
-			x: 2.35d
-			y: 3.75d
+			x: -6.55d
+			y: 2.34d
 		}
 		{
 			dependencies: ["5F8E77BD0C80F2F3"]
@@ -174,8 +174,8 @@
 			tasks: [
 				{ id: "507367D4570C18C8", item: { count: 1, id: "envirocore:ionite_crystal" }, type: "item" }
 			]
-			x: 3.95d
-			y: 3.0d
+			x: -5.05d
+			y: 3.13d
 		}
 		{
 			dependencies: ["35263336D5ED615B"]
@@ -186,8 +186,8 @@
 			tasks: [
 				{ id: "1CEE241AEE58D578", item: { count: 1, id: "envirotech:ionite_void_miner_ccu" }, type: "item" }
 			]
-			x: 5.55d
-			y: 3.0d
+			x: -3.68d
+			y: 3.85d
 		}
 		{
 			dependencies: ["5F8E77BD0C80F2F3"]
@@ -201,8 +201,8 @@
 			tasks: [
 				{ id: "5EA04111BFF1A6AD", item: { count: 1, id: "envirocore:aethium_crystal" }, type: "item" }
 			]
-			x: 3.95d
-			y: 4.5d
+			x: -8.27d
+			y: 3.04d
 		}
 		{
 			dependencies: ["3D76988255AA9F39"]
@@ -218,8 +218,8 @@
 			tasks: [
 				{ id: "19C2C3AB5EF0191C", item: { count: 1, id: "envirotech:aethium_void_miner_ccu" }, type: "item" }
 			]
-			x: 5.55d
-			y: 4.5d
+			x: -9.98d
+			y: 3.73d
 		}
 	]
 }

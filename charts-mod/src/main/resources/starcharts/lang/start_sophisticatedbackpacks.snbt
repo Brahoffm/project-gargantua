@@ -4,7 +4,7 @@
 	quest.11C14C0745E5B4B5.quest_desc: ["Quicker, for food only."]
 	quest.11C14C0745E5B4B5.title: "For food"
 	quest.1201E78A578C1355.quest_desc: ["Eight times."]
-	quest.1304B352094D7C14.quest_desc: ["The largest. At a smithing table."]
+	quest.1304B352094D7C14.quest_desc: ["The largest. At a {*:smithing table}."]
 	quest.1346A2F068C8FFD0.quest_desc: ["Leather, string and iron. Every trick starts from one."]
 	quest.1346A2F068C8FFD0.title: "&6Upgrades"
 	quest.13D8F6209F6D3BF5.quest_desc: ["Also gives you a block from the backpack when you pick it with the middle button."]
@@ -12,9 +12,9 @@
 	quest.1683AF0829855F8C.quest_desc: ["Put metal around the old one. What is inside stays inside."]
 	quest.1683AF0829855F8C.title: "&6Larger ones"
 	quest.171F106D461A6760.quest_desc: ["Drinks your potions for you when it is time."]
-	quest.173CBD3169C029A0.quest_desc: ["A crafting table on its own page."]
+	quest.173CBD3169C029A0.quest_desc: ["A {*:crafting table} on its own page."]
 	quest.173CBD3169C029A0.title: "&6A workshop on your back"
-	quest.17AC64164AC930CF.quest_desc: ["A smithing table."]
+	quest.17AC64164AC930CF.quest_desc: ["A {*:smithing table}."]
 	quest.1B9E94B066AA72C0.quest_desc: ["A backpack and two dyes: one for the leather, one for the trim."]
 	quest.1B9E94B066AA72C0.title: "Make it yours"
 	quest.319B2F4B56B89E22.quest_desc: ["An animal in a backpack. It does not mind."]
@@ -29,7 +29,7 @@
 	quest.3545888D44E35D04.quest_desc: ["Keeps your levels in the tank, where a fall cannot take them."]
 	quest.35650C8528E29030.quest_desc: ["A whole evening of it."]
 	quest.35EE56AF9EA096FD.quest_desc: ["Only what belongs there."]
-	quest.374626467054EC48.quest_desc: ["Backpacks in backpacks. It costs a Nether Star."]
+	quest.374626467054EC48.quest_desc: ["Backpacks in backpacks. It costs a {*:Nether Star}."]
 	quest.374626467054EC48.title: "&6The best two"
 	quest.37D1F03ECDEF7D5C.quest_desc: ["Quicker, for ore and metal only."]
 	quest.37D1F03ECDEF7D5C.title: "For ore"
@@ -54,7 +54,7 @@
 	quest.5FD4EB656BAD4986.quest_desc: ["More room, and more places for upgrades."]
 	quest.71D124D6EE2A006C.quest_desc: ["Sixteen times. And two of them multiply."]
 	quest.730B94703D749DD9.quest_desc: ["Takes the ore from the backpack by itself, and puts the ingots back."]
-	quest.736911E550CA851E.quest_desc: ["Also from the world around you, and into the bucket you hold."]
+	quest.736911E550CA851E.quest_desc: ["Also from the world around you, and into the {*:bucket} you hold."]
 	quest.737FD8F4A9749708.quest_desc: ["Sort by item, by mod or by tag."]
 	quest.73BCAECB4A958D3F.quest_desc: ["A tank at the side of it."]
 	quest.73BCAECB4A958D3F.title: "&6Liquids, power and more"

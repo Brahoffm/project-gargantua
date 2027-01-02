@@ -53,7 +53,7 @@
 	quest.75B80217FA40ABE6.quest_desc: ["Your own metal."]
 	quest.7AABCC20DE7FA70F.quest_desc: ["One shape on each. A template is used up, a blueprint is not."]
 	quest.7AABCC20DE7FA70F.title: "Blueprint"
-	quest.7AD636E613034E91.quest_desc: ["A poor diamond, good for coats."]
+	quest.7AD636E613034E91.quest_desc: ["A poor {*:diamond}, good for coats."]
 	quest.7ADBE3C6FE9B0C08.quest_desc: ["It looks harder with this."]
 	quest.7AED5FDD0F9B650B.quest_desc: ["The handle."]
 	quest.7B6A0400CA3A172B.quest_desc: ["Fills a metal with stars, by night."]

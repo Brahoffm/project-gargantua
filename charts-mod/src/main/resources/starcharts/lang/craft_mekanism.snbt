@@ -2,7 +2,7 @@
 	chapter.70A92B64DFAAD482.title: "&aMekanism"
 	quest.1044A8D936E16080.quest_desc: ["In and out."]
 	quest.1054E392901DD0A0.quest_desc: ["Carries heat."]
-	quest.10743724763F520A.quest_desc: ["Atomic Alloy does it."]
+	quest.10743724763F520A.quest_desc: ["{*:Atomic Alloy} does it."]
 	quest.10743724763F520A.title: "The thickest"
 	quest.107EF9FA2E01829D.quest_desc: ["Things go this way only if there is no other."]
 	quest.10CE16C115CD99C1.quest_desc: ["Gives a signal by how much there is."]
@@ -26,7 +26,7 @@
 	quest.14EC9E1B606CDFE4.quest_desc: ["A round cage, for a star."]
 	quest.15800BF6543B02E3.quest_desc: ["The spot where the lasers meet. Heat it to 100 million degrees."]
 	quest.15807484613DD12A.quest_desc: ["Changes gases by sunlight."]
-	quest.15C4C862B0F63F07.quest_desc: ["Turns food to paste, for a Canteen or a MekaSuit."]
+	quest.15C4C862B0F63F07.quest_desc: ["Turns food to paste, for a {*:Canteen} or a MekaSuit."]
 	quest.15F753241F15DE80.quest_desc: ["The best armour in Mekanism."]
 	quest.1631C6C6EDDDC407.quest_desc: ["Above the complex. One for every four blades or so."]
 	quest.16EFE1D99C096BBC.quest_desc: ["Copper with redstone."]
@@ -41,8 +41,8 @@
 	quest.199FB9E48C5137CF.quest_desc: ["Only you can open it, even from your hand."]
 	quest.1A433AF402CBBACF.quest_desc: ["Rods in the middle, stacked up."]
 	quest.1B119BBFDEAD8734.quest_desc: ["Copies the settings of one machine to another."]
-	quest.1BD315F24F09804C.quest_desc: ["Reinforced Alloy with refined obsidian."]
-	quest.1C29BB7076781A26.quest_desc: ["Infused Alloy with diamond."]
+	quest.1BD315F24F09804C.quest_desc: ["{*:Reinforced Alloy} with refined {*:obsidian}."]
+	quest.1C29BB7076781A26.quest_desc: ["{*:Infused Alloy} with {*:diamond}."]
 	quest.1C99168C20F217F5.quest_desc: ["Turns sulfur and such into gas."]
 	quest.1CEE3CF16EA36FC5.quest_desc: ["The great ring. It turns polonium into antimatter with a great deal of power."]
 	quest.1D6CC1831852EBDD.quest_desc: ["Heat and water in, steam out."]
@@ -63,7 +63,7 @@
 	quest.303A559D39A6ABBA.quest_desc: ["The same kind of box, for power."]
 	quest.30492E47F04508F9.quest_desc: ["A great deal of one thing. Hit it to take some out."]
 	quest.30492E47F04508F9.title: "Bins"
-	quest.30B1432206E83866.quest_desc: ["An Ender Pearl, atomic alloy, diamonds and gold."]
+	quest.30B1432206E83866.quest_desc: ["An {*:Ender Pearl}, atomic alloy, {*:diamonds} and gold."]
 	quest.30CDDDCA67B27EB2.quest_desc: ["Turns gas to liquid, and back."]
 	quest.30F36994C7BE7038.quest_desc: ["For redstone."]
 	quest.3159C3AED259DBCE.quest_desc: ["Reads what lies below, near a Vibrator."]
@@ -104,7 +104,7 @@
 	quest.3E28DE18AE83AB7B.title: "Factories"
 	quest.3F243581652C5630.quest_desc: ["Keeps the chunks around it loaded."]
 	quest.3F246F71ADBFBB17.quest_desc: ["Makes heat out of whatever burns."]
-	quest.3F2A4A360EAE786F.quest_desc: ["Reinforced Alloy does it."]
+	quest.3F2A4A360EAE786F.quest_desc: ["{*:Reinforced Alloy} does it."]
 	quest.3F2A4A360EAE786F.title: "Thicker still"
 	quest.506E3C674A1EEC94.quest_desc: ["Up to eight in a machine. It works much faster, and wants much more power."]
 	quest.506E3C674A1EEC94.title: "&aBetter machines"
@@ -123,7 +123,7 @@
 	quest.568B824AF757361B.quest_desc: ["A furnace on power."]
 	quest.56BEDFFE1619031A.quest_desc: ["No fall hurts you while they are charged."]
 	quest.56D1F1B5CBD55904.quest_desc: ["Takes liquid or gas out of a tank on a screen."]
-	quest.5705DD79F25FCE67.quest_desc: ["Obsidian Dust with diamond, under an Osmium Compressor."]
+	quest.5705DD79F25FCE67.quest_desc: ["{*:Obsidian} Dust with {*:diamond}, under an {*:Osmium Compressor}."]
 	quest.5705DD79F25FCE67.title: "Refined Obsidian"
 	quest.5788057AC8B72841.quest_desc: ["Steam in, power out."]
 	quest.579A1D456EAC3230.quest_desc: ["Raises a machine, tank, cube or bin by one tier where it stands."]
@@ -174,7 +174,7 @@
 	quest.742F4A34E5A8562B.quest_desc: ["From an ore deep down."]
 	quest.742F4A34E5A8562B.title: "Fluorite"
 	quest.74AEBBCB5A2C9CF3.quest_desc: ["Fills a hole with liquid, all the way."]
-	quest.74EC9F607D712C09.quest_desc: ["Carry it like a bucket, if you switch its mode."]
+	quest.74EC9F607D712C09.quest_desc: ["Carry it like a {*:bucket}, if you switch its mode."]
 	quest.74EC9F607D712C09.title: "Tanks"
 	quest.75D48159BC586CDC.quest_desc: ["Makes heat out of power."]
 	quest.75EDEB07B40978A0.quest_desc: ["The way in and out."]
@@ -185,28 +185,28 @@
 	quest.76FFFFE040291048.quest_desc: ["Uses less, and stores more."]
 	quest.7738D45081D3A57E.quest_desc: ["The way in and out."]
 	quest.7763E77D20C66802.quest_desc: ["Divides steam from water, in boilers and turbines."]
-	quest.77B0FAACD8830E64.quest_desc: ["Carries things. Use a Configurator on an end to make it pull."]
+	quest.77B0FAACD8830E64.quest_desc: ["Carries things. Use a {*:Configurator} on an end to make it pull."]
 	quest.77D68799469FC3D9.quest_desc: ["Burns anything, and gains a little from lava around it."]
 	quest.77D68799469FC3D9.title: "&aPower"
 	quest.77E6370A258F2EE1.quest_desc: ["More blades, more power."]
 	quest.78763156174CF7AA.quest_desc: ["Speed, and power from what falls on you."]
 	quest.78EB62DA4B8CFFBD.quest_desc: ["Drinks from a lake below it."]
 	quest.79197642BE25552F.quest_desc: ["Takes out."]
-	quest.7930B726BB23936A.quest_desc: ["For the Digital Miner and the Combiner: stone from nothing."]
+	quest.7930B726BB23936A.quest_desc: ["For the {*:Digital Miner} and the {*:Combiner}: stone from nothing."]
 	quest.7934216AEE3503CE.quest_desc: ["A tower that dries water to brine, and brine to lithium. The sun helps."]
 	quest.79ECAFCCA0B8D810.quest_desc: ["Follows the sun."]
 	quest.7A36B479A23794C6.quest_desc: ["Wear all four before you touch anything that glows."]
 	quest.7A36B479A23794C6.title: "&aDangerous things"
 	quest.7A4F392EBFF0A8AD.quest_desc: ["Fill it with hydrogen, and up you go."]
 	quest.7A4FF0C4B102081C.quest_desc: ["And crystals fall out of it. Five for one."]
-	quest.7A5311947B660766.quest_desc: ["Glowstone dust under an Osmium Compressor."]
+	quest.7A5311947B660766.quest_desc: ["{*:Glowstone dust} under an {*:Osmium Compressor}."]
 	quest.7A5311947B660766.title: "Refined Glowstone"
 	quest.7A6ACDDF593733D7.quest_desc: ["Burns hydrogen. Smelts blocks and things as well."]
 	quest.7B0C871049ECDA5E.quest_desc: ["One tool for all blocks. It can dig a whole vein."]
 	quest.7B3ACAC2924F8A1A.quest_desc: ["Decide who may use what is yours."]
 	quest.7BB56845D3A5FA68.quest_desc: ["All of it, in your pocket."]
 	quest.7C3525EFEE2140EA.quest_desc: ["Shows how bad it is here."]
-	quest.7C4EFE68B3858CEB.quest_desc: ["Bio Fuel, water and hydrogen, in the reaction chamber."]
+	quest.7C4EFE68B3858CEB.quest_desc: ["{*:Bio Fuel}, water and hydrogen, in the reaction chamber."]
 	quest.7C502B072FFF996B.quest_desc: ["Lets the used steam out."]
 	quest.7E46E7155A023A48.quest_desc: ["The ultimate one."]
 	quest.7E46E7155A023A48.title: "Nine at once"

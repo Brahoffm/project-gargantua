@@ -1,6 +1,6 @@
 {
 	chapter.344CF9DBC25109D2.title: "&3Deeper and Darker"
-	quest.1081C55E397B40A5.quest_desc: ["Better than diamond."]
+	quest.1081C55E397B40A5.quest_desc: ["Better than {*:diamond}."]
 	quest.1081C55E397B40A5.title: "Resonarium"
 	quest.120540E660A0B00A.quest_desc: ["Its stone."]
 	quest.1356BC833462DCCE.quest_desc: ["From what crawls there."]
@@ -23,10 +23,10 @@
 	quest.586D3FAE29E5A621.quest_desc: ["Sculk, as far as you can see. Walk softly."]
 	quest.586D3FAE29E5A621.title: "&3The Otherside"
 	quest.5A07DAB651200973.quest_desc: ["A light and hard thing."]
-	quest.5DD816CC07DDE93E.quest_desc: ["A Warden has it. In the middle of an Ancient City stands a frame of reinforced deepslate. Use the heart on it."]
+	quest.5DD816CC07DDE93E.quest_desc: ["A Warden has it. In the middle of an Ancient City stands a frame of {*:reinforced deepslate}. Use the heart on it."]
 	quest.5DD816CC07DDE93E.title: "&3Deeper and Darker"
 	quest.703C2F8E5C76D94B.quest_desc: ["Opens a chest from far away."]
-	quest.721CB00467DB43FD.quest_desc: ["Echo shards, made to last."]
+	quest.721CB00467DB43FD.quest_desc: ["{*:Echo shards}, made to last."]
 	quest.77BE062717249234.quest_desc: ["On top of netherite."]
 	quest.77BE062717249234.title: "Warden tools"
 	quest.7BAE7934E6C91B2B.quest_desc: ["Points to where they lived."]

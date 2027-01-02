@@ -18,7 +18,7 @@
 	quest.165ACE625B6F849D.title: "Shrine"
 	quest.1788BE3661795302.quest_desc: ["Every ruined gate has two ends."]
 	quest.1788BE3661795302.title: "The other side"
-	quest.179B7AB1E012B847.quest_desc: ["Ten blocks of obsidian and a spark. One step here is eight above. Do not try to sleep."]
+	quest.179B7AB1E012B847.quest_desc: ["Ten blocks of {*:obsidian} and a spark. One step here is eight above. Do not try to sleep."]
 	quest.179B7AB1E012B847.title: "&cThe Nether"
 	quest.17F50DB5F54C3F3B.quest_desc: ["Like the ones above, but it burns."]
 	quest.17F50DB5F54C3F3B.title: "Small Nether Dungeon"

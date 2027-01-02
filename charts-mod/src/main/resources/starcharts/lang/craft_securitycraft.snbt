@@ -32,7 +32,7 @@
 	quest.541093C7DFE3A440.quest_desc: ["Look through it."]
 	quest.55A5541378A0AB42.quest_desc: ["A card."]
 	quest.57E1E66F82E9F924.quest_desc: ["Throws the field."]
-	quest.590130B99EDD8C88.quest_desc: ["Steel, redstone and diamond."]
+	quest.590130B99EDD8C88.quest_desc: ["Steel, redstone and {*:diamond}."]
 	quest.590130B99EDD8C88.title: "&cForce fields"
 	quest.5B70B85CC0A8E9E0.quest_desc: ["A code."]
 	quest.5E69A792DB85CA2A.quest_desc: ["What are you carrying?"]

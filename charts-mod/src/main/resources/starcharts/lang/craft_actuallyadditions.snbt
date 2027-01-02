@@ -14,7 +14,7 @@
 	quest.166E1A3440F41A8D.quest_desc: ["Hang one on the net."]
 	quest.176636663DCBDB19.quest_desc: ["For the next one."]
 	quest.1959E8E1AC371332.quest_desc: ["A whole store by light."]
-	quest.1A522A1ECBAE96C9.quest_desc: ["Coal."]
+	quest.1A522A1ECBAE96C9.quest_desc: ["{*:Coal}."]
 	quest.1B63B226521690C2.quest_desc: ["Fly."]
 	quest.1BD4FD61F0CF8EC8.quest_desc: ["Places."]
 	quest.1E20CA59346A0B3A.quest_desc: ["Come here."]
@@ -31,14 +31,14 @@
 	quest.374CE0256C191FE1.title: "&cMachines"
 	quest.37D657D438F2977F.quest_desc: ["A bare lens for the laser."]
 	quest.381E0474B4245756.quest_desc: ["A good morning."]
-	quest.3AB0E5C430A9E8A8.quest_desc: ["Diamond."]
+	quest.3AB0E5C430A9E8A8.quest_desc: ["{*:Diamond}."]
 	quest.3B2C7B87B8A1E09D.quest_desc: ["Faster, wider, kinder."]
 	quest.3B2C7B87B8A1E09D.title: "Drill upgrades"
 	quest.3CED25E696ADEB1C.quest_desc: ["Digs for power."]
 	quest.3CED25E696ADEB1C.title: "Drill"
 	quest.3E723CD9E7DCBF15.quest_desc: ["Here is a chest that stands over there."]
 	quest.5226AB3109AE69C6.quest_desc: ["Lava all around gives a little."]
-	quest.531D19AEDD1CAB7A.quest_desc: ["Emerald."]
+	quest.531D19AEDD1CAB7A.quest_desc: ["{*:Emerald}."]
 	quest.53800032AAA01DF7.quest_desc: ["Liquids by light."]
 	quest.538F01564A945CBE.quest_desc: ["From here to there."]
 	quest.53BC00AE38F765CE.quest_desc: ["Five tools on one stick."]
@@ -50,7 +50,7 @@
 	quest.560C30BEB877A221.quest_desc: ["Another pocket."]
 	quest.57DFF2972DBF4C23.quest_desc: ["Off with them."]
 	quest.57DFF2972DBF4C23.title: "Leaf blower"
-	quest.597390922DEFC278.quest_desc: ["From coal, leaves or food."]
+	quest.597390922DEFC278.quest_desc: ["From {*:coal}, leaves or food."]
 	quest.597390922DEFC278.title: "&cPower"
 	quest.5A22E45816A194BC.quest_desc: ["One to five."]
 	quest.5A22E45816A194BC.title: "Batteries"
