@@ -1,6 +1,6 @@
 # The modpack's CurseForge page
 
-Live since December 29, 2026, now in version 1.6.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
+Live since December 29, 2026, now in version 1.7.0: [Project Gargantua](https://www.curseforge.com/minecraft/modpacks/project-gargantua)
 
 **Name:** Project Gargantua
 **Summary:** One long tech and magic road on NeoForge, from stardust to a black hole, with one shared set of metals across every mod.
@@ -25,7 +25,7 @@ Project Gargantua is a big tech and magic pack with a goal: every road leads to 
 - **Hungry Mimics.** Living pots, a potion brewer and a spellbook that eat what you feed them and give you meals, potions and enchantments.
 - **Woodworker's Haven.** 142 pieces of furniture that you saw, shape and put together by hand.
 - **One set of metals.** Steel is steel in every recipe. Other mods' copies of the same ores no longer generate.
-- **A quest book that teaches.** 96 chapters, for our own mod and the big mods around it.
+- **A quest book that teaches.** 96 chapters, for our own mod and the big mods around it. Click the name of any of our items in it to see how it is made.
 - **Tech and magic side by side.** Create, Mekanism, Applied Energistics 2 and Oritech next to Ars Nouveau, Iron's Spells, Occultism and Mystical Agriculture.
 - **Skill trees and villager jobs** with perks and trades made for this pack.
 
@@ -43,6 +43,21 @@ Open the quest book and craft the Gargantua Guide from a book and an iron nugget
 ### Come say hi
 
 Questions, bugs or a base to show off? [Join our Discord](https://discord.gg/qdQfjSpuCh).
+
+---
+
+## Changelog for 1.7.0
+
+Click any of our items by name to see how it is made, and quest pages laid out like star systems. Comes with Project Gargantua (our mod) 1.6.0.
+
+- New: items, blocks and machines named in the Gargantua Guide are underlined. Point at one for a short note, click it to open its recipes
+- New: our own recipe window, with how to make a thing, what it makes and what it is used in. Click any item in it to go on to that one. With JEI installed it lists the recipes of other mods too
+- New: a recipes button in our machines that shows what can be made in them
+- New: names in our quest texts can be clicked too, and open the same window
+- Changed: every quest page has a new layout, like stars and their planets. Our own quests circle a black hole
+- Changed: where many quests lead to one, those lines are hidden so the page stays easy to read
+- All other mods stay the same, and so do your world and quest progress
+- Servers and players need the same version
 
 ---
 

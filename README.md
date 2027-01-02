@@ -4,7 +4,7 @@
 
 One long tech and magic progression for Minecraft 1.21.1 (NeoForge), from a handful of stardust to gear made of a black hole. It is two things:
 
-- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. The newest version is 1.6.0, with the ship Farwake, airtight doors, nine ruins and our quests on one page. Settings in [`next-pack/`](next-pack).
+- **[The modpack](https://www.curseforge.com/minecraft/modpacks/project-gargantua):** our own pack, with one shared set of metals across every mod. The newest version is 1.7.0, with our own recipe window, item names you can click and quest pages laid out like star systems. Settings in [`next-pack/`](next-pack).
 - **[The mod](https://www.curseforge.com/minecraft/mc-mods/project-gargantua):** all of our mods in one file, also on CurseForge. Source in [`horizon-mod/`](horizon-mod), which joins the folders of the mods next door.
 - **Two more mods of our own**, each in its own file and part of the modpack: [Hungry Mimics](https://www.curseforge.com/minecraft/mc-mods/hungry-mimics) and [Woodworker's Haven](https://www.curseforge.com/minecraft/mc-mods/woodworkers-haven).
 

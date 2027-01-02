@@ -1,6 +1,6 @@
 # Mods in the Project Gargantua modpack
 
-Our own mods (Project Gargantua, Hungry Mimics and Woodworker's Haven) and 488 mods by other people, all from CurseForge except CC: Tweaked, which comes inside the pack. The numbers are CurseForge's project and file. This is the list for version 1.5.0. Since 1.4.0 only Project Gargantua has changed.
+Our own mods (Project Gargantua, Hungry Mimics and Woodworker's Haven) and 488 mods by other people, all from CurseForge except CC: Tweaked, which comes inside the pack. The numbers are CurseForge's project and file. This is the list for version 1.7.0. Since 1.4.0 only Project Gargantua has changed.
 
 | Mod | Project | File |
 | --- | --- | --- |
